@@ -29,9 +29,9 @@ Comprobación hecha el 2026-12-21 con búsqueda web, Crossref y páginas de edit
 | 8.5 Alimentación, sueño y consumo | Comprobadas | Revisado |
 | 8.7 Personalidad y trastornos neurocognitivos | Comprobadas | Revisión interrumpida |
 | 9.1 Proceso psicoterapéutico | Comprobadas | Revisión interrumpida |
+| 9.3 Terapias psicodinámicas y humanistas | Comprobadas | Revisado |
 | 9.4 Terapias conductuales y cognitivas | Comprobadas | Revisado |
 | 9.5 Terapias de aceptación, mindfulness y DBT | Comprobadas | Revisado |
-| 9.3 Terapias psicodinámicas y humanistas | Comprobadas | Revisado |
 | 9.6 Terapias familiares, de pareja y breves | Comprobadas | Revisado |
 
 ## Pendiente
