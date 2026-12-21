@@ -3,9 +3,9 @@
 
 # Casos y contracasos · Bloque 4 — Procesos psicológicos
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -48,7 +48,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si el llanto apareciera de forma repentina con fiebre, dolor o cambios de sueño, o en contextos sin ninguna petición negada, convendría descartar causas médicas u otras antes de atribuirlo al reforzamiento. En tal caso, la prioridad sería consultar al pediatra y observar antes de aplicar ningún plan de conducta.
 
-## Módulo 4.4 · [Memoria](../curriculum/modulos/04-04-memoria/README.md)
+## Módulo 4.5 · [Memoria](../curriculum/modulos/04-05-memoria/README.md)
 
 ### Dos relatos de una misma tarde
 
@@ -58,7 +58,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si cada uno hubiera declarado de inmediato, por separado y sin ver material externo, y expresara entonces alta confianza en detalles observados claramente, esa confianza inicial sería más informativa, aunque nunca infalible. Aun así, seguiría siendo prudente contrastar ambos relatos con los daños y cualquier registro disponible del hecho.
 
-## Módulo 4.5 · [Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md)
+## Módulo 4.6 · [Cognición y lenguaje](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md)
 
 ### La alerta del sistema antifraude
 
@@ -68,7 +68,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si el fraude fuera frecuente en ese canal y las falsas alarmas casi inexistentes, la alerta tendría alto valor predictivo y una retención temporal, con aviso y revisión rápida, podría justificarse. Esa conclusión exigiría datos propios que la respalden y una revisión periódica, porque el patrón del fraude cambia.
 
-## Módulo 4.8 · [Inteligencia y creatividad](../curriculum/modulos/04-08-inteligencia-y-creatividad/README.md)
+## Módulo 4.9 · [Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md)
 
 ### Una sola cifra para decidir
 
@@ -78,7 +78,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si existiera una evaluación reciente, individual, en su lengua dominante y coherente con dificultades observadas, informaría el diseño de apoyos, pero tampoco justificaría negarle sin más el acceso a aprender ciencias. La información serviría para adaptar consignas, materiales y ritmo, y habría que revisarla periódicamente con la familia.
 
-## Módulo 4.9 · [Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md)
+## Módulo 4.11 · [Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md)
 
 ### La meta que se cayó en marzo
 

@@ -3,9 +3,9 @@
 
 # Laboratorios · Bloque 4 — Procesos psicológicos
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,7 +65,7 @@ Describir antecedentes, conducta y consecuencias de un hábito leve y voluntario
 
 **Entregable:** Informe breve con definición operacional, tabla de registro, gráfico antes y después, interpretación prudente y decisión sobre continuar o no.
 
-## Módulo 4.4 · [Memoria](../curriculum/modulos/04-04-memoria/README.md)
+## Módulo 4.5 · [Memoria](../curriculum/modulos/04-05-memoria/README.md)
 
 ### Releer frente a recuperar
 
@@ -81,7 +81,7 @@ Comparar en uno mismo o en voluntarios adultos la retención demorada tras relee
 
 **Entregable:** Informe con materiales, pauta, tabla anónima, gráfico por condición, comparación con las predicciones y una recomendación de estudio prudente.
 
-## Módulo 4.5 · [Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md)
+## Módulo 4.6 · [Cognición y lenguaje](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md)
 
 ### Frecuencias naturales y juicio probabilístico
 
@@ -97,7 +97,7 @@ Comprobar descriptivamente si el formato de la información cambia la respuesta 
 
 **Entregable:** Informe con ambas versiones, solución razonada, tabla de resultados anónimos, gráfico y discusión de por qué el formato podría influir.
 
-## Módulo 4.8 · [Inteligencia y creatividad](../curriculum/modulos/04-08-inteligencia-y-creatividad/README.md)
+## Módulo 4.9 · [Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md)
 
 ### Evaluar ideas con jueces
 
@@ -113,7 +113,7 @@ Practicar la evaluación de productos creativos con criterios explícitos y esti
 
 **Entregable:** Informe con consigna, rúbrica, tabla anónima de puntuaciones, análisis de acuerdo y reflexión sobre qué no mide el ejercicio.
 
-## Módulo 4.9 · [Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md)
+## Módulo 4.11 · [Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md)
 
 ### Planes si-entonces para una meta pequeña
 

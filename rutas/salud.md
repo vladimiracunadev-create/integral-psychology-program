@@ -3,9 +3,9 @@
 
 # Ruta · Salud
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -28,15 +28,17 @@ Relacionar conducta, enfermedad, dolor y adherencia.
 | 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
 | 4 | [3.1 Neurona y sistema nervioso](../curriculum/modulos/03-01-neurona-y-sistema-nervioso/README.md) | Neurona, sinapsis, neurotransmisores, anatomía, corteza, sistema endocrino, plasticidad |
-| 5 | [4.9 Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
+| 5 | [4.11 Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
 | 6 | [7.3 Entrevista y observación](../curriculum/modulos/07-03-entrevista-y-observacion/README.md) | Encargo, consentimiento, entrevistas, estado mental, riesgo, observación, juicio clínico |
 | 7 | [8.5 Alimentación, sueño y consumo](../curriculum/modulos/08-05-alimentacion-sueno-y-consumo/README.md) | Trastornos alimentarios, insomnio y otros del sueño, sustancias, juego |
 | 8 | [9.1 Proceso psicoterapéutico](../curriculum/modulos/09-01-proceso-psicoterapeutico/README.md) | Evidencia, encuadre, primera entrevista, alianza, objetivos, resultados, riesgo y cierre |
-| 9 | [9.3 Terapias conductuales y cognitivas](../curriculum/modulos/09-03-terapias-conductuales-y-cognitivas/README.md) | Análisis funcional, activación, exposición, habilidades, modelo cognitivo, esquemas, recaídas |
+| 9 | [9.4 Terapias conductuales y cognitivas](../curriculum/modulos/09-04-terapias-conductuales-y-cognitivas/README.md) | Análisis funcional, activación, exposición, habilidades, modelo cognitivo, esquemas, recaídas |
 | 10 | [10.1 Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica |
-| 11 | [10.7 Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
-| 12 | [10.3 Psicooncología y cuidados paliativos](../curriculum/modulos/10-03-psicooncologia-y-cuidados-paliativos/README.md) | Diagnóstico, malas noticias, malestar, dolor, familias, final de la vida, equipos *(en preparación)* |
+| 11 | [10.8 Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
+| 12 | [10.4 Psicooncología y cuidados paliativos](../curriculum/modulos/10-04-psicooncologia-y-cuidados-paliativos/README.md) | Diagnóstico, malas noticias, malestar, dolor, familias, final de la vida, equipos *(en preparación)* |
 | 13 | [10.2 Psicología hospitalaria e interconsulta](../curriculum/modulos/10-02-psicologia-hospitalaria-e-interconsulta/README.md) | Rol en el hospital, procedimientos, cardiovascular, diabetes, trasplante, cuidados intensivos *(en preparación)* |
+| 14 | [10.3 Psicología pediátrica](../curriculum/modulos/10-03-psicologia-pediatrica/README.md) | Salud y enfermedad en la niñez, procedimientos, dolor, adherencia, familia, hospitalización y transición *(en preparación)* |
+| 15 | [5.1 Psicología perinatal y reproductiva](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md) | Decisión de tener hijos, infertilidad, embarazo, parto, pérdidas, posparto y vínculo temprano *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

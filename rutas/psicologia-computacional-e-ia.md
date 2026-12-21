@@ -3,9 +3,9 @@
 
 # Ruta · Psicología computacional e IA
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,7 +27,7 @@ Modelar la mente y evaluar la relación humano-IA.
 | 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
 | 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
-| 4 | [4.5 Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md) | Conceptos, imágenes, resolución de problemas, razonamiento, heurísticos, lenguaje |
+| 4 | [4.6 Cognición y lenguaje](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md) | Conceptos, imágenes, resolución de problemas, razonamiento, heurísticos, lenguaje |
 | 5 | [15.3 Experiencia de usuario e interacción](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/README.md) | Factores humanos, diseño centrado en personas, usabilidad, accesibilidad, experimentos, privacidad |
 | 6 | [15.4 Cibersicología](../curriculum/modulos/15-04-cibersicologia/README.md) | Comunicación en línea, identidad, redes, videojuegos, ciberacoso, desinformación, privacidad |
 | 7 | [16.1 Personas e inteligencia artificial](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) | Antropomorfismo, confianza, sesgo de automatización, explicaciones, compañía artificial |

@@ -4,9 +4,9 @@
 
 # Política de fuentes
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -56,7 +56,7 @@ En `data/partes/NN.json`, cada entrada de `fuentes` comprobada lleva:
 
 ## Estado actual
 
-- **Comprobadas:** las referencias de los módulos 8.4, 8.5, 8.7, 9.1, 9.3, 9.4, 9.2, 9.5; lo corregido y lo pendiente está en el [informe de verificación](VERIFICACION_E_F.md).
+- **Comprobadas:** las referencias de los módulos 8.4, 8.5, 8.7, 9.1, 9.4, 9.5, 9.3, 9.6; lo corregido y lo pendiente está en el [informe de verificación](VERIFICACION_E_F.md).
 - **Resto:** la [bibliografía de partida](BIBLIOGRAFIA.md) lista obras conocidas, **sin verificar**.
 - En ninguna parte está el texto de las clases cotejado frase por frase, y las etiquetas de evidencia siguen sin revisión.
 

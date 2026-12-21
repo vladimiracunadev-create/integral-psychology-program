@@ -3,9 +3,9 @@
 
 # Módulo 13.1 · Psicología del testimonio
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 13 · Jurídica, forense y criminológica** · 21 clases
 
-[← Módulo 12.4](../12-04-desarrollo-organizacional-y-consultoria/README.md) · [📘 Bloque 13](../../bloques/13-juridica-forense-y-criminologica.md) · [📋 Índice](../../INDEX.md) · [Módulo 13.2 →](../13-02-peritaje-forense/README.md)
+[← Módulo 12.5](../12-05-psicologia-militar-policial-y-de-seguridad/README.md) · [📘 Bloque 13](../../bloques/13-juridica-forense-y-criminologica.md) · [📋 Índice](../../INDEX.md) · [Módulo 13.2 →](../13-02-peritaje-forense/README.md)
 
 ## 📌 Contenido
 
@@ -129,7 +129,7 @@ Detectar fuentes de contaminación en un expediente ficticio y proponer mejoras 
 | Kassin, Saul M. et al. | 2010 | *Police-induced confessions: Risk factors and recommendations* | revisión |
 | Wixted, John T. y Wells, Gary L. | 2017 | *The relationship between eyewitness confidence and identification accuracy: A new synthesis* | revisión |
 
-[← Módulo 12.4](../12-04-desarrollo-organizacional-y-consultoria/README.md) · [📘 Bloque 13](../../bloques/13-juridica-forense-y-criminologica.md) · [📋 Índice](../../INDEX.md) · [Módulo 13.2 →](../13-02-peritaje-forense/README.md)
+[← Módulo 12.5](../12-05-psicologia-militar-policial-y-de-seguridad/README.md) · [📘 Bloque 13](../../bloques/13-juridica-forense-y-criminologica.md) · [📋 Índice](../../INDEX.md) · [Módulo 13.2 →](../13-02-peritaje-forense/README.md)
 
 ---
 

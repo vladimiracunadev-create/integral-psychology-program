@@ -3,9 +3,9 @@
 
 # Programa académico
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -381,9 +381,10 @@ Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, 
 8. Potenciales relacionados con eventos *(por redactar)*
 9. Artefactos y calidad de señal *(por redactar)*
 10. Inferir estados desde señales *(por redactar)*
-11. Laboratorio: Psicofisiología *(por redactar)*
-12. Evaluación aplicada: Psicofisiología *(por redactar)*
-13. Integración: Psicofisiología *(por redactar)*
+11. Biorretroalimentación y sus aplicaciones *(por redactar)*
+12. Laboratorio: Psicofisiología *(por redactar)*
+13. Evaluación aplicada: Psicofisiología *(por redactar)*
+14. Integración: Psicofisiología *(por redactar)*
 
 ### [3.5 Sueño, ritmos y conciencia](../curriculum/modulos/03-05-sueno-ritmos-y-conciencia/README.md)
 
@@ -514,7 +515,29 @@ Habituación, condicionamiento clásico y operante, extinción, hábitos, aprend
 22. Evaluación de un plan de incentivos escolar
 23. Síntesis: asociar, actuar, observar
 
-### [4.4 Memoria](../curriculum/modulos/04-04-memoria/README.md)
+### [4.4 Análisis de la conducta](../curriculum/modulos/04-04-analisis-de-la-conducta/README.md)
+
+Ciencia de la conducta, funciones y contingencias, diseños de caso único, conducta verbal, aplicaciones y debates éticos.
+
+1. Qué estudia el análisis de la conducta *(por redactar)*
+2. Conductismo radical y sus malentendidos *(por redactar)*
+3. Contingencias de tres y cuatro términos *(por redactar)*
+4. Operaciones motivadoras *(por redactar)*
+5. Conducta gobernada por reglas *(por redactar)*
+6. Conducta verbal *(por redactar)*
+7. Elección y ley de igualación *(por redactar)*
+8. Medición directa de la conducta *(por redactar)*
+9. Diseños de caso único en la práctica *(por redactar)*
+10. Análisis funcional experimental *(por redactar)*
+11. Análisis conductual aplicado *(por redactar)*
+12. Manejo conductual en organizaciones *(por redactar)*
+13. Autismo e intervenciones conductuales: evidencia y críticas *(por redactar)*
+14. Asentimiento, procedimientos aversivos y derechos *(por redactar)*
+15. Laboratorio: Análisis de la conducta *(por redactar)*
+16. Evaluación aplicada: Análisis de la conducta *(por redactar)*
+17. Integración: Análisis de la conducta *(por redactar)*
+
+### [4.5 Memoria](../curriculum/modulos/04-05-memoria/README.md)
 
 Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos.
 
@@ -544,7 +567,7 @@ Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos.
 22. Diseño de un plan de apoyo a la memoria
 23. Síntesis: una memoria útil y falible
 
-### [4.5 Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md)
+### [4.6 Cognición y lenguaje](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md)
 
 Conceptos, imágenes, resolución de problemas, razonamiento, heurísticos, lenguaje.
 
@@ -573,7 +596,7 @@ Conceptos, imágenes, resolución de problemas, razonamiento, heurísticos, leng
 21. Evaluación de un aviso que nadie entiende
 22. Síntesis: pensar, decir y revisar
 
-### [4.6 Psicolingüística](../curriculum/modulos/04-06-psicolinguistica/README.md)
+### [4.7 Psicolingüística](../curriculum/modulos/04-07-psicolinguistica/README.md)
 
 Habla, léxico, oraciones, discurso, lectura, segundas lenguas, señas, lenguaje y cerebro.
 
@@ -592,7 +615,7 @@ Habla, léxico, oraciones, discurso, lectura, segundas lenguas, señas, lenguaje
 13. Evaluación aplicada: Psicolingüística *(por redactar)*
 14. Integración: Psicolingüística *(por redactar)*
 
-### [4.7 Juicio y toma de decisiones](../curriculum/modulos/04-07-juicio-y-toma-de-decisiones/README.md)
+### [4.8 Juicio y toma de decisiones](../curriculum/modulos/04-08-juicio-y-toma-de-decisiones/README.md)
 
 Modelos de decisión, riesgo y ambigüedad, teoría prospectiva, calibración, decisión experta y grupal.
 
@@ -611,7 +634,7 @@ Modelos de decisión, riesgo y ambigüedad, teoría prospectiva, calibración, d
 13. Evaluación aplicada: Juicio y toma de decisiones *(por redactar)*
 14. Integración: Juicio y toma de decisiones *(por redactar)*
 
-### [4.8 Inteligencia y creatividad](../curriculum/modulos/04-08-inteligencia-y-creatividad/README.md)
+### [4.9 Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md)
 
 Teorías de la inteligencia, CI, herencia y ambiente, efecto Flynn, sesgo, creatividad.
 
@@ -640,7 +663,25 @@ Teorías de la inteligencia, CI, herencia y ambiente, efecto Flynn, sesgo, creat
 21. Evaluación de un programa de altas capacidades
 22. Síntesis: capacidades, oportunidades y creación
 
-### [4.9 Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md)
+### [4.10 Psicología del arte, la estética y la música](../curriculum/modulos/04-10-psicologia-del-arte-la-estetica-y-la-musica/README.md)
+
+Experiencia estética, percepción de imágenes y música, creación artística, emoción y usos en salud.
+
+1. Qué estudia la estética empírica *(por redactar)*
+2. Preferencia, fluidez y complejidad *(por redactar)*
+3. Mirar una obra *(por redactar)*
+4. Percibir la música *(por redactar)*
+5. Emoción musical *(por redactar)*
+6. Narrativa y absorción *(por redactar)*
+7. Aprender un instrumento y sus efectos *(por redactar)*
+8. Cultura y gusto *(por redactar)*
+9. Artes, salud y bienestar *(por redactar)*
+10. Arteterapias y musicoterapia: evidencia y límites *(por redactar)*
+11. Laboratorio: Psicología del arte, la estética y la música *(por redactar)*
+12. Evaluación aplicada: Psicología del arte, la estética y la música *(por redactar)*
+13. Integración: Psicología del arte, la estética y la música *(por redactar)*
+
+### [4.11 Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md)
 
 Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos.
 
@@ -675,7 +716,25 @@ Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos.
 
 Cómo cambia una persona a lo largo de la vida y en su diversidad.
 
-### [5.1 Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md)
+### [5.1 Psicología perinatal y reproductiva](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md)
+
+Decisión de tener hijos, infertilidad, embarazo, parto, pérdidas, posparto y vínculo temprano.
+
+1. Decidir tener o no tener hijos *(por redactar)*
+2. Infertilidad y reproducción asistida *(por redactar)*
+3. El embarazo como transición *(por redactar)*
+4. Experiencia del parto y trato respetuoso *(por redactar)*
+5. Pérdida gestacional y neonatal *(por redactar)*
+6. Salud mental en el embarazo y el posparto *(por redactar)*
+7. Vínculo temprano *(por redactar)*
+8. Paternidades y coparentalidad inicial *(por redactar)*
+9. Nacimiento prematuro y cuidados neonatales *(por redactar)*
+10. Equipos y derivación perinatal *(por redactar)*
+11. Laboratorio: Psicología perinatal y reproductiva *(por redactar)*
+12. Evaluación aplicada: Psicología perinatal y reproductiva *(por redactar)*
+13. Integración: Psicología perinatal y reproductiva *(por redactar)*
+
+### [5.2 Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md)
 
 Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar.
 
@@ -704,7 +763,7 @@ Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, n
 21. Evaluar una preocupación del desarrollo con un caso
 22. Una infancia en contexto: síntesis de la primera etapa vital
 
-### [5.2 Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md)
+### [5.3 Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md)
 
 Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura.
 
@@ -732,7 +791,7 @@ Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptur
 20. Evaluar un ciclo relacional sin poner etiquetas
 21. Vínculos que protegen y que se reparan: síntesis
 
-### [5.3 Psicología de la adolescencia](../curriculum/modulos/05-03-psicologia-de-la-adolescencia/README.md)
+### [5.4 Psicología de la adolescencia](../curriculum/modulos/05-04-psicologia-de-la-adolescencia/README.md)
 
 Teorías, cambios puberales, autonomía, escuela, vida digital, riesgo y protección.
 
@@ -750,7 +809,7 @@ Teorías, cambios puberales, autonomía, escuela, vida digital, riesgo y protecc
 12. Evaluación aplicada: Psicología de la adolescencia *(por redactar)*
 13. Integración: Psicología de la adolescencia *(por redactar)*
 
-### [5.4 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
+### [5.5 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
 
 Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo.
 
@@ -779,7 +838,7 @@ Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo.
 21. Evaluar capacidad y apoyo con una persona mayor ficticia
 22. Del estirón al legado: síntesis del curso de la vida
 
-### [5.5 Psicogerontología](../curriculum/modulos/05-05-psicogerontologia/README.md)
+### [5.6 Psicogerontología](../curriculum/modulos/05-06-psicogerontologia/README.md)
 
 Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos.
 
@@ -799,7 +858,7 @@ Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacida
 14. Evaluación aplicada: Psicogerontología *(por redactar)*
 15. Integración: Psicogerontología *(por redactar)*
 
-### [5.6 Neurodiversidad y discapacidad](../curriculum/modulos/05-06-neurodiversidad-y-discapacidad/README.md)
+### [5.7 Neurodiversidad y discapacidad](../curriculum/modulos/05-07-neurodiversidad-y-discapacidad/README.md)
 
 Modelos de discapacidad, neurodiversidad, apoyos, vida independiente, accesibilidad.
 
@@ -1414,7 +1473,27 @@ Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas som
 20. Evaluación aplicada: olvidos, tristeza y jubilación
 21. Síntesis del juicio diagnóstico en psicopatología
 
-### [8.8 Conducta suicida y prevención](../curriculum/modulos/08-08-conducta-suicida-y-prevencion/README.md)
+### [8.8 Trastornos mentales graves y recuperación](../curriculum/modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md)
+
+Enfermedad mental grave, rehabilitación psicosocial, apoyos en la comunidad, derechos y modelo de recuperación.
+
+1. Qué se entiende por trastorno mental grave *(por redactar)*
+2. El modelo de recuperación *(por redactar)*
+3. Rehabilitación psicosocial *(por redactar)*
+4. Empleo con apoyo *(por redactar)*
+5. Vivienda con apoyos *(por redactar)*
+6. Tratamiento asertivo comunitario *(por redactar)*
+7. Habilidades y remediación cognitiva *(por redactar)*
+8. Apoyo entre pares *(por redactar)*
+9. Salud física y mortalidad *(por redactar)*
+10. Coerción, hospitalización y derechos *(por redactar)*
+11. Familia y red *(por redactar)*
+12. Continuidad de cuidados *(por redactar)*
+13. Laboratorio: Trastornos mentales graves y recuperación *(por redactar)*
+14. Evaluación aplicada: Trastornos mentales graves y recuperación *(por redactar)*
+15. Integración: Trastornos mentales graves y recuperación *(por redactar)*
+
+### [8.9 Conducta suicida y prevención](../curriculum/modulos/08-09-conducta-suicida-y-prevencion/README.md)
 
 Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios.
 
@@ -1467,7 +1546,25 @@ Evidencia, encuadre, primera entrevista, alianza, objetivos, resultados, riesgo 
 21. Evaluación aplicada: un proceso estancado
 22. Síntesis: el terapeuta como aprendiz permanente
 
-### [9.2 Terapias psicodinámicas y humanistas](../curriculum/modulos/09-02-terapias-psicodinamicas-y-humanistas/README.md)
+### [9.2 Consejería y acompañamiento psicológico](../curriculum/modulos/09-02-consejeria-y-acompanamiento-psicologico/README.md)
+
+Ayuda ante transiciones y problemas vitales, fortalezas, consejería breve, diversidad y diferencias con la psicoterapia.
+
+1. Consejería y psicoterapia: diferencias y solapamiento *(por redactar)*
+2. Habilidades de ayuda *(por redactar)*
+3. Problemas vitales y transiciones *(por redactar)*
+4. Enfoque de fortalezas *(por redactar)*
+5. Consejería breve *(por redactar)*
+6. Consejería en crisis de sentido y decisiones *(por redactar)*
+7. Consejería en universidades y servicios *(por redactar)*
+8. Diversidad en la consejería *(por redactar)*
+9. Límites y derivación *(por redactar)*
+10. Evidencia sobre el acompañamiento *(por redactar)*
+11. Laboratorio: Consejería y acompañamiento psicológico *(por redactar)*
+12. Evaluación aplicada: Consejería y acompañamiento psicológico *(por redactar)*
+13. Integración: Consejería y acompañamiento psicológico *(por redactar)*
+
+### [9.3 Terapias psicodinámicas y humanistas](../curriculum/modulos/09-03-terapias-psicodinamicas-y-humanistas/README.md)
 
 Psicoanálisis, relaciones objetales, mentalización, Rogers, Gestalt, emociones, existencial.
 
@@ -1496,7 +1593,7 @@ Psicoanálisis, relaciones objetales, mentalización, Rogers, Gestalt, emociones
 21. Evaluación de decisiones ante un caso exploratorio
 22. Síntesis entre significado, experiencia y relación
 
-### [9.3 Terapias conductuales y cognitivas](../curriculum/modulos/09-03-terapias-conductuales-y-cognitivas/README.md)
+### [9.4 Terapias conductuales y cognitivas](../curriculum/modulos/09-04-terapias-conductuales-y-cognitivas/README.md)
 
 Análisis funcional, activación, exposición, habilidades, modelo cognitivo, esquemas, recaídas.
 
@@ -1522,11 +1619,14 @@ Análisis funcional, activación, exposición, habilidades, modelo cognitivo, es
 18. Terapias para insomnio y dolor como ejemplos *(por redactar)*
 19. Protocolos transdiagnósticos *(por redactar)*
 20. Terapia en formato digital *(por redactar)*
-21. Taller de plan cognitivo-conductual
-22. Evaluación aplicada: miedo a enfermar
-23. Síntesis crítica de la terapia cognitivo-conductual
+21. Terapia de esquemas *(por redactar)*
+22. Hipnosis clínica: evidencia y límites *(por redactar)*
+23. Reprocesamiento por movimientos oculares (EMDR) y sus debates *(por redactar)*
+24. Taller de plan cognitivo-conductual
+25. Evaluación aplicada: miedo a enfermar
+26. Síntesis crítica de la terapia cognitivo-conductual
 
-### [9.4 Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
+### [9.5 Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
 
 ACT, mindfulness, terapia cognitiva con mindfulness, terapia dialéctica conductual.
 
@@ -1555,7 +1655,7 @@ ACT, mindfulness, terapia cognitiva con mindfulness, terapia dialéctica conduct
 21. Evaluación de un plan contextual ante un caso complejo
 22. Síntesis de aceptación, atención y cambio
 
-### [9.5 Terapias familiares, de pareja y breves](../curriculum/modulos/09-05-terapias-familiares-de-pareja-y-breves/README.md)
+### [9.6 Terapias familiares, de pareja y breves](../curriculum/modulos/09-06-terapias-familiares-de-pareja-y-breves/README.md)
 
 Sistémica, narrativa, pareja, interpersonal, soluciones, entrevista motivacional.
 
@@ -1583,7 +1683,7 @@ Sistémica, narrativa, pareja, interpersonal, soluciones, entrevista motivaciona
 20. Evaluación de formato y enfoque ante un caso relacional
 21. Síntesis de sistemas, vínculos y brevedad
 
-### [9.6 Psicoterapia de grupo](../curriculum/modulos/09-06-psicoterapia-de-grupo/README.md)
+### [9.7 Psicoterapia de grupo](../curriculum/modulos/09-07-psicoterapia-de-grupo/README.md)
 
 Factores terapéuticos, selección, etapas, tipos de grupo, coterapia, riesgos.
 
@@ -1605,7 +1705,7 @@ Factores terapéuticos, selección, etapas, tipos de grupo, coterapia, riesgos.
 16. Evaluación aplicada: Psicoterapia de grupo *(por redactar)*
 17. Integración: Psicoterapia de grupo *(por redactar)*
 
-### [9.7 Psicoterapia con niñas, niños y adolescentes](../curriculum/modulos/09-07-psicoterapia-con-ninas-ninos-y-adolescentes/README.md)
+### [9.8 Psicoterapia con niñas, niños y adolescentes](../curriculum/modulos/09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md)
 
 Asentimiento, juego, familia, terapia cognitivo-conductual infantil, escuela, protección.
 
@@ -1677,7 +1777,25 @@ Rol en el hospital, procedimientos, cardiovascular, diabetes, trasplante, cuidad
 12. Evaluación aplicada: Psicología hospitalaria e interconsulta *(por redactar)*
 13. Integración: Psicología hospitalaria e interconsulta *(por redactar)*
 
-### [10.3 Psicooncología y cuidados paliativos](../curriculum/modulos/10-03-psicooncologia-y-cuidados-paliativos/README.md)
+### [10.3 Psicología pediátrica](../curriculum/modulos/10-03-psicologia-pediatrica/README.md)
+
+Salud y enfermedad en la niñez, procedimientos, dolor, adherencia, familia, hospitalización y transición.
+
+1. El niño enfermo en su contexto *(por redactar)*
+2. Comprensión infantil de la enfermedad *(por redactar)*
+3. Preparar procedimientos médicos *(por redactar)*
+4. Dolor pediátrico *(por redactar)*
+5. Enfermedades crónicas en la niñez *(por redactar)*
+6. Adherencia en familias *(por redactar)*
+7. Hospitalización y escuela *(por redactar)*
+8. Hermanos y cuidadores *(por redactar)*
+9. Sueño, alimentación y control de esfínteres en la consulta médica *(por redactar)*
+10. Paso a los servicios de adultos *(por redactar)*
+11. Laboratorio: Psicología pediátrica *(por redactar)*
+12. Evaluación aplicada: Psicología pediátrica *(por redactar)*
+13. Integración: Psicología pediátrica *(por redactar)*
+
+### [10.4 Psicooncología y cuidados paliativos](../curriculum/modulos/10-04-psicooncologia-y-cuidados-paliativos/README.md)
 
 Diagnóstico, malas noticias, malestar, dolor, familias, final de la vida, equipos.
 
@@ -1696,7 +1814,7 @@ Diagnóstico, malas noticias, malestar, dolor, familias, final de la vida, equip
 13. Evaluación aplicada: Psicooncología y cuidados paliativos *(por redactar)*
 14. Integración: Psicooncología y cuidados paliativos *(por redactar)*
 
-### [10.4 Neuropsicología](../curriculum/modulos/10-04-neuropsicologia/README.md)
+### [10.5 Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md)
 
 Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación.
 
@@ -1725,7 +1843,7 @@ Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabi
 21. Evaluación aplicada de un programa de entrenamiento cerebral
 22. Integración: cerebro, persona y participación
 
-### [10.5 Rehabilitación neuropsicológica](../curriculum/modulos/10-05-rehabilitacion-neuropsicologica/README.md)
+### [10.6 Rehabilitación neuropsicológica](../curriculum/modulos/10-06-rehabilitacion-neuropsicologica/README.md)
 
 Atención, memoria, lenguaje y funciones ejecutivas tras daño cerebral, familia, retorno.
 
@@ -1744,7 +1862,7 @@ Atención, memoria, lenguaje y funciones ejecutivas tras daño cerebral, familia
 13. Evaluación aplicada: Rehabilitación neuropsicológica *(por redactar)*
 14. Integración: Rehabilitación neuropsicológica *(por redactar)*
 
-### [10.6 Deporte y rendimiento](../curriculum/modulos/10-06-deporte-y-rendimiento/README.md)
+### [10.7 Deporte y rendimiento](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md)
 
 Motivación, metas, ansiedad, atención, equipos, lesiones, salud mental del deportista.
 
@@ -1772,7 +1890,7 @@ Motivación, metas, ansiedad, atención, equipos, lesiones, salud mental del dep
 20. Evaluación aplicada de una oferta de coaching mental
 21. Integración: rendir y permanecer sano
 
-### [10.7 Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md)
+### [10.8 Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md)
 
 Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas.
 
@@ -1839,7 +1957,25 @@ Aprendizaje en el aula, motivación, lectura, inclusión, acoso, neuromitos.
 27. Evaluación de una propuesta ante un caso de curso
 28. Síntesis entre ciencia del aprendizaje e inclusión escolar
 
-### [11.2 Psicología de la educación superior](../curriculum/modulos/11-02-psicologia-de-la-educacion-superior/README.md)
+### [11.2 Psicología escolar](../curriculum/modulos/11-02-psicologia-escolar/README.md)
+
+El trabajo del psicólogo en la escuela: evaluación, apoyos, convivencia, riesgo, familias e integración escolar.
+
+1. Rol del psicólogo escolar *(por redactar)*
+2. Detección y apoyos por niveles *(por redactar)*
+3. Integración escolar en Chile *(por redactar)*
+4. Evaluar necesidades de apoyo *(por redactar)*
+5. Planes de apoyo individual *(por redactar)*
+6. Convivencia como sistema *(por redactar)*
+7. Vulneraciones de derechos detectadas en la escuela *(por redactar)*
+8. Crisis en la comunidad escolar *(por redactar)*
+9. Trabajo con equipos directivos *(por redactar)*
+10. Ética y confidencialidad escolar *(por redactar)*
+11. Laboratorio: Psicología escolar *(por redactar)*
+12. Evaluación aplicada: Psicología escolar *(por redactar)*
+13. Integración: Psicología escolar *(por redactar)*
+
+### [11.3 Psicología de la educación superior](../curriculum/modulos/11-03-psicologia-de-la-educacion-superior/README.md)
 
 Adaptación, aprendizaje universitario, procrastinación, salud mental, permanencia.
 
@@ -1855,7 +1991,7 @@ Adaptación, aprendizaje universitario, procrastinación, salud mental, permanen
 10. Evaluación aplicada: Psicología de la educación superior *(por redactar)*
 11. Integración: Psicología de la educación superior *(por redactar)*
 
-### [11.3 Orientación vocacional y de carrera](../curriculum/modulos/11-03-orientacion-vocacional-y-de-carrera/README.md)
+### [11.4 Orientación vocacional y de carrera](../curriculum/modulos/11-04-orientacion-vocacional-y-de-carrera/README.md)
 
 Intereses, valores, autoeficacia, decisión de carrera, transición al trabajo.
 
@@ -1872,6 +2008,22 @@ Intereses, valores, autoeficacia, decisión de carrera, transición al trabajo.
 11. Laboratorio: Orientación vocacional y de carrera *(por redactar)*
 12. Evaluación aplicada: Orientación vocacional y de carrera *(por redactar)*
 13. Integración: Orientación vocacional y de carrera *(por redactar)*
+
+### [11.5 Enseñanza y divulgación de la psicología](../curriculum/modulos/11-05-ensenanza-y-divulgacion-de-la-psicologia/README.md)
+
+Enseñar psicología, diseñar cursos, evaluar aprendizajes y comunicar al público sin deformar la evidencia.
+
+1. Qué debe saber quien estudia psicología *(por redactar)*
+2. Diseñar un curso de psicología *(por redactar)*
+3. Actividades y demostraciones con ética *(por redactar)*
+4. Concepciones erróneas del estudiantado *(por redactar)*
+5. Evaluar competencias *(por redactar)*
+6. Divulgar sin exagerar *(por redactar)*
+7. Hablar de salud mental en medios *(por redactar)*
+8. Alfabetización psicológica *(por redactar)*
+9. Laboratorio: Enseñanza y divulgación de la psicología *(por redactar)*
+10. Evaluación aplicada: Enseñanza y divulgación de la psicología *(por redactar)*
+11. Integración: Enseñanza y divulgación de la psicología *(por redactar)*
 
 ## Bloque 12 · Trabajo y organizaciones
 
@@ -1968,6 +2120,24 @@ Diagnóstico, clima, diseño de intervenciones, facilitación, coaching, ética.
 9. Laboratorio: Desarrollo organizacional y consultoría *(por redactar)*
 10. Evaluación aplicada: Desarrollo organizacional y consultoría *(por redactar)*
 11. Integración: Desarrollo organizacional y consultoría *(por redactar)*
+
+### [12.5 Psicología militar, policial y de seguridad](../curriculum/modulos/12-05-psicologia-militar-policial-y-de-seguridad/README.md)
+
+Selección, estrés operacional, decisiones bajo presión, salud mental de funcionarios, familias y límites éticos.
+
+1. Psicología en instituciones armadas y policiales *(por redactar)*
+2. Selección para funciones de riesgo *(por redactar)*
+3. Entrenamiento y decisiones bajo estrés *(por redactar)*
+4. Estrés operacional *(por redactar)*
+5. Salud mental y estigma en funcionarios *(por redactar)*
+6. Familias y despliegues *(por redactar)*
+7. Regreso a la vida civil *(por redactar)*
+8. Negociación en crisis y protección de la vida *(por redactar)*
+9. Uso de la fuerza y sesgos *(por redactar)*
+10. Doble lealtad, derechos humanos y prohibición de la tortura *(por redactar)*
+11. Laboratorio: Psicología militar, policial y de seguridad *(por redactar)*
+12. Evaluación aplicada: Psicología militar, policial y de seguridad *(por redactar)*
+13. Integración: Psicología militar, policial y de seguridad *(por redactar)*
 
 ## Bloque 13 · Jurídica, forense y criminológica
 
@@ -2232,9 +2402,11 @@ Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial.
 8. Fatiga y distracción *(por redactar)*
 9. Normas viales *(por redactar)*
 10. Intervenciones de seguridad *(por redactar)*
-11. Laboratorio: Psicología ambiental y del tránsito *(por redactar)*
-12. Evaluación aplicada: Psicología ambiental y del tránsito *(por redactar)*
-13. Integración: Psicología ambiental y del tránsito *(por redactar)*
+11. Conservación y relación con la naturaleza *(por redactar)*
+12. Población, urbanización y hacinamiento *(por redactar)*
+13. Laboratorio: Psicología ambiental y del tránsito *(por redactar)*
+14. Evaluación aplicada: Psicología ambiental y del tránsito *(por redactar)*
+15. Integración: Psicología ambiental y del tránsito *(por redactar)*
 
 ## Bloque 15 · Economía, consumo, tecnología y diseño
 
@@ -2356,6 +2528,23 @@ Comunicación en línea, identidad, redes, videojuegos, ciberacoso, desinformaci
 20. Evaluar un titular sobre redes: laboratorio causal
 21. Protocolo ante un incidente digital en una escuela
 22. Habitar lo digital con criterio: síntesis
+
+### [15.5 Psicología de los medios y la comunicación](../curriculum/modulos/15-05-psicologia-de-los-medios-y-la-comunicacion/README.md)
+
+Efectos de los medios, noticias, publicidad social, entretenimiento, representación y comunicación de riesgos.
+
+1. Cómo se estudian los efectos de los medios *(por redactar)*
+2. Agenda y encuadre *(por redactar)*
+3. Violencia en pantallas: debate sobre la evidencia *(por redactar)*
+4. Narrativas y cambio de actitudes *(por redactar)*
+5. Representación y estereotipos en medios *(por redactar)*
+6. Noticias, malestar y evitación *(por redactar)*
+7. Celebridades y audiencias *(por redactar)*
+8. Comunicación para la salud *(por redactar)*
+9. Comunicación de la ciencia y confianza *(por redactar)*
+10. Laboratorio: Psicología de los medios y la comunicación *(por redactar)*
+11. Evaluación aplicada: Psicología de los medios y la comunicación *(por redactar)*
+12. Integración: Psicología de los medios y la comunicación *(por redactar)*
 
 ## Bloque 16 · Inteligencia artificial y psicología computacional
 
@@ -2555,9 +2744,11 @@ Competencias, supervisión, registro, informes, errores, derivación, autocuidad
 10. Telepsicología aplicada *(por redactar)*
 11. Práctica deliberada *(por redactar)*
 12. Cuidado personal *(por redactar)*
-13. Laboratorio: Práctica profesional y supervisión *(por redactar)*
-14. Evaluación aplicada: Práctica profesional y supervisión *(por redactar)*
-15. Integración: Práctica profesional y supervisión *(por redactar)*
+13. Ejercicio independiente y gestión de una consulta *(por redactar)*
+14. Cobros, contratos y obligaciones *(por redactar)*
+15. Laboratorio: Práctica profesional y supervisión *(por redactar)*
+16. Evaluación aplicada: Práctica profesional y supervisión *(por redactar)*
+17. Integración: Práctica profesional y supervisión *(por redactar)*
 
 ### [17.5 Integración experta](../curriculum/modulos/17-05-integracion-experta/README.md)
 

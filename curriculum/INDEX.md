@@ -3,9 +3,9 @@
 
 # Índice de clases
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -390,7 +390,7 @@
 </details>
 
 <details>
-<summary><b>3.4 Psicofisiología</b> — 13 clases</summary>
+<summary><b>3.4 Psicofisiología</b> — 14 clases</summary>
 
 [Abrir el módulo](modulos/03-04-psicofisiologia/README.md)
 
@@ -404,9 +404,10 @@
 - 03.04.08 · Potenciales relacionados con eventos *(por redactar)*
 - 03.04.09 · Artefactos y calidad de señal *(por redactar)*
 - 03.04.10 · Inferir estados desde señales *(por redactar)*
-- 03.04.11 · Laboratorio: Psicofisiología *(por redactar)*
-- 03.04.12 · Evaluación aplicada: Psicofisiología *(por redactar)*
-- 03.04.13 · Integración: Psicofisiología *(por redactar)*
+- 03.04.11 · Biorretroalimentación y sus aplicaciones *(por redactar)*
+- 03.04.12 · Laboratorio: Psicofisiología *(por redactar)*
+- 03.04.13 · Evaluación aplicada: Psicofisiología *(por redactar)*
+- 03.04.14 · Integración: Psicofisiología *(por redactar)*
 
 </details>
 
@@ -547,328 +548,395 @@
 </details>
 
 <details>
-<summary><b>4.4 Memoria</b> — 23 clases</summary>
+<summary><b>4.4 Análisis de la conducta</b> — 17 clases</summary>
 
-[Abrir el módulo](modulos/04-04-memoria/README.md)
+[Abrir el módulo](modulos/04-04-analisis-de-la-conducta/README.md)
 
-- [04.04.01 · Codificar, conservar y recuperar](modulos/04-04-memoria/01.md)
-- [04.04.02 · Ebbinghaus y la curva del olvido](modulos/04-04-memoria/02.md)
-- [04.04.03 · El instante sensorial](modulos/04-04-memoria/03.md)
-- [04.04.04 · Los límites del almacén breve](modulos/04-04-memoria/04.md)
-- [04.04.05 · La memoria de trabajo de Baddeley](modulos/04-04-memoria/05.md)
-- [04.04.06 · La profundidad del procesamiento](modulos/04-04-memoria/06.md)
-- [04.04.07 · Episodios y conocimientos](modulos/04-04-memoria/07.md)
-- [04.04.08 · Memoria que se muestra sin recordar](modulos/04-04-memoria/08.md)
-- [04.04.09 · Lo que enseñó el paciente H. M.](modulos/04-04-memoria/09.md)
-- [04.04.10 · Consolidación y sueño](modulos/04-04-memoria/10.md)
-- [04.04.11 · Reconsolidación: recordar puede abrir la huella](modulos/04-04-memoria/11.md)
-- [04.04.12 · Las claves que abren el recuerdo](modulos/04-04-memoria/12.md)
-- [04.04.13 · Por qué olvidamos](modulos/04-04-memoria/13.md)
-- [04.04.14 · Recuerdos intensos: emoción y memoria autobiográfica](modulos/04-04-memoria/14.md)
-- [04.04.15 · Recordar es reconstruir](modulos/04-04-memoria/15.md)
-- [04.04.16 · Falsos recuerdos en el laboratorio](modulos/04-04-memoria/16.md)
-- [04.04.17 · Testigos y recuerdos en disputa](modulos/04-04-memoria/17.md)
-- 04.04.18 · Memoria prospectiva *(por redactar)*
-- 04.04.19 · Memoria colectiva *(por redactar)*
-- 04.04.20 · Entrenar la memoria: qué funciona *(por redactar)*
-- [04.04.21 · Estudiar recuperando y espaciando](modulos/04-04-memoria/21.md)
-- [04.04.22 · Diseño de un plan de apoyo a la memoria](modulos/04-04-memoria/22.md)
-- [04.04.23 · Síntesis: una memoria útil y falible](modulos/04-04-memoria/23.md)
+- 04.04.01 · Qué estudia el análisis de la conducta *(por redactar)*
+- 04.04.02 · Conductismo radical y sus malentendidos *(por redactar)*
+- 04.04.03 · Contingencias de tres y cuatro términos *(por redactar)*
+- 04.04.04 · Operaciones motivadoras *(por redactar)*
+- 04.04.05 · Conducta gobernada por reglas *(por redactar)*
+- 04.04.06 · Conducta verbal *(por redactar)*
+- 04.04.07 · Elección y ley de igualación *(por redactar)*
+- 04.04.08 · Medición directa de la conducta *(por redactar)*
+- 04.04.09 · Diseños de caso único en la práctica *(por redactar)*
+- 04.04.10 · Análisis funcional experimental *(por redactar)*
+- 04.04.11 · Análisis conductual aplicado *(por redactar)*
+- 04.04.12 · Manejo conductual en organizaciones *(por redactar)*
+- 04.04.13 · Autismo e intervenciones conductuales: evidencia y críticas *(por redactar)*
+- 04.04.14 · Asentimiento, procedimientos aversivos y derechos *(por redactar)*
+- 04.04.15 · Laboratorio: Análisis de la conducta *(por redactar)*
+- 04.04.16 · Evaluación aplicada: Análisis de la conducta *(por redactar)*
+- 04.04.17 · Integración: Análisis de la conducta *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>4.5 Cognición y lenguaje</b> — 22 clases</summary>
+<summary><b>4.5 Memoria</b> — 23 clases</summary>
 
-[Abrir el módulo](modulos/04-05-cognicion-y-lenguaje/README.md)
+[Abrir el módulo](modulos/04-05-memoria/README.md)
 
-- [04.05.01 · Representar para pensar](modulos/04-05-cognicion-y-lenguaje/01.md)
-- [04.05.02 · Conceptos, prototipos y ejemplares](modulos/04-05-cognicion-y-lenguaje/02.md)
-- [04.05.03 · Imágenes en la mente](modulos/04-05-cognicion-y-lenguaje/03.md)
-- [04.05.04 · Problemas como espacios de búsqueda](modulos/04-05-cognicion-y-lenguaje/04.md)
-- [04.05.05 · Fijación, insight y analogía](modulos/04-05-cognicion-y-lenguaje/05.md)
-- [04.05.06 · Deducir con reglas y contenidos](modulos/04-05-cognicion-y-lenguaje/06.md)
-- [04.05.07 · Inferir causas y actualizar creencias](modulos/04-05-cognicion-y-lenguaje/07.md)
-- [04.05.08 · Atajos para juzgar](modulos/04-05-cognicion-y-lenguaje/08.md)
-- [04.05.09 · Pérdidas, ganancias y formulación](modulos/04-05-cognicion-y-lenguaje/09.md)
-- [04.05.10 · Racionalidad ecológica](modulos/04-05-cognicion-y-lenguaje/10.md)
-- [04.05.11 · Dos tipos de procesos](modulos/04-05-cognicion-y-lenguaje/11.md)
-- [04.05.12 · La arquitectura del lenguaje](modulos/04-05-cognicion-y-lenguaje/12.md)
-- [04.05.13 · Cómo se adquiere la primera lengua](modulos/04-05-cognicion-y-lenguaje/13.md)
-- [04.05.14 · Comprender palabras y oraciones](modulos/04-05-cognicion-y-lenguaje/14.md)
-- [04.05.15 · Hablar y conversar](modulos/04-05-cognicion-y-lenguaje/15.md)
-- [04.05.16 · Idioma, pensamiento y bilingüismo](modulos/04-05-cognicion-y-lenguaje/16.md)
-- [04.05.17 · Saber lo que sabemos](modulos/04-05-cognicion-y-lenguaje/17.md)
-- 04.05.18 · Metáfora y analogía en el pensamiento *(por redactar)*
-- 04.05.19 · Cognición corporeizada *(por redactar)*
-- [04.05.20 · Taller de ayudas para decidir](modulos/04-05-cognicion-y-lenguaje/20.md)
-- [04.05.21 · Evaluación de un aviso que nadie entiende](modulos/04-05-cognicion-y-lenguaje/21.md)
-- [04.05.22 · Síntesis: pensar, decir y revisar](modulos/04-05-cognicion-y-lenguaje/22.md)
-
-</details>
-
-<details>
-<summary><b>4.6 Psicolingüística</b> — 14 clases</summary>
-
-[Abrir el módulo](modulos/04-06-psicolinguistica/README.md)
-
-- 04.06.01 · Percepción del habla *(por redactar)*
-- 04.06.02 · Léxico mental *(por redactar)*
-- 04.06.03 · Procesamiento de oraciones *(por redactar)*
-- 04.06.04 · Comprensión del discurso *(por redactar)*
-- 04.06.05 · Producción del habla *(por redactar)*
-- 04.06.06 · Lectura experta *(por redactar)*
-- 04.06.07 · Segundas lenguas *(por redactar)*
-- 04.06.08 · Bilingüismo y control *(por redactar)*
-- 04.06.09 · Lenguas de señas *(por redactar)*
-- 04.06.10 · Lenguaje y cerebro *(por redactar)*
-- 04.06.11 · Pragmática y conversación *(por redactar)*
-- 04.06.12 · Laboratorio: Psicolingüística *(por redactar)*
-- 04.06.13 · Evaluación aplicada: Psicolingüística *(por redactar)*
-- 04.06.14 · Integración: Psicolingüística *(por redactar)*
+- [04.05.01 · Codificar, conservar y recuperar](modulos/04-05-memoria/01.md)
+- [04.05.02 · Ebbinghaus y la curva del olvido](modulos/04-05-memoria/02.md)
+- [04.05.03 · El instante sensorial](modulos/04-05-memoria/03.md)
+- [04.05.04 · Los límites del almacén breve](modulos/04-05-memoria/04.md)
+- [04.05.05 · La memoria de trabajo de Baddeley](modulos/04-05-memoria/05.md)
+- [04.05.06 · La profundidad del procesamiento](modulos/04-05-memoria/06.md)
+- [04.05.07 · Episodios y conocimientos](modulos/04-05-memoria/07.md)
+- [04.05.08 · Memoria que se muestra sin recordar](modulos/04-05-memoria/08.md)
+- [04.05.09 · Lo que enseñó el paciente H. M.](modulos/04-05-memoria/09.md)
+- [04.05.10 · Consolidación y sueño](modulos/04-05-memoria/10.md)
+- [04.05.11 · Reconsolidación: recordar puede abrir la huella](modulos/04-05-memoria/11.md)
+- [04.05.12 · Las claves que abren el recuerdo](modulos/04-05-memoria/12.md)
+- [04.05.13 · Por qué olvidamos](modulos/04-05-memoria/13.md)
+- [04.05.14 · Recuerdos intensos: emoción y memoria autobiográfica](modulos/04-05-memoria/14.md)
+- [04.05.15 · Recordar es reconstruir](modulos/04-05-memoria/15.md)
+- [04.05.16 · Falsos recuerdos en el laboratorio](modulos/04-05-memoria/16.md)
+- [04.05.17 · Testigos y recuerdos en disputa](modulos/04-05-memoria/17.md)
+- 04.05.18 · Memoria prospectiva *(por redactar)*
+- 04.05.19 · Memoria colectiva *(por redactar)*
+- 04.05.20 · Entrenar la memoria: qué funciona *(por redactar)*
+- [04.05.21 · Estudiar recuperando y espaciando](modulos/04-05-memoria/21.md)
+- [04.05.22 · Diseño de un plan de apoyo a la memoria](modulos/04-05-memoria/22.md)
+- [04.05.23 · Síntesis: una memoria útil y falible](modulos/04-05-memoria/23.md)
 
 </details>
 
 <details>
-<summary><b>4.7 Juicio y toma de decisiones</b> — 14 clases</summary>
+<summary><b>4.6 Cognición y lenguaje</b> — 22 clases</summary>
 
-[Abrir el módulo](modulos/04-07-juicio-y-toma-de-decisiones/README.md)
+[Abrir el módulo](modulos/04-06-cognicion-y-lenguaje/README.md)
 
-- 04.07.01 · Modelos normativos y descriptivos *(por redactar)*
-- 04.07.02 · Probabilidad subjetiva *(por redactar)*
-- 04.07.03 · Utilidad y preferencias *(por redactar)*
-- 04.07.04 · Teoría prospectiva *(por redactar)*
-- 04.07.05 · Heurísticos y sus condiciones *(por redactar)*
-- 04.07.06 · Calibración y sobreconfianza *(por redactar)*
-- 04.07.07 · Decisión bajo ambigüedad *(por redactar)*
-- 04.07.08 · Elecciones en el tiempo *(por redactar)*
-- 04.07.09 · Decisión en grupo *(por redactar)*
-- 04.07.10 · Decisiones de expertos *(por redactar)*
-- 04.07.11 · Intervenir para decidir mejor *(por redactar)*
-- 04.07.12 · Laboratorio: Juicio y toma de decisiones *(por redactar)*
-- 04.07.13 · Evaluación aplicada: Juicio y toma de decisiones *(por redactar)*
-- 04.07.14 · Integración: Juicio y toma de decisiones *(por redactar)*
-
-</details>
-
-<details>
-<summary><b>4.8 Inteligencia y creatividad</b> — 22 clases</summary>
-
-[Abrir el módulo](modulos/04-08-inteligencia-y-creatividad/README.md)
-
-- [04.08.01 · Definir una capacidad escurridiza](modulos/04-08-inteligencia-y-creatividad/01.md)
-- [04.08.02 · De Galton a Binet](modulos/04-08-inteligencia-y-creatividad/02.md)
-- [04.08.03 · El factor general de Spearman](modulos/04-08-inteligencia-y-creatividad/03.md)
-- [04.08.04 · Capacidades primarias de Thurstone](modulos/04-08-inteligencia-y-creatividad/04.md)
-- [04.08.05 · El modelo Cattell, Horn y Carroll](modulos/04-08-inteligencia-y-creatividad/05.md)
-- [04.08.06 · Propuestas de inteligencias múltiples y triárquica](modulos/04-08-inteligencia-y-creatividad/06.md)
-- [04.08.07 · La inteligencia emocional](modulos/04-08-inteligencia-y-creatividad/07.md)
-- [04.08.08 · Cómo se construye un cociente intelectual](modulos/04-08-inteligencia-y-creatividad/08.md)
-- [04.08.09 · Qué predicen las puntuaciones](modulos/04-08-inteligencia-y-creatividad/09.md)
-- [04.08.10 · Velocidad, memoria de trabajo y cerebro](modulos/04-08-inteligencia-y-creatividad/10.md)
-- [04.08.11 · Genes, ambientes y heredabilidad](modulos/04-08-inteligencia-y-creatividad/11.md)
-- [04.08.12 · El efecto Flynn](modulos/04-08-inteligencia-y-creatividad/12.md)
-- [04.08.13 · Escolaridad y entrenamiento](modulos/04-08-inteligencia-y-creatividad/13.md)
-- [04.08.14 · Grupos, sesgo y amenaza del estereotipo](modulos/04-08-inteligencia-y-creatividad/14.md)
-- [04.08.15 · Usos y abusos de las pruebas](modulos/04-08-inteligencia-y-creatividad/15.md)
-- [04.08.16 · Definir y medir la creatividad](modulos/04-08-inteligencia-y-creatividad/16.md)
-- [04.08.17 · Procesos, motivación y contexto creativo](modulos/04-08-inteligencia-y-creatividad/17.md)
-- 04.08.18 · Sabiduría y razonamiento experto *(por redactar)*
-- 04.08.19 · Pericia y talento *(por redactar)*
-- [04.08.20 · Taller de lectura crítica de un informe cognitivo](modulos/04-08-inteligencia-y-creatividad/20.md)
-- [04.08.21 · Evaluación de un programa de altas capacidades](modulos/04-08-inteligencia-y-creatividad/21.md)
-- [04.08.22 · Síntesis: capacidades, oportunidades y creación](modulos/04-08-inteligencia-y-creatividad/22.md)
+- [04.06.01 · Representar para pensar](modulos/04-06-cognicion-y-lenguaje/01.md)
+- [04.06.02 · Conceptos, prototipos y ejemplares](modulos/04-06-cognicion-y-lenguaje/02.md)
+- [04.06.03 · Imágenes en la mente](modulos/04-06-cognicion-y-lenguaje/03.md)
+- [04.06.04 · Problemas como espacios de búsqueda](modulos/04-06-cognicion-y-lenguaje/04.md)
+- [04.06.05 · Fijación, insight y analogía](modulos/04-06-cognicion-y-lenguaje/05.md)
+- [04.06.06 · Deducir con reglas y contenidos](modulos/04-06-cognicion-y-lenguaje/06.md)
+- [04.06.07 · Inferir causas y actualizar creencias](modulos/04-06-cognicion-y-lenguaje/07.md)
+- [04.06.08 · Atajos para juzgar](modulos/04-06-cognicion-y-lenguaje/08.md)
+- [04.06.09 · Pérdidas, ganancias y formulación](modulos/04-06-cognicion-y-lenguaje/09.md)
+- [04.06.10 · Racionalidad ecológica](modulos/04-06-cognicion-y-lenguaje/10.md)
+- [04.06.11 · Dos tipos de procesos](modulos/04-06-cognicion-y-lenguaje/11.md)
+- [04.06.12 · La arquitectura del lenguaje](modulos/04-06-cognicion-y-lenguaje/12.md)
+- [04.06.13 · Cómo se adquiere la primera lengua](modulos/04-06-cognicion-y-lenguaje/13.md)
+- [04.06.14 · Comprender palabras y oraciones](modulos/04-06-cognicion-y-lenguaje/14.md)
+- [04.06.15 · Hablar y conversar](modulos/04-06-cognicion-y-lenguaje/15.md)
+- [04.06.16 · Idioma, pensamiento y bilingüismo](modulos/04-06-cognicion-y-lenguaje/16.md)
+- [04.06.17 · Saber lo que sabemos](modulos/04-06-cognicion-y-lenguaje/17.md)
+- 04.06.18 · Metáfora y analogía en el pensamiento *(por redactar)*
+- 04.06.19 · Cognición corporeizada *(por redactar)*
+- [04.06.20 · Taller de ayudas para decidir](modulos/04-06-cognicion-y-lenguaje/20.md)
+- [04.06.21 · Evaluación de un aviso que nadie entiende](modulos/04-06-cognicion-y-lenguaje/21.md)
+- [04.06.22 · Síntesis: pensar, decir y revisar](modulos/04-06-cognicion-y-lenguaje/22.md)
 
 </details>
 
 <details>
-<summary><b>4.9 Emoción y motivación</b> — 24 clases</summary>
+<summary><b>4.7 Psicolingüística</b> — 14 clases</summary>
 
-[Abrir el módulo](modulos/04-09-emocion-y-motivacion/README.md)
+[Abrir el módulo](modulos/04-07-psicolinguistica/README.md)
 
-- [04.09.01 · Componentes de un episodio emocional](modulos/04-09-emocion-y-motivacion/01.md)
-- [04.09.02 · El cuerpo primero o a la vez: James, Lange y Cannon](modulos/04-09-emocion-y-motivacion/02.md)
-- [04.09.03 · Activación e interpretación: Schachter y Singer](modulos/04-09-emocion-y-motivacion/03.md)
-- [04.09.04 · La valoración de Lazarus](modulos/04-09-emocion-y-motivacion/04.md)
-- [04.09.05 · Emociones básicas y expresión](modulos/04-09-emocion-y-motivacion/05.md)
-- [04.09.06 · Dimensiones y construcción de la emoción](modulos/04-09-emocion-y-motivacion/06.md)
-- [04.09.07 · Amenaza, amígdala y cerebro emocional](modulos/04-09-emocion-y-motivacion/07.md)
-- [04.09.08 · Retroalimentación facial y replicación](modulos/04-09-emocion-y-motivacion/08.md)
-- [04.09.09 · Regular lo que se siente](modulos/04-09-emocion-y-motivacion/09.md)
-- [04.09.10 · Pulsiones, homeostasis e incentivos](modulos/04-09-emocion-y-motivacion/10.md)
-- [04.09.11 · Querer no es lo mismo que gustar](modulos/04-09-emocion-y-motivacion/11.md)
-- [04.09.12 · Necesidades: Maslow y sus críticas](modulos/04-09-emocion-y-motivacion/12.md)
-- [04.09.13 · Expectativas, valores y atribuciones](modulos/04-09-emocion-y-motivacion/13.md)
-- [04.09.14 · Autodeterminación y recompensas](modulos/04-09-emocion-y-motivacion/14.md)
-- [04.09.15 · Metas que orientan](modulos/04-09-emocion-y-motivacion/15.md)
-- [04.09.16 · De la intención a la acción](modulos/04-09-emocion-y-motivacion/16.md)
-- [04.09.17 · Hábitos y entorno](modulos/04-09-emocion-y-motivacion/17.md)
-- 04.09.18 · Curiosidad e interés *(por redactar)*
-- 04.09.19 · Emociones morales *(por redactar)*
-- 04.09.20 · Aburrimiento *(por redactar)*
-- 04.09.21 · Motivación en tareas largas *(por redactar)*
-- [04.09.22 · Taller de registro afectivo y motivacional](modulos/04-09-emocion-y-motivacion/22.md)
-- [04.09.23 · Evaluación de un programa de motivación laboral](modulos/04-09-emocion-y-motivacion/23.md)
-- [04.09.24 · Síntesis: sentir, querer y perseverar](modulos/04-09-emocion-y-motivacion/24.md)
+- 04.07.01 · Percepción del habla *(por redactar)*
+- 04.07.02 · Léxico mental *(por redactar)*
+- 04.07.03 · Procesamiento de oraciones *(por redactar)*
+- 04.07.04 · Comprensión del discurso *(por redactar)*
+- 04.07.05 · Producción del habla *(por redactar)*
+- 04.07.06 · Lectura experta *(por redactar)*
+- 04.07.07 · Segundas lenguas *(por redactar)*
+- 04.07.08 · Bilingüismo y control *(por redactar)*
+- 04.07.09 · Lenguas de señas *(por redactar)*
+- 04.07.10 · Lenguaje y cerebro *(por redactar)*
+- 04.07.11 · Pragmática y conversación *(por redactar)*
+- 04.07.12 · Laboratorio: Psicolingüística *(por redactar)*
+- 04.07.13 · Evaluación aplicada: Psicolingüística *(por redactar)*
+- 04.07.14 · Integración: Psicolingüística *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>4.8 Juicio y toma de decisiones</b> — 14 clases</summary>
+
+[Abrir el módulo](modulos/04-08-juicio-y-toma-de-decisiones/README.md)
+
+- 04.08.01 · Modelos normativos y descriptivos *(por redactar)*
+- 04.08.02 · Probabilidad subjetiva *(por redactar)*
+- 04.08.03 · Utilidad y preferencias *(por redactar)*
+- 04.08.04 · Teoría prospectiva *(por redactar)*
+- 04.08.05 · Heurísticos y sus condiciones *(por redactar)*
+- 04.08.06 · Calibración y sobreconfianza *(por redactar)*
+- 04.08.07 · Decisión bajo ambigüedad *(por redactar)*
+- 04.08.08 · Elecciones en el tiempo *(por redactar)*
+- 04.08.09 · Decisión en grupo *(por redactar)*
+- 04.08.10 · Decisiones de expertos *(por redactar)*
+- 04.08.11 · Intervenir para decidir mejor *(por redactar)*
+- 04.08.12 · Laboratorio: Juicio y toma de decisiones *(por redactar)*
+- 04.08.13 · Evaluación aplicada: Juicio y toma de decisiones *(por redactar)*
+- 04.08.14 · Integración: Juicio y toma de decisiones *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>4.9 Inteligencia y creatividad</b> — 22 clases</summary>
+
+[Abrir el módulo](modulos/04-09-inteligencia-y-creatividad/README.md)
+
+- [04.09.01 · Definir una capacidad escurridiza](modulos/04-09-inteligencia-y-creatividad/01.md)
+- [04.09.02 · De Galton a Binet](modulos/04-09-inteligencia-y-creatividad/02.md)
+- [04.09.03 · El factor general de Spearman](modulos/04-09-inteligencia-y-creatividad/03.md)
+- [04.09.04 · Capacidades primarias de Thurstone](modulos/04-09-inteligencia-y-creatividad/04.md)
+- [04.09.05 · El modelo Cattell, Horn y Carroll](modulos/04-09-inteligencia-y-creatividad/05.md)
+- [04.09.06 · Propuestas de inteligencias múltiples y triárquica](modulos/04-09-inteligencia-y-creatividad/06.md)
+- [04.09.07 · La inteligencia emocional](modulos/04-09-inteligencia-y-creatividad/07.md)
+- [04.09.08 · Cómo se construye un cociente intelectual](modulos/04-09-inteligencia-y-creatividad/08.md)
+- [04.09.09 · Qué predicen las puntuaciones](modulos/04-09-inteligencia-y-creatividad/09.md)
+- [04.09.10 · Velocidad, memoria de trabajo y cerebro](modulos/04-09-inteligencia-y-creatividad/10.md)
+- [04.09.11 · Genes, ambientes y heredabilidad](modulos/04-09-inteligencia-y-creatividad/11.md)
+- [04.09.12 · El efecto Flynn](modulos/04-09-inteligencia-y-creatividad/12.md)
+- [04.09.13 · Escolaridad y entrenamiento](modulos/04-09-inteligencia-y-creatividad/13.md)
+- [04.09.14 · Grupos, sesgo y amenaza del estereotipo](modulos/04-09-inteligencia-y-creatividad/14.md)
+- [04.09.15 · Usos y abusos de las pruebas](modulos/04-09-inteligencia-y-creatividad/15.md)
+- [04.09.16 · Definir y medir la creatividad](modulos/04-09-inteligencia-y-creatividad/16.md)
+- [04.09.17 · Procesos, motivación y contexto creativo](modulos/04-09-inteligencia-y-creatividad/17.md)
+- 04.09.18 · Sabiduría y razonamiento experto *(por redactar)*
+- 04.09.19 · Pericia y talento *(por redactar)*
+- [04.09.20 · Taller de lectura crítica de un informe cognitivo](modulos/04-09-inteligencia-y-creatividad/20.md)
+- [04.09.21 · Evaluación de un programa de altas capacidades](modulos/04-09-inteligencia-y-creatividad/21.md)
+- [04.09.22 · Síntesis: capacidades, oportunidades y creación](modulos/04-09-inteligencia-y-creatividad/22.md)
+
+</details>
+
+<details>
+<summary><b>4.10 Psicología del arte, la estética y la música</b> — 13 clases</summary>
+
+[Abrir el módulo](modulos/04-10-psicologia-del-arte-la-estetica-y-la-musica/README.md)
+
+- 04.10.01 · Qué estudia la estética empírica *(por redactar)*
+- 04.10.02 · Preferencia, fluidez y complejidad *(por redactar)*
+- 04.10.03 · Mirar una obra *(por redactar)*
+- 04.10.04 · Percibir la música *(por redactar)*
+- 04.10.05 · Emoción musical *(por redactar)*
+- 04.10.06 · Narrativa y absorción *(por redactar)*
+- 04.10.07 · Aprender un instrumento y sus efectos *(por redactar)*
+- 04.10.08 · Cultura y gusto *(por redactar)*
+- 04.10.09 · Artes, salud y bienestar *(por redactar)*
+- 04.10.10 · Arteterapias y musicoterapia: evidencia y límites *(por redactar)*
+- 04.10.11 · Laboratorio: Psicología del arte, la estética y la música *(por redactar)*
+- 04.10.12 · Evaluación aplicada: Psicología del arte, la estética y la música *(por redactar)*
+- 04.10.13 · Integración: Psicología del arte, la estética y la música *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>4.11 Emoción y motivación</b> — 24 clases</summary>
+
+[Abrir el módulo](modulos/04-11-emocion-y-motivacion/README.md)
+
+- [04.11.01 · Componentes de un episodio emocional](modulos/04-11-emocion-y-motivacion/01.md)
+- [04.11.02 · El cuerpo primero o a la vez: James, Lange y Cannon](modulos/04-11-emocion-y-motivacion/02.md)
+- [04.11.03 · Activación e interpretación: Schachter y Singer](modulos/04-11-emocion-y-motivacion/03.md)
+- [04.11.04 · La valoración de Lazarus](modulos/04-11-emocion-y-motivacion/04.md)
+- [04.11.05 · Emociones básicas y expresión](modulos/04-11-emocion-y-motivacion/05.md)
+- [04.11.06 · Dimensiones y construcción de la emoción](modulos/04-11-emocion-y-motivacion/06.md)
+- [04.11.07 · Amenaza, amígdala y cerebro emocional](modulos/04-11-emocion-y-motivacion/07.md)
+- [04.11.08 · Retroalimentación facial y replicación](modulos/04-11-emocion-y-motivacion/08.md)
+- [04.11.09 · Regular lo que se siente](modulos/04-11-emocion-y-motivacion/09.md)
+- [04.11.10 · Pulsiones, homeostasis e incentivos](modulos/04-11-emocion-y-motivacion/10.md)
+- [04.11.11 · Querer no es lo mismo que gustar](modulos/04-11-emocion-y-motivacion/11.md)
+- [04.11.12 · Necesidades: Maslow y sus críticas](modulos/04-11-emocion-y-motivacion/12.md)
+- [04.11.13 · Expectativas, valores y atribuciones](modulos/04-11-emocion-y-motivacion/13.md)
+- [04.11.14 · Autodeterminación y recompensas](modulos/04-11-emocion-y-motivacion/14.md)
+- [04.11.15 · Metas que orientan](modulos/04-11-emocion-y-motivacion/15.md)
+- [04.11.16 · De la intención a la acción](modulos/04-11-emocion-y-motivacion/16.md)
+- [04.11.17 · Hábitos y entorno](modulos/04-11-emocion-y-motivacion/17.md)
+- 04.11.18 · Curiosidad e interés *(por redactar)*
+- 04.11.19 · Emociones morales *(por redactar)*
+- 04.11.20 · Aburrimiento *(por redactar)*
+- 04.11.21 · Motivación en tareas largas *(por redactar)*
+- [04.11.22 · Taller de registro afectivo y motivacional](modulos/04-11-emocion-y-motivacion/22.md)
+- [04.11.23 · Evaluación de un programa de motivación laboral](modulos/04-11-emocion-y-motivacion/23.md)
+- [04.11.24 · Síntesis: sentir, querer y perseverar](modulos/04-11-emocion-y-motivacion/24.md)
 
 </details>
 
 ## [Bloque 5 · Desarrollo y ciclo vital](bloques/05-desarrollo-y-ciclo-vital.md)
 
 <details>
-<summary><b>5.1 Desarrollo infantil</b> — 22 clases</summary>
+<summary><b>5.1 Psicología perinatal y reproductiva</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/05-01-desarrollo-infantil/README.md)
+[Abrir el módulo](modulos/05-01-psicologia-perinatal-y-reproductiva/README.md)
 
-- [05.01.01 · Qué significa desarrollarse a lo largo del tiempo](modulos/05-01-desarrollo-infantil/01.md)
-- [05.01.02 · Cómo investigar el cambio sin confundirlo con la generación](modulos/05-01-desarrollo-infantil/02.md)
-- [05.01.03 · Del cigoto al feto: el desarrollo antes de nacer](modulos/05-01-desarrollo-infantil/03.md)
-- [05.01.04 · Riesgos y protecciones del embarazo sin culpabilizar](modulos/05-01-desarrollo-infantil/04.md)
-- [05.01.05 · Nacimiento, prematuridad y el repertorio del recién nacido](modulos/05-01-desarrollo-infantil/05.md)
-- [05.01.06 · Un cerebro que crece, se conecta y se poda](modulos/05-01-desarrollo-infantil/06.md)
-- [05.01.07 · Moverse para explorar: postura, alcance y marcha](modulos/05-01-desarrollo-infantil/07.md)
-- [05.01.08 · Qué perciben los bebés y cómo lo sabemos](modulos/05-01-desarrollo-infantil/08.md)
-- [05.01.09 · Piaget y la inteligencia que nace de la acción](modulos/05-01-desarrollo-infantil/09.md)
-- [05.01.10 · Temperamento y primeras formas de regular la emoción](modulos/05-01-desarrollo-infantil/10.md)
-- [05.01.11 · Del balbuceo a las frases](modulos/05-01-desarrollo-infantil/11.md)
-- [05.01.12 · El pensamiento preescolar entre símbolos y apariencias](modulos/05-01-desarrollo-infantil/12.md)
-- [05.01.13 · Aprender con otros: la herencia de Vygotsky](modulos/05-01-desarrollo-infantil/13.md)
-- [05.01.14 · Comprender que otros creen cosas distintas](modulos/05-01-desarrollo-infantil/14.md)
-- [05.01.15 · Autocontrol y funciones ejecutivas en crecimiento](modulos/05-01-desarrollo-infantil/15.md)
-- [05.01.16 · La niñez escolar: razonar, leer y compararse](modulos/05-01-desarrollo-infantil/16.md)
-- [05.01.17 · Familias, pares y adversidad en la infancia](modulos/05-01-desarrollo-infantil/17.md)
-- 05.01.18 · Desarrollo del juego *(por redactar)*
-- 05.01.19 · Desarrollo moral en la niñez *(por redactar)*
-- [05.01.20 · Laboratorio de observación del juego infantil](modulos/05-01-desarrollo-infantil/20.md)
-- [05.01.21 · Evaluar una preocupación del desarrollo con un caso](modulos/05-01-desarrollo-infantil/21.md)
-- [05.01.22 · Una infancia en contexto: síntesis de la primera etapa vital](modulos/05-01-desarrollo-infantil/22.md)
+- 05.01.01 · Decidir tener o no tener hijos *(por redactar)*
+- 05.01.02 · Infertilidad y reproducción asistida *(por redactar)*
+- 05.01.03 · El embarazo como transición *(por redactar)*
+- 05.01.04 · Experiencia del parto y trato respetuoso *(por redactar)*
+- 05.01.05 · Pérdida gestacional y neonatal *(por redactar)*
+- 05.01.06 · Salud mental en el embarazo y el posparto *(por redactar)*
+- 05.01.07 · Vínculo temprano *(por redactar)*
+- 05.01.08 · Paternidades y coparentalidad inicial *(por redactar)*
+- 05.01.09 · Nacimiento prematuro y cuidados neonatales *(por redactar)*
+- 05.01.10 · Equipos y derivación perinatal *(por redactar)*
+- 05.01.11 · Laboratorio: Psicología perinatal y reproductiva *(por redactar)*
+- 05.01.12 · Evaluación aplicada: Psicología perinatal y reproductiva *(por redactar)*
+- 05.01.13 · Integración: Psicología perinatal y reproductiva *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>5.2 Apego y relaciones</b> — 21 clases</summary>
+<summary><b>5.2 Desarrollo infantil</b> — 22 clases</summary>
 
-[Abrir el módulo](modulos/05-02-apego-y-relaciones/README.md)
+[Abrir el módulo](modulos/05-02-desarrollo-infantil/README.md)
 
-- [05.02.01 · La necesidad de pertenecer y sus vínculos](modulos/05-02-apego-y-relaciones/01.md)
-- [05.02.02 · Bowlby y un sistema orientado a la protección](modulos/05-02-apego-y-relaciones/02.md)
-- [05.02.03 · La Situación Extraña y los patrones de Ainsworth](modulos/05-02-apego-y-relaciones/03.md)
-- [05.02.04 · Sensibilidad del cuidador y transmisión entre generaciones](modulos/05-02-apego-y-relaciones/04.md)
-- [05.02.05 · Privación, institucionalización y trastornos del apego](modulos/05-02-apego-y-relaciones/05.md)
-- [05.02.06 · Apego, cultura y múltiples cuidadores](modulos/05-02-apego-y-relaciones/06.md)
-- [05.02.07 · Continuidad y cambio desde la cuna](modulos/05-02-apego-y-relaciones/07.md)
-- [05.02.08 · Apego adulto: entrevistas, cuestionarios y dimensiones](modulos/05-02-apego-y-relaciones/08.md)
-- [05.02.09 · Regular la emoción dentro de los vínculos](modulos/05-02-apego-y-relaciones/09.md)
-- [05.02.10 · Por qué nos atraen algunas personas](modulos/05-02-apego-y-relaciones/10.md)
-- [05.02.11 · Formas de entender el amor](modulos/05-02-apego-y-relaciones/11.md)
-- [05.02.12 · La intimidad como proceso de sentirse comprendido](modulos/05-02-apego-y-relaciones/12.md)
-- [05.02.13 · Por qué continúan las relaciones](modulos/05-02-apego-y-relaciones/13.md)
-- [05.02.14 · Conflicto, comunicación y reparación](modulos/05-02-apego-y-relaciones/14.md)
-- [05.02.15 · Violencia en la pareja y control coercitivo](modulos/05-02-apego-y-relaciones/15.md)
-- [05.02.16 · Ruptura, separación y recomposición](modulos/05-02-apego-y-relaciones/16.md)
-- [05.02.17 · Amistades, hermanos y vínculos a lo largo de la vida](modulos/05-02-apego-y-relaciones/17.md)
-- 05.02.18 · Vínculo con animales y lugares *(por redactar)*
-- [05.02.19 · Laboratorio de escucha y apoyo receptivo](modulos/05-02-apego-y-relaciones/19.md)
-- [05.02.20 · Evaluar un ciclo relacional sin poner etiquetas](modulos/05-02-apego-y-relaciones/20.md)
-- [05.02.21 · Vínculos que protegen y que se reparan: síntesis](modulos/05-02-apego-y-relaciones/21.md)
-
-</details>
-
-<details>
-<summary><b>5.3 Psicología de la adolescencia</b> — 13 clases</summary>
-
-[Abrir el módulo](modulos/05-03-psicologia-de-la-adolescencia/README.md)
-
-- 05.03.01 · Teorías de la adolescencia *(por redactar)*
-- 05.03.02 · Cambios puberales y timing *(por redactar)*
-- 05.03.03 · Autonomía y familia *(por redactar)*
-- 05.03.04 · Escuela y transición *(por redactar)*
-- 05.03.05 · Sexualidad y afectividad *(por redactar)*
-- 05.03.06 · Participación cívica *(por redactar)*
-- 05.03.07 · Vida digital *(por redactar)*
-- 05.03.08 · Conductas de riesgo *(por redactar)*
-- 05.03.09 · Factores de protección *(por redactar)*
-- 05.03.10 · Intervenir con adolescentes *(por redactar)*
-- 05.03.11 · Laboratorio: Psicología de la adolescencia *(por redactar)*
-- 05.03.12 · Evaluación aplicada: Psicología de la adolescencia *(por redactar)*
-- 05.03.13 · Integración: Psicología de la adolescencia *(por redactar)*
+- [05.02.01 · Qué significa desarrollarse a lo largo del tiempo](modulos/05-02-desarrollo-infantil/01.md)
+- [05.02.02 · Cómo investigar el cambio sin confundirlo con la generación](modulos/05-02-desarrollo-infantil/02.md)
+- [05.02.03 · Del cigoto al feto: el desarrollo antes de nacer](modulos/05-02-desarrollo-infantil/03.md)
+- [05.02.04 · Riesgos y protecciones del embarazo sin culpabilizar](modulos/05-02-desarrollo-infantil/04.md)
+- [05.02.05 · Nacimiento, prematuridad y el repertorio del recién nacido](modulos/05-02-desarrollo-infantil/05.md)
+- [05.02.06 · Un cerebro que crece, se conecta y se poda](modulos/05-02-desarrollo-infantil/06.md)
+- [05.02.07 · Moverse para explorar: postura, alcance y marcha](modulos/05-02-desarrollo-infantil/07.md)
+- [05.02.08 · Qué perciben los bebés y cómo lo sabemos](modulos/05-02-desarrollo-infantil/08.md)
+- [05.02.09 · Piaget y la inteligencia que nace de la acción](modulos/05-02-desarrollo-infantil/09.md)
+- [05.02.10 · Temperamento y primeras formas de regular la emoción](modulos/05-02-desarrollo-infantil/10.md)
+- [05.02.11 · Del balbuceo a las frases](modulos/05-02-desarrollo-infantil/11.md)
+- [05.02.12 · El pensamiento preescolar entre símbolos y apariencias](modulos/05-02-desarrollo-infantil/12.md)
+- [05.02.13 · Aprender con otros: la herencia de Vygotsky](modulos/05-02-desarrollo-infantil/13.md)
+- [05.02.14 · Comprender que otros creen cosas distintas](modulos/05-02-desarrollo-infantil/14.md)
+- [05.02.15 · Autocontrol y funciones ejecutivas en crecimiento](modulos/05-02-desarrollo-infantil/15.md)
+- [05.02.16 · La niñez escolar: razonar, leer y compararse](modulos/05-02-desarrollo-infantil/16.md)
+- [05.02.17 · Familias, pares y adversidad en la infancia](modulos/05-02-desarrollo-infantil/17.md)
+- 05.02.18 · Desarrollo del juego *(por redactar)*
+- 05.02.19 · Desarrollo moral en la niñez *(por redactar)*
+- [05.02.20 · Laboratorio de observación del juego infantil](modulos/05-02-desarrollo-infantil/20.md)
+- [05.02.21 · Evaluar una preocupación del desarrollo con un caso](modulos/05-02-desarrollo-infantil/21.md)
+- [05.02.22 · Una infancia en contexto: síntesis de la primera etapa vital](modulos/05-02-desarrollo-infantil/22.md)
 
 </details>
 
 <details>
-<summary><b>5.4 Desarrollo de la adolescencia a la vejez</b> — 22 clases</summary>
+<summary><b>5.3 Apego y relaciones</b> — 21 clases</summary>
 
-[Abrir el módulo](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
+[Abrir el módulo](modulos/05-03-apego-y-relaciones/README.md)
 
-- [05.04.01 · La pubertad como transición del cuerpo y del mundo social](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/01.md)
-- [05.04.02 · El cerebro adolescente sin caricaturas](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/02.md)
-- [05.04.03 · Pensar lo posible y discutir lo justo](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/03.md)
-- [05.04.04 · Construir una identidad entre exploración y compromiso](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/04.md)
-- [05.04.05 · Pares, pertenencia y vida en línea](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/05.md)
-- [05.04.06 · Riesgo, salud mental y oportunidades de prevención adolescente](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/06.md)
-- [05.04.07 · La adultez emergente y sus fronteras difusas](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/07.md)
-- [05.04.08 · Intimidad, amistad y pareja en la vida adulta](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/08.md)
-- [05.04.09 · Convertirse en cuidador: la transición a la parentalidad](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/09.md)
-- [05.04.10 · Trabajo y trayectoria vocacional](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/10.md)
-- [05.04.11 · La mediana edad más allá de la crisis](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/11.md)
-- [05.04.12 · Cognición que envejece: pérdidas, reservas y compensaciones](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/12.md)
-- [05.04.13 · Elegir, optimizar y compensar al envejecer](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/13.md)
-- [05.04.14 · Edadismo, jubilación y participación social](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/14.md)
-- [05.04.15 · Cambio neurocognitivo, ánimo y confusión en la vejez](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/15.md)
-- [05.04.16 · Morir, decidir y acompañar al final de la vida](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/16.md)
-- [05.04.17 · Duelo sin etapas obligatorias](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/17.md)
-- 05.04.18 · Mentoría y transiciones *(por redactar)*
-- 05.04.19 · Ciclo vital en contextos de pobreza *(por redactar)*
-- [05.04.20 · Laboratorio de biografías y cohortes](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/20.md)
-- [05.04.21 · Evaluar capacidad y apoyo con una persona mayor ficticia](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/21.md)
-- [05.04.22 · Del estirón al legado: síntesis del curso de la vida](modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/22.md)
-
-</details>
-
-<details>
-<summary><b>5.5 Psicogerontología</b> — 15 clases</summary>
-
-[Abrir el módulo](modulos/05-05-psicogerontologia/README.md)
-
-- 05.05.01 · Envejecimiento y diversidad *(por redactar)*
-- 05.05.02 · Evaluación en la vejez *(por redactar)*
-- 05.05.03 · Ánimo y ansiedad en personas mayores *(por redactar)*
-- 05.05.04 · Cognición cotidiana *(por redactar)*
-- 05.05.05 · Cuidadores *(por redactar)*
-- 05.05.06 · Maltrato a personas mayores *(por redactar)*
-- 05.05.07 · Soledad y participación *(por redactar)*
-- 05.05.08 · Intervenciones adaptadas *(por redactar)*
-- 05.05.09 · Capacidad y decisiones *(por redactar)*
-- 05.05.10 · Cuidados de larga duración *(por redactar)*
-- 05.05.11 · Derechos de las personas mayores *(por redactar)*
-- 05.05.12 · Diseño de programas *(por redactar)*
-- 05.05.13 · Laboratorio: Psicogerontología *(por redactar)*
-- 05.05.14 · Evaluación aplicada: Psicogerontología *(por redactar)*
-- 05.05.15 · Integración: Psicogerontología *(por redactar)*
+- [05.03.01 · La necesidad de pertenecer y sus vínculos](modulos/05-03-apego-y-relaciones/01.md)
+- [05.03.02 · Bowlby y un sistema orientado a la protección](modulos/05-03-apego-y-relaciones/02.md)
+- [05.03.03 · La Situación Extraña y los patrones de Ainsworth](modulos/05-03-apego-y-relaciones/03.md)
+- [05.03.04 · Sensibilidad del cuidador y transmisión entre generaciones](modulos/05-03-apego-y-relaciones/04.md)
+- [05.03.05 · Privación, institucionalización y trastornos del apego](modulos/05-03-apego-y-relaciones/05.md)
+- [05.03.06 · Apego, cultura y múltiples cuidadores](modulos/05-03-apego-y-relaciones/06.md)
+- [05.03.07 · Continuidad y cambio desde la cuna](modulos/05-03-apego-y-relaciones/07.md)
+- [05.03.08 · Apego adulto: entrevistas, cuestionarios y dimensiones](modulos/05-03-apego-y-relaciones/08.md)
+- [05.03.09 · Regular la emoción dentro de los vínculos](modulos/05-03-apego-y-relaciones/09.md)
+- [05.03.10 · Por qué nos atraen algunas personas](modulos/05-03-apego-y-relaciones/10.md)
+- [05.03.11 · Formas de entender el amor](modulos/05-03-apego-y-relaciones/11.md)
+- [05.03.12 · La intimidad como proceso de sentirse comprendido](modulos/05-03-apego-y-relaciones/12.md)
+- [05.03.13 · Por qué continúan las relaciones](modulos/05-03-apego-y-relaciones/13.md)
+- [05.03.14 · Conflicto, comunicación y reparación](modulos/05-03-apego-y-relaciones/14.md)
+- [05.03.15 · Violencia en la pareja y control coercitivo](modulos/05-03-apego-y-relaciones/15.md)
+- [05.03.16 · Ruptura, separación y recomposición](modulos/05-03-apego-y-relaciones/16.md)
+- [05.03.17 · Amistades, hermanos y vínculos a lo largo de la vida](modulos/05-03-apego-y-relaciones/17.md)
+- 05.03.18 · Vínculo con animales y lugares *(por redactar)*
+- [05.03.19 · Laboratorio de escucha y apoyo receptivo](modulos/05-03-apego-y-relaciones/19.md)
+- [05.03.20 · Evaluar un ciclo relacional sin poner etiquetas](modulos/05-03-apego-y-relaciones/20.md)
+- [05.03.21 · Vínculos que protegen y que se reparan: síntesis](modulos/05-03-apego-y-relaciones/21.md)
 
 </details>
 
 <details>
-<summary><b>5.6 Neurodiversidad y discapacidad</b> — 16 clases</summary>
+<summary><b>5.4 Psicología de la adolescencia</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/05-06-neurodiversidad-y-discapacidad/README.md)
+[Abrir el módulo](modulos/05-04-psicologia-de-la-adolescencia/README.md)
 
-- 05.06.01 · Modelos de la discapacidad *(por redactar)*
-- 05.06.02 · Lenguaje y representación *(por redactar)*
-- 05.06.03 · Debates sobre neurodiversidad *(por redactar)*
-- 05.06.04 · Derechos y apoyos *(por redactar)*
-- 05.06.05 · Vida independiente *(por redactar)*
-- 05.06.06 · Comunicación aumentativa *(por redactar)*
-- 05.06.07 · Discapacidad sensorial *(por redactar)*
-- 05.06.08 · Discapacidad física *(por redactar)*
-- 05.06.09 · Adultez con discapacidad intelectual *(por redactar)*
-- 05.06.10 · Autismo en personas adultas *(por redactar)*
-- 05.06.11 · Ajustes en educación y trabajo *(por redactar)*
-- 05.06.12 · Evaluación accesible *(por redactar)*
-- 05.06.13 · Investigación participativa *(por redactar)*
-- 05.06.14 · Laboratorio: Neurodiversidad y discapacidad *(por redactar)*
-- 05.06.15 · Evaluación aplicada: Neurodiversidad y discapacidad *(por redactar)*
-- 05.06.16 · Integración: Neurodiversidad y discapacidad *(por redactar)*
+- 05.04.01 · Teorías de la adolescencia *(por redactar)*
+- 05.04.02 · Cambios puberales y timing *(por redactar)*
+- 05.04.03 · Autonomía y familia *(por redactar)*
+- 05.04.04 · Escuela y transición *(por redactar)*
+- 05.04.05 · Sexualidad y afectividad *(por redactar)*
+- 05.04.06 · Participación cívica *(por redactar)*
+- 05.04.07 · Vida digital *(por redactar)*
+- 05.04.08 · Conductas de riesgo *(por redactar)*
+- 05.04.09 · Factores de protección *(por redactar)*
+- 05.04.10 · Intervenir con adolescentes *(por redactar)*
+- 05.04.11 · Laboratorio: Psicología de la adolescencia *(por redactar)*
+- 05.04.12 · Evaluación aplicada: Psicología de la adolescencia *(por redactar)*
+- 05.04.13 · Integración: Psicología de la adolescencia *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>5.5 Desarrollo de la adolescencia a la vejez</b> — 22 clases</summary>
+
+[Abrir el módulo](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
+
+- [05.05.01 · La pubertad como transición del cuerpo y del mundo social](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/01.md)
+- [05.05.02 · El cerebro adolescente sin caricaturas](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/02.md)
+- [05.05.03 · Pensar lo posible y discutir lo justo](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/03.md)
+- [05.05.04 · Construir una identidad entre exploración y compromiso](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/04.md)
+- [05.05.05 · Pares, pertenencia y vida en línea](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/05.md)
+- [05.05.06 · Riesgo, salud mental y oportunidades de prevención adolescente](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/06.md)
+- [05.05.07 · La adultez emergente y sus fronteras difusas](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/07.md)
+- [05.05.08 · Intimidad, amistad y pareja en la vida adulta](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/08.md)
+- [05.05.09 · Convertirse en cuidador: la transición a la parentalidad](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/09.md)
+- [05.05.10 · Trabajo y trayectoria vocacional](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/10.md)
+- [05.05.11 · La mediana edad más allá de la crisis](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/11.md)
+- [05.05.12 · Cognición que envejece: pérdidas, reservas y compensaciones](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/12.md)
+- [05.05.13 · Elegir, optimizar y compensar al envejecer](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/13.md)
+- [05.05.14 · Edadismo, jubilación y participación social](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/14.md)
+- [05.05.15 · Cambio neurocognitivo, ánimo y confusión en la vejez](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/15.md)
+- [05.05.16 · Morir, decidir y acompañar al final de la vida](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/16.md)
+- [05.05.17 · Duelo sin etapas obligatorias](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/17.md)
+- 05.05.18 · Mentoría y transiciones *(por redactar)*
+- 05.05.19 · Ciclo vital en contextos de pobreza *(por redactar)*
+- [05.05.20 · Laboratorio de biografías y cohortes](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/20.md)
+- [05.05.21 · Evaluar capacidad y apoyo con una persona mayor ficticia](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/21.md)
+- [05.05.22 · Del estirón al legado: síntesis del curso de la vida](modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/22.md)
+
+</details>
+
+<details>
+<summary><b>5.6 Psicogerontología</b> — 15 clases</summary>
+
+[Abrir el módulo](modulos/05-06-psicogerontologia/README.md)
+
+- 05.06.01 · Envejecimiento y diversidad *(por redactar)*
+- 05.06.02 · Evaluación en la vejez *(por redactar)*
+- 05.06.03 · Ánimo y ansiedad en personas mayores *(por redactar)*
+- 05.06.04 · Cognición cotidiana *(por redactar)*
+- 05.06.05 · Cuidadores *(por redactar)*
+- 05.06.06 · Maltrato a personas mayores *(por redactar)*
+- 05.06.07 · Soledad y participación *(por redactar)*
+- 05.06.08 · Intervenciones adaptadas *(por redactar)*
+- 05.06.09 · Capacidad y decisiones *(por redactar)*
+- 05.06.10 · Cuidados de larga duración *(por redactar)*
+- 05.06.11 · Derechos de las personas mayores *(por redactar)*
+- 05.06.12 · Diseño de programas *(por redactar)*
+- 05.06.13 · Laboratorio: Psicogerontología *(por redactar)*
+- 05.06.14 · Evaluación aplicada: Psicogerontología *(por redactar)*
+- 05.06.15 · Integración: Psicogerontología *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>5.7 Neurodiversidad y discapacidad</b> — 16 clases</summary>
+
+[Abrir el módulo](modulos/05-07-neurodiversidad-y-discapacidad/README.md)
+
+- 05.07.01 · Modelos de la discapacidad *(por redactar)*
+- 05.07.02 · Lenguaje y representación *(por redactar)*
+- 05.07.03 · Debates sobre neurodiversidad *(por redactar)*
+- 05.07.04 · Derechos y apoyos *(por redactar)*
+- 05.07.05 · Vida independiente *(por redactar)*
+- 05.07.06 · Comunicación aumentativa *(por redactar)*
+- 05.07.07 · Discapacidad sensorial *(por redactar)*
+- 05.07.08 · Discapacidad física *(por redactar)*
+- 05.07.09 · Adultez con discapacidad intelectual *(por redactar)*
+- 05.07.10 · Autismo en personas adultas *(por redactar)*
+- 05.07.11 · Ajustes en educación y trabajo *(por redactar)*
+- 05.07.12 · Evaluación accesible *(por redactar)*
+- 05.07.13 · Investigación participativa *(por redactar)*
+- 05.07.14 · Laboratorio: Neurodiversidad y discapacidad *(por redactar)*
+- 05.07.15 · Evaluación aplicada: Neurodiversidad y discapacidad *(por redactar)*
+- 05.07.16 · Integración: Neurodiversidad y discapacidad *(por redactar)*
 
 </details>
 
@@ -1500,25 +1568,48 @@
 </details>
 
 <details>
-<summary><b>8.8 Conducta suicida y prevención</b> — 15 clases</summary>
+<summary><b>8.8 Trastornos mentales graves y recuperación</b> — 15 clases</summary>
 
-[Abrir el módulo](modulos/08-08-conducta-suicida-y-prevencion/README.md)
+[Abrir el módulo](modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md)
 
-- 08.08.01 · Leer las cifras con cuidado *(por redactar)*
-- 08.08.02 · Mitos frecuentes *(por redactar)*
-- 08.08.03 · Modelos explicativos *(por redactar)*
-- 08.08.04 · Factores de riesgo y protección *(por redactar)*
-- 08.08.05 · Límites de la predicción *(por redactar)*
-- 08.08.06 · Preguntar de forma directa y segura *(por redactar)*
-- 08.08.07 · Plan de seguridad *(por redactar)*
-- 08.08.08 · Restricción de acceso como política *(por redactar)*
-- 08.08.09 · Seguimiento tras la crisis *(por redactar)*
-- 08.08.10 · Posvención *(por redactar)*
-- 08.08.11 · Comunicación responsable en medios *(por redactar)*
-- 08.08.12 · Prevención escolar y comunitaria *(por redactar)*
-- 08.08.13 · Laboratorio: Conducta suicida y prevención *(por redactar)*
-- 08.08.14 · Evaluación aplicada: Conducta suicida y prevención *(por redactar)*
-- 08.08.15 · Integración: Conducta suicida y prevención *(por redactar)*
+- 08.08.01 · Qué se entiende por trastorno mental grave *(por redactar)*
+- 08.08.02 · El modelo de recuperación *(por redactar)*
+- 08.08.03 · Rehabilitación psicosocial *(por redactar)*
+- 08.08.04 · Empleo con apoyo *(por redactar)*
+- 08.08.05 · Vivienda con apoyos *(por redactar)*
+- 08.08.06 · Tratamiento asertivo comunitario *(por redactar)*
+- 08.08.07 · Habilidades y remediación cognitiva *(por redactar)*
+- 08.08.08 · Apoyo entre pares *(por redactar)*
+- 08.08.09 · Salud física y mortalidad *(por redactar)*
+- 08.08.10 · Coerción, hospitalización y derechos *(por redactar)*
+- 08.08.11 · Familia y red *(por redactar)*
+- 08.08.12 · Continuidad de cuidados *(por redactar)*
+- 08.08.13 · Laboratorio: Trastornos mentales graves y recuperación *(por redactar)*
+- 08.08.14 · Evaluación aplicada: Trastornos mentales graves y recuperación *(por redactar)*
+- 08.08.15 · Integración: Trastornos mentales graves y recuperación *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>8.9 Conducta suicida y prevención</b> — 15 clases</summary>
+
+[Abrir el módulo](modulos/08-09-conducta-suicida-y-prevencion/README.md)
+
+- 08.09.01 · Leer las cifras con cuidado *(por redactar)*
+- 08.09.02 · Mitos frecuentes *(por redactar)*
+- 08.09.03 · Modelos explicativos *(por redactar)*
+- 08.09.04 · Factores de riesgo y protección *(por redactar)*
+- 08.09.05 · Límites de la predicción *(por redactar)*
+- 08.09.06 · Preguntar de forma directa y segura *(por redactar)*
+- 08.09.07 · Plan de seguridad *(por redactar)*
+- 08.09.08 · Restricción de acceso como política *(por redactar)*
+- 08.09.09 · Seguimiento tras la crisis *(por redactar)*
+- 08.09.10 · Posvención *(por redactar)*
+- 08.09.11 · Comunicación responsable en medios *(por redactar)*
+- 08.09.12 · Prevención escolar y comunitaria *(por redactar)*
+- 08.09.13 · Laboratorio: Conducta suicida y prevención *(por redactar)*
+- 08.09.14 · Evaluación aplicada: Conducta suicida y prevención *(por redactar)*
+- 08.09.15 · Integración: Conducta suicida y prevención *(por redactar)*
 
 </details>
 
@@ -1555,171 +1646,195 @@
 </details>
 
 <details>
-<summary><b>9.2 Terapias psicodinámicas y humanistas</b> — 22 clases</summary>
+<summary><b>9.2 Consejería y acompañamiento psicológico</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/09-02-terapias-psicodinamicas-y-humanistas/README.md)
+[Abrir el módulo](modulos/09-02-consejeria-y-acompanamiento-psicologico/README.md)
 
-- [09.02.01 · El nacimiento de la cura por la palabra](modulos/09-02-terapias-psicodinamicas-y-humanistas/01.md)
-- [09.02.02 · Conflicto, ansiedad y mecanismos de defensa](modulos/09-02-terapias-psicodinamicas-y-humanistas/02.md)
-- [09.02.03 · Relaciones objetales y vida interior vincular](modulos/09-02-terapias-psicodinamicas-y-humanistas/03.md)
-- [09.02.04 · Del self y las corrientes relacionales](modulos/09-02-terapias-psicodinamicas-y-humanistas/04.md)
-- [09.02.05 · Transferencia y contratransferencia como información](modulos/09-02-terapias-psicodinamicas-y-humanistas/05.md)
-- [09.02.06 · Psicoterapias dinámicas breves y focalizadas](modulos/09-02-terapias-psicodinamicas-y-humanistas/06.md)
-- [09.02.07 · Mentalización y transferencia en trastornos de personalidad](modulos/09-02-terapias-psicodinamicas-y-humanistas/07.md)
-- [09.02.08 · La eficacia de la terapia psicodinámica a examen](modulos/09-02-terapias-psicodinamicas-y-humanistas/08.md)
-- [09.02.09 · Recuerdos recuperados y riesgo de sugestión](modulos/09-02-terapias-psicodinamicas-y-humanistas/09.md)
-- [09.02.10 · La terapia centrada en la persona de Rogers](modulos/09-02-terapias-psicodinamicas-y-humanistas/10.md)
-- [09.02.11 · Empatía, alianza y resultados de la relación](modulos/09-02-terapias-psicodinamicas-y-humanistas/11.md)
-- [09.02.12 · La pirámide de Maslow y la psicología humanista](modulos/09-02-terapias-psicodinamicas-y-humanistas/12.md)
-- [09.02.13 · Gestalt, presencia y contacto en terapia](modulos/09-02-terapias-psicodinamicas-y-humanistas/13.md)
-- [09.02.14 · Terapia focalizada en las emociones](modulos/09-02-terapias-psicodinamicas-y-humanistas/14.md)
-- [09.02.15 · Libertad, muerte y angustia existencial](modulos/09-02-terapias-psicodinamicas-y-humanistas/15.md)
-- [09.02.16 · Búsqueda de sentido y logoterapia](modulos/09-02-terapias-psicodinamicas-y-humanistas/16.md)
-- [09.02.17 · Investigar el proceso y el caso singular](modulos/09-02-terapias-psicodinamicas-y-humanistas/17.md)
-- 09.02.18 · Análisis transaccional y su evidencia *(por redactar)*
-- 09.02.19 · Psicoterapias integrativas *(por redactar)*
-- [09.02.20 · Taller de formulación exploratoria responsable](modulos/09-02-terapias-psicodinamicas-y-humanistas/20.md)
-- [09.02.21 · Evaluación de decisiones ante un caso exploratorio](modulos/09-02-terapias-psicodinamicas-y-humanistas/21.md)
-- [09.02.22 · Síntesis entre significado, experiencia y relación](modulos/09-02-terapias-psicodinamicas-y-humanistas/22.md)
+- 09.02.01 · Consejería y psicoterapia: diferencias y solapamiento *(por redactar)*
+- 09.02.02 · Habilidades de ayuda *(por redactar)*
+- 09.02.03 · Problemas vitales y transiciones *(por redactar)*
+- 09.02.04 · Enfoque de fortalezas *(por redactar)*
+- 09.02.05 · Consejería breve *(por redactar)*
+- 09.02.06 · Consejería en crisis de sentido y decisiones *(por redactar)*
+- 09.02.07 · Consejería en universidades y servicios *(por redactar)*
+- 09.02.08 · Diversidad en la consejería *(por redactar)*
+- 09.02.09 · Límites y derivación *(por redactar)*
+- 09.02.10 · Evidencia sobre el acompañamiento *(por redactar)*
+- 09.02.11 · Laboratorio: Consejería y acompañamiento psicológico *(por redactar)*
+- 09.02.12 · Evaluación aplicada: Consejería y acompañamiento psicológico *(por redactar)*
+- 09.02.13 · Integración: Consejería y acompañamiento psicológico *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>9.3 Terapias conductuales y cognitivas</b> — 23 clases</summary>
+<summary><b>9.3 Terapias psicodinámicas y humanistas</b> — 22 clases</summary>
 
-[Abrir el módulo](modulos/09-03-terapias-conductuales-y-cognitivas/README.md)
+[Abrir el módulo](modulos/09-03-terapias-psicodinamicas-y-humanistas/README.md)
 
-- [09.03.01 · Raíces conductuales y cognitivas de la terapia](modulos/09-03-terapias-conductuales-y-cognitivas/01.md)
-- [09.03.02 · Definir y registrar la conducta](modulos/09-03-terapias-conductuales-y-cognitivas/02.md)
-- [09.03.03 · El análisis funcional](modulos/09-03-terapias-conductuales-y-cognitivas/03.md)
-- [09.03.04 · Reforzamiento, moldeamiento y encadenamiento](modulos/09-03-terapias-conductuales-y-cognitivas/04.md)
-- [09.03.05 · Extinción, castigo y ética del cambio conductual](modulos/09-03-terapias-conductuales-y-cognitivas/05.md)
-- [09.03.06 · Entrenamiento de padres y manejo de contingencias](modulos/09-03-terapias-conductuales-y-cognitivas/06.md)
-- [09.03.07 · Activación conductual](modulos/09-03-terapias-conductuales-y-cognitivas/07.md)
-- [09.03.08 · Principios de la exposición](modulos/09-03-terapias-conductuales-y-cognitivas/08.md)
-- [09.03.09 · Entrenamiento en habilidades sociales y asertividad](modulos/09-03-terapias-conductuales-y-cognitivas/09.md)
-- [09.03.10 · Solución de problemas e inoculación de estrés](modulos/09-03-terapias-conductuales-y-cognitivas/10.md)
-- [09.03.11 · El modelo cognitivo](modulos/09-03-terapias-conductuales-y-cognitivas/11.md)
-- [09.03.12 · Estructura de la sesión y empirismo colaborativo](modulos/09-03-terapias-conductuales-y-cognitivas/12.md)
-- [09.03.13 · Registro de pensamientos y diálogo socrático](modulos/09-03-terapias-conductuales-y-cognitivas/13.md)
-- [09.03.14 · Experimentos conductuales](modulos/09-03-terapias-conductuales-y-cognitivas/14.md)
-- [09.03.15 · Creencias centrales y esquemas](modulos/09-03-terapias-conductuales-y-cognitivas/15.md)
-- [09.03.16 · Preocupación, rumiación y metacognición](modulos/09-03-terapias-conductuales-y-cognitivas/16.md)
-- [09.03.17 · Prevención de recaídas y formatos de entrega](modulos/09-03-terapias-conductuales-y-cognitivas/17.md)
-- 09.03.18 · Terapias para insomnio y dolor como ejemplos *(por redactar)*
-- 09.03.19 · Protocolos transdiagnósticos *(por redactar)*
-- 09.03.20 · Terapia en formato digital *(por redactar)*
-- [09.03.21 · Taller de plan cognitivo-conductual](modulos/09-03-terapias-conductuales-y-cognitivas/21.md)
-- [09.03.22 · Evaluación aplicada: miedo a enfermar](modulos/09-03-terapias-conductuales-y-cognitivas/22.md)
-- [09.03.23 · Síntesis crítica de la terapia cognitivo-conductual](modulos/09-03-terapias-conductuales-y-cognitivas/23.md)
-
-</details>
-
-<details>
-<summary><b>9.4 Terapias de aceptación, mindfulness y DBT</b> — 22 clases</summary>
-
-[Abrir el módulo](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
-
-- [09.04.01 · La tercera ola y el giro hacia la función](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/01.md)
-- [09.04.02 · Contextualismo funcional como base filosófica](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/02.md)
-- [09.04.03 · Marcos relacionales y el poder del lenguaje](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/03.md)
-- [09.04.04 · Flexibilidad psicológica y el hexágono de ACT](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/04.md)
-- [09.04.05 · Aceptación frente a la trampa del control](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/05.md)
-- [09.04.06 · Defusión cognitiva y distancia ante los pensamientos](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/06.md)
-- [09.04.07 · Presencia flexible y el yo como observador](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/07.md)
-- [09.04.08 · Valores elegidos y acción comprometida](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/08.md)
-- [09.04.09 · Qué muestra la investigación sobre ACT](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/09.md)
-- [09.04.10 · Mindfulness entre tradición contemplativa y clínica](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/10.md)
-- [09.04.11 · Reducción del estrés basada en atención plena](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/11.md)
-- [09.04.12 · Terapia cognitiva con mindfulness contra la recaída](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/12.md)
-- [09.04.13 · Efectos adversos y cuidado de las prácticas contemplativas](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/13.md)
-- [09.04.14 · Teoría biosocial de la desregulación emocional](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/14.md)
-- [09.04.15 · Estructura y jerarquía de objetivos en DBT](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/15.md)
-- [09.04.16 · Los cuatro módulos de habilidades](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/16.md)
-- [09.04.17 · Validación y dialéctica en la relación terapéutica](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/17.md)
-- 09.04.18 · Terapia centrada en la compasión *(por redactar)*
-- 09.04.19 · Activación y aceptación combinadas *(por redactar)*
-- [09.04.20 · Taller de análisis en cadena y plan contextual](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/20.md)
-- [09.04.21 · Evaluación de un plan contextual ante un caso complejo](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/21.md)
-- [09.04.22 · Síntesis de aceptación, atención y cambio](modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/22.md)
+- [09.03.01 · El nacimiento de la cura por la palabra](modulos/09-03-terapias-psicodinamicas-y-humanistas/01.md)
+- [09.03.02 · Conflicto, ansiedad y mecanismos de defensa](modulos/09-03-terapias-psicodinamicas-y-humanistas/02.md)
+- [09.03.03 · Relaciones objetales y vida interior vincular](modulos/09-03-terapias-psicodinamicas-y-humanistas/03.md)
+- [09.03.04 · Del self y las corrientes relacionales](modulos/09-03-terapias-psicodinamicas-y-humanistas/04.md)
+- [09.03.05 · Transferencia y contratransferencia como información](modulos/09-03-terapias-psicodinamicas-y-humanistas/05.md)
+- [09.03.06 · Psicoterapias dinámicas breves y focalizadas](modulos/09-03-terapias-psicodinamicas-y-humanistas/06.md)
+- [09.03.07 · Mentalización y transferencia en trastornos de personalidad](modulos/09-03-terapias-psicodinamicas-y-humanistas/07.md)
+- [09.03.08 · La eficacia de la terapia psicodinámica a examen](modulos/09-03-terapias-psicodinamicas-y-humanistas/08.md)
+- [09.03.09 · Recuerdos recuperados y riesgo de sugestión](modulos/09-03-terapias-psicodinamicas-y-humanistas/09.md)
+- [09.03.10 · La terapia centrada en la persona de Rogers](modulos/09-03-terapias-psicodinamicas-y-humanistas/10.md)
+- [09.03.11 · Empatía, alianza y resultados de la relación](modulos/09-03-terapias-psicodinamicas-y-humanistas/11.md)
+- [09.03.12 · La pirámide de Maslow y la psicología humanista](modulos/09-03-terapias-psicodinamicas-y-humanistas/12.md)
+- [09.03.13 · Gestalt, presencia y contacto en terapia](modulos/09-03-terapias-psicodinamicas-y-humanistas/13.md)
+- [09.03.14 · Terapia focalizada en las emociones](modulos/09-03-terapias-psicodinamicas-y-humanistas/14.md)
+- [09.03.15 · Libertad, muerte y angustia existencial](modulos/09-03-terapias-psicodinamicas-y-humanistas/15.md)
+- [09.03.16 · Búsqueda de sentido y logoterapia](modulos/09-03-terapias-psicodinamicas-y-humanistas/16.md)
+- [09.03.17 · Investigar el proceso y el caso singular](modulos/09-03-terapias-psicodinamicas-y-humanistas/17.md)
+- 09.03.18 · Análisis transaccional y su evidencia *(por redactar)*
+- 09.03.19 · Psicoterapias integrativas *(por redactar)*
+- [09.03.20 · Taller de formulación exploratoria responsable](modulos/09-03-terapias-psicodinamicas-y-humanistas/20.md)
+- [09.03.21 · Evaluación de decisiones ante un caso exploratorio](modulos/09-03-terapias-psicodinamicas-y-humanistas/21.md)
+- [09.03.22 · Síntesis entre significado, experiencia y relación](modulos/09-03-terapias-psicodinamicas-y-humanistas/22.md)
 
 </details>
 
 <details>
-<summary><b>9.5 Terapias familiares, de pareja y breves</b> — 21 clases</summary>
+<summary><b>9.4 Terapias conductuales y cognitivas</b> — 26 clases</summary>
 
-[Abrir el módulo](modulos/09-05-terapias-familiares-de-pareja-y-breves/README.md)
+[Abrir el módulo](modulos/09-04-terapias-conductuales-y-cognitivas/README.md)
 
-- [09.05.01 · Pensar en sistemas e interacciones](modulos/09-05-terapias-familiares-de-pareja-y-breves/01.md)
-- [09.05.02 · La pragmática de la comunicación de Palo Alto](modulos/09-05-terapias-familiares-de-pareja-y-breves/02.md)
-- [09.05.03 · Estructura familiar, límites y jerarquías](modulos/09-05-terapias-familiares-de-pareja-y-breves/03.md)
-- [09.05.04 · Estrategias, paradojas y la escuela de Milán](modulos/09-05-terapias-familiares-de-pareja-y-breves/04.md)
-- [09.05.05 · Transmisión entre generaciones y genogramas](modulos/09-05-terapias-familiares-de-pareja-y-breves/05.md)
-- [09.05.06 · Narrativas que separan persona y problema](modulos/09-05-terapias-familiares-de-pareja-y-breves/06.md)
-- [09.05.07 · Programas familiares para la conducta adolescente](modulos/09-05-terapias-familiares-de-pareja-y-breves/07.md)
-- [09.05.08 · La familia como aliada en la anorexia juvenil](modulos/09-05-terapias-familiares-de-pareja-y-breves/08.md)
-- [09.05.09 · Psicoeducación familiar en las psicosis](modulos/09-05-terapias-familiares-de-pareja-y-breves/09.md)
-- [09.05.10 · Terapia de pareja conductual y emocional](modulos/09-05-terapias-familiares-de-pareja-y-breves/10.md)
-- [09.05.11 · Violencia en la pareja y límites de la neutralidad](modulos/09-05-terapias-familiares-de-pareja-y-breves/11.md)
-- [09.05.12 · Terapia interpersonal y sus áreas de trabajo](modulos/09-05-terapias-familiares-de-pareja-y-breves/12.md)
-- [09.05.13 · Conversaciones centradas en soluciones](modulos/09-05-terapias-familiares-de-pareja-y-breves/13.md)
-- [09.05.14 · Entrevista motivacional ante la ambivalencia](modulos/09-05-terapias-familiares-de-pareja-y-breves/14.md)
-- [09.05.15 · Brevedad, sesión única y atención escalonada](modulos/09-05-terapias-familiares-de-pareja-y-breves/15.md)
-- [09.05.16 · Diversidad familiar y adaptación cultural](modulos/09-05-terapias-familiares-de-pareja-y-breves/16.md)
-- [09.05.17 · Ética y encuadre con varios consultantes](modulos/09-05-terapias-familiares-de-pareja-y-breves/17.md)
-- 09.05.18 · Terapia sistémica con familias migrantes *(por redactar)*
-- [09.05.19 · Taller de mapas familiares y preguntas circulares](modulos/09-05-terapias-familiares-de-pareja-y-breves/19.md)
-- [09.05.20 · Evaluación de formato y enfoque ante un caso relacional](modulos/09-05-terapias-familiares-de-pareja-y-breves/20.md)
-- [09.05.21 · Síntesis de sistemas, vínculos y brevedad](modulos/09-05-terapias-familiares-de-pareja-y-breves/21.md)
-
-</details>
-
-<details>
-<summary><b>9.6 Psicoterapia de grupo</b> — 17 clases</summary>
-
-[Abrir el módulo](modulos/09-06-psicoterapia-de-grupo/README.md)
-
-- 09.06.01 · Por qué trabajar en grupo *(por redactar)*
-- 09.06.02 · Factores terapéuticos *(por redactar)*
-- 09.06.03 · Selección y preparación *(por redactar)*
-- 09.06.04 · Etapas del grupo *(por redactar)*
-- 09.06.05 · Encuadre grupal *(por redactar)*
-- 09.06.06 · Facilitación *(por redactar)*
-- 09.06.07 · Grupos psicoeducativos *(por redactar)*
-- 09.06.08 · Grupos cognitivo-conductuales *(por redactar)*
-- 09.06.09 · Grupos interpersonales *(por redactar)*
-- 09.06.10 · Apoyo mutuo *(por redactar)*
-- 09.06.11 · Conflicto y silencio *(por redactar)*
-- 09.06.12 · Coterapia *(por redactar)*
-- 09.06.13 · Grupos en línea *(por redactar)*
-- 09.06.14 · Riesgos y daño *(por redactar)*
-- 09.06.15 · Laboratorio: Psicoterapia de grupo *(por redactar)*
-- 09.06.16 · Evaluación aplicada: Psicoterapia de grupo *(por redactar)*
-- 09.06.17 · Integración: Psicoterapia de grupo *(por redactar)*
+- [09.04.01 · Raíces conductuales y cognitivas de la terapia](modulos/09-04-terapias-conductuales-y-cognitivas/01.md)
+- [09.04.02 · Definir y registrar la conducta](modulos/09-04-terapias-conductuales-y-cognitivas/02.md)
+- [09.04.03 · El análisis funcional](modulos/09-04-terapias-conductuales-y-cognitivas/03.md)
+- [09.04.04 · Reforzamiento, moldeamiento y encadenamiento](modulos/09-04-terapias-conductuales-y-cognitivas/04.md)
+- [09.04.05 · Extinción, castigo y ética del cambio conductual](modulos/09-04-terapias-conductuales-y-cognitivas/05.md)
+- [09.04.06 · Entrenamiento de padres y manejo de contingencias](modulos/09-04-terapias-conductuales-y-cognitivas/06.md)
+- [09.04.07 · Activación conductual](modulos/09-04-terapias-conductuales-y-cognitivas/07.md)
+- [09.04.08 · Principios de la exposición](modulos/09-04-terapias-conductuales-y-cognitivas/08.md)
+- [09.04.09 · Entrenamiento en habilidades sociales y asertividad](modulos/09-04-terapias-conductuales-y-cognitivas/09.md)
+- [09.04.10 · Solución de problemas e inoculación de estrés](modulos/09-04-terapias-conductuales-y-cognitivas/10.md)
+- [09.04.11 · El modelo cognitivo](modulos/09-04-terapias-conductuales-y-cognitivas/11.md)
+- [09.04.12 · Estructura de la sesión y empirismo colaborativo](modulos/09-04-terapias-conductuales-y-cognitivas/12.md)
+- [09.04.13 · Registro de pensamientos y diálogo socrático](modulos/09-04-terapias-conductuales-y-cognitivas/13.md)
+- [09.04.14 · Experimentos conductuales](modulos/09-04-terapias-conductuales-y-cognitivas/14.md)
+- [09.04.15 · Creencias centrales y esquemas](modulos/09-04-terapias-conductuales-y-cognitivas/15.md)
+- [09.04.16 · Preocupación, rumiación y metacognición](modulos/09-04-terapias-conductuales-y-cognitivas/16.md)
+- [09.04.17 · Prevención de recaídas y formatos de entrega](modulos/09-04-terapias-conductuales-y-cognitivas/17.md)
+- 09.04.18 · Terapias para insomnio y dolor como ejemplos *(por redactar)*
+- 09.04.19 · Protocolos transdiagnósticos *(por redactar)*
+- 09.04.20 · Terapia en formato digital *(por redactar)*
+- 09.04.21 · Terapia de esquemas *(por redactar)*
+- 09.04.22 · Hipnosis clínica: evidencia y límites *(por redactar)*
+- 09.04.23 · Reprocesamiento por movimientos oculares (EMDR) y sus debates *(por redactar)*
+- [09.04.24 · Taller de plan cognitivo-conductual](modulos/09-04-terapias-conductuales-y-cognitivas/24.md)
+- [09.04.25 · Evaluación aplicada: miedo a enfermar](modulos/09-04-terapias-conductuales-y-cognitivas/25.md)
+- [09.04.26 · Síntesis crítica de la terapia cognitivo-conductual](modulos/09-04-terapias-conductuales-y-cognitivas/26.md)
 
 </details>
 
 <details>
-<summary><b>9.7 Psicoterapia con niñas, niños y adolescentes</b> — 16 clases</summary>
+<summary><b>9.5 Terapias de aceptación, mindfulness y DBT</b> — 22 clases</summary>
 
-[Abrir el módulo](modulos/09-07-psicoterapia-con-ninas-ninos-y-adolescentes/README.md)
+[Abrir el módulo](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
 
-- 09.07.01 · Intervenir en la niñez *(por redactar)*
-- 09.07.02 · Asentimiento y consentimiento *(por redactar)*
-- 09.07.03 · Alianza con la familia *(por redactar)*
-- 09.07.04 · El juego como medio *(por redactar)*
-- 09.07.05 · Terapia cognitivo-conductual infantil *(por redactar)*
-- 09.07.06 · Entrenamiento parental *(por redactar)*
-- 09.07.07 · Ansiedad infantil *(por redactar)*
-- 09.07.08 · Depresión adolescente *(por redactar)*
-- 09.07.09 · Problemas de conducta *(por redactar)*
-- 09.07.10 · Intervenir tras un trauma en la niñez *(por redactar)*
-- 09.07.11 · Trabajo con la escuela *(por redactar)*
-- 09.07.12 · Grupos con adolescentes *(por redactar)*
-- 09.07.13 · Protección y deber de informar *(por redactar)*
-- 09.07.14 · Laboratorio: Psicoterapia con niñas, niños y adolescentes *(por redactar)*
-- 09.07.15 · Evaluación aplicada: Psicoterapia con niñas, niños y adolescentes *(por redactar)*
-- 09.07.16 · Integración: Psicoterapia con niñas, niños y adolescentes *(por redactar)*
+- [09.05.01 · La tercera ola y el giro hacia la función](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/01.md)
+- [09.05.02 · Contextualismo funcional como base filosófica](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/02.md)
+- [09.05.03 · Marcos relacionales y el poder del lenguaje](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/03.md)
+- [09.05.04 · Flexibilidad psicológica y el hexágono de ACT](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/04.md)
+- [09.05.05 · Aceptación frente a la trampa del control](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/05.md)
+- [09.05.06 · Defusión cognitiva y distancia ante los pensamientos](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/06.md)
+- [09.05.07 · Presencia flexible y el yo como observador](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/07.md)
+- [09.05.08 · Valores elegidos y acción comprometida](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/08.md)
+- [09.05.09 · Qué muestra la investigación sobre ACT](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/09.md)
+- [09.05.10 · Mindfulness entre tradición contemplativa y clínica](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/10.md)
+- [09.05.11 · Reducción del estrés basada en atención plena](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/11.md)
+- [09.05.12 · Terapia cognitiva con mindfulness contra la recaída](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/12.md)
+- [09.05.13 · Efectos adversos y cuidado de las prácticas contemplativas](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/13.md)
+- [09.05.14 · Teoría biosocial de la desregulación emocional](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/14.md)
+- [09.05.15 · Estructura y jerarquía de objetivos en DBT](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/15.md)
+- [09.05.16 · Los cuatro módulos de habilidades](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/16.md)
+- [09.05.17 · Validación y dialéctica en la relación terapéutica](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/17.md)
+- 09.05.18 · Terapia centrada en la compasión *(por redactar)*
+- 09.05.19 · Activación y aceptación combinadas *(por redactar)*
+- [09.05.20 · Taller de análisis en cadena y plan contextual](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/20.md)
+- [09.05.21 · Evaluación de un plan contextual ante un caso complejo](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/21.md)
+- [09.05.22 · Síntesis de aceptación, atención y cambio](modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/22.md)
+
+</details>
+
+<details>
+<summary><b>9.6 Terapias familiares, de pareja y breves</b> — 21 clases</summary>
+
+[Abrir el módulo](modulos/09-06-terapias-familiares-de-pareja-y-breves/README.md)
+
+- [09.06.01 · Pensar en sistemas e interacciones](modulos/09-06-terapias-familiares-de-pareja-y-breves/01.md)
+- [09.06.02 · La pragmática de la comunicación de Palo Alto](modulos/09-06-terapias-familiares-de-pareja-y-breves/02.md)
+- [09.06.03 · Estructura familiar, límites y jerarquías](modulos/09-06-terapias-familiares-de-pareja-y-breves/03.md)
+- [09.06.04 · Estrategias, paradojas y la escuela de Milán](modulos/09-06-terapias-familiares-de-pareja-y-breves/04.md)
+- [09.06.05 · Transmisión entre generaciones y genogramas](modulos/09-06-terapias-familiares-de-pareja-y-breves/05.md)
+- [09.06.06 · Narrativas que separan persona y problema](modulos/09-06-terapias-familiares-de-pareja-y-breves/06.md)
+- [09.06.07 · Programas familiares para la conducta adolescente](modulos/09-06-terapias-familiares-de-pareja-y-breves/07.md)
+- [09.06.08 · La familia como aliada en la anorexia juvenil](modulos/09-06-terapias-familiares-de-pareja-y-breves/08.md)
+- [09.06.09 · Psicoeducación familiar en las psicosis](modulos/09-06-terapias-familiares-de-pareja-y-breves/09.md)
+- [09.06.10 · Terapia de pareja conductual y emocional](modulos/09-06-terapias-familiares-de-pareja-y-breves/10.md)
+- [09.06.11 · Violencia en la pareja y límites de la neutralidad](modulos/09-06-terapias-familiares-de-pareja-y-breves/11.md)
+- [09.06.12 · Terapia interpersonal y sus áreas de trabajo](modulos/09-06-terapias-familiares-de-pareja-y-breves/12.md)
+- [09.06.13 · Conversaciones centradas en soluciones](modulos/09-06-terapias-familiares-de-pareja-y-breves/13.md)
+- [09.06.14 · Entrevista motivacional ante la ambivalencia](modulos/09-06-terapias-familiares-de-pareja-y-breves/14.md)
+- [09.06.15 · Brevedad, sesión única y atención escalonada](modulos/09-06-terapias-familiares-de-pareja-y-breves/15.md)
+- [09.06.16 · Diversidad familiar y adaptación cultural](modulos/09-06-terapias-familiares-de-pareja-y-breves/16.md)
+- [09.06.17 · Ética y encuadre con varios consultantes](modulos/09-06-terapias-familiares-de-pareja-y-breves/17.md)
+- 09.06.18 · Terapia sistémica con familias migrantes *(por redactar)*
+- [09.06.19 · Taller de mapas familiares y preguntas circulares](modulos/09-06-terapias-familiares-de-pareja-y-breves/19.md)
+- [09.06.20 · Evaluación de formato y enfoque ante un caso relacional](modulos/09-06-terapias-familiares-de-pareja-y-breves/20.md)
+- [09.06.21 · Síntesis de sistemas, vínculos y brevedad](modulos/09-06-terapias-familiares-de-pareja-y-breves/21.md)
+
+</details>
+
+<details>
+<summary><b>9.7 Psicoterapia de grupo</b> — 17 clases</summary>
+
+[Abrir el módulo](modulos/09-07-psicoterapia-de-grupo/README.md)
+
+- 09.07.01 · Por qué trabajar en grupo *(por redactar)*
+- 09.07.02 · Factores terapéuticos *(por redactar)*
+- 09.07.03 · Selección y preparación *(por redactar)*
+- 09.07.04 · Etapas del grupo *(por redactar)*
+- 09.07.05 · Encuadre grupal *(por redactar)*
+- 09.07.06 · Facilitación *(por redactar)*
+- 09.07.07 · Grupos psicoeducativos *(por redactar)*
+- 09.07.08 · Grupos cognitivo-conductuales *(por redactar)*
+- 09.07.09 · Grupos interpersonales *(por redactar)*
+- 09.07.10 · Apoyo mutuo *(por redactar)*
+- 09.07.11 · Conflicto y silencio *(por redactar)*
+- 09.07.12 · Coterapia *(por redactar)*
+- 09.07.13 · Grupos en línea *(por redactar)*
+- 09.07.14 · Riesgos y daño *(por redactar)*
+- 09.07.15 · Laboratorio: Psicoterapia de grupo *(por redactar)*
+- 09.07.16 · Evaluación aplicada: Psicoterapia de grupo *(por redactar)*
+- 09.07.17 · Integración: Psicoterapia de grupo *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>9.8 Psicoterapia con niñas, niños y adolescentes</b> — 16 clases</summary>
+
+[Abrir el módulo](modulos/09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md)
+
+- 09.08.01 · Intervenir en la niñez *(por redactar)*
+- 09.08.02 · Asentimiento y consentimiento *(por redactar)*
+- 09.08.03 · Alianza con la familia *(por redactar)*
+- 09.08.04 · El juego como medio *(por redactar)*
+- 09.08.05 · Terapia cognitivo-conductual infantil *(por redactar)*
+- 09.08.06 · Entrenamiento parental *(por redactar)*
+- 09.08.07 · Ansiedad infantil *(por redactar)*
+- 09.08.08 · Depresión adolescente *(por redactar)*
+- 09.08.09 · Problemas de conducta *(por redactar)*
+- 09.08.10 · Intervenir tras un trauma en la niñez *(por redactar)*
+- 09.08.11 · Trabajo con la escuela *(por redactar)*
+- 09.08.12 · Grupos con adolescentes *(por redactar)*
+- 09.08.13 · Protección y deber de informar *(por redactar)*
+- 09.08.14 · Laboratorio: Psicoterapia con niñas, niños y adolescentes *(por redactar)*
+- 09.08.15 · Evaluación aplicada: Psicoterapia con niñas, niños y adolescentes *(por redactar)*
+- 09.08.16 · Integración: Psicoterapia con niñas, niños y adolescentes *(por redactar)*
 
 </details>
 
@@ -1777,134 +1892,155 @@
 </details>
 
 <details>
-<summary><b>10.3 Psicooncología y cuidados paliativos</b> — 14 clases</summary>
+<summary><b>10.3 Psicología pediátrica</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/10-03-psicooncologia-y-cuidados-paliativos/README.md)
+[Abrir el módulo](modulos/10-03-psicologia-pediatrica/README.md)
 
-- 10.03.01 · Impacto del diagnóstico *(por redactar)*
-- 10.03.02 · Malas noticias *(por redactar)*
-- 10.03.03 · Malestar y cribado *(por redactar)*
-- 10.03.04 · Afrontamiento y sentido *(por redactar)*
-- 10.03.05 · Dolor y síntomas *(por redactar)*
-- 10.03.06 · Intervenciones con evidencia *(por redactar)*
-- 10.03.07 · Niñez con enfermedad grave *(por redactar)*
-- 10.03.08 · Familias *(por redactar)*
-- 10.03.09 · Decisiones al final de la vida *(por redactar)*
-- 10.03.10 · Duelo anticipado *(por redactar)*
-- 10.03.11 · Equipos paliativos *(por redactar)*
-- 10.03.12 · Laboratorio: Psicooncología y cuidados paliativos *(por redactar)*
-- 10.03.13 · Evaluación aplicada: Psicooncología y cuidados paliativos *(por redactar)*
-- 10.03.14 · Integración: Psicooncología y cuidados paliativos *(por redactar)*
-
-</details>
-
-<details>
-<summary><b>10.4 Neuropsicología</b> — 22 clases</summary>
-
-[Abrir el módulo](modulos/10-04-neuropsicologia/README.md)
-
-- [10.04.01 · Historia de la relación entre lesión y conducta](modulos/10-04-neuropsicologia/01.md)
-- [10.04.02 · Disociaciones y lógica de la inferencia neuropsicológica](modulos/10-04-neuropsicologia/02.md)
-- [10.04.03 · Redes cerebrales, sustancia blanca y plasticidad](modulos/10-04-neuropsicologia/03.md)
-- [10.04.04 · Daño cerebrovascular y traumatismo craneoencefálico](modulos/10-04-neuropsicologia/04.md)
-- [10.04.05 · Atención y heminegligencia espacial](modulos/10-04-neuropsicologia/05.md)
-- [10.04.06 · Amnesias y sistemas de memoria](modulos/10-04-neuropsicologia/06.md)
-- [10.04.07 · Afasias y trastornos del lenguaje adquiridos](modulos/10-04-neuropsicologia/07.md)
-- [10.04.08 · Agnosias y apraxias](modulos/10-04-neuropsicologia/08.md)
-- [10.04.09 · Funciones ejecutivas y regulación de la conducta](modulos/10-04-neuropsicologia/09.md)
-- [10.04.10 · Cognición social, emoción y cambios de personalidad](modulos/10-04-neuropsicologia/10.md)
-- [10.04.11 · Trastornos neurocognitivos y envejecimiento](modulos/10-04-neuropsicologia/11.md)
-- [10.04.12 · Entrevista, historia y observación neuropsicológica](modulos/10-04-neuropsicologia/12.md)
-- [10.04.13 · Normas, puntuaciones e interpretación de perfiles](modulos/10-04-neuropsicologia/13.md)
-- [10.04.14 · Neuropsicología infantil y del neurodesarrollo](modulos/10-04-neuropsicologia/14.md)
-- [10.04.15 · Epilepsia, cirugía cerebral y mapeo de funciones](modulos/10-04-neuropsicologia/15.md)
-- [10.04.16 · Principios y evidencia de la rehabilitación cognitiva](modulos/10-04-neuropsicologia/16.md)
-- [10.04.17 · Ayudas externas, familia y reinserción](modulos/10-04-neuropsicologia/17.md)
-- 10.04.18 · Neuropsicología de la conciencia *(por redactar)*
-- 10.04.19 · Neuropsicología forense *(por redactar)*
-- [10.04.20 · Laboratorio de perfil neuropsicológico](modulos/10-04-neuropsicologia/20.md)
-- [10.04.21 · Evaluación aplicada de un programa de entrenamiento cerebral](modulos/10-04-neuropsicologia/21.md)
-- [10.04.22 · Integración: cerebro, persona y participación](modulos/10-04-neuropsicologia/22.md)
+- 10.03.01 · El niño enfermo en su contexto *(por redactar)*
+- 10.03.02 · Comprensión infantil de la enfermedad *(por redactar)*
+- 10.03.03 · Preparar procedimientos médicos *(por redactar)*
+- 10.03.04 · Dolor pediátrico *(por redactar)*
+- 10.03.05 · Enfermedades crónicas en la niñez *(por redactar)*
+- 10.03.06 · Adherencia en familias *(por redactar)*
+- 10.03.07 · Hospitalización y escuela *(por redactar)*
+- 10.03.08 · Hermanos y cuidadores *(por redactar)*
+- 10.03.09 · Sueño, alimentación y control de esfínteres en la consulta médica *(por redactar)*
+- 10.03.10 · Paso a los servicios de adultos *(por redactar)*
+- 10.03.11 · Laboratorio: Psicología pediátrica *(por redactar)*
+- 10.03.12 · Evaluación aplicada: Psicología pediátrica *(por redactar)*
+- 10.03.13 · Integración: Psicología pediátrica *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>10.5 Rehabilitación neuropsicológica</b> — 14 clases</summary>
+<summary><b>10.4 Psicooncología y cuidados paliativos</b> — 14 clases</summary>
 
-[Abrir el módulo](modulos/10-05-rehabilitacion-neuropsicologica/README.md)
+[Abrir el módulo](modulos/10-04-psicooncologia-y-cuidados-paliativos/README.md)
 
-- 10.05.01 · Principios y objetivos funcionales *(por redactar)*
-- 10.05.02 · Atención *(por redactar)*
-- 10.05.03 · Memoria *(por redactar)*
-- 10.05.04 · Lenguaje *(por redactar)*
-- 10.05.05 · Funciones ejecutivas *(por redactar)*
-- 10.05.06 · Heminegligencia *(por redactar)*
-- 10.05.07 · Cognición social *(por redactar)*
-- 10.05.08 · Conducta tras daño cerebral *(por redactar)*
-- 10.05.09 · Familia *(por redactar)*
-- 10.05.10 · Regreso al estudio y trabajo *(por redactar)*
-- 10.05.11 · Medir resultados *(por redactar)*
-- 10.05.12 · Laboratorio: Rehabilitación neuropsicológica *(por redactar)*
-- 10.05.13 · Evaluación aplicada: Rehabilitación neuropsicológica *(por redactar)*
-- 10.05.14 · Integración: Rehabilitación neuropsicológica *(por redactar)*
-
-</details>
-
-<details>
-<summary><b>10.6 Deporte y rendimiento</b> — 21 clases</summary>
-
-[Abrir el módulo](modulos/10-06-deporte-y-rendimiento/README.md)
-
-- [10.06.01 · Origen y roles de la psicología del deporte](modulos/10-06-deporte-y-rendimiento/01.md)
-- [10.06.02 · Motivación autodeterminada y disfrute](modulos/10-06-deporte-y-rendimiento/02.md)
-- [10.06.03 · Metas de logro y clima de entrenamiento](modulos/10-06-deporte-y-rendimiento/03.md)
-- [10.06.04 · Establecimiento de metas eficaces](modulos/10-06-deporte-y-rendimiento/04.md)
-- [10.06.05 · Práctica deliberada, talento y aprendizaje motor](modulos/10-06-deporte-y-rendimiento/05.md)
-- [10.06.06 · Activación y rendimiento: más allá de la U invertida](modulos/10-06-deporte-y-rendimiento/06.md)
-- [10.06.07 · Ansiedad competitiva y su interpretación](modulos/10-06-deporte-y-rendimiento/07.md)
-- [10.06.08 · Atención, foco externo y rutinas previas](modulos/10-06-deporte-y-rendimiento/08.md)
-- [10.06.09 · Bloqueo bajo presión](modulos/10-06-deporte-y-rendimiento/09.md)
-- [10.06.10 · Flow y experiencias de ejecución óptima](modulos/10-06-deporte-y-rendimiento/10.md)
-- [10.06.11 · Confianza, autoeficacia y autohabla](modulos/10-06-deporte-y-rendimiento/11.md)
-- [10.06.12 · Imaginería y práctica mental](modulos/10-06-deporte-y-rendimiento/12.md)
-- [10.06.13 · Cohesión y dinámica de equipos](modulos/10-06-deporte-y-rendimiento/13.md)
-- [10.06.14 · Liderazgo, entrenadores y familias](modulos/10-06-deporte-y-rendimiento/14.md)
-- [10.06.15 · Recuperación, sueño y sobreentrenamiento](modulos/10-06-deporte-y-rendimiento/15.md)
-- [10.06.16 · Lesiones, conmociones y regreso a competir](modulos/10-06-deporte-y-rendimiento/16.md)
-- [10.06.17 · Salud mental, abuso y retiro deportivo](modulos/10-06-deporte-y-rendimiento/17.md)
-- 10.06.18 · Deporte adaptado *(por redactar)*
-- [10.06.19 · Laboratorio de entrenamiento de habilidades psicológicas](modulos/10-06-deporte-y-rendimiento/19.md)
-- [10.06.20 · Evaluación aplicada de una oferta de coaching mental](modulos/10-06-deporte-y-rendimiento/20.md)
-- [10.06.21 · Integración: rendir y permanecer sano](modulos/10-06-deporte-y-rendimiento/21.md)
+- 10.04.01 · Impacto del diagnóstico *(por redactar)*
+- 10.04.02 · Malas noticias *(por redactar)*
+- 10.04.03 · Malestar y cribado *(por redactar)*
+- 10.04.04 · Afrontamiento y sentido *(por redactar)*
+- 10.04.05 · Dolor y síntomas *(por redactar)*
+- 10.04.06 · Intervenciones con evidencia *(por redactar)*
+- 10.04.07 · Niñez con enfermedad grave *(por redactar)*
+- 10.04.08 · Familias *(por redactar)*
+- 10.04.09 · Decisiones al final de la vida *(por redactar)*
+- 10.04.10 · Duelo anticipado *(por redactar)*
+- 10.04.11 · Equipos paliativos *(por redactar)*
+- 10.04.12 · Laboratorio: Psicooncología y cuidados paliativos *(por redactar)*
+- 10.04.13 · Evaluación aplicada: Psicooncología y cuidados paliativos *(por redactar)*
+- 10.04.14 · Integración: Psicooncología y cuidados paliativos *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>10.7 Psicología positiva y bienestar</b> — 21 clases</summary>
+<summary><b>10.5 Neuropsicología</b> — 22 clases</summary>
 
-[Abrir el módulo](modulos/10-07-psicologia-positiva-y-bienestar/README.md)
+[Abrir el módulo](modulos/10-05-neuropsicologia/README.md)
 
-- [10.07.01 · Orígenes y antecedentes de un movimiento](modulos/10-07-psicologia-positiva-y-bienestar/01.md)
-- [10.07.02 · Bienestar subjetivo: satisfacción y afectos](modulos/10-07-psicologia-positiva-y-bienestar/02.md)
-- [10.07.03 · Eudaimonía y bienestar psicológico](modulos/10-07-psicologia-positiva-y-bienestar/03.md)
-- [10.07.04 · Qué se asocia con el bienestar](modulos/10-07-psicologia-positiva-y-bienestar/04.md)
-- [10.07.05 · Emociones positivas y ampliación de recursos](modulos/10-07-psicologia-positiva-y-bienestar/05.md)
-- [10.07.06 · Fluir y compromiso con la actividad](modulos/10-07-psicologia-positiva-y-bienestar/06.md)
-- [10.07.07 · Gratitud y conductas de ayuda](modulos/10-07-psicologia-positiva-y-bienestar/07.md)
-- [10.07.08 · Optimismo, esperanza y expectativas](modulos/10-07-psicologia-positiva-y-bienestar/08.md)
-- [10.07.09 · Sentido y propósito vital](modulos/10-07-psicologia-positiva-y-bienestar/09.md)
-- [10.07.10 · Fortalezas de carácter y virtudes](modulos/10-07-psicologia-positiva-y-bienestar/10.md)
-- [10.07.11 · Resiliencia como trayectoria y proceso](modulos/10-07-psicologia-positiva-y-bienestar/11.md)
-- [10.07.12 · Crecimiento postraumático a examen](modulos/10-07-psicologia-positiva-y-bienestar/12.md)
-- [10.07.13 · Autocompasión y autoestima](modulos/10-07-psicologia-positiva-y-bienestar/13.md)
-- [10.07.14 · Cuánto funcionan las intervenciones positivas](modulos/10-07-psicologia-positiva-y-bienestar/14.md)
-- [10.07.15 · Programas en escuelas, trabajo y ejércitos](modulos/10-07-psicologia-positiva-y-bienestar/15.md)
-- [10.07.16 · Críticas culturales, éticas y políticas](modulos/10-07-psicologia-positiva-y-bienestar/16.md)
-- [10.07.17 · Motivación autónoma y entornos que la apoyan](modulos/10-07-psicologia-positiva-y-bienestar/17.md)
-- 10.07.18 · Bienestar en el trabajo y la escuela *(por redactar)*
-- [10.07.19 · Laboratorio de autoobservación del bienestar](modulos/10-07-psicologia-positiva-y-bienestar/19.md)
-- [10.07.20 · Evaluación aplicada de un programa de bienestar laboral](modulos/10-07-psicologia-positiva-y-bienestar/20.md)
-- [10.07.21 · Integración: una vida buena sin negar el dolor](modulos/10-07-psicologia-positiva-y-bienestar/21.md)
+- [10.05.01 · Historia de la relación entre lesión y conducta](modulos/10-05-neuropsicologia/01.md)
+- [10.05.02 · Disociaciones y lógica de la inferencia neuropsicológica](modulos/10-05-neuropsicologia/02.md)
+- [10.05.03 · Redes cerebrales, sustancia blanca y plasticidad](modulos/10-05-neuropsicologia/03.md)
+- [10.05.04 · Daño cerebrovascular y traumatismo craneoencefálico](modulos/10-05-neuropsicologia/04.md)
+- [10.05.05 · Atención y heminegligencia espacial](modulos/10-05-neuropsicologia/05.md)
+- [10.05.06 · Amnesias y sistemas de memoria](modulos/10-05-neuropsicologia/06.md)
+- [10.05.07 · Afasias y trastornos del lenguaje adquiridos](modulos/10-05-neuropsicologia/07.md)
+- [10.05.08 · Agnosias y apraxias](modulos/10-05-neuropsicologia/08.md)
+- [10.05.09 · Funciones ejecutivas y regulación de la conducta](modulos/10-05-neuropsicologia/09.md)
+- [10.05.10 · Cognición social, emoción y cambios de personalidad](modulos/10-05-neuropsicologia/10.md)
+- [10.05.11 · Trastornos neurocognitivos y envejecimiento](modulos/10-05-neuropsicologia/11.md)
+- [10.05.12 · Entrevista, historia y observación neuropsicológica](modulos/10-05-neuropsicologia/12.md)
+- [10.05.13 · Normas, puntuaciones e interpretación de perfiles](modulos/10-05-neuropsicologia/13.md)
+- [10.05.14 · Neuropsicología infantil y del neurodesarrollo](modulos/10-05-neuropsicologia/14.md)
+- [10.05.15 · Epilepsia, cirugía cerebral y mapeo de funciones](modulos/10-05-neuropsicologia/15.md)
+- [10.05.16 · Principios y evidencia de la rehabilitación cognitiva](modulos/10-05-neuropsicologia/16.md)
+- [10.05.17 · Ayudas externas, familia y reinserción](modulos/10-05-neuropsicologia/17.md)
+- 10.05.18 · Neuropsicología de la conciencia *(por redactar)*
+- 10.05.19 · Neuropsicología forense *(por redactar)*
+- [10.05.20 · Laboratorio de perfil neuropsicológico](modulos/10-05-neuropsicologia/20.md)
+- [10.05.21 · Evaluación aplicada de un programa de entrenamiento cerebral](modulos/10-05-neuropsicologia/21.md)
+- [10.05.22 · Integración: cerebro, persona y participación](modulos/10-05-neuropsicologia/22.md)
+
+</details>
+
+<details>
+<summary><b>10.6 Rehabilitación neuropsicológica</b> — 14 clases</summary>
+
+[Abrir el módulo](modulos/10-06-rehabilitacion-neuropsicologica/README.md)
+
+- 10.06.01 · Principios y objetivos funcionales *(por redactar)*
+- 10.06.02 · Atención *(por redactar)*
+- 10.06.03 · Memoria *(por redactar)*
+- 10.06.04 · Lenguaje *(por redactar)*
+- 10.06.05 · Funciones ejecutivas *(por redactar)*
+- 10.06.06 · Heminegligencia *(por redactar)*
+- 10.06.07 · Cognición social *(por redactar)*
+- 10.06.08 · Conducta tras daño cerebral *(por redactar)*
+- 10.06.09 · Familia *(por redactar)*
+- 10.06.10 · Regreso al estudio y trabajo *(por redactar)*
+- 10.06.11 · Medir resultados *(por redactar)*
+- 10.06.12 · Laboratorio: Rehabilitación neuropsicológica *(por redactar)*
+- 10.06.13 · Evaluación aplicada: Rehabilitación neuropsicológica *(por redactar)*
+- 10.06.14 · Integración: Rehabilitación neuropsicológica *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>10.7 Deporte y rendimiento</b> — 21 clases</summary>
+
+[Abrir el módulo](modulos/10-07-deporte-y-rendimiento/README.md)
+
+- [10.07.01 · Origen y roles de la psicología del deporte](modulos/10-07-deporte-y-rendimiento/01.md)
+- [10.07.02 · Motivación autodeterminada y disfrute](modulos/10-07-deporte-y-rendimiento/02.md)
+- [10.07.03 · Metas de logro y clima de entrenamiento](modulos/10-07-deporte-y-rendimiento/03.md)
+- [10.07.04 · Establecimiento de metas eficaces](modulos/10-07-deporte-y-rendimiento/04.md)
+- [10.07.05 · Práctica deliberada, talento y aprendizaje motor](modulos/10-07-deporte-y-rendimiento/05.md)
+- [10.07.06 · Activación y rendimiento: más allá de la U invertida](modulos/10-07-deporte-y-rendimiento/06.md)
+- [10.07.07 · Ansiedad competitiva y su interpretación](modulos/10-07-deporte-y-rendimiento/07.md)
+- [10.07.08 · Atención, foco externo y rutinas previas](modulos/10-07-deporte-y-rendimiento/08.md)
+- [10.07.09 · Bloqueo bajo presión](modulos/10-07-deporte-y-rendimiento/09.md)
+- [10.07.10 · Flow y experiencias de ejecución óptima](modulos/10-07-deporte-y-rendimiento/10.md)
+- [10.07.11 · Confianza, autoeficacia y autohabla](modulos/10-07-deporte-y-rendimiento/11.md)
+- [10.07.12 · Imaginería y práctica mental](modulos/10-07-deporte-y-rendimiento/12.md)
+- [10.07.13 · Cohesión y dinámica de equipos](modulos/10-07-deporte-y-rendimiento/13.md)
+- [10.07.14 · Liderazgo, entrenadores y familias](modulos/10-07-deporte-y-rendimiento/14.md)
+- [10.07.15 · Recuperación, sueño y sobreentrenamiento](modulos/10-07-deporte-y-rendimiento/15.md)
+- [10.07.16 · Lesiones, conmociones y regreso a competir](modulos/10-07-deporte-y-rendimiento/16.md)
+- [10.07.17 · Salud mental, abuso y retiro deportivo](modulos/10-07-deporte-y-rendimiento/17.md)
+- 10.07.18 · Deporte adaptado *(por redactar)*
+- [10.07.19 · Laboratorio de entrenamiento de habilidades psicológicas](modulos/10-07-deporte-y-rendimiento/19.md)
+- [10.07.20 · Evaluación aplicada de una oferta de coaching mental](modulos/10-07-deporte-y-rendimiento/20.md)
+- [10.07.21 · Integración: rendir y permanecer sano](modulos/10-07-deporte-y-rendimiento/21.md)
+
+</details>
+
+<details>
+<summary><b>10.8 Psicología positiva y bienestar</b> — 21 clases</summary>
+
+[Abrir el módulo](modulos/10-08-psicologia-positiva-y-bienestar/README.md)
+
+- [10.08.01 · Orígenes y antecedentes de un movimiento](modulos/10-08-psicologia-positiva-y-bienestar/01.md)
+- [10.08.02 · Bienestar subjetivo: satisfacción y afectos](modulos/10-08-psicologia-positiva-y-bienestar/02.md)
+- [10.08.03 · Eudaimonía y bienestar psicológico](modulos/10-08-psicologia-positiva-y-bienestar/03.md)
+- [10.08.04 · Qué se asocia con el bienestar](modulos/10-08-psicologia-positiva-y-bienestar/04.md)
+- [10.08.05 · Emociones positivas y ampliación de recursos](modulos/10-08-psicologia-positiva-y-bienestar/05.md)
+- [10.08.06 · Fluir y compromiso con la actividad](modulos/10-08-psicologia-positiva-y-bienestar/06.md)
+- [10.08.07 · Gratitud y conductas de ayuda](modulos/10-08-psicologia-positiva-y-bienestar/07.md)
+- [10.08.08 · Optimismo, esperanza y expectativas](modulos/10-08-psicologia-positiva-y-bienestar/08.md)
+- [10.08.09 · Sentido y propósito vital](modulos/10-08-psicologia-positiva-y-bienestar/09.md)
+- [10.08.10 · Fortalezas de carácter y virtudes](modulos/10-08-psicologia-positiva-y-bienestar/10.md)
+- [10.08.11 · Resiliencia como trayectoria y proceso](modulos/10-08-psicologia-positiva-y-bienestar/11.md)
+- [10.08.12 · Crecimiento postraumático a examen](modulos/10-08-psicologia-positiva-y-bienestar/12.md)
+- [10.08.13 · Autocompasión y autoestima](modulos/10-08-psicologia-positiva-y-bienestar/13.md)
+- [10.08.14 · Cuánto funcionan las intervenciones positivas](modulos/10-08-psicologia-positiva-y-bienestar/14.md)
+- [10.08.15 · Programas en escuelas, trabajo y ejércitos](modulos/10-08-psicologia-positiva-y-bienestar/15.md)
+- [10.08.16 · Críticas culturales, éticas y políticas](modulos/10-08-psicologia-positiva-y-bienestar/16.md)
+- [10.08.17 · Motivación autónoma y entornos que la apoyan](modulos/10-08-psicologia-positiva-y-bienestar/17.md)
+- 10.08.18 · Bienestar en el trabajo y la escuela *(por redactar)*
+- [10.08.19 · Laboratorio de autoobservación del bienestar](modulos/10-08-psicologia-positiva-y-bienestar/19.md)
+- [10.08.20 · Evaluación aplicada de un programa de bienestar laboral](modulos/10-08-psicologia-positiva-y-bienestar/20.md)
+- [10.08.21 · Integración: una vida buena sin negar el dolor](modulos/10-08-psicologia-positiva-y-bienestar/21.md)
 
 </details>
 
@@ -1947,42 +2083,82 @@
 </details>
 
 <details>
-<summary><b>11.2 Psicología de la educación superior</b> — 11 clases</summary>
+<summary><b>11.2 Psicología escolar</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/11-02-psicologia-de-la-educacion-superior/README.md)
+[Abrir el módulo](modulos/11-02-psicologia-escolar/README.md)
 
-- 11.02.01 · Ingreso y adaptación *(por redactar)*
-- 11.02.02 · Aprendizaje universitario *(por redactar)*
-- 11.02.03 · Procrastinación *(por redactar)*
-- 11.02.04 · Salud mental estudiantil *(por redactar)*
-- 11.02.05 · Permanencia y abandono *(por redactar)*
-- 11.02.06 · Docencia universitaria *(por redactar)*
-- 11.02.07 · Accesibilidad *(por redactar)*
-- 11.02.08 · Servicios de apoyo *(por redactar)*
-- 11.02.09 · Laboratorio: Psicología de la educación superior *(por redactar)*
-- 11.02.10 · Evaluación aplicada: Psicología de la educación superior *(por redactar)*
-- 11.02.11 · Integración: Psicología de la educación superior *(por redactar)*
+- 11.02.01 · Rol del psicólogo escolar *(por redactar)*
+- 11.02.02 · Detección y apoyos por niveles *(por redactar)*
+- 11.02.03 · Integración escolar en Chile *(por redactar)*
+- 11.02.04 · Evaluar necesidades de apoyo *(por redactar)*
+- 11.02.05 · Planes de apoyo individual *(por redactar)*
+- 11.02.06 · Convivencia como sistema *(por redactar)*
+- 11.02.07 · Vulneraciones de derechos detectadas en la escuela *(por redactar)*
+- 11.02.08 · Crisis en la comunidad escolar *(por redactar)*
+- 11.02.09 · Trabajo con equipos directivos *(por redactar)*
+- 11.02.10 · Ética y confidencialidad escolar *(por redactar)*
+- 11.02.11 · Laboratorio: Psicología escolar *(por redactar)*
+- 11.02.12 · Evaluación aplicada: Psicología escolar *(por redactar)*
+- 11.02.13 · Integración: Psicología escolar *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>11.3 Orientación vocacional y de carrera</b> — 13 clases</summary>
+<summary><b>11.3 Psicología de la educación superior</b> — 11 clases</summary>
 
-[Abrir el módulo](modulos/11-03-orientacion-vocacional-y-de-carrera/README.md)
+[Abrir el módulo](modulos/11-03-psicologia-de-la-educacion-superior/README.md)
 
-- 11.03.01 · Teorías del desarrollo de carrera *(por redactar)*
-- 11.03.02 · Intereses *(por redactar)*
-- 11.03.03 · Valores y aptitudes *(por redactar)*
-- 11.03.04 · Autoeficacia vocacional *(por redactar)*
-- 11.03.05 · Información ocupacional *(por redactar)*
-- 11.03.06 · Toma de decisiones de carrera *(por redactar)*
-- 11.03.07 · Transición al trabajo *(por redactar)*
-- 11.03.08 · Reorientación en la adultez *(por redactar)*
-- 11.03.09 · Barreras sociales *(por redactar)*
-- 11.03.10 · Programas de orientación *(por redactar)*
-- 11.03.11 · Laboratorio: Orientación vocacional y de carrera *(por redactar)*
-- 11.03.12 · Evaluación aplicada: Orientación vocacional y de carrera *(por redactar)*
-- 11.03.13 · Integración: Orientación vocacional y de carrera *(por redactar)*
+- 11.03.01 · Ingreso y adaptación *(por redactar)*
+- 11.03.02 · Aprendizaje universitario *(por redactar)*
+- 11.03.03 · Procrastinación *(por redactar)*
+- 11.03.04 · Salud mental estudiantil *(por redactar)*
+- 11.03.05 · Permanencia y abandono *(por redactar)*
+- 11.03.06 · Docencia universitaria *(por redactar)*
+- 11.03.07 · Accesibilidad *(por redactar)*
+- 11.03.08 · Servicios de apoyo *(por redactar)*
+- 11.03.09 · Laboratorio: Psicología de la educación superior *(por redactar)*
+- 11.03.10 · Evaluación aplicada: Psicología de la educación superior *(por redactar)*
+- 11.03.11 · Integración: Psicología de la educación superior *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>11.4 Orientación vocacional y de carrera</b> — 13 clases</summary>
+
+[Abrir el módulo](modulos/11-04-orientacion-vocacional-y-de-carrera/README.md)
+
+- 11.04.01 · Teorías del desarrollo de carrera *(por redactar)*
+- 11.04.02 · Intereses *(por redactar)*
+- 11.04.03 · Valores y aptitudes *(por redactar)*
+- 11.04.04 · Autoeficacia vocacional *(por redactar)*
+- 11.04.05 · Información ocupacional *(por redactar)*
+- 11.04.06 · Toma de decisiones de carrera *(por redactar)*
+- 11.04.07 · Transición al trabajo *(por redactar)*
+- 11.04.08 · Reorientación en la adultez *(por redactar)*
+- 11.04.09 · Barreras sociales *(por redactar)*
+- 11.04.10 · Programas de orientación *(por redactar)*
+- 11.04.11 · Laboratorio: Orientación vocacional y de carrera *(por redactar)*
+- 11.04.12 · Evaluación aplicada: Orientación vocacional y de carrera *(por redactar)*
+- 11.04.13 · Integración: Orientación vocacional y de carrera *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>11.5 Enseñanza y divulgación de la psicología</b> — 11 clases</summary>
+
+[Abrir el módulo](modulos/11-05-ensenanza-y-divulgacion-de-la-psicologia/README.md)
+
+- 11.05.01 · Qué debe saber quien estudia psicología *(por redactar)*
+- 11.05.02 · Diseñar un curso de psicología *(por redactar)*
+- 11.05.03 · Actividades y demostraciones con ética *(por redactar)*
+- 11.05.04 · Concepciones erróneas del estudiantado *(por redactar)*
+- 11.05.05 · Evaluar competencias *(por redactar)*
+- 11.05.06 · Divulgar sin exagerar *(por redactar)*
+- 11.05.07 · Hablar de salud mental en medios *(por redactar)*
+- 11.05.08 · Alfabetización psicológica *(por redactar)*
+- 11.05.09 · Laboratorio: Enseñanza y divulgación de la psicología *(por redactar)*
+- 11.05.10 · Evaluación aplicada: Enseñanza y divulgación de la psicología *(por redactar)*
+- 11.05.11 · Integración: Enseñanza y divulgación de la psicología *(por redactar)*
 
 </details>
 
@@ -2085,6 +2261,27 @@
 - 12.04.09 · Laboratorio: Desarrollo organizacional y consultoría *(por redactar)*
 - 12.04.10 · Evaluación aplicada: Desarrollo organizacional y consultoría *(por redactar)*
 - 12.04.11 · Integración: Desarrollo organizacional y consultoría *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>12.5 Psicología militar, policial y de seguridad</b> — 13 clases</summary>
+
+[Abrir el módulo](modulos/12-05-psicologia-militar-policial-y-de-seguridad/README.md)
+
+- 12.05.01 · Psicología en instituciones armadas y policiales *(por redactar)*
+- 12.05.02 · Selección para funciones de riesgo *(por redactar)*
+- 12.05.03 · Entrenamiento y decisiones bajo estrés *(por redactar)*
+- 12.05.04 · Estrés operacional *(por redactar)*
+- 12.05.05 · Salud mental y estigma en funcionarios *(por redactar)*
+- 12.05.06 · Familias y despliegues *(por redactar)*
+- 12.05.07 · Regreso a la vida civil *(por redactar)*
+- 12.05.08 · Negociación en crisis y protección de la vida *(por redactar)*
+- 12.05.09 · Uso de la fuerza y sesgos *(por redactar)*
+- 12.05.10 · Doble lealtad, derechos humanos y prohibición de la tortura *(por redactar)*
+- 12.05.11 · Laboratorio: Psicología militar, policial y de seguridad *(por redactar)*
+- 12.05.12 · Evaluación aplicada: Psicología militar, policial y de seguridad *(por redactar)*
+- 12.05.13 · Integración: Psicología militar, policial y de seguridad *(por redactar)*
 
 </details>
 
@@ -2352,7 +2549,7 @@
 </details>
 
 <details>
-<summary><b>14.7 Psicología ambiental y del tránsito</b> — 13 clases</summary>
+<summary><b>14.7 Psicología ambiental y del tránsito</b> — 15 clases</summary>
 
 [Abrir el módulo](modulos/14-07-psicologia-ambiental-y-del-transito/README.md)
 
@@ -2366,9 +2563,11 @@
 - 14.07.08 · Fatiga y distracción *(por redactar)*
 - 14.07.09 · Normas viales *(por redactar)*
 - 14.07.10 · Intervenciones de seguridad *(por redactar)*
-- 14.07.11 · Laboratorio: Psicología ambiental y del tránsito *(por redactar)*
-- 14.07.12 · Evaluación aplicada: Psicología ambiental y del tránsito *(por redactar)*
-- 14.07.13 · Integración: Psicología ambiental y del tránsito *(por redactar)*
+- 14.07.11 · Conservación y relación con la naturaleza *(por redactar)*
+- 14.07.12 · Población, urbanización y hacinamiento *(por redactar)*
+- 14.07.13 · Laboratorio: Psicología ambiental y del tránsito *(por redactar)*
+- 14.07.14 · Evaluación aplicada: Psicología ambiental y del tránsito *(por redactar)*
+- 14.07.15 · Integración: Psicología ambiental y del tránsito *(por redactar)*
 
 </details>
 
@@ -2492,6 +2691,26 @@
 - [15.04.20 · Evaluar un titular sobre redes: laboratorio causal](modulos/15-04-cibersicologia/20.md)
 - [15.04.21 · Protocolo ante un incidente digital en una escuela](modulos/15-04-cibersicologia/21.md)
 - [15.04.22 · Habitar lo digital con criterio: síntesis](modulos/15-04-cibersicologia/22.md)
+
+</details>
+
+<details>
+<summary><b>15.5 Psicología de los medios y la comunicación</b> — 12 clases</summary>
+
+[Abrir el módulo](modulos/15-05-psicologia-de-los-medios-y-la-comunicacion/README.md)
+
+- 15.05.01 · Cómo se estudian los efectos de los medios *(por redactar)*
+- 15.05.02 · Agenda y encuadre *(por redactar)*
+- 15.05.03 · Violencia en pantallas: debate sobre la evidencia *(por redactar)*
+- 15.05.04 · Narrativas y cambio de actitudes *(por redactar)*
+- 15.05.05 · Representación y estereotipos en medios *(por redactar)*
+- 15.05.06 · Noticias, malestar y evitación *(por redactar)*
+- 15.05.07 · Celebridades y audiencias *(por redactar)*
+- 15.05.08 · Comunicación para la salud *(por redactar)*
+- 15.05.09 · Comunicación de la ciencia y confianza *(por redactar)*
+- 15.05.10 · Laboratorio: Psicología de los medios y la comunicación *(por redactar)*
+- 15.05.11 · Evaluación aplicada: Psicología de los medios y la comunicación *(por redactar)*
+- 15.05.12 · Integración: Psicología de los medios y la comunicación *(por redactar)*
 
 </details>
 
@@ -2680,7 +2899,7 @@
 </details>
 
 <details>
-<summary><b>17.4 Práctica profesional y supervisión</b> — 15 clases</summary>
+<summary><b>17.4 Práctica profesional y supervisión</b> — 17 clases</summary>
 
 [Abrir el módulo](modulos/17-04-practica-profesional-y-supervision/README.md)
 
@@ -2696,9 +2915,11 @@
 - 17.04.10 · Telepsicología aplicada *(por redactar)*
 - 17.04.11 · Práctica deliberada *(por redactar)*
 - 17.04.12 · Cuidado personal *(por redactar)*
-- 17.04.13 · Laboratorio: Práctica profesional y supervisión *(por redactar)*
-- 17.04.14 · Evaluación aplicada: Práctica profesional y supervisión *(por redactar)*
-- 17.04.15 · Integración: Práctica profesional y supervisión *(por redactar)*
+- 17.04.13 · Ejercicio independiente y gestión de una consulta *(por redactar)*
+- 17.04.14 · Cobros, contratos y obligaciones *(por redactar)*
+- 17.04.15 · Laboratorio: Práctica profesional y supervisión *(por redactar)*
+- 17.04.16 · Evaluación aplicada: Práctica profesional y supervisión *(por redactar)*
+- 17.04.17 · Integración: Práctica profesional y supervisión *(por redactar)*
 
 </details>
 

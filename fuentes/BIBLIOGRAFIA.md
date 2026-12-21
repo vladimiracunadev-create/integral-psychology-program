@@ -3,9 +3,9 @@
 
 # Bibliografía de partida
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -94,7 +94,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Albert Bandura (1977). *Social Learning Theory*. — primaria — ⏳ por verificar
 - Michael Domjan (2015). *The Principles of Learning and Behavior*. — manual — ⏳ por verificar
 
-## 4.4 · [Memoria](../curriculum/modulos/04-04-memoria/README.md)
+## 4.5 · [Memoria](../curriculum/modulos/04-05-memoria/README.md)
 
 - Hermann Ebbinghaus (1885). *Über das Gedächtnis*. — primaria — ⏳ por verificar
 - Frederic C. Bartlett (1932). *Remembering*. — primaria — ⏳ por verificar
@@ -103,7 +103,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Larry R. Squire (2004). *Memory systems of the brain: A brief history and current perspective*. — revisión — ⏳ por verificar
 - John Dunlosky y colaboradores (2013). *Improving students' learning with effective learning techniques*. — revisión — ⏳ por verificar
 
-## 4.5 · [Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md)
+## 4.6 · [Cognición y lenguaje](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md)
 
 - Allen Newell y Herbert A. Simon (1972). *Human Problem Solving*. — primaria — ⏳ por verificar
 - Amos Tversky y Daniel Kahneman (1974). *Judgment under Uncertainty: Heuristics and Biases*. — primaria — ⏳ por verificar
@@ -112,7 +112,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Noam Chomsky (1957). *Syntactic Structures*. — primaria — ⏳ por verificar
 - Willem J. M. Levelt (1989). *Speaking: From Intention to Articulation*. — manual — ⏳ por verificar
 
-## 4.8 · [Inteligencia y creatividad](../curriculum/modulos/04-08-inteligencia-y-creatividad/README.md)
+## 4.9 · [Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md)
 
 - Charles Spearman (1904). *«General Intelligence», Objectively Determined and Measured*. — primaria — ⏳ por verificar
 - John B. Carroll (1993). *Human Cognitive Abilities*. — revisión — ⏳ por verificar
@@ -121,7 +121,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - J. P. Guilford (1950). *Creativity*. — primaria — ⏳ por verificar
 - Teresa M. Amabile (1996). *Creativity in Context*. — manual — ⏳ por verificar
 
-## 4.9 · [Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md)
+## 4.11 · [Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md)
 
 - Charles Darwin (1872). *The Expression of the Emotions in Man and Animals*. — primaria — ⏳ por verificar
 - William James (1884). *What is an emotion?*. — primaria — ⏳ por verificar
@@ -130,7 +130,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Edwin A. Locke y Gary P. Latham (2002). *Building a practically useful theory of goal setting and task motivation*. — revisión — ⏳ por verificar
 - Richard M. Ryan y Edward L. Deci (2017). *Self-Determination Theory*. — manual — ⏳ por verificar
 
-## 5.1 · [Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md)
+## 5.2 · [Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md)
 
 - Piaget, J. (1936). *La naissance de l'intelligence chez l'enfant*. — primaria — ⏳ por verificar
 - Vygotsky, L. S. (1978). *Mind in Society*. — primaria — ⏳ por verificar
@@ -138,7 +138,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Shonkoff, J. P. y Phillips, D. A. (eds.) (2000). *From Neurons to Neighborhoods*. — revisión — ⏳ por verificar
 - Thelen, E. y Smith, L. B. (1994). *A Dynamic Systems Approach to the Development of Cognition and Action*. — primaria — ⏳ por verificar
 
-## 5.2 · [Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md)
+## 5.3 · [Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md)
 
 - Bowlby, J. (1969). *Attachment and Loss, Vol. 1: Attachment*. — primaria — ⏳ por verificar
 - Ainsworth, M. D. S., Blehar, M. C., Waters, E. y Wall, S. (1978). *Patterns of Attachment*. — primaria — ⏳ por verificar
@@ -147,7 +147,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Mikulincer, M. y Shaver, P. R. (2007). *Attachment in Adulthood*. — revisión — ⏳ por verificar
 - Holt-Lunstad, J., Smith, T. B. y Layton, J. B. (2010). *Social relationships and mortality risk: A meta-analytic review*. — metaanálisis — ⏳ por verificar
 
-## 5.4 · [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
+## 5.5 · [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
 
 - Erikson, E. H. (1968). *Identity: Youth and Crisis*. — primaria — ⏳ por verificar
 - Arnett, J. J. (2000). *Emerging adulthood: A theory of development from the late teens through the twenties*. — primaria — ⏳ por verificar
@@ -296,7 +296,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Smith, M. L.; Glass, G. V. (1977). *Meta-analysis of psychotherapy outcome studies*. — metaanálisis — ✅ [DOI 10.1037/0003-066X.32.9.752](https://doi.org/10.1037/0003-066X.32.9.752)
 - Jacobson, N. S.; Truax, P. (1991). *Clinical significance: A statistical approach to defining meaningful change in psychotherapy research*. — primaria — ✅ [DOI 10.1037/0022-006X.59.1.12](https://doi.org/10.1037/0022-006X.59.1.12)
 
-## 9.2 · [Terapias psicodinámicas y humanistas](../curriculum/modulos/09-02-terapias-psicodinamicas-y-humanistas/README.md)
+## 9.3 · [Terapias psicodinámicas y humanistas](../curriculum/modulos/09-03-terapias-psicodinamicas-y-humanistas/README.md)
 
 - Freud, S. (1900). *La interpretación de los sueños*. — primaria — ✅ [enlace](https://www.loc.gov/item/77450592/)
 - Rogers, C. R. (1957). *The Necessary and Sufficient Conditions of Therapeutic Personality Change*. — primaria — ✅ [DOI 10.1037/h0045357](https://doi.org/10.1037/h0045357)
@@ -305,7 +305,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Norcross, J. C. y Lambert, M. J. (eds.) (2019). *Psychotherapy Relationships That Work*. — revisión — ✅ [DOI 10.1093/med-psych/9780190843953.001.0001](https://doi.org/10.1093/med-psych/9780190843953.001.0001)
 - Greenberg, L. S., Rice, L. N. y Elliott, R. (1993). *Facilitating Emotional Change*. — manual — ✅ [enlace](https://guilford.com/books/Facilitating-Emotional-Change/Greenberg-Rice-Elliott/9781572302013)
 
-## 9.3 · [Terapias conductuales y cognitivas](../curriculum/modulos/09-03-terapias-conductuales-y-cognitivas/README.md)
+## 9.4 · [Terapias conductuales y cognitivas](../curriculum/modulos/09-04-terapias-conductuales-y-cognitivas/README.md)
 
 - Beck, A. T.; Rush, A. J.; Shaw, B. F.; Emery, G. (1979). *Cognitive Therapy of Depression*. — manual — ✅ [enlace](https://openlibrary.org/works/OL2903419W)
 - Ellis, A. (1962). *Reason and Emotion in Psychotherapy*. — primaria — ✅ [enlace](https://openlibrary.org/works/OL73275W)
@@ -314,7 +314,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Jacobson, N. S. y colaboradores (1996). *A component analysis of cognitive-behavioral treatment for depression*. — primaria — ✅ [DOI 10.1037/0022-006x.64.2.295](https://doi.org/10.1037/0022-006x.64.2.295)
 - Hofmann, S. G. y colaboradores (2012). *The efficacy of cognitive behavioral therapy: A review of meta-analyses*. — revisión — ✅ [DOI 10.1007/s10608-012-9476-1](https://doi.org/10.1007/s10608-012-9476-1)
 
-## 9.4 · [Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
+## 9.5 · [Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
 
 - Hayes, S. C., Strosahl, K. D. y Wilson, K. G. (1999). *Acceptance and Commitment Therapy: An Experiential Approach to Behavior Change*. — manual — ✅ [enlace](https://contextualscience.org/publications/hayes_strosahl_wilson_1999)
 - Linehan, M. M. (1993). *Cognitive-Behavioral Treatment of Borderline Personality Disorder*. — manual — ✅ [enlace](https://openlibrary.org/works/OL3919115W)
@@ -323,7 +323,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Kuyken, W. y colaboradores (2016). *Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis*. — metaanálisis — ✅ [DOI 10.1001/jamapsychiatry.2016.0076](https://doi.org/10.1001/jamapsychiatry.2016.0076)
 - Van Dam, N. T. y colaboradores (2018). *Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation*. — revisión — ✅ [DOI 10.1177/1745691617709589](https://doi.org/10.1177/1745691617709589)
 
-## 9.5 · [Terapias familiares, de pareja y breves](../curriculum/modulos/09-05-terapias-familiares-de-pareja-y-breves/README.md)
+## 9.6 · [Terapias familiares, de pareja y breves](../curriculum/modulos/09-06-terapias-familiares-de-pareja-y-breves/README.md)
 
 - Watzlawick, P., Beavin, J. H. y Jackson, D. D. (1967). *Pragmatics of Human Communication*. — primaria — ✅ [enlace](https://search.worldcat.org/oclc/881386568)
 - Minuchin, S. (1974). *Families and Family Therapy*. — manual — ✅ [DOI 10.4159/9780674041127](https://doi.org/10.4159/9780674041127)
@@ -341,7 +341,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Michie, Susan, van Stralen, Maartje M. y West, Robert (2011). *The behaviour change wheel: A new method for characterising and designing behaviour change interventions*. — primaria — ⏳ por verificar
 - Vlaeyen, Johan W. S. y Linton, Steven J. (2000). *Fear-avoidance and its consequences in chronic musculoskeletal pain: A state of the art*. — revisión — ⏳ por verificar
 
-## 10.4 · [Neuropsicología](../curriculum/modulos/10-04-neuropsicologia/README.md)
+## 10.5 · [Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md)
 
 - Broca, Paul (1861). *Remarques sur le siège de la faculté du langage articulé*. — primaria — ⏳ por verificar
 - Scoville, William B. y Milner, Brenda (1957). *Loss of recent memory after bilateral hippocampal lesions*. — primaria — ⏳ por verificar
@@ -350,7 +350,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Cicerone, Keith D. et al. (2011). *Evidence-based cognitive rehabilitation: Updated review of the literature from 2003 through 2008*. — revisión — ⏳ por verificar
 - Simons, Daniel J. et al. (2016). *Do «brain-training» programs work?*. — revisión — ⏳ por verificar
 
-## 10.6 · [Deporte y rendimiento](../curriculum/modulos/10-06-deporte-y-rendimiento/README.md)
+## 10.7 · [Deporte y rendimiento](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md)
 
 - Triplett, Norman (1898). *The dynamogenic factors in pacemaking and competition*. — primaria — ⏳ por verificar
 - Csikszentmihalyi, Mihaly (1990). *Flow: The Psychology of Optimal Experience*. — manual — ⏳ por verificar
@@ -359,7 +359,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Macnamara, Brooke N., Hambrick, David Z. y Oswald, Frederick L. (2014). *Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis*. — metaanálisis — ⏳ por verificar
 - Reardon, Claudia L. et al. (2019). *Mental health in elite athletes: International Olympic Committee consensus statement*. — guía — ⏳ por verificar
 
-## 10.7 · [Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md)
+## 10.8 · [Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md)
 
 - Diener, E. (1984). *Subjective well-being*. — revisión — ⏳ por verificar
 - Ryff, C. D. (1989). *Happiness is everything, or is it? Explorations on the meaning of psychological well-being*. — primaria — ⏳ por verificar

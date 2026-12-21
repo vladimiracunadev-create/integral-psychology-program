@@ -3,9 +3,9 @@
 
 # Ruta · Neuropsicología
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -31,14 +31,14 @@ Relacionar cerebro y conducta y entender la evaluación neuropsicológica.
 | 5 | [3.2 Genética, neuroimagen, sueño y conciencia](../curriculum/modulos/03-02-genetica-neuroimagen-sueno-y-conciencia/README.md) | Genes y ambiente, epigenética, EEG, resonancia, lesiones, sueño, estados de conciencia |
 | 6 | [4.1 Sensación y percepción](../curriculum/modulos/04-01-sensacion-y-percepcion/README.md) | Umbrales, visión, color, objetos y rostros, audición, sentidos químicos, tacto, dolor |
 | 7 | [4.2 Atención](../curriculum/modulos/04-02-atencion/README.md) | Selección, búsqueda visual, ceguera inatencional, automatización, control, multitarea, pantallas |
-| 8 | [4.4 Memoria](../curriculum/modulos/04-04-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
-| 9 | [5.1 Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
-| 10 | [5.4 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
+| 8 | [4.5 Memoria](../curriculum/modulos/04-05-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
+| 9 | [5.2 Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
+| 10 | [5.5 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
 | 11 | [7.1 Fundamentos de psicometría](../curriculum/modulos/07-01-fundamentos-de-psicometria/README.md) | Constructos, ítems, teoría clásica, fiabilidad, validez, normas, puntos de corte |
 | 12 | [7.4 Pruebas psicológicas](../curriculum/modulos/07-04-pruebas-psicologicas/README.md) | Inteligencia, personalidad, síntomas, proyectivas, neuropsicología, equidad |
 | 13 | [8.7 Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos |
-| 14 | [10.4 Neuropsicología](../curriculum/modulos/10-04-neuropsicologia/README.md) | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación |
-| 15 | [10.5 Rehabilitación neuropsicológica](../curriculum/modulos/10-05-rehabilitacion-neuropsicologica/README.md) | Atención, memoria, lenguaje y funciones ejecutivas tras daño cerebral, familia, retorno *(en preparación)* |
+| 14 | [10.5 Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md) | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación |
+| 15 | [10.6 Rehabilitación neuropsicológica](../curriculum/modulos/10-06-rehabilitacion-neuropsicologica/README.md) | Atención, memoria, lenguaje y funciones ejecutivas tras daño cerebral, familia, retorno *(en preparación)* |
 | 16 | [3.6 Psicofarmacología para psicólogos](../curriculum/modulos/03-06-psicofarmacologia-para-psicologos/README.md) | Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe *(en preparación)* |
 | 17 | [3.4 Psicofisiología](../curriculum/modulos/03-04-psicofisiologia/README.md) | Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal *(en preparación)* |
 

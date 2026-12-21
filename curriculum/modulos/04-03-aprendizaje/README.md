@@ -3,9 +3,9 @@
 
 # Módulo 4.3 · Aprendizaje
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 4 · Procesos psicológicos** · 23 clases
 
-[← Módulo 4.2](../04-02-atencion/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.4 →](../04-04-memoria/README.md)
+[← Módulo 4.2](../04-02-atencion/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.4 →](../04-04-analisis-de-la-conducta/README.md)
 
 ## 📌 Contenido
 
@@ -132,7 +132,7 @@ Describir antecedentes, conducta y consecuencias de un hábito leve y voluntario
 | Albert Bandura | 1977 | *Social Learning Theory* | primaria |
 | Michael Domjan | 2015 | *The Principles of Learning and Behavior* | manual |
 
-[← Módulo 4.2](../04-02-atencion/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.4 →](../04-04-memoria/README.md)
+[← Módulo 4.2](../04-02-atencion/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.4 →](../04-04-analisis-de-la-conducta/README.md)
 
 ---
 

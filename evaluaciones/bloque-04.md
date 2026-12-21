@@ -3,9 +3,9 @@
 
 # Evaluaciones · Bloque 4 — Procesos psicológicos
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -48,44 +48,44 @@ Se evalúa transferencia y razonamiento, no solo memoria. Para aprobar se requie
 | Integradora | [Síntesis: asociar, actuar, observar](../curriculum/modulos/04-03-aprendizaje/23.md) |
 | Entregable | Informe breve con definición operacional, tabla de registro, gráfico antes y después, interpretación prudente y decisión sobre continuar o no. |
 
-## Módulo 4.4 · [Memoria](../curriculum/modulos/04-04-memoria/README.md)
+## Módulo 4.5 · [Memoria](../curriculum/modulos/04-05-memoria/README.md)
 
 | Momento | Actividad |
 |---|---|
 | Diagnóstica | ¿Cómo distinguir fallo de acceso de ausencia de huella? |
 | Formativa | Autoevaluaciones de las clases del módulo |
-| Aplicada | [Diseño de un plan de apoyo a la memoria](../curriculum/modulos/04-04-memoria/22.md) |
-| Integradora | [Síntesis: una memoria útil y falible](../curriculum/modulos/04-04-memoria/23.md) |
+| Aplicada | [Diseño de un plan de apoyo a la memoria](../curriculum/modulos/04-05-memoria/22.md) |
+| Integradora | [Síntesis: una memoria útil y falible](../curriculum/modulos/04-05-memoria/23.md) |
 | Entregable | Informe con materiales, pauta, tabla anónima, gráfico por condición, comparación con las predicciones y una recomendación de estudio prudente. |
 
-## Módulo 4.5 · [Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md)
+## Módulo 4.6 · [Cognición y lenguaje](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md)
 
 | Momento | Actividad |
 |---|---|
 | Diagnóstica | ¿Qué pregunta el nivel algorítmico? |
 | Formativa | Autoevaluaciones de las clases del módulo |
-| Aplicada | [Evaluación de un aviso que nadie entiende](../curriculum/modulos/04-05-cognicion-y-lenguaje/21.md) |
-| Integradora | [Síntesis: pensar, decir y revisar](../curriculum/modulos/04-05-cognicion-y-lenguaje/22.md) |
+| Aplicada | [Evaluación de un aviso que nadie entiende](../curriculum/modulos/04-06-cognicion-y-lenguaje/21.md) |
+| Integradora | [Síntesis: pensar, decir y revisar](../curriculum/modulos/04-06-cognicion-y-lenguaje/22.md) |
 | Entregable | Informe con ambas versiones, solución razonada, tabla de resultados anónimos, gráfico y discusión de por qué el formato podría influir. |
 
-## Módulo 4.8 · [Inteligencia y creatividad](../curriculum/modulos/04-08-inteligencia-y-creatividad/README.md)
+## Módulo 4.9 · [Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md)
 
 | Momento | Actividad |
 |---|---|
 | Diagnóstica | ¿Por qué es circular definirla solo por el test? |
 | Formativa | Autoevaluaciones de las clases del módulo |
-| Aplicada | [Evaluación de un programa de altas capacidades](../curriculum/modulos/04-08-inteligencia-y-creatividad/21.md) |
-| Integradora | [Síntesis: capacidades, oportunidades y creación](../curriculum/modulos/04-08-inteligencia-y-creatividad/22.md) |
+| Aplicada | [Evaluación de un programa de altas capacidades](../curriculum/modulos/04-09-inteligencia-y-creatividad/21.md) |
+| Integradora | [Síntesis: capacidades, oportunidades y creación](../curriculum/modulos/04-09-inteligencia-y-creatividad/22.md) |
 | Entregable | Informe con consigna, rúbrica, tabla anónima de puntuaciones, análisis de acuerdo y reflexión sobre qué no mide el ejercicio. |
 
-## Módulo 4.9 · [Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md)
+## Módulo 4.11 · [Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md)
 
 | Momento | Actividad |
 |---|---|
 | Diagnóstica | ¿Cómo se diferencian emoción y ánimo? |
 | Formativa | Autoevaluaciones de las clases del módulo |
-| Aplicada | [Evaluación de un programa de motivación laboral](../curriculum/modulos/04-09-emocion-y-motivacion/23.md) |
-| Integradora | [Síntesis: sentir, querer y perseverar](../curriculum/modulos/04-09-emocion-y-motivacion/24.md) |
+| Aplicada | [Evaluación de un programa de motivación laboral](../curriculum/modulos/04-11-emocion-y-motivacion/23.md) |
+| Integradora | [Síntesis: sentir, querer y perseverar](../curriculum/modulos/04-11-emocion-y-motivacion/24.md) |
 | Entregable | Bitácora de dos semanas con definición, plan, gráfico, explicaciones alternativas y una reflexión sobre la aceptabilidad del cambio. |
 
 ---

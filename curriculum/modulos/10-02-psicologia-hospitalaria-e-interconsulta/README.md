@@ -3,9 +3,9 @@
 
 # Módulo 10.2 · Psicología hospitalaria e interconsulta
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 10 · Salud, neuropsicología y rehabilitación** · 13 clases
 
-[← Módulo 10.1](../10-01-psicologia-de-la-salud/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.3 →](../10-03-psicooncologia-y-cuidados-paliativos/README.md)
+[← Módulo 10.1](../10-01-psicologia-de-la-salud/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.3 →](../10-03-psicologia-pediatrica/README.md)
 
 ## 📌 Contenido
 
@@ -44,7 +44,7 @@ Rol en el hospital, procedimientos, cardiovascular, diabetes, trasplante, cuidad
 
 > Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
 
-[← Módulo 10.1](../10-01-psicologia-de-la-salud/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.3 →](../10-03-psicooncologia-y-cuidados-paliativos/README.md)
+[← Módulo 10.1](../10-01-psicologia-de-la-salud/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.3 →](../10-03-psicologia-pediatrica/README.md)
 
 ---
 

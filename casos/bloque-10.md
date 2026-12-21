@@ -3,9 +3,9 @@
 
 # Casos y contracasos · Bloque 10 — Salud, neuropsicología y rehabilitación
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -28,7 +28,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si Osvaldo conociera bien su condición, tuviera horarios estables y solo olvidara ocasionalmente, bastarían recordatorios y una señal ambiental, sin intervenir sobre creencias ni acceso. El equipo revisaría igualmente con él si la solución le resulta cómoda y si los olvidos disminuyen con el paso de las semanas. Se revisaría luego.
 
-## Módulo 10.4 · [Neuropsicología](../curriculum/modulos/10-04-neuropsicologia/README.md)
+## Módulo 10.5 · [Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md)
 
 ### La cocina después del golpe
 
@@ -38,7 +38,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si las dificultades hubieran existido igual antes del golpe y no afectaran la seguridad, no correspondería atribuirlas a la lesión; se investigarían hábitos, contexto y otras explicaciones. Aun así, cualquier riesgo doméstico actual debería abordarse con medidas prácticas acordadas con él y su pareja. La decisión se documentaría y revisaría más adelante.
 
-## Módulo 10.6 · [Deporte y rendimiento](../curriculum/modulos/10-06-deporte-y-rendimiento/README.md)
+## Módulo 10.7 · [Deporte y rendimiento](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md)
 
 ### El penal que no sale en el estadio
 
@@ -48,7 +48,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si Josefa fallara igual en entrenamiento y en partidos, el problema apuntaría más a técnica o aprendizaje que a la presión, y la intervención principal correspondería al entrenamiento motor. Aun así, el dolor de muñeca requeriría evaluación médica antes de aumentar cualquier repetición. Se revisaría la decisión con ella. Quedaría registrada.
 
-## Módulo 10.7 · [Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md)
+## Módulo 10.8 · [Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md)
 
 ### El taller de optimismo en una empresa que despide
 

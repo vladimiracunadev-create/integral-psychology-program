@@ -3,9 +3,9 @@
 
 # Módulo 11.1 · Psicología educacional
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 11 · Educación y orientación** · 28 clases
 
-[← Módulo 10.7](../10-07-psicologia-positiva-y-bienestar/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 11.2 →](../11-02-psicologia-de-la-educacion-superior/README.md)
+[← Módulo 10.8](../10-08-psicologia-positiva-y-bienestar/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 11.2 →](../11-02-psicologia-escolar/README.md)
 
 ## 📌 Contenido
 
@@ -137,7 +137,7 @@ Aplicar principios de aprendizaje e inclusión a una secuencia de clases y defin
 | Durlak, J. A. y colaboradores | 2011 | *The Impact of Enhancing Students' Social and Emotional Learning* | metaanálisis |
 | Olweus, D. | 1993 | *Bullying at School: What We Know and What We Can Do* | manual |
 
-[← Módulo 10.7](../10-07-psicologia-positiva-y-bienestar/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 11.2 →](../11-02-psicologia-de-la-educacion-superior/README.md)
+[← Módulo 10.8](../10-08-psicologia-positiva-y-bienestar/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 11.2 →](../11-02-psicologia-escolar/README.md)
 
 ---
 

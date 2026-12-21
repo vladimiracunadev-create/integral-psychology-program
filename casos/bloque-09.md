@@ -3,9 +3,9 @@
 
 # Casos y contracasos · Bloque 9 — Intervención y psicoterapias
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -28,7 +28,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si Ximena faltara una sola vez por una emergencia, avisara, realizara casi todas las tareas y sus medidas mejoraran, bastaría retomar con naturalidad, sin interpretar resistencia ni ruptura.
 
-## Módulo 9.2 · [Terapias psicodinámicas y humanistas](../curriculum/modulos/09-02-terapias-psicodinamicas-y-humanistas/README.md)
+## Módulo 9.3 · [Terapias psicodinámicas y humanistas](../curriculum/modulos/09-03-terapias-psicodinamicas-y-humanistas/README.md)
 
 ### El ascenso que no quería celebrar
 
@@ -38,7 +38,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si el vacío hubiera aparecido junto con pérdida de peso, enlentecimiento e insomnio marcado, interpretar de inmediato el vínculo paterno podría retrasar la atención. Correspondería evaluar un episodio depresivo y causas médicas, y coordinar con otros profesionales antes de un trabajo exploratorio. La exploración biográfica podría retomarse después, si fuera pertinente.
 
-## Módulo 9.3 · [Terapias conductuales y cognitivas](../curriculum/modulos/09-03-terapias-conductuales-y-cognitivas/README.md)
+## Módulo 9.4 · [Terapias conductuales y cognitivas](../curriculum/modulos/09-04-terapias-conductuales-y-cognitivas/README.md)
 
 ### El informe que nunca se envía
 
@@ -48,7 +48,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si los retrasos se debieran a plazos imposibles, críticas humillantes o falta de capacitación, el foco sería modificar condiciones laborales y habilidades, no reestructurar la percepción de un problema real.
 
-## Módulo 9.4 · [Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
+## Módulo 9.5 · [Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/README.md)
 
 ### La agenda que se fue vaciando
 
@@ -58,7 +58,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si Renata evitara reuniones porque en su equipo recibe burlas y descalificaciones reiteradas, la evitación sería una respuesta razonable a un entorno hostil. Trabajar solo la aceptación sería inadecuado: habría que evaluar el contexto laboral, las vías de protección y la comunicación asertiva antes de promover acercamientos. También convendría documentar los incidentes.
 
-## Módulo 9.5 · [Terapias familiares, de pareja y breves](../curriculum/modulos/09-05-terapias-familiares-de-pareja-y-breves/README.md)
+## Módulo 9.6 · [Terapias familiares, de pareja y breves](../curriculum/modulos/09-06-terapias-familiares-de-pareja-y-breves/README.md)
 
 ### La tarea de cada noche
 

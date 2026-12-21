@@ -3,9 +3,9 @@
 
 # Ruta · Clínica
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -35,16 +35,18 @@ Comprender evaluación, psicopatología e intervención con criterio de evidenci
 | 9 | [8.5 Alimentación, sueño y consumo](../curriculum/modulos/08-05-alimentacion-sueno-y-consumo/README.md) | Trastornos alimentarios, insomnio y otros del sueño, sustancias, juego |
 | 10 | [8.7 Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos |
 | 11 | [9.1 Proceso psicoterapéutico](../curriculum/modulos/09-01-proceso-psicoterapeutico/README.md) | Evidencia, encuadre, primera entrevista, alianza, objetivos, resultados, riesgo y cierre |
-| 12 | [9.3 Terapias conductuales y cognitivas](../curriculum/modulos/09-03-terapias-conductuales-y-cognitivas/README.md) | Análisis funcional, activación, exposición, habilidades, modelo cognitivo, esquemas, recaídas |
-| 13 | [9.4 Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/README.md) | ACT, mindfulness, terapia cognitiva con mindfulness, terapia dialéctica conductual |
-| 14 | [9.2 Terapias psicodinámicas y humanistas](../curriculum/modulos/09-02-terapias-psicodinamicas-y-humanistas/README.md) | Psicoanálisis, relaciones objetales, mentalización, Rogers, Gestalt, emociones, existencial |
-| 15 | [9.5 Terapias familiares, de pareja y breves](../curriculum/modulos/09-05-terapias-familiares-de-pareja-y-breves/README.md) | Sistémica, narrativa, pareja, interpersonal, soluciones, entrevista motivacional |
+| 12 | [9.4 Terapias conductuales y cognitivas](../curriculum/modulos/09-04-terapias-conductuales-y-cognitivas/README.md) | Análisis funcional, activación, exposición, habilidades, modelo cognitivo, esquemas, recaídas |
+| 13 | [9.5 Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/README.md) | ACT, mindfulness, terapia cognitiva con mindfulness, terapia dialéctica conductual |
+| 14 | [9.3 Terapias psicodinámicas y humanistas](../curriculum/modulos/09-03-terapias-psicodinamicas-y-humanistas/README.md) | Psicoanálisis, relaciones objetales, mentalización, Rogers, Gestalt, emociones, existencial |
+| 15 | [9.6 Terapias familiares, de pareja y breves](../curriculum/modulos/09-06-terapias-familiares-de-pareja-y-breves/README.md) | Sistémica, narrativa, pareja, interpersonal, soluciones, entrevista motivacional |
 | 16 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
-| 17 | [8.8 Conducta suicida y prevención](../curriculum/modulos/08-08-conducta-suicida-y-prevencion/README.md) | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios *(en preparación)* |
+| 17 | [8.9 Conducta suicida y prevención](../curriculum/modulos/08-09-conducta-suicida-y-prevencion/README.md) | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios *(en preparación)* |
 | 18 | [8.6 Adicciones](../curriculum/modulos/08-06-adicciones/README.md) | Modelos, evaluación, alcohol, tabaco y otras sustancias, conductuales, tratamientos, políticas *(en preparación)* |
-| 19 | [9.6 Psicoterapia de grupo](../curriculum/modulos/09-06-psicoterapia-de-grupo/README.md) | Factores terapéuticos, selección, etapas, tipos de grupo, coterapia, riesgos *(en preparación)* |
+| 19 | [9.7 Psicoterapia de grupo](../curriculum/modulos/09-07-psicoterapia-de-grupo/README.md) | Factores terapéuticos, selección, etapas, tipos de grupo, coterapia, riesgos *(en preparación)* |
 | 20 | [7.6 Psicodiagnóstico y formulación](../curriculum/modulos/07-06-psicodiagnostico-y-formulacion/README.md) | Proceso diagnóstico, integración de datos, formulación desde distintos enfoques, devolución *(en preparación)* |
 | 21 | [17.4 Práctica profesional y supervisión](../curriculum/modulos/17-04-practica-profesional-y-supervision/README.md) | Competencias, supervisión, registro, informes, errores, derivación, autocuidado *(en preparación)* |
+| 22 | [8.8 Trastornos mentales graves y recuperación](../curriculum/modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md) | Enfermedad mental grave, rehabilitación psicosocial, apoyos en la comunidad, derechos y modelo de recuperación *(en preparación)* |
+| 23 | [9.2 Consejería y acompañamiento psicológico](../curriculum/modulos/09-02-consejeria-y-acompanamiento-psicologico/README.md) | Ayuda ante transiciones y problemas vitales, fortalezas, consejería breve, diversidad y diferencias con la psicoterapia *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

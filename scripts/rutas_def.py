@@ -22,17 +22,19 @@ RUTAS = [
 
 # Módulos sin redactar que se suman a cada ruta, por nombre.
 EXTRA = {
-    "Clínica": ["Conducta suicida y prevención", "Adicciones", "Psicoterapia de grupo", "Psicodiagnóstico y formulación", "Práctica profesional y supervisión"],
+    "Clínica": ["Conducta suicida y prevención", "Adicciones", "Psicoterapia de grupo", "Psicodiagnóstico y formulación", "Práctica profesional y supervisión", "Trastornos mentales graves y recuperación", "Consejería y acompañamiento psicológico"],
     "Neuropsicología": ["Rehabilitación neuropsicológica", "Psicofarmacología para psicólogos", "Psicofisiología"],
-    "Cognitiva y experimental": ["Juicio y toma de decisiones", "Psicolingüística", "Análisis de datos con R y Python"],
-    "Desarrollo": ["Psicología de la adolescencia", "Psicogerontología", "Psicopatología infantil y adolescente"],
-    "Educacional": ["Orientación vocacional y de carrera", "Psicología de la educación superior", "Neurodiversidad y discapacidad"],
-    "Organizacional y RR. HH.": ["Salud ocupacional y ergonomía", "Desarrollo organizacional y consultoría"],
+    "Cognitiva y experimental": ["Juicio y toma de decisiones", "Psicolingüística", "Análisis de datos con R y Python", "Análisis de la conducta", "Psicología del arte, la estética y la música"],
+    "Desarrollo": ["Psicología de la adolescencia", "Psicogerontología", "Psicopatología infantil y adolescente", "Psicología perinatal y reproductiva"],
+    "Educacional": ["Orientación vocacional y de carrera", "Psicología de la educación superior", "Neurodiversidad y discapacidad", "Psicología escolar", "Enseñanza y divulgación de la psicología", "Análisis de la conducta"],
+    "Organizacional y RR. HH.": ["Salud ocupacional y ergonomía", "Desarrollo organizacional y consultoría", "Psicología militar, policial y de seguridad"],
     "Social": ["Psicología de género", "Psicología política y de la paz", "Psicología de la familia"],
     "Forense y jurídica": ["Psicología criminológica", "Protección de la niñez y justicia"],
-    "Salud": ["Psicooncología y cuidados paliativos", "Psicología hospitalaria e interconsulta"],
-    "Comunitaria": ["Salud mental y políticas públicas", "Pueblos indígenas e interculturalidad en salud"],
+    "Salud": ["Psicooncología y cuidados paliativos", "Psicología hospitalaria e interconsulta", "Psicología pediátrica", "Psicología perinatal y reproductiva"],
+    "Comunitaria": ["Salud mental y políticas públicas", "Pueblos indígenas e interculturalidad en salud", "Trastornos mentales graves y recuperación"],
     "Investigación y psicometría": ["Investigación cualitativa", "Lectura y escritura científica", "Análisis de datos con R y Python"],
     "Crisis y emergencias": ["Conducta suicida y prevención"],
+    "UX y consumidor": ["Psicología de los medios y la comunicación"],
+    "Psicología computacional e IA": [],
     "Gerontología": ["Psicogerontología"],
 }

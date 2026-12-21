@@ -3,9 +3,9 @@
 
 # Ruta · Forense y jurídica
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,7 +27,7 @@ Conocer el aporte psicológico a la justicia y sus límites.
 | 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
 | 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
-| 4 | [4.4 Memoria](../curriculum/modulos/04-04-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
+| 4 | [4.5 Memoria](../curriculum/modulos/04-05-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
 | 5 | [7.1 Fundamentos de psicometría](../curriculum/modulos/07-01-fundamentos-de-psicometria/README.md) | Constructos, ítems, teoría clásica, fiabilidad, validez, normas, puntos de corte |
 | 6 | [7.3 Entrevista y observación](../curriculum/modulos/07-03-entrevista-y-observacion/README.md) | Encargo, consentimiento, entrevistas, estado mental, riesgo, observación, juicio clínico |
 | 7 | [8.1 Conceptos de psicopatología](../curriculum/modulos/08-01-conceptos-de-psicopatologia/README.md) | Qué es un trastorno, modelos, DSM y CIE, epidemiología, factores de riesgo, formulación |

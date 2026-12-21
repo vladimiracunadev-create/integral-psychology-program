@@ -3,9 +3,9 @@
 
 # Casos y contracasos · Bloque 5 — Desarrollo y ciclo vital
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar a una persona real.
 
-## Módulo 5.1 · [Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md)
+## Módulo 5.2 · [Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md)
 
 ### Las primeras palabras de Tomás
 
@@ -28,7 +28,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si Tomás hubiera dejado de usar palabras que ya decía, no respondiera a sonidos y no mostrara objetos a otros, la conducta esperar y ver sería inadecuada: la pérdida de habilidades justifica una evaluación pronta. En ese escenario habría que acudir al pediatra sin aguardar al siguiente control, explicar cuándo comenzó el cambio y pedir revisión auditiva y del desarrollo.
 
-## Módulo 5.2 · [Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md)
+## Módulo 5.3 · [Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md)
 
 ### Los mensajes sin respuesta
 
@@ -38,7 +38,7 @@ Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar
 
 **Contracaso.** Si Martín exigiera la ubicación constante, revisara el teléfono de Carolina y la amenazara cuando sale con amigas, no sería un ciclo mutuo de apego: habría que priorizar su seguridad y buscar apoyo especializado. En ese caso no convendría ensayar acuerdos en conjunto, sino escuchar a Carolina a solas y orientar hacia servicios especializados en violencia.
 
-## Módulo 5.4 · [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
+## Módulo 5.5 · [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
 
 ### Don Ernesto deja de conducir
 

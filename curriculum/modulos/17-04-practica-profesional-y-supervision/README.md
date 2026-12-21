@@ -3,9 +3,9 @@
 
 # Módulo 17.4 · Práctica profesional y supervisión
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 17.4](../../../assets/modulos/17.4.svg)
 
-**Bloque 17 · Profesión, ética, ciencia crítica e integración** · 15 clases
+**Bloque 17 · Profesión, ética, ciencia crítica e integración** · 17 clases
 
 [← Módulo 17.3](../17-03-pseudociencia-y-mitos/README.md) · [📘 Bloque 17](../../bloques/17-profesion-etica-ciencia-critica-e-integracion.md) · [📋 Índice](../../INDEX.md) · [Módulo 17.5 →](../17-05-integracion-experta/README.md)
 
@@ -40,9 +40,11 @@ Competencias, supervisión, registro, informes, errores, derivación, autocuidad
 - 17.04.10 · Telepsicología aplicada — *por redactar*
 - 17.04.11 · Práctica deliberada — *por redactar*
 - 17.04.12 · Cuidado personal — *por redactar*
-- 17.04.13 · Laboratorio: Práctica profesional y supervisión — *por redactar*
-- 17.04.14 · Evaluación aplicada: Práctica profesional y supervisión — *por redactar*
-- 17.04.15 · Integración: Práctica profesional y supervisión — *por redactar*
+- 17.04.13 · Ejercicio independiente y gestión de una consulta — *por redactar*
+- 17.04.14 · Cobros, contratos y obligaciones — *por redactar*
+- 17.04.15 · Laboratorio: Práctica profesional y supervisión — *por redactar*
+- 17.04.16 · Evaluación aplicada: Práctica profesional y supervisión — *por redactar*
+- 17.04.17 · Integración: Práctica profesional y supervisión — *por redactar*
 
 > Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
 

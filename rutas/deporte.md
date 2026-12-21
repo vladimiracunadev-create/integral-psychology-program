@@ -3,9 +3,9 @@
 
 # Ruta · Deporte
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -28,11 +28,11 @@ Aplicar la psicología al rendimiento y la recuperación.
 | 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
 | 4 | [4.2 Atención](../curriculum/modulos/04-02-atencion/README.md) | Selección, búsqueda visual, ceguera inatencional, automatización, control, multitarea, pantallas |
-| 5 | [4.9 Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
+| 5 | [4.11 Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
 | 6 | [6.4 Grupos, prejuicio y conflicto](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) | Normas, decisiones en grupo, identidad social, estereotipos, discriminación, conflicto |
 | 7 | [10.1 Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica |
-| 8 | [10.6 Deporte y rendimiento](../curriculum/modulos/10-06-deporte-y-rendimiento/README.md) | Motivación, metas, ansiedad, atención, equipos, lesiones, salud mental del deportista |
-| 9 | [10.7 Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
+| 8 | [10.7 Deporte y rendimiento](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) | Motivación, metas, ansiedad, atención, equipos, lesiones, salud mental del deportista |
+| 9 | [10.8 Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
 
 ## 🏁 Proyecto final de la ruta
 

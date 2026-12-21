@@ -3,9 +3,9 @@
 
 # Bloque 8 · Psicopatología
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../INDEX.md) · [🧭 Rutas](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [📚 Glosario](../../glosario/README.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -31,7 +31,8 @@ Cómo se describe, clasifica y explica el malestar y los trastornos mentales.
 | [8.5 Alimentación, sueño y consumo](../modulos/08-05-alimentacion-sueno-y-consumo/README.md) | Trastornos alimentarios, insomnio y otros del sueño, sustancias, juego | 22 |
 | [8.6 Adicciones](../modulos/08-06-adicciones/README.md) | Modelos, evaluación, alcohol, tabaco y otras sustancias, conductuales, tratamientos, políticas *(en preparación)* | 17 |
 | [8.7 Personalidad y trastornos neurocognitivos](../modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos | 21 |
-| [8.8 Conducta suicida y prevención](../modulos/08-08-conducta-suicida-y-prevencion/README.md) | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios *(en preparación)* | 15 |
+| [8.8 Trastornos mentales graves y recuperación](../modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md) | Enfermedad mental grave, rehabilitación psicosocial, apoyos en la comunidad, derechos y modelo de recuperación *(en preparación)* | 15 |
+| [8.9 Conducta suicida y prevención](../modulos/08-09-conducta-suicida-y-prevencion/README.md) | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios *(en preparación)* | 15 |
 
 ---
 

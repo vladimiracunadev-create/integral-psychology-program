@@ -3,9 +3,9 @@
 
 # Ruta · Desarrollo
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,16 +27,17 @@ Seguir el cambio psicológico desde lo prenatal hasta la vejez.
 | 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
 | 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
-| 4 | [5.1 Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
-| 5 | [5.4 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
-| 6 | [5.2 Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md) | Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura |
+| 4 | [5.2 Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
+| 5 | [5.5 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
+| 6 | [5.3 Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md) | Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura |
 | 7 | [6.1 Teorías de la personalidad](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) | Freud, neofreudianos, conductuales, humanistas, existenciales, Kelly, teorías de rasgos |
 | 8 | [6.2 Rasgos de personalidad](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) | Cinco grandes, HEXACO, medición, herencia, estabilidad, predicción, identidad y cultura |
 | 9 | [8.2 Neurodesarrollo, psicosis y ánimo](../curriculum/modulos/08-02-neurodesarrollo-psicosis-y-animo/README.md) | Discapacidad intelectual, autismo, TDAH, psicosis, depresión, bipolaridad |
 | 10 | [14.1 Cultura e interculturalidad](../curriculum/modulos/14-01-cultura-e-interculturalidad/README.md) | Universalismo, muestras WEIRD, yo y cultura, migración, racismo, humildad cultural |
-| 11 | [5.3 Psicología de la adolescencia](../curriculum/modulos/05-03-psicologia-de-la-adolescencia/README.md) | Teorías, cambios puberales, autonomía, escuela, vida digital, riesgo y protección *(en preparación)* |
-| 12 | [5.5 Psicogerontología](../curriculum/modulos/05-05-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
+| 11 | [5.4 Psicología de la adolescencia](../curriculum/modulos/05-04-psicologia-de-la-adolescencia/README.md) | Teorías, cambios puberales, autonomía, escuela, vida digital, riesgo y protección *(en preparación)* |
+| 12 | [5.6 Psicogerontología](../curriculum/modulos/05-06-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
 | 13 | [8.3 Psicopatología infantil y adolescente](../curriculum/modulos/08-03-psicopatologia-infantil-y-adolescente/README.md) | Ansiedad, depresión, conducta, trauma, alimentación y consumo en niñez y adolescencia *(en preparación)* |
+| 14 | [5.1 Psicología perinatal y reproductiva](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md) | Decisión de tener hijos, infertilidad, embarazo, parto, pérdidas, posparto y vínculo temprano *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

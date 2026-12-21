@@ -3,9 +3,9 @@
 
 # Módulo 9.1 · Proceso psicoterapéutico
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 9 · Intervención y psicoterapias** · 22 clases
 
-[← Módulo 8.8](../08-08-conducta-suicida-y-prevencion/README.md) · [📘 Bloque 9](../../bloques/09-intervencion-y-psicoterapias.md) · [📋 Índice](../../INDEX.md) · [Módulo 9.2 →](../09-02-terapias-psicodinamicas-y-humanistas/README.md)
+[← Módulo 8.9](../08-09-conducta-suicida-y-prevencion/README.md) · [📘 Bloque 9](../../bloques/09-intervencion-y-psicoterapias.md) · [📋 Índice](../../INDEX.md) · [Módulo 9.2 →](../09-02-consejeria-y-acompanamiento-psicologico/README.md)
 
 ## 📌 Contenido
 
@@ -130,7 +130,7 @@ Practicar encuadre, escucha y acuerdo de objetivos en un juego de roles con un p
 | Smith, M. L.; Glass, G. V. | 1977 | *Meta-analysis of psychotherapy outcome studies* | metaanálisis | ✅ [DOI 10.1037/0003-066X.32.9.752](https://doi.org/10.1037/0003-066X.32.9.752) |
 | Jacobson, N. S.; Truax, P. | 1991 | *Clinical significance: A statistical approach to defining meaningful change in psychotherapy research* | primaria | ✅ [DOI 10.1037/0022-006X.59.1.12](https://doi.org/10.1037/0022-006X.59.1.12) |
 
-[← Módulo 8.8](../08-08-conducta-suicida-y-prevencion/README.md) · [📘 Bloque 9](../../bloques/09-intervencion-y-psicoterapias.md) · [📋 Índice](../../INDEX.md) · [Módulo 9.2 →](../09-02-terapias-psicodinamicas-y-humanistas/README.md)
+[← Módulo 8.9](../08-09-conducta-suicida-y-prevencion/README.md) · [📘 Bloque 9](../../bloques/09-intervencion-y-psicoterapias.md) · [📋 Índice](../../INDEX.md) · [Módulo 9.2 →](../09-02-consejeria-y-acompanamiento-psicologico/README.md)
 
 ---
 

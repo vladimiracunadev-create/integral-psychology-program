@@ -3,9 +3,9 @@
 
 # Módulo 16.1 · Personas e inteligencia artificial
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 16 · Inteligencia artificial y psicología computacional** · 22 clases
 
-[← Módulo 15.4](../15-04-cibersicologia/README.md) · [📘 Bloque 16](../../bloques/16-inteligencia-artificial-y-psicologia-computacional.md) · [📋 Índice](../../INDEX.md) · [Módulo 16.2 →](../16-02-ia-en-salud-mental/README.md)
+[← Módulo 15.5](../15-05-psicologia-de-los-medios-y-la-comunicacion/README.md) · [📘 Bloque 16](../../bloques/16-inteligencia-artificial-y-psicologia-computacional.md) · [📋 Índice](../../INDEX.md) · [Módulo 16.2 →](../16-02-ia-en-salud-mental/README.md)
 
 ## 📌 Contenido
 
@@ -131,7 +131,7 @@ Evaluar si la forma de presentar recomendaciones simuladas ayuda a aceptar las c
 | Epley, N., Waytz, A. y Cacioppo, J. T. | 2007 | *On seeing human: A three-factor theory of anthropomorphism* | primaria |
 | Dietvorst, B. J., Simmons, J. P. y Massey, C. | 2015 | *Algorithm aversion: People erroneously avoid algorithms after seeing them err* | primaria |
 
-[← Módulo 15.4](../15-04-cibersicologia/README.md) · [📘 Bloque 16](../../bloques/16-inteligencia-artificial-y-psicologia-computacional.md) · [📋 Índice](../../INDEX.md) · [Módulo 16.2 →](../16-02-ia-en-salud-mental/README.md)
+[← Módulo 15.5](../15-05-psicologia-de-los-medios-y-la-comunicacion/README.md) · [📘 Bloque 16](../../bloques/16-inteligencia-artificial-y-psicologia-computacional.md) · [📋 Índice](../../INDEX.md) · [Módulo 16.2 →](../16-02-ia-en-salud-mental/README.md)
 
 ---
 

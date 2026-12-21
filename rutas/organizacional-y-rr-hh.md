@@ -3,9 +3,9 @@
 
 # Ruta · Organizacional y RR. HH.
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,7 +27,7 @@ Trabajar selección, desempeño, liderazgo y salud laboral con rigor.
 | 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
 | 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
-| 4 | [4.9 Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
+| 4 | [4.11 Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
 | 5 | [6.2 Rasgos de personalidad](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) | Cinco grandes, HEXACO, medición, herencia, estabilidad, predicción, identidad y cultura |
 | 6 | [6.3 Cognición social e influencia](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) | Atribución, actitudes, disonancia, persuasión, conformidad, obediencia, ayuda, agresión |
 | 7 | [6.4 Grupos, prejuicio y conflicto](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) | Normas, decisiones en grupo, identidad social, estereotipos, discriminación, conflicto |
@@ -37,6 +37,7 @@ Trabajar selección, desempeño, liderazgo y salud laboral con rigor.
 | 11 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 | 12 | [12.3 Salud ocupacional y ergonomía](../curriculum/modulos/12-03-salud-ocupacional-y-ergonomia/README.md) | Factores humanos, carga, turnos, riesgos psicosociales, accidentes, retorno laboral *(en preparación)* |
 | 13 | [12.4 Desarrollo organizacional y consultoría](../curriculum/modulos/12-04-desarrollo-organizacional-y-consultoria/README.md) | Diagnóstico, clima, diseño de intervenciones, facilitación, coaching, ética *(en preparación)* |
+| 14 | [12.5 Psicología militar, policial y de seguridad](../curriculum/modulos/12-05-psicologia-militar-policial-y-de-seguridad/README.md) | Selección, estrés operacional, decisiones bajo presión, salud mental de funcionarios, familias y límites éticos *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

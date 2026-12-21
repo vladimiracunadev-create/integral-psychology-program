@@ -3,9 +3,9 @@
 
 # Estado del contenido
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -49,18 +49,21 @@ Esta página se calcula desde los datos al construir.
 | 4.1 | [Sensación y percepción](../curriculum/modulos/04-01-sensacion-y-percepcion/README.md) | En parte | No |
 | 4.2 | [Atención](../curriculum/modulos/04-02-atencion/README.md) | En parte | No |
 | 4.3 | [Aprendizaje](../curriculum/modulos/04-03-aprendizaje/README.md) | En parte | No |
-| 4.4 | [Memoria](../curriculum/modulos/04-04-memoria/README.md) | En parte | No |
-| 4.5 | [Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md) | En parte | No |
-| 4.6 | [Psicolingüística](../curriculum/modulos/04-06-psicolinguistica/README.md) | No | — |
-| 4.7 | [Juicio y toma de decisiones](../curriculum/modulos/04-07-juicio-y-toma-de-decisiones/README.md) | No | — |
-| 4.8 | [Inteligencia y creatividad](../curriculum/modulos/04-08-inteligencia-y-creatividad/README.md) | En parte | No |
-| 4.9 | [Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md) | En parte | No |
-| 5.1 | [Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md) | En parte | No |
-| 5.2 | [Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md) | En parte | No |
-| 5.3 | [Psicología de la adolescencia](../curriculum/modulos/05-03-psicologia-de-la-adolescencia/README.md) | No | — |
-| 5.4 | [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | En parte | No |
-| 5.5 | [Psicogerontología](../curriculum/modulos/05-05-psicogerontologia/README.md) | No | — |
-| 5.6 | [Neurodiversidad y discapacidad](../curriculum/modulos/05-06-neurodiversidad-y-discapacidad/README.md) | No | — |
+| 4.4 | [Análisis de la conducta](../curriculum/modulos/04-04-analisis-de-la-conducta/README.md) | No | — |
+| 4.5 | [Memoria](../curriculum/modulos/04-05-memoria/README.md) | En parte | No |
+| 4.6 | [Cognición y lenguaje](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md) | En parte | No |
+| 4.7 | [Psicolingüística](../curriculum/modulos/04-07-psicolinguistica/README.md) | No | — |
+| 4.8 | [Juicio y toma de decisiones](../curriculum/modulos/04-08-juicio-y-toma-de-decisiones/README.md) | No | — |
+| 4.9 | [Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) | En parte | No |
+| 4.10 | [Psicología del arte, la estética y la música](../curriculum/modulos/04-10-psicologia-del-arte-la-estetica-y-la-musica/README.md) | No | — |
+| 4.11 | [Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) | En parte | No |
+| 5.1 | [Psicología perinatal y reproductiva](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md) | No | — |
+| 5.2 | [Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md) | En parte | No |
+| 5.3 | [Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md) | En parte | No |
+| 5.4 | [Psicología de la adolescencia](../curriculum/modulos/05-04-psicologia-de-la-adolescencia/README.md) | No | — |
+| 5.5 | [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | En parte | No |
+| 5.6 | [Psicogerontología](../curriculum/modulos/05-06-psicogerontologia/README.md) | No | — |
+| 5.7 | [Neurodiversidad y discapacidad](../curriculum/modulos/05-07-neurodiversidad-y-discapacidad/README.md) | No | — |
 | 6.1 | [Teorías de la personalidad](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) | En parte | No |
 | 6.2 | [Rasgos de personalidad](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) | En parte | No |
 | 6.3 | [Cognición social e influencia](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) | En parte | No |
@@ -84,28 +87,34 @@ Esta página se calcula desde los datos al construir.
 | 8.5 | [Alimentación, sueño y consumo](../curriculum/modulos/08-05-alimentacion-sueno-y-consumo/README.md) | En parte | Sí |
 | 8.6 | [Adicciones](../curriculum/modulos/08-06-adicciones/README.md) | No | — |
 | 8.7 | [Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | En parte | Sí |
-| 8.8 | [Conducta suicida y prevención](../curriculum/modulos/08-08-conducta-suicida-y-prevencion/README.md) | No | — |
+| 8.8 | [Trastornos mentales graves y recuperación](../curriculum/modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md) | No | — |
+| 8.9 | [Conducta suicida y prevención](../curriculum/modulos/08-09-conducta-suicida-y-prevencion/README.md) | No | — |
 | 9.1 | [Proceso psicoterapéutico](../curriculum/modulos/09-01-proceso-psicoterapeutico/README.md) | En parte | Sí |
-| 9.2 | [Terapias psicodinámicas y humanistas](../curriculum/modulos/09-02-terapias-psicodinamicas-y-humanistas/README.md) | En parte | Sí |
-| 9.3 | [Terapias conductuales y cognitivas](../curriculum/modulos/09-03-terapias-conductuales-y-cognitivas/README.md) | En parte | Sí |
-| 9.4 | [Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-04-terapias-de-aceptacion-mindfulness-y-dbt/README.md) | En parte | Sí |
-| 9.5 | [Terapias familiares, de pareja y breves](../curriculum/modulos/09-05-terapias-familiares-de-pareja-y-breves/README.md) | En parte | Sí |
-| 9.6 | [Psicoterapia de grupo](../curriculum/modulos/09-06-psicoterapia-de-grupo/README.md) | No | — |
-| 9.7 | [Psicoterapia con niñas, niños y adolescentes](../curriculum/modulos/09-07-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) | No | — |
+| 9.2 | [Consejería y acompañamiento psicológico](../curriculum/modulos/09-02-consejeria-y-acompanamiento-psicologico/README.md) | No | — |
+| 9.3 | [Terapias psicodinámicas y humanistas](../curriculum/modulos/09-03-terapias-psicodinamicas-y-humanistas/README.md) | En parte | Sí |
+| 9.4 | [Terapias conductuales y cognitivas](../curriculum/modulos/09-04-terapias-conductuales-y-cognitivas/README.md) | En parte | Sí |
+| 9.5 | [Terapias de aceptación, mindfulness y DBT](../curriculum/modulos/09-05-terapias-de-aceptacion-mindfulness-y-dbt/README.md) | En parte | Sí |
+| 9.6 | [Terapias familiares, de pareja y breves](../curriculum/modulos/09-06-terapias-familiares-de-pareja-y-breves/README.md) | En parte | Sí |
+| 9.7 | [Psicoterapia de grupo](../curriculum/modulos/09-07-psicoterapia-de-grupo/README.md) | No | — |
+| 9.8 | [Psicoterapia con niñas, niños y adolescentes](../curriculum/modulos/09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) | No | — |
 | 10.1 | [Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | En parte | No |
 | 10.2 | [Psicología hospitalaria e interconsulta](../curriculum/modulos/10-02-psicologia-hospitalaria-e-interconsulta/README.md) | No | — |
-| 10.3 | [Psicooncología y cuidados paliativos](../curriculum/modulos/10-03-psicooncologia-y-cuidados-paliativos/README.md) | No | — |
-| 10.4 | [Neuropsicología](../curriculum/modulos/10-04-neuropsicologia/README.md) | En parte | No |
-| 10.5 | [Rehabilitación neuropsicológica](../curriculum/modulos/10-05-rehabilitacion-neuropsicologica/README.md) | No | — |
-| 10.6 | [Deporte y rendimiento](../curriculum/modulos/10-06-deporte-y-rendimiento/README.md) | En parte | No |
-| 10.7 | [Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md) | En parte | No |
+| 10.3 | [Psicología pediátrica](../curriculum/modulos/10-03-psicologia-pediatrica/README.md) | No | — |
+| 10.4 | [Psicooncología y cuidados paliativos](../curriculum/modulos/10-04-psicooncologia-y-cuidados-paliativos/README.md) | No | — |
+| 10.5 | [Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md) | En parte | No |
+| 10.6 | [Rehabilitación neuropsicológica](../curriculum/modulos/10-06-rehabilitacion-neuropsicologica/README.md) | No | — |
+| 10.7 | [Deporte y rendimiento](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) | En parte | No |
+| 10.8 | [Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) | En parte | No |
 | 11.1 | [Psicología educacional](../curriculum/modulos/11-01-psicologia-educacional/README.md) | En parte | No |
-| 11.2 | [Psicología de la educación superior](../curriculum/modulos/11-02-psicologia-de-la-educacion-superior/README.md) | No | — |
-| 11.3 | [Orientación vocacional y de carrera](../curriculum/modulos/11-03-orientacion-vocacional-y-de-carrera/README.md) | No | — |
+| 11.2 | [Psicología escolar](../curriculum/modulos/11-02-psicologia-escolar/README.md) | No | — |
+| 11.3 | [Psicología de la educación superior](../curriculum/modulos/11-03-psicologia-de-la-educacion-superior/README.md) | No | — |
+| 11.4 | [Orientación vocacional y de carrera](../curriculum/modulos/11-04-orientacion-vocacional-y-de-carrera/README.md) | No | — |
+| 11.5 | [Enseñanza y divulgación de la psicología](../curriculum/modulos/11-05-ensenanza-y-divulgacion-de-la-psicologia/README.md) | No | — |
 | 12.1 | [Selección y desempeño](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) | En parte | No |
 | 12.2 | [Liderazgo, clima y salud en el trabajo](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) | En parte | No |
 | 12.3 | [Salud ocupacional y ergonomía](../curriculum/modulos/12-03-salud-ocupacional-y-ergonomia/README.md) | No | — |
 | 12.4 | [Desarrollo organizacional y consultoría](../curriculum/modulos/12-04-desarrollo-organizacional-y-consultoria/README.md) | No | — |
+| 12.5 | [Psicología militar, policial y de seguridad](../curriculum/modulos/12-05-psicologia-militar-policial-y-de-seguridad/README.md) | No | — |
 | 13.1 | [Psicología del testimonio](../curriculum/modulos/13-01-psicologia-del-testimonio/README.md) | En parte | No |
 | 13.2 | [Peritaje forense](../curriculum/modulos/13-02-peritaje-forense/README.md) | En parte | No |
 | 13.3 | [Psicología criminológica](../curriculum/modulos/13-03-psicologia-criminologica/README.md) | No | — |
@@ -121,6 +130,7 @@ Esta página se calcula desde los datos al construir.
 | 15.2 | [Psicología económica](../curriculum/modulos/15-02-psicologia-economica/README.md) | En parte | No |
 | 15.3 | [Experiencia de usuario e interacción](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/README.md) | En parte | No |
 | 15.4 | [Cibersicología](../curriculum/modulos/15-04-cibersicologia/README.md) | En parte | No |
+| 15.5 | [Psicología de los medios y la comunicación](../curriculum/modulos/15-05-psicologia-de-los-medios-y-la-comunicacion/README.md) | No | — |
 | 16.1 | [Personas e inteligencia artificial](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) | En parte | No |
 | 16.2 | [IA en salud mental](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) | En parte | No |
 | 16.3 | [Psicología computacional](../curriculum/modulos/16-03-psicologia-computacional/README.md) | En parte | No |

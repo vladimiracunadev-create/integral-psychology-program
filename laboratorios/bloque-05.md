@@ -3,9 +3,9 @@
 
 # Laboratorios · Bloque 5 — Desarrollo y ciclo vital
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 Se trabaja con datos inventados, públicos o simulados. No se recogen datos de personas sin consentimiento y revisión ética.
 
-## Módulo 5.1 · [Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md)
+## Módulo 5.2 · [Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md)
 
 ### Mapa de observación de una escena de juego ficticia
 
@@ -33,7 +33,7 @@ Practicar la separación entre conducta observable, inferencia y explicación al
 
 **Entregable:** Planilla de codificación y una nota de una página con acuerdos, desacuerdos, inferencias y límites.
 
-## Módulo 5.2 · [Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md)
+## Módulo 5.3 · [Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md)
 
 ### Codificación de respuestas de apoyo en diálogos ficticios
 
@@ -48,7 +48,7 @@ Practicar la observación de conductas relacionales concretas sin etiquetar a la
 
 **Entregable:** Tabla de turnos codificados, diálogo reescrito y nota breve sobre límites de la observación.
 
-## Módulo 5.4 · [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
+## Módulo 5.5 · [Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
 
 ### Línea de vida de un personaje ficticio
 

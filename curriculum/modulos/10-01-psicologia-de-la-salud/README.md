@@ -3,9 +3,9 @@
 
 # Módulo 10.1 · Psicología de la salud
 
-**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 10 · Salud, neuropsicología y rehabilitación** · 22 clases
 
-[← Módulo 9.7](../09-07-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.2 →](../10-02-psicologia-hospitalaria-e-interconsulta/README.md)
+[← Módulo 9.8](../09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.2 →](../10-02-psicologia-hospitalaria-e-interconsulta/README.md)
 
 ## 📌 Contenido
 
@@ -130,7 +130,7 @@ Analizar una conducta ficticia con el modelo COM-B y diseñar un apoyo acordado,
 | Michie, Susan, van Stralen, Maartje M. y West, Robert | 2011 | *The behaviour change wheel: A new method for characterising and designing behaviour change interventions* | primaria |
 | Vlaeyen, Johan W. S. y Linton, Steven J. | 2000 | *Fear-avoidance and its consequences in chronic musculoskeletal pain: A state of the art* | revisión |
 
-[← Módulo 9.7](../09-07-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.2 →](../10-02-psicologia-hospitalaria-e-interconsulta/README.md)
+[← Módulo 9.8](../09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.2 →](../10-02-psicologia-hospitalaria-e-interconsulta/README.md)
 
 ---
 
