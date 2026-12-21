@@ -4,6 +4,8 @@
 
 ![Portada del programa](assets/portada.svg)
 
+## **1.895 clases · 101 módulos · 17 bloques**
+
 **Programa integral de psicología en español: ciencia, evaluación, intervención y aplicación.**
 Evidencia antes que popularidad, controversias a la vista y límites profesionales explícitos.
 
@@ -13,7 +15,7 @@ Evidencia antes que popularidad, controversias a la vista y límites profesional
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
 [![Validación](https://github.com/vladimiracunadev-create/integral-psychology-program/actions/workflows/test.yml/badge.svg)](https://github.com/vladimiracunadev-create/integral-psychology-program/actions/workflows/test.yml)
 
-[👋 Empieza aquí](docs/EMPIEZA-AQUI.md) · [📋 Índice](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📖 Documentación](docs/README.md) · [🤝 Contribuir](CONTRIBUTING.md)
+[👋 Empieza aquí](docs/EMPIEZA-AQUI.md) · [📋 Índice de clases](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📚 Glosario](glosario/README.md) · [🗂️ Casos](casos/README.md) · [🧪 Laboratorios](laboratorios/README.md) · [💯 Evaluaciones](evaluaciones/README.md) · [🏛️ Fuentes](fuentes/POLITICA_DE_FUENTES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md) · [🗺️ Roadmap](ROADMAP.md) · [🤝 Contribuir](CONTRIBUTING.md)
 
 </div>
 
@@ -22,18 +24,61 @@ Evidencia antes que popularidad, controversias a la vista y límites profesional
 > [!IMPORTANT]
 > Es un programa de estudio. **No reemplaza una carrera, habilitación profesional, práctica supervisada ni atención clínica.** Si hay riesgo, ve [seguridad y ayuda](docs/SEGURIDAD_Y_LIMITES.md).
 
-## 🎯 Qué es
+> [!NOTE]
+> **Estado honesto:** los módulos sin 📝 tienen sus guías de estudio escritas con asistencia de IA; los marcados 📝 solo tienen títulos. Parte de las referencias está [comprobada](fuentes/VERIFICACION_E_F.md), las etiquetas de evidencia son provisionales y falta revisión experta. Ver el [estándar de clase](docs/ESTANDAR_CLASE.md).
+
+## 🎯 Qué es y qué no es este programa
 
 Un currículo para estudiar psicología de principio a fin, organizado en **bloques**, **módulos** y **clases**. Avanza desde los fundamentos y el método hasta la evaluación, la clínica, los ámbitos de aplicación y la integración profesional.
 
-Está pensado para quien estudia psicología, para docentes que buscan secuencias, casos y actividades, y para profesionales de otras áreas que quieren entender la disciplina sin atajos.
+<table>
+<tr>
+<td valign="top" width="50%">
 
-| ✅ Lo que sí es | ❌ Lo que no es |
+### ✅ Lo que sí es
+
+- 📚 un currículo **abierto y en español**: bloques, módulos y clases, de los fundamentos a la integración profesional;
+- 🧭 **16 rutas** por interés, sobre un tronco común de método y estadística;
+- 🧪 práctica con **casos ficticios, laboratorios, autoevaluaciones y rúbricas**;
+- 🔎 un proyecto **transparente** sobre su estado: dice qué está comprobado y qué no.
+
+</td>
+<td valign="top" width="50%">
+
+### ❌ Lo que no es
+
+- 🚫 una carrera, un título ni una habilitación para ejercer;
+- 🚫 psicoterapia, evaluación psicológica ni ayuda en crisis;
+- 🚫 una fuente que se cite como prueba: se cita la obra original leída;
+- 🚫 material revisado por especialistas: la revisión experta está pendiente;
+- 🚫 (todavía) un programa con todas sus clases escritas: los módulos 📝 están en preparación.
+
+</td>
+</tr>
+</table>
+
+## 👥 Para quién es
+
+| Si eres… | Te sirve para… | Empieza por |
+|---|---|---|
+| Estudiante | Ordenar contenidos y repasar | [Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) |
+| Docente | Secuencias, casos y actividades | [Guía del formador](docs/GUIA_DEL_FORMADOR.md) |
+| Profesional de otra área | Entender la disciplina sin atajos | [Rutas](rutas/README.md) |
+| Colaborador | Comprobar fuentes y mejorar clases | [Contribuir](CONTRIBUTING.md) |
+
+## 📦 Qué hay en el repositorio
+
+| Colección | Contenido |
 |---|---|
-| Un programa abierto y en español | Una carrera, un título ni una habilitación |
-| Un recorrido ordenado, con práctica y evaluación | Psicoterapia, evaluación psicológica ni ayuda en crisis |
-| Transparente sobre lo que está comprobado | Una fuente que se cite como prueba |
-| Material en construcción | Un texto revisado por especialistas |
+| [📋 Clases](curriculum/INDEX.md) | Todas las clases, por bloque y módulo |
+| [🎓 Programa académico](docs/PROGRAMA.md) | Bloques, módulos y títulos de cada clase |
+| [🧭 Rutas](rutas/README.md) | Recorridos por interés |
+| [📚 Glosario](glosario/README.md) | Definición técnica y en palabras simples |
+| [🗂️ Casos](casos/README.md) | Un caso ficticio y su contracaso por módulo redactado |
+| [🧪 Laboratorios](laboratorios/README.md) | Uno por módulo redactado |
+| [💯 Evaluaciones](evaluaciones/README.md) | Diagnóstica, formativa, aplicada e integradora |
+| [🏛️ Bibliografía](fuentes/BIBLIOGRAFIA.md) | Referencias por módulo, con su estado de comprobación |
+| [📖 Documentación](docs/README.md) | Mapa de todos los documentos |
 
 ## 📘 Cómo es una clase
 
@@ -46,6 +91,12 @@ Cada módulo redactado añade laboratorio, caso y contracaso, glosario y bibliog
 ## 🗺️ Programa
 
 ![Bloques y módulos del programa](assets/mapa-programa.svg)
+
+```mermaid
+flowchart LR
+    A["I · Fundamentos"] --> B["II · Bases y procesos"] --> C["III · La persona y los otros"]
+    C --> D["IV · Evaluación y clínica"] --> E["V · Aplicación"] --> F["VI · Profesión e integración"]
+```
 
 📝 señala un módulo en preparación: tiene definidas sus clases y todavía no sus guías de estudio. El detalle clase por clase está en el [programa académico](docs/PROGRAMA.md).
 
@@ -269,13 +320,56 @@ Ejercer con ética y unir lo aprendido.
 2. **Por interés:** 16 [rutas](rutas/README.md) combinan módulos sin repetir clases: clínica, neuropsicología, educación, organizaciones, forense, salud, investigación y otras.
 3. **Por consulta:** [glosario](glosario/README.md), [casos](casos/README.md), [laboratorios](laboratorios/README.md), [evaluaciones](evaluaciones/README.md) y [bibliografía](fuentes/BIBLIOGRAFIA.md).
 
-## 🔬 Rigor y estado
+## 🧭 Las 16 rutas
 
-- El contenido redactado se produjo con asistencia de IA y **no tiene revisión experta**.
-- Las referencias están comprobadas solo en una parte de los módulos; las etiquetas de evidencia son provisionales.
-- Nada se inventa: lo que no tiene fuente verificable se declara pendiente.
+| Ruta | Módulos | Para qué |
+|---|---:|---|
+| [Clínica](rutas/clinica.md) | 21 | Comprender evaluación, psicopatología e intervención con criterio de evidencia. |
+| [Neuropsicología](rutas/neuropsicologia.md) | 17 | Relacionar cerebro y conducta y entender la evaluación neuropsicológica. |
+| [Cognitiva y experimental](rutas/cognitiva-y-experimental.md) | 15 | Estudiar procesos mentales con diseños experimentales. |
+| [Desarrollo](rutas/desarrollo.md) | 13 | Seguir el cambio psicológico desde lo prenatal hasta la vejez. |
+| [Educacional](rutas/educacional.md) | 15 | Aplicar la psicología al aprendizaje, la inclusión y la convivencia. |
+| [Organizacional y RR. HH.](rutas/organizacional-y-rr-hh.md) | 13 | Trabajar selección, desempeño, liderazgo y salud laboral con rigor. |
+| [Social](rutas/social.md) | 12 | Entender actitudes, influencia, grupos y conflicto. |
+| [Forense y jurídica](rutas/forense-y-juridica.md) | 13 | Conocer el aporte psicológico a la justicia y sus límites. |
+| [Salud](rutas/salud.md) | 13 | Relacionar conducta, enfermedad, dolor y adherencia. |
+| [Deporte](rutas/deporte.md) | 9 | Aplicar la psicología al rendimiento y la recuperación. |
+| [Comunitaria](rutas/comunitaria.md) | 12 | Intervenir con participación, prevención y redes. |
+| [Investigación y psicometría](rutas/investigacion-y-psicometria.md) | 12 | Diseñar, medir y sintetizar evidencia. |
+| [UX y consumidor](rutas/ux-y-consumidor.md) | 11 | Diseñar para personas sin manipularlas. |
+| [Crisis y emergencias](rutas/crisis-y-emergencias.md) | 10 | Apoyar en desastres, duelo y situaciones críticas sin causar daño. |
+| [Gerontología](rutas/gerontologia.md) | 11 | Comprender envejecimiento, cognición y bienestar en la vejez. |
+| [Psicología computacional e IA](rutas/psicologia-computacional-e-ia.md) | 10 | Modelar la mente y evaluar la relación humano-IA. |
 
-Más en [estado del contenido](docs/ESTADO.md), [estándares de evidencia](docs/ESTANDARES_DE_EVIDENCIA.md), [política de fuentes](fuentes/POLITICA_DE_FUENTES.md) y [roadmap](ROADMAP.md).
+## 📊 Evidencia declarada
+
+![Clases por nivel de evidencia](assets/evidencia.svg)
+
+Las etiquetas son provisionales y corresponden a las clases ya redactadas: ver [estándares de evidencia](docs/ESTANDARES_DE_EVIDENCIA.md).
+
+## 📜 Reglas que no se negocian
+
+| Regla | Qué significa |
+|---|---|
+| 🔎 Nada inventado | Sin fuente verificable: pendiente |
+| 🏷️ Etiquetas | Ciencia ≠ historia ≠ controversia ≠ pseudociencia |
+| 🎭 Casos ficticios | Nunca diagnostican a personas reales |
+| 🛡️ Sin daño | Ni métodos, ni dosis, ni ítems protegidos, ni coerción |
+
+## 🚦 Estado y hoja de ruta
+
+| Aspecto | Hoy |
+|---|---|
+| Guías de clase | Escritas en los módulos sin 📝; el resto tiene título |
+| Referencias | Comprobadas en algunos módulos; ver [estado](docs/ESTADO.md) |
+| Afirmaciones cotejadas clase por clase | Pendiente |
+| Revisión experta | Pendiente |
+
+El contenido redactado se produjo con asistencia de IA. Siguientes hitos en el [roadmap](ROADMAP.md), cambios en el [registro](CHANGELOG.md) y criterios en la [política de fuentes](fuentes/POLITICA_DE_FUENTES.md).
+
+## 👩‍🏫 Para instructores
+
+La [guía del formador](docs/GUIA_DEL_FORMADOR.md) trae una sesión de 90 minutos, un plan de semestre, cuidados al facilitar y la rúbrica.
 
 ## 🔧 Uso local
 
@@ -289,11 +383,35 @@ python3 scripts/construir.py
 python3 scripts/validar.py
 ```
 
-## 🤝 Comunidad
+## ✅ Calidad y CI
 
-[Contribuir](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Soporte](SUPPORT.md) · [Seguridad del repositorio](SECURITY.md)
+Cada cambio valida los datos, reconstruye las páginas, exige que coincidan con lo publicado y revisa enlaces, figuras y secciones. Un resultado correcto no garantiza la exactitud del contenido: ver [validación](docs/VALIDACION.md).
 
-**Programas hermanos:** [Estudios jurídicos](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Matemática del azar](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) · [Libro y edición](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) · [Conocimiento Nobel](https://github.com/vladimiracunadev-create/nobel-knowledge-program) · [Cliodinámica](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Aprendizaje con IA](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program)
+## 📁 Estructura
+
+```text
+data/programa.txt   bloques, módulos, orden y títulos
+data/partes/        clases redactadas
+scripts/            construcción y validación
+curriculum/         índice, bloques, módulos y clases (generado)
+rutas/ glosario/ casos/ laboratorios/ evaluaciones/   vistas derivadas
+fuentes/            política, bibliografía y verificación
+docs/               documentación
+assets/             figuras SVG
+```
+
+## 🔍 Programas hermanos
+
+- [Estudios jurídicos](https://github.com/vladimiracunadev-create/integral-legal-studies-program)
+- [Matemática del azar y la incertidumbre](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program)
+- [Escritura, libro y edición](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program)
+- [Conocimiento Nobel](https://github.com/vladimiracunadev-create/nobel-knowledge-program)
+- [Cliodinámica y sistemas sociales](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program)
+- [Aprendizaje e investigación con IA](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program)
+
+## 🤝 Colaborar
+
+Lee la [guía de contribución](CONTRIBUTING.md) y el [código de conducta](CODE_OF_CONDUCT.md). Para datos personales o vulnerabilidades, [seguridad del repositorio](SECURITY.md). Dudas, en [soporte](SUPPORT.md).
 
 ## 📄 Licencias y propiedad intelectual
 
