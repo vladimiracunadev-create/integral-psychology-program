@@ -5,7 +5,7 @@ import comun as c
 import figuras as f
 
 # archivo de datos → columnas
-FUENTES = {"ampliacion": 4, "clinico": 3, "metodo": 3, "siglas": 3, "autores": 3, "confusiones": 3, "bilingue": 3}
+FUENTES = {"clinico": 3, "metodo": 3, "siglas": 3, "autores": 3, "confusiones": 3, "bilingue": 3}
 
 AVISO = "> ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura y aún no las ha revisado una persona experta del área. Para citar, acude a la obra o al manual original.\n"
 
@@ -38,8 +38,33 @@ def terminos(bs):
     for m in mods:
         for g in (m["datos"] or {}).get("glosario", []):
             sumar(g["termino"], g["simple"], g["tecnica"], m)
-    for t, mod, simple, tecnica in leer("ampliacion"):
+    for t, mod, simple, tecnica in leer_modulos():
         sumar(t, simple, tecnica, por_nombre[mod])
+    return [res[k] for k in sorted(res)]
+
+
+def leer_modulos():
+    """Filas (término, módulo, simple, técnica) de data/glosario/modulos.txt."""
+    mod, res = None, []
+    for l in (c.RAIZ / "data" / "glosario" / "modulos.txt").read_text(encoding="utf-8").splitlines():
+        if l.startswith("@"):
+            mod = l[1:].strip()
+        elif l.strip() and not l.startswith("#"):
+            x = [v.strip() for v in l.split("|")]
+            res.append((x[0], mod, *x[1:]))
+    return res
+
+
+def diccionario(bs, gen):
+    """Todos los conceptos del curso: los del glosario más los de cada clase redactada."""
+    res = {orden(e["termino"]): {"termino": e["termino"], "definicion": e["tecnica"], "modulos": list(e["modulos"])} for e in gen}
+    for b in bs:
+        for m in b["modulos"]:
+            for cl in m["clases"]:
+                for t, definicion in cl.get("conceptos") or []:
+                    e = res.setdefault(orden(t), {"termino": t, "definicion": definicion, "modulos": []})
+                    if m not in e["modulos"]:
+                        e["modulos"].append(m)
     return [res[k] for k in sorted(res)]
 
 
@@ -69,6 +94,23 @@ def generar(bs, pagina):
         return " · ".join(f"[{m['code']}]({c.rel(m['dir'] + '/README.md', ruta)})" for m in ms)
 
     paginas = []  # (archivo, icono, título, para quién, qué contiene, entradas)
+    dic = diccionario(bs, gen)
+    letras = {}
+    for e in dic:
+        letras.setdefault(letra(e["termino"]), []).append(e)
+    nombre_letra = lambda l: f"diccionario-{l.lower() if l != '#' else 'num'}.md"
+    indice = " · ".join(f"[{l}]({nombre_letra(l)})" for l in sorted(letras))
+    for l, items in letras.items():
+        ruta = f"glosario/{nombre_letra(l)}"
+        pagina(ruta, f"📖 Diccionario del curso · {l}",
+               f"![Glosarios](../assets/docs/glosario.svg)\n\n[📚 Todos los glosarios](README.md) · [📖 Diccionario](diccionario.md)\n\n{indice}\n\n"
+               + "\n".join(f"- **{e['termino']}:** {punto(e['definicion'])} · *Módulo* {enlaces(e['modulos'], ruta)}" for e in items)
+               + f"\n\n{indice}")
+    paginas.append(("diccionario.md", "📖", "Diccionario del curso", "Quien busca cualquier concepto de cualquier módulo",
+                    "Todos los conceptos de todas las clases y módulos, por letra", len(dic)))
+    pagina("glosario/diccionario.md", "📖 Diccionario del curso",
+           f"![Glosarios](../assets/docs/glosario.svg)\n\n[📚 Todos los glosarios](README.md)\n\nTodos los conceptos del programa: los del glosario de cada módulo y los cuatro de cada clase redactada. Cuando varias clases definen un mismo concepto se muestra una definición y todos sus módulos.\n\n{AVISO}\n## Elige una letra\n\n"
+           + tabla(["Letra", "Conceptos"], [[f"[{l}]({nombre_letra(l)})", c.num(len(letras[l]))] for l in sorted(letras)]))
 
     def alta(archivo, icono, titulo, para, que, n, intro, cuerpo):
         ruta = f"glosario/{archivo}"
@@ -111,12 +153,12 @@ def generar(bs, pagina):
 
     bloques = []
     for b in bs:
-        propios = [e for e in gen if any(m["bloque"]["num"] == b["num"] for m in e["modulos"])]
+        propios = [e for e in dic if any(m["bloque"]["num"] == b["num"] for m in e["modulos"])]
         archivo, ruta = f"bloque-{b['num']:02d}.md", f"glosario/bloque-{b['num']:02d}.md"
         pagina(ruta, f"Glosario · Bloque {b['num']} — {b['nombre']}",
                f"![Bloque {b['num']}](../assets/bloques/{b['num']:02d}.svg)\n\n[📚 Todos los glosarios](README.md)\n\n"
-               + tabla(["Término", "Definición técnica", "En palabras simples", "Módulo"],
-                       [[f"**{e['termino']}**", e["tecnica"], e["simple"],
+               + tabla(["Concepto", "Definición", "Módulo"],
+                       [[f"**{e['termino']}**", e["definicion"],
                          enlaces([m for m in e["modulos"] if m["bloque"]["num"] == b["num"]], ruta)] for e in propios]))
         bloques.append(f"| [{b['num']}. {b['nombre']}]({archivo}) | {len(propios)} |")
 
@@ -153,10 +195,21 @@ Las páginas se generan con `python3 scripts/construir.py` desde [`data/partes/`
 
 
 def validar(bs):
-    """Errores en data/glosario/."""
+    """Errores en data/glosario/ y módulos sin glosario."""
     mods = {m["nombre"] for b in bs for m in b["modulos"]}
-    previos = {orden(g["termino"]) for p in c.partes() for g in p["glosario"]}
-    errores = []
+    errores, vistos, por_modulo = [], set(), {}
+    for t, mod, *resto in leer_modulos():
+        if mod not in mods:
+            errores.append(f"glosario/modulos: módulo inexistente: {mod}")
+        if len(resto) != 2 or not t or not all(resto):
+            errores.append(f"glosario/modulos: fila incompleta: {t}")
+        if (orden(t), mod) in vistos:
+            errores.append(f"glosario/modulos: repetido: {t}")
+        vistos.add((orden(t), mod))
+    for e in terminos(bs):
+        for m in e["modulos"]:
+            por_modulo[m["nombre"]] = por_modulo.get(m["nombre"], 0) + 1
+    errores += [f"glosario: menos de 8 términos en el módulo {n}" for n in sorted(mods) if por_modulo.get(n, 0) < 8]
     for nombre, columnas in FUENTES.items():
         vistos = set()
         for fila in leer(nombre):
@@ -164,9 +217,7 @@ def validar(bs):
                 errores.append(f"glosario/{nombre}: fila incompleta: {fila}")
                 continue
             clave = orden(" ".join(fila[:2]) if nombre == "confusiones" else fila[0])
-            if clave in vistos or (nombre == "ampliacion" and clave in previos):
+            if clave in vistos:
                 errores.append(f"glosario/{nombre}: repetido: {fila[0]}")
             vistos.add(clave)
-            if nombre == "ampliacion" and fila[1] not in mods:
-                errores.append(f"glosario/{nombre}: módulo inexistente: {fila[1]}")
     return errores

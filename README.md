@@ -287,7 +287,7 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | [📋 Clases](curriculum/INDEX.md) | Todas las clases, por bloque y módulo |
 | [🎓 Programa académico](docs/PROGRAMA.md) | Bloques, módulos y títulos de cada clase |
 | [🧭 Rutas](rutas/README.md) | Recorridos por interés |
-| [📚 Glosarios](glosario/README.md) | Sencillo, técnico, clínico, estadística y método, autores, siglas, inglés–español, conceptos que se confunden y uno por bloque |
+| [📚 Glosarios](glosario/README.md) | Diccionario con todos los conceptos del curso, sencillo, técnico, clínico, estadística y método, autores, siglas, inglés–español, conceptos que se confunden y uno por bloque |
 | [🗂️ Casos](casos/README.md) | Un caso ficticio y su contracaso por módulo redactado |
 | [🧪 Laboratorios](laboratorios/README.md) | Uno por módulo redactado |
 | [💯 Evaluaciones](evaluaciones/README.md) | Diagnóstica, formativa, aplicada e integradora |

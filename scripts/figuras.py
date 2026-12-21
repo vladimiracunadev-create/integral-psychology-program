@@ -226,12 +226,14 @@ def tarjetas(titulo, items):
     s, y = titulo_figura(titulo, 18, 28)
     y += 4
     colores = ["#1d4ed8", "#6d28d9", "#be185d", "#0f766e", "#b45309", "#334155", "#4d7c0f", "#9a3412"]
-    for f_ in range(0, len(items), 4):
-        fila = [envolver(t, 196, 19, 700) for t, _ in items[f_:f_ + 4]]
+    cols = 3 if len(items) % 4 == 1 else 4
+    w = (920 - 16 * (cols - 1)) / cols
+    for f_ in range(0, len(items), cols):
+        fila = [envolver(t, w - 24, 19, 700) for t, _ in items[f_:f_ + cols]]
         h = max(alto(ls, 19, 0) for ls in fila) + 100
-        for j, ((_, n), ls) in enumerate(zip(items[f_:f_ + 4], fila)):
-            x, color = 20 + j * 234, colores[(f_ + j) % len(colores)]
-            s += caja(x, y, 218, h, color, rx=14) + texto(x + 109, y + 50, c.num(n), 38, "#fff", 700)
-            s += texto(x + 109, y + 74, "entradas", 16, "#e2e8f0") + centrado(x + 109, y + 88 + (h - 100) / 2, ls, 19, "#fff", 700)
+        for j, ((_, n), ls) in enumerate(zip(items[f_:f_ + cols], fila)):
+            x, color = round(20 + j * (w + 16), 1), colores[(f_ + j) % len(colores)]
+            s += caja(x, y, round(w, 1), h, color, rx=14) + texto(x + w / 2, y + 50, c.num(n), 38, "#fff", 700)
+            s += texto(x + w / 2, y + 74, "entradas", 16, "#e2e8f0") + centrado(x + w / 2, y + 88 + (h - 100) / 2, ls, 19, "#fff", 700)
         y += h + 16
     return svg(960, y + 4, titulo, "; ".join(f"{t}: {n} entradas" for t, n in items), s)

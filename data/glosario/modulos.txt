@@ -1,0 +1,506 @@
+# @nombre del módulo y, debajo: término | en palabras simples | definición técnica
+# Aquí van los módulos que aún no tienen clases redactadas.
+@Filosofía de la mente y epistemología
+problema mente-cuerpo | Cómo se relaciona lo que sentimos con el cerebro | Cuestión filosófica sobre la relación entre estados mentales y estados físicos
+dualismo | Mente y cuerpo son cosas distintas | Tesis de que lo mental no se reduce a lo físico, como sustancia o como propiedad
+fisicalismo | Todo lo que existe es físico | Tesis según la cual los estados mentales son o dependen enteramente de estados físicos
+funcionalismo filosófico | Un estado mental se define por lo que hace | Identificación de los estados mentales por su papel causal entre entradas, otros estados y conducta
+reducción | Explicar un nivel con otro más básico | Derivación o explicación de teorías o fenómenos de un nivel a partir de otro inferior
+emergencia | El conjunto tiene propiedades que las partes no tienen solas | Propiedades de un sistema que dependen de la organización de sus componentes
+libre albedrío | La capacidad de elegir | Problema sobre si la acción puede ser libre y responsable en un mundo con causas
+realismo de constructos | Creer que el concepto nombra algo real | Posición según la cual los términos teóricos refieren a entidades o procesos existentes
+@Sistemas teóricos contemporáneos
+sistema teórico | Conjunto ordenado de ideas para explicar la conducta | Marco con supuestos, conceptos, métodos y prácticas coherentes entre sí
+enfoque psicodinámico | Mira conflictos y procesos no conscientes | Tradición que explica la experiencia por motivaciones, defensas y relaciones tempranas
+enfoque contextual | La conducta se entiende en su situación | Tradición conductual que analiza la función de la conducta en su contexto
+enfoque cognitivo | Mira cómo se procesa la información | Tradición que explica la conducta por representaciones y procesos mentales
+enfoque humanista | Pone en el centro a la persona y su sentido | Tradición que subraya experiencia subjetiva, agencia y desarrollo personal
+enfoque sistémico | Mira las relaciones y no solo al individuo | Marco que analiza patrones de interacción en sistemas como la familia
+construccionismo social | El conocimiento se construye entre personas | Posición que sitúa los significados en las prácticas sociales y el lenguaje
+eclecticismo | Tomar piezas de varios enfoques | Uso combinado de técnicas sin unificar sus supuestos, distinto de la integración teórica
+@Historia de la psicología
+presentismo | Juzgar el pasado con ideas de hoy | Error historiográfico que interpreta hechos anteriores según criterios actuales
+fuente primaria | Testimonio directo de la época | Documento producido por los protagonistas o en el momento estudiado
+fuente secundaria | Estudio posterior sobre los hechos | Análisis elaborado a partir de fuentes primarias u otros estudios
+introspección | Mirar la propia experiencia y describirla | Método de los primeros laboratorios para informar contenidos de conciencia entrenadamente
+psicotecnia | Aplicar la psicología a selección y trabajo | Uso temprano de pruebas y técnicas psicológicas en contextos prácticos
+eugenesia | Pretender mejorar a la población por selección humana | Movimiento que justificó políticas coercitivas y discriminatorias con argumentos pseudocientíficos
+profesionalización | Convertirse en una profesión reconocida | Proceso de formación, títulos, organizaciones y regulación de una ocupación
+reflexología | Estudiar la conducta a partir de reflejos | Corriente rusa que buscó una psicología objetiva basada en la fisiología
+@Psicología en América Latina y Chile
+institucionalización de la psicología | Crear carreras, centros y asociaciones | Establecimiento de la disciplina en universidades, servicios y organizaciones
+psicología comunitaria latinoamericana | Trabajar con las comunidades y no solo sobre ellas | Corriente orientada a participación, fortalecimiento y transformación social
+concientización | Entender críticamente la propia situación | Proceso, tomado de Freire, de reflexión y acción sobre las condiciones que oprimen
+opción por las mayorías | Poner primero a quienes más sufren la injusticia | Principio de la psicología de la liberación que orienta temas y prácticas
+reparación psicosocial | Apoyar a víctimas de violencia política | Acciones para restituir dignidad, vínculos y salud tras violaciones de derechos humanos
+colegio profesional | Organización de una profesión | Entidad gremial que promueve estándares y ética según la regulación de cada país
+autorregulación | La profesión se pone sus propias reglas | Mecanismo de normas éticas y control ejercido por los propios pares
+ciencia periférica | Investigar lejos de los centros que dominan | Posición de desventaja en financiamiento, idioma y visibilidad de la producción científica
+@Bases socioculturales de la psicología
+estructura social | Las posiciones y reglas que organizan una sociedad | Patrones relativamente estables de relaciones, recursos y roles
+agencia | Capacidad de actuar y decidir | Posibilidad de las personas de actuar con intención dentro de condiciones dadas
+institución | Forma establecida de hacer las cosas | Conjunto de normas y prácticas duraderas que regulan un ámbito social
+clase social | Posición según recursos y trabajo | Categoría que agrupa posiciones desiguales en lo económico, cultural y simbólico
+etnicidad | Pertenecer a un pueblo con historia compartida | Identificación basada en origen, lengua o prácticas culturales reconocidas
+etnocentrismo | Juzgar a otros con la propia cultura como medida | Tendencia a tomar el grupo propio como criterio de lo normal o correcto
+trabajo de campo | Investigar conviviendo donde ocurren las cosas | Método antropológico de estancia prolongada y observación participante
+individualización | Cada quien debe armar su propia biografía | Proceso moderno que desplaza responsabilidades desde estructuras colectivas al individuo
+@Lectura y escritura científica
+base de datos bibliográfica | Buscador especializado de estudios | Repertorio indexado de publicaciones con campos y filtros de búsqueda
+operador booleano | Palabras que afinan una búsqueda | Y, O y NO usados para combinar o excluir términos
+gestor de referencias | Programa que ordena las fuentes | Software que almacena registros y genera citas en un formato dado
+resumen del artículo | La versión breve del estudio | Síntesis de objetivo, método, resultados y conclusión
+revista depredadora | Publica cobrando sin revisar en serio | Publicación que simula control editorial para obtener pagos de autores
+plagio | Presentar como propio lo ajeno | Apropiación de ideas o textos sin atribución
+autoría | Quién responde por el trabajo | Reconocimiento de una contribución sustantiva con responsabilidad por el contenido
+acceso abierto | Leer sin pagar | Disponibilidad pública de publicaciones con permisos de reutilización
+@Análisis de datos con R y Python
+script | Archivo con las instrucciones del análisis | Programa de texto que ejecuta los pasos de forma repetible
+paquete | Conjunto de funciones que se instala | Unidad distribuible de código que amplía un lenguaje
+marco de datos | Tabla de filas y columnas | Estructura tabular con variables de distintos tipos
+dato perdido | Un valor que falta | Ausencia de observación cuyo mecanismo condiciona el análisis
+datos ordenados | Una fila por caso y una columna por variable | Organización tabular que facilita transformar, modelar y graficar
+control de versiones | Guardar la historia de los cambios | Sistema que registra revisiones y permite comparar y recuperar estados
+semilla aleatoria | Número que permite repetir un azar | Valor inicial de un generador que hace reproducible una simulación
+seudonimización | Cambiar nombres por códigos | Sustitución de identificadores que aún permite reidentificar con una clave separada
+@Investigación cualitativa
+muestreo intencionado | Elegir a quienes pueden aportar más | Selección de casos por su relevancia para la pregunta
+grupo focal | Conversación guiada en grupo | Técnica que produce datos a partir de la interacción entre participantes
+etnografía | Observar y participar para entender un contexto | Estudio prolongado de prácticas y significados en su entorno
+análisis temático | Identificar temas en lo dicho | Método para construir patrones de significado a partir de los datos
+teoría fundamentada | Construir teoría desde los datos | Estrategia de codificación y comparación constante que genera categorías
+codificación cualitativa | Poner etiquetas a fragmentos | Asignación de códigos a segmentos para organizar e interpretar
+reflexividad | Revisar cómo influye quien investiga | Examen explícito de la posición y decisiones del investigador
+triangulación | Mirar lo mismo desde varios ángulos | Contraste de fuentes, métodos o analistas
+@Intervención y evaluación de programas como investigación
+ensayo por conglomerados | Se asignan grupos enteros | Diseño que aleatoriza unidades como escuelas o centros
+grupo control | Con quién se compara | Condición que permite estimar qué habría ocurrido sin la intervención
+placebo | Algo sin el ingrediente que se prueba | Condición que iguala expectativas y contacto sin el componente activo
+lista de espera | Comparar con quienes aún no reciben ayuda | Control que puede inflar el efecto por expectativas y falta de atención
+fidelidad | Aplicar lo que se había planeado | Grado en que la intervención se entrega según su diseño
+evaluación de proceso | Ver cómo se implementó | Estudio de alcance, dosis entregada, fidelidad y mecanismos
+coste-efectividad | Cuánto cuesta cada resultado logrado | Razón entre costes incrementales y efectos incrementales
+sostenibilidad | Que el programa pueda continuar | Capacidad de mantener actividades y beneficios al terminar el apoyo inicial
+@Neurociencia cognitiva y afectiva
+localización funcional | Qué partes participan en cada función | Asignación de funciones a regiones, hoy entendida como redes distribuidas
+red cerebral | Regiones que trabajan juntas | Conjunto de áreas con conectividad estructural o funcional
+inferencia inversa | Deducir lo que alguien piensa por una zona activa | Razonamiento débil que infiere un proceso a partir de la activación
+disociación doble | Dos lesiones con efectos opuestos | Patrón que sugiere separación entre dos funciones
+biomarcador | Señal biológica que se puede medir | Indicador objetivo de un proceso normal, patológico o de respuesta
+cerebro social | Zonas implicadas en entender a otros | Redes asociadas a percepción social, mentalización y empatía
+control cognitivo | Dirigir la conducta según metas | Procesos que sostienen metas y regulan respuestas
+neuromito | Creencia falsa sobre el cerebro | Afirmación errónea presentada con apariencia neurocientífica
+@Psicología evolucionista y comparada
+selección natural | Persisten los rasgos que ayudan a reproducirse | Reproducción diferencial de variantes heredables
+adaptación | Rasgo moldeado por la selección | Característica que se mantiene por su efecto en la aptitud
+exaptación | Rasgo que termina sirviendo para otra cosa | Característica cooptada para una función distinta de la original
+etología | Estudiar la conducta animal en su ambiente | Disciplina que analiza la conducta con enfoque biológico y comparado
+selección de parentesco | Ayudar a parientes favorece genes compartidos | Selección basada en la aptitud inclusiva
+selección sexual | Rasgos que ayudan a conseguir pareja | Selección derivada del éxito diferencial en el apareamiento
+cultura acumulativa | El conocimiento se suma entre generaciones | Transmisión social que permite mejoras progresivas
+antropomorfismo | Atribuir rasgos humanos a otros animales | Interpretación que requiere evidencia antes de aceptarse
+@Psicofisiología
+frecuencia cardíaca | Latidos por minuto | Número de ciclos cardíacos por unidad de tiempo
+variabilidad de la frecuencia cardíaca | Cambios en el intervalo entre latidos | Fluctuación de intervalos asociada a regulación autonómica
+sistema nervioso autónomo | Regula funciones sin voluntad | División que controla vísceras mediante ramas simpática y parasimpática
+electromiografía | Medir la actividad de los músculos | Registro de potenciales eléctricos musculares
+pupilometría | Medir el tamaño de la pupila | Registro de cambios pupilares ligados a luz, esfuerzo y activación
+cortisol | Hormona relacionada con el estrés | Glucocorticoide con ritmo diario usado como indicador endocrino
+artefacto | Ruido que se confunde con señal | Variación del registro ajena al fenómeno medido
+biorretroalimentación | Ver las propias señales para regularlas | Entrenamiento basado en información en tiempo real de una función fisiológica
+@Sueño, ritmos y conciencia
+ritmo circadiano | Ciclo de cerca de 24 horas | Oscilación endógena sincronizada por señales como la luz
+sueño REM | Fase de sueños vívidos | Estado con movimientos oculares rápidos, atonía muscular y EEG activado
+polisomnografía | Estudio completo del sueño | Registro simultáneo de actividad cerebral, ocular, muscular y respiratoria
+actigrafía | Pulsera que estima el sueño | Registro de movimiento usado para inferir patrones de sueño y vigilia
+higiene del sueño | Hábitos que ayudan a dormir | Conjunto de recomendaciones conductuales, insuficiente por sí solo en el insomnio crónico
+cronotipo | Si se es más de mañana o de noche | Preferencia individual en los horarios de sueño y actividad
+hipnosis | Estado de atención enfocada y sugestión | Procedimiento de inducción que aumenta la respuesta a sugerencias
+acceso consciente | Cuando algo se puede informar y usar | Disponibilidad de un contenido para el razonamiento, el informe y la acción
+@Psicofarmacología para psicólogos
+psicofármaco | Medicamento que actúa sobre la mente | Sustancia usada para modificar síntomas psíquicos mediante acción en el sistema nervioso
+farmacodinámica | Lo que el fármaco hace en el cuerpo | Estudio de los mecanismos y efectos en receptores y sistemas
+neurotransmisor | Mensajero entre neuronas | Sustancia liberada en la sinapsis que actúa sobre receptores
+antidepresivo | Medicamento usado en depresión y ansiedad | Grupo de fármacos que modulan sobre todo sistemas monoaminérgicos
+antipsicótico | Medicamento usado en psicosis | Fármacos que actúan principalmente sobre receptores dopaminérgicos
+ansiolítico | Medicamento para la ansiedad aguda | Fármaco sedante; las benzodiacepinas conllevan riesgo de dependencia
+efecto adverso | Efecto no deseado | Respuesta nociva asociada al uso de un medicamento, que debe informarse a quien prescribe
+conflicto de interés | Interés que puede sesgar el juicio | Situación en que un beneficio secundario puede afectar una decisión profesional
+@Análisis de la conducta
+contingencia | Relación entre situación, conducta y consecuencia | Dependencia entre antecedentes, respuesta y eventos que la siguen
+conductismo radical | Filosofía que incluye lo privado como conducta | Posición de Skinner que trata pensamientos y sensaciones como eventos conductuales
+conducta gobernada por reglas | Actuar por lo que se nos dice | Conducta controlada por descripciones verbales de contingencias
+conducta verbal | El lenguaje como conducta | Análisis de la conducta reforzada por la mediación de otras personas
+ley de igualación | Se reparte la conducta según lo que se obtiene | Proporcionalidad entre tasas relativas de respuesta y de reforzamiento
+análisis funcional experimental | Probar para qué sirve una conducta | Manipulación controlada de condiciones para identificar variables que la mantienen
+diseño de caso único | Estudiar a fondo a una persona en fases | Diseño con medición repetida y control intrasujeto
+procedimiento aversivo | Usar algo desagradable para cambiar conducta | Intervención basada en estímulos aversivos, restringida por razones éticas y de derechos
+@Psicolingüística
+fonema | Sonido que distingue palabras | Unidad mínima contrastiva del sistema fonológico
+léxico mental | El diccionario que se tiene en la cabeza | Conocimiento almacenado sobre palabras, sus formas y significados
+priming léxico | Una palabra facilita otra | Cambio en la rapidez de reconocimiento por una presentación previa relacionada
+análisis sintáctico | Armar la estructura de una frase | Proceso de asignar relaciones gramaticales durante la comprensión
+inferencia en la comprensión | Completar lo que el texto no dice | Información derivada para dar coherencia al discurso
+pragmática | Entender lo que se quiere decir en contexto | Estudio del uso del lenguaje y de los significados implícitos
+bilingüismo | Usar dos o más lenguas | Capacidad de usar varias lenguas con distintos grados de dominio
+lengua de señas | Lengua completa que se ve y se hace con el cuerpo | Sistema lingüístico natural visogestual con gramática propia
+@Juicio y toma de decisiones
+modelo normativo | Cómo habría que decidir | Teoría que define la elección coherente según axiomas
+modelo descriptivo | Cómo se decide de hecho | Teoría que explica la conducta de elección observada
+valor esperado | Promedio de lo que se ganaría | Suma de resultados ponderados por su probabilidad
+aversión a la pérdida | Perder pesa más que ganar | Asimetría en la valoración de pérdidas y ganancias respecto de un punto de referencia
+calibración | Que la confianza coincida con los aciertos | Correspondencia entre probabilidades asignadas y frecuencias observadas
+sobreconfianza | Creer saber más de lo que se sabe | Confianza sistemáticamente superior a la exactitud
+descuento temporal | Valorar menos lo que llega tarde | Reducción del valor subjetivo de una recompensa con la demora
+ecología racional | Una regla simple puede ser buena en su ambiente | Ajuste entre un heurístico y la estructura del entorno
+@Psicología del arte, la estética y la música
+estética empírica | Estudiar el gusto con datos | Investigación experimental de las respuestas a obras y formas
+fluidez de procesamiento | Lo fácil de percibir suele gustar más | Facilidad subjetiva de procesar un estímulo que influye en la evaluación
+absorción | Quedar metido en una obra | Implicación atencional y afectiva intensa con una experiencia
+tonalidad | Organización de los sonidos en torno a uno central | Sistema de jerarquías de altura que genera expectativas
+expectativa musical | Anticipar lo que sonará | Predicción basada en regularidades aprendidas, fuente de tensión y resolución
+musicoterapia | Uso terapéutico de la música | Intervención profesional con objetivos y relación terapéutica
+arteterapia | Uso terapéutico de la creación artística | Intervención que emplea procesos artísticos con fines clínicos
+transferencia de aprendizaje musical | Que la música mejore otras habilidades | Generalización de efectos del entrenamiento, con evidencia debatida
+@Psicología perinatal y reproductiva
+salud reproductiva | Bienestar en todo lo relativo a la reproducción | Estado de bienestar y capacidad de decidir sobre la reproducción
+reproducción asistida | Técnicas médicas para lograr un embarazo | Procedimientos que manipulan gametos o embriones
+depresión posparto | Depresión tras el nacimiento | Episodio depresivo en el periodo posterior al parto, distinto de la tristeza transitoria
+tristeza posparto | Sensibilidad breve tras el parto | Labilidad emocional leve y autolimitada de los primeros días
+duelo perinatal | Duelo por una pérdida cercana al nacimiento | Respuesta a la muerte fetal o neonatal, a menudo poco reconocida
+violencia obstétrica | Maltrato en la atención del parto | Trato irrespetuoso o intervenciones sin consentimiento en la atención reproductiva
+vínculo temprano | Lazo que se forma al comienzo | Relación afectiva entre cuidadores y bebé que se construye en el tiempo
+método canguro | Contacto piel con piel en prematuros | Cuidado neonatal con contacto prolongado y apoyo a la alimentación
+@Psicología de la adolescencia
+pubertad | Cambios que llevan a la madurez sexual | Proceso biológico de maduración reproductiva y crecimiento
+desfase puberal | Madurar antes o después que los pares | Diferencia en el momento de la pubertad con efectos psicosociales
+identidad | Respuesta a quién soy | Sentido relativamente coherente de sí mismo construido en relaciones y contextos
+influencia de pares | El efecto de los amigos | Cambios de conducta por normas, modelado y selección entre iguales
+conducta de riesgo | Actos que pueden dañar | Comportamiento con probabilidad de consecuencias adversas para la salud o el desarrollo
+factor protector | Lo que reduce el riesgo | Condición que disminuye la probabilidad de un resultado adverso
+participación cívica | Implicarse en lo común | Actividades dirigidas a influir en la comunidad y la vida pública
+ciudadanía digital | Usar la red con derechos y responsabilidad | Participación informada y segura en entornos digitales
+@Psicogerontología
+envejecimiento | Cambios a lo largo de la vida adulta mayor | Proceso heterogéneo de cambios biológicos, psicológicos y sociales
+edadismo | Discriminar por la edad | Estereotipos, prejuicios y discriminación basados en la edad
+funcionalidad | Poder hacer las actividades de la vida diaria | Capacidad para actividades básicas e instrumentales con o sin apoyo
+sobrecarga del cuidador | Desgaste por cuidar a otra persona | Impacto percibido del cuidado en salud, tiempo y economía
+soledad | Sentirse sin los vínculos deseados | Experiencia subjetiva distinta del aislamiento social objetivo
+aislamiento social | Tener pocos contactos | Escasez objetiva de relaciones y participación
+capacidad para decidir | Poder tomar una decisión concreta | Habilidad de comprender, apreciar, razonar y expresar una elección, evaluada caso a caso
+envejecimiento activo | Seguir participando con salud y seguridad | Marco de la OMS para optimizar salud, participación y seguridad
+@Neurodiversidad y discapacidad
+modelo médico de la discapacidad | La ve como problema de la persona | Enfoque centrado en el déficit y su tratamiento
+modelo social de la discapacidad | La ve en las barreras del entorno | Enfoque que sitúa la discapacidad en la interacción con barreras sociales
+accesibilidad universal | Que todos puedan usar entornos y servicios | Diseño de entornos, productos y servicios utilizables por el mayor número posible
+apoyo para la toma de decisiones | Ayudar a decidir sin decidir por otro | Mecanismos que respetan la voluntad de la persona en el ejercicio de su capacidad
+vida independiente | Decidir sobre la propia vida con apoyos | Derecho a elegir dónde y cómo vivir en la comunidad
+comunicación aumentativa y alternativa | Otras formas de comunicarse | Sistemas y apoyos que complementan o sustituyen el habla
+capacitismo | Discriminar a quienes tienen discapacidad | Valoración de ciertas capacidades como norma que desvaloriza otras
+investigación participativa | Investigar con las personas y no solo sobre ellas | Diseño donde los afectados intervienen en preguntas, métodos e interpretación
+@Psicología política y de la paz
+ideología | Sistema de ideas sobre cómo debe ser la sociedad | Conjunto organizado de creencias y valores políticos
+polarización | Alejamiento entre bandos | Aumento de la distancia en posturas o del rechazo afectivo entre grupos
+identidad política | Sentirse parte de un sector | Identificación social con partidos, causas o posiciones
+confianza institucional | Creer que las instituciones actúan bien | Expectativa de competencia e integridad de organismos públicos
+acción colectiva | Actuar juntos por una causa | Conducta coordinada en nombre de un grupo para cambiar su situación
+memoria colectiva | Lo que un grupo recuerda de su pasado | Representaciones compartidas y transmitidas sobre hechos históricos
+mediación | Un tercero ayuda a acordar | Proceso voluntario facilitado por una parte neutral
+justicia transicional | Responder a graves abusos del pasado | Medidas de verdad, justicia, reparación y garantías de no repetición
+@Psicología de la religión y la espiritualidad
+religiosidad | Vivir una tradición religiosa | Creencias y prácticas ligadas a una comunidad o institución
+espiritualidad | Búsqueda de sentido o trascendencia | Experiencia de conexión y significado, dentro o fuera de una religión
+ritual | Acto repetido con significado | Secuencia pautada de acciones con valor simbólico
+conversión | Cambio profundo de creencias | Transformación de la identidad religiosa o de sentido
+experiencia extraordinaria | Vivencia fuera de lo común | Episodio anómalo o trascendente, que por sí solo no indica trastorno
+lucha religiosa | Conflicto con las propias creencias | Tensión con Dios, con la comunidad o consigo mismo en torno a la fe
+competencia cultural religiosa | Atender respetando creencias | Capacidad de integrar la dimensión religiosa sin imponer ni descartar
+laicidad | Separar religión y Estado | Principio de neutralidad pública que protege la libertad de creencia
+@Psicología de la familia
+ciclo familiar | Etapas por las que pasa una familia | Modelo de transiciones y tareas, que no todas las familias recorren igual
+estilo parental | Forma habitual de criar | Combinación de calidez, exigencia y control
+familia ensamblada | Familia con hijos de uniones anteriores | Hogar que integra vínculos de distintas trayectorias
+límite familiar | Quién participa y cómo en cada relación | Regla implícita que regula la cercanía entre subsistemas
+violencia intrafamiliar | Maltrato dentro de la familia | Violencia física, psicológica, sexual o económica entre miembros o parejas
+transmisión intergeneracional | Lo que pasa de una generación a otra | Continuidad de patrones, recursos o daños, sin ser inevitable
+corresponsabilidad | Repartir los cuidados | Distribución compartida de las tareas y decisiones de cuidado
+familia transnacional | Familia repartida en varios países | Grupo que mantiene vínculos y cuidados a través de fronteras
+@Psicología de género
+género | Lo que cada sociedad asocia a ser hombre, mujer u otra identidad | Dimensión social de normas, roles e identidades
+rol de género | Conducta esperada según el género | Expectativas sociales sobre actividades y rasgos
+estereotipo de género | Idea generalizada sobre un género | Creencia simplificada que atribuye características por género
+identidad de género | Cómo se vive el propio género | Vivencia interna que puede coincidir o no con el sexo asignado al nacer
+sexismo ambivalente | Hostilidad y también trato paternalista | Teoría que distingue sexismo hostil y benevolente
+masculinidades | Formas diversas de ser hombre | Configuraciones de prácticas e identidades masculinas
+brecha de cuidados | Desigual reparto del cuidado | Diferencia en el tiempo dedicado al trabajo no remunerado
+violencia de género | Violencia basada en desigualdades de género | Daño ejercido contra personas por razón de su género
+@Evaluación infantojuvenil
+hito del desarrollo | Logro esperable en una edad | Conducta de referencia con un rango amplio de variación normal
+escala de desarrollo | Instrumento para ver avances en la niñez | Prueba normada de áreas como motricidad, lenguaje y socialización
+acuerdo entre informantes | Cuánto coinciden quienes reportan | Concordancia entre niño, familia y escuela, habitualmente moderada
+observación de juego | Mirar cómo juega | Observación estructurada o libre de conducta e interacción
+evaluación dinámica | Ver cuánto se aprende con ayuda | Evaluación que mide el cambio tras mediación
+evaluación socioemocional | Explorar emociones y relaciones | Valoración de regulación, conducta e interacción social
+informe para la familia | Explicar resultados en palabras claras | Comunicación escrita con fortalezas, necesidades y recomendaciones
+rastreo del desarrollo | Revisión breve para detectar alertas | Cribado que indica la necesidad de evaluación más completa
+@Psicodiagnóstico y formulación
+psicodiagnóstico | Proceso para entender un caso | Evaluación integrada que responde preguntas clínicas con varias fuentes
+hipótesis diagnóstica | Explicación por comprobar | Conjetura que guía qué evaluar y puede descartarse
+diagnóstico diferencial | Distinguir entre explicaciones parecidas | Comparación sistemática de condiciones que comparten manifestaciones
+factores predisponentes | Lo que hacía más vulnerable | Condiciones previas que aumentan la probabilidad del problema
+factores precipitantes | Lo que lo desencadenó | Acontecimientos cercanos al inicio
+factores mantenedores | Lo que lo sostiene | Procesos que perpetúan el problema y suelen ser blanco de intervención
+formulación compartida | Construir la explicación con la persona | Formulación elaborada y revisada colaborativamente
+devolución | Comunicar los resultados | Entrevista en que se explican hallazgos, límites y pasos siguientes
+@Psicopatología infantil y adolescente
+problema internalizante | Malestar hacia dentro | Dimensión de ansiedad, depresión y retraimiento
+problema externalizante | Malestar que se expresa en conducta | Dimensión de oposición, agresión e impulsividad
+señal de alerta del desarrollo | Indicio de que conviene evaluar | Pérdida o retraso marcado de habilidades esperadas
+conducta oposicionista | Desafiar y discutir de forma persistente | Patrón de enfado, desafío y afán de revancha que deteriora
+trauma del desarrollo | Daño por adversidad temprana y repetida | Concepto para efectos de traumas crónicos en la niñez, no es categoría oficial en el DSM
+enuresis | Mojarse cuando ya se esperaba control | Emisión repetida de orina a una edad en que hay control
+desregulación emocional | Dificultad para manejar emociones intensas | Respuestas emocionales desproporcionadas y de difícil recuperación
+continuidad heterotípica | El problema cambia de forma con la edad | Persistencia de una vulnerabilidad con manifestaciones distintas
+@Adicciones
+trastorno por consumo de sustancias | Consumo que se descontrola y daña | Patrón problemático con pérdida de control, deterioro y riesgo
+adicción conductual | Descontrol con una actividad | Patrón persistente como el juego con apuestas, con deterioro
+comorbilidad | Dos problemas a la vez | Coexistencia de trastornos en una misma persona
+intoxicación | Efectos agudos de una sustancia | Alteración reversible por consumo reciente
+recaída en el consumo | Volver al patrón anterior | Retorno al consumo problemático, esperable en procesos crónicos
+entrevista motivacional | Conversar para fortalecer el cambio | Estilo colaborativo que evoca las razones propias para cambiar
+niveles de atención | Intensidad de ayuda según la necesidad | Escalonamiento desde intervención breve hasta tratamiento residencial
+estigma del consumo | Rechazo hacia quien consume | Etiquetas y discriminación que dificultan pedir ayuda
+@Trastornos mentales graves y recuperación
+trastorno mental grave | Condición persistente con gran impacto | Definido por diagnóstico, duración y discapacidad asociada
+rehabilitación psicosocial | Apoyar la vida en la comunidad | Intervenciones para recuperar roles y habilidades
+empleo con apoyo | Conseguir trabajo real y recibir apoyo en él | Modelo de colocación rápida en empleo competitivo con seguimiento
+tratamiento asertivo comunitario | Equipo que va donde está la persona | Atención intensiva, multidisciplinaria y en la comunidad
+remediación cognitiva | Entrenar atención, memoria y planificación | Intervención que busca mejorar cognición y transferirla a la vida diaria
+apoyo entre pares | Ayuda de quien vivió algo similar | Apoyo estructurado prestado por personas con experiencia propia
+coerción | Imponer atención contra la voluntad | Medidas involuntarias, sujetas a garantías legales y de derechos
+continuidad de cuidados | No perder a la persona entre servicios | Coordinación sostenida entre dispositivos y en el tiempo
+@Conducta suicida y prevención
+conducta suicida | Actos relacionados con quitarse la vida | Espectro que incluye ideación, planificación e intento
+factor de riesgo | Algo que aumenta la probabilidad | Condición asociada a mayor riesgo, sin permitir predecir casos
+señal de advertencia | Indicio de peligro cercano | Cambio reciente en lo que se dice o hace que requiere actuar
+plan de seguridad | Pasos acordados para una crisis | Intervención breve que ordena señales, apoyos, contactos y protección del entorno
+restricción de acceso | Dificultar el acceso a medios letales | Medida de salud pública con respaldo preventivo
+posvención | Apoyo tras un suicidio | Acciones dirigidas a quienes resultan afectados
+efecto Papageno | Contar salidas puede proteger | Asociación de relatos de afrontamiento en medios con menor riesgo
+efecto Werther | La difusión irresponsable puede dañar | Aumento de conductas suicidas asociado a ciertas coberturas mediáticas
+@Consejería y acompañamiento psicológico
+consejería | Acompañar decisiones y dificultades | Relación de ayuda centrada en problemas vitales, recursos y desarrollo
+relación de ayuda | Vínculo para apoyar a alguien | Relación con rol, objetivos y límites definidos
+reflejo empático | Devolver lo que se entendió | Intervención que expresa la emoción y el significado captados
+pregunta abierta | Pregunta que invita a contar | Formulación que no se responde solo con sí o no
+enfoque de fortalezas | Partir de lo que la persona puede | Orientación que identifica y moviliza recursos
+transición vital | Cambio importante en la vida | Proceso que modifica roles, rutinas e identidad
+derivación | Enviar a quien puede ayudar mejor | Traspaso informado a otro profesional o servicio
+límite profesional | Hasta dónde llega el rol | Frontera que protege a la persona y define la competencia
+@Psicoterapia de grupo
+factor terapéutico | Lo que ayuda dentro de un grupo | Proceso como universalidad, esperanza o aprendizaje interpersonal
+universalidad | Saber que no se es el único | Factor terapéutico de reconocer experiencias compartidas
+encuadre | Las reglas del espacio | Acuerdos de horario, confidencialidad, roles y participación
+etapas del grupo | Fases que suele recorrer | Modelos de formación, conflicto, cohesión, trabajo y cierre
+coterapia | Dos personas conducen | Conducción compartida de un grupo terapéutico
+grupo psicoeducativo | Grupo para aprender sobre un problema | Intervención estructurada de información y habilidades
+grupo de apoyo mutuo | Personas que se ayudan entre sí | Grupo conducido por pares, sin ser psicoterapia
+chivo expiatorio | Cargar en una persona el malestar del grupo | Fenómeno de atribución desplazada que requiere intervención
+@Psicoterapia con niñas, niños y adolescentes
+alianza con la familia | Trabajar en equipo con los cuidadores | Acuerdo sobre objetivos y tareas con quienes cuidan
+terapia de juego | Usar el juego para ayudar | Intervención que emplea el juego como medio de expresión y cambio
+entrenamiento parental | Enseñar estrategias a los padres | Programa conductual para mejorar la interacción y reducir problemas
+exposición gradual | Acercarse paso a paso a lo temido | Técnica de confrontación planificada y colaborativa
+activación conductual | Retomar actividades que dan sentido | Intervención que aumenta el contacto con reforzadores
+deber de protección | Actuar ante un riesgo grave | Obligación de resguardar al niño aun limitando la confidencialidad
+consentimiento informado | Aceptar sabiendo qué implica | Autorización libre y revocable basada en información comprensible
+terapia centrada en el trauma infantil | Tratar el trauma con la familia | Intervención cognitivo-conductual estructurada con participación de cuidadores
+@Psicología hospitalaria e interconsulta
+psicología de enlace | Trabajar integrada en un servicio médico | Colaboración continua con equipos de salud
+preparación para procedimientos | Explicar y entrenar antes de una intervención | Información y estrategias para reducir malestar
+representación de la enfermedad | Cómo se entiende lo que se tiene | Creencias sobre causa, duración, consecuencias y control
+autocuidado en enfermedad crónica | Manejar la enfermedad día a día | Conductas de seguimiento, monitoreo y decisión del paciente
+malestar asociado a la diabetes | Agobio por manejarla | Respuesta emocional específica a las exigencias de la condición
+síndrome post cuidados intensivos | Secuelas tras la UCI | Alteraciones físicas, cognitivas y psíquicas persistentes
+evaluación pretrasplante | Valorar apoyos y riesgos antes | Evaluación psicosocial de candidatos a trasplante
+comunicación en equipo | Compartir lo necesario para cuidar | Intercambio de información pertinente resguardando confidencialidad
+@Psicología pediátrica
+psicología pediátrica | Psicología de la salud infantil | Campo que estudia e interviene en niñez, enfermedad y familia
+comprensión infantil de la enfermedad | Cómo entiende un niño lo que le pasa | Ideas que cambian con la edad y la experiencia
+dolor pediátrico | Dolor en niños | Experiencia evaluada con instrumentos según edad y con manejo multimodal
+distracción terapéutica | Desviar la atención del dolor o miedo | Estrategia para reducir malestar durante procedimientos
+adherencia familiar | La familia sigue el tratamiento | Cumplimiento compartido entre niño y cuidadores
+hospitalización infantil | Estar internado siendo niño | Experiencia que requiere juego, escuela y presencia de cuidadores
+aula hospitalaria | Escuela dentro del hospital | Servicio educativo para estudiantes hospitalizados
+transición a la atención adulta | Pasar a servicios de adultos | Proceso planificado de traspaso de cuidados
+@Psicooncología y cuidados paliativos
+psicooncología | Psicología aplicada al cáncer | Campo que aborda aspectos psicosociales del cáncer
+malestar emocional | Sufrimiento que interfiere | Experiencia desagradable multifactorial que conviene cribar
+comunicación de malas noticias | Informar algo grave con cuidado | Proceso pautado que atiende información, emociones y preferencias
+cuidados paliativos | Aliviar y acompañar en enfermedad grave | Atención que mejora calidad de vida de pacientes y familias
+sedación paliativa | Disminuir la conciencia ante síntomas intratables | Práctica médica regulada, distinta de la eutanasia
+voluntades anticipadas | Dejar dichas las preferencias | Expresión previa de decisiones para cuando no se pueda decidir
+duelo anticipado | Comenzar a despedirse antes | Reacciones ante una pérdida esperada
+equipo multidisciplinario | Varias profesiones coordinadas | Grupo que integra medicina, enfermería, psicología y apoyo social
+@Rehabilitación neuropsicológica
+objetivo funcional | Meta útil para la vida diaria | Objetivo concreto y medible ligado a la participación
+compensación | Lograr la meta por otra vía | Uso de estrategias o ayudas ante una función afectada
+restitución | Intentar recuperar la función | Entrenamiento dirigido al proceso dañado
+heminegligencia | No atender a un lado del espacio | Déficit atencional contralateral a la lesión, no explicado por visión
+afasia | Alteración del lenguaje por daño cerebral | Trastorno adquirido de comprensión o expresión
+aprendizaje sin errores | Aprender evitando fallos | Técnica que previene respuestas erróneas durante la adquisición
+ayuda externa de memoria | Agenda, alarmas o listas | Dispositivo que compensa fallos mnésicos
+generalización | Que lo aprendido sirva fuera de la sesión | Transferencia a contextos y tareas cotidianas
+@Psicología escolar
+necesidad educativa especial | Requerir apoyos para aprender | Necesidad de recursos adicionales, transitoria o permanente
+apoyos por niveles | Más ayuda a quien más la necesita | Sistema escalonado de prevención e intervención
+plan de apoyo individual | Acuerdo de ayudas para un estudiante | Documento con objetivos, apoyos, responsables y revisión
+educación inclusiva | Una escuela para todos | Enfoque que elimina barreras a la presencia, participación y aprendizaje
+convivencia escolar | Cómo se relacionan en la escuela | Construcción colectiva de relaciones, normas y gestión de conflictos
+acoso escolar | Maltrato repetido entre pares | Agresión intencional, reiterada y con desequilibrio de poder
+vulneración de derechos | Cuando se dañan los derechos de un niño | Situación que obliga a activar protocolos y denuncias según la ley
+contención en crisis escolar | Apoyar a la comunidad tras un hecho grave | Respuesta organizada de primer apoyo y derivación
+@Psicología de la educación superior
+adaptación universitaria | Ajustarse a la vida en la universidad | Proceso académico, social y personal de ingreso
+procrastinación | Postergar aunque perjudique | Demora voluntaria de lo previsto pese a anticipar consecuencias negativas
+aprendizaje autorregulado | Planificar y revisar el propio estudio | Control de metas, estrategias y seguimiento por el estudiante
+abandono universitario | Dejar la carrera | Interrupción de estudios por causas múltiples
+sentido de pertenencia | Sentirse parte | Percepción de aceptación y conexión con la comunidad
+síndrome del impostor | Creer que no se merece estar | Experiencia de duda persistente pese a logros, no es diagnóstico
+ajuste académico | Cambio que permite participar y rendir | Adaptación de acceso o evaluación sin alterar lo esencial
+tutoría | Acompañamiento de estudios | Apoyo académico y orientación por un docente o par
+@Orientación vocacional y de carrera
+orientación vocacional | Ayudar a elegir camino | Proceso de exploración de sí mismo y de opciones
+desarrollo de carrera | Trayectoria a lo largo de la vida | Construcción continua de roles de estudio y trabajo
+intereses vocacionales | Lo que atrae hacer | Preferencias relativamente estables por actividades
+modelo RIASEC | Seis tipos de intereses | Tipología de Holland: realista, investigador, artístico, social, emprendedor y convencional
+autoeficacia vocacional | Confianza para decidir y avanzar | Creencia en la propia capacidad para tareas de carrera
+indecisión vocacional | No saber qué elegir | Dificultad normativa o persistente para decidir
+información ocupacional | Datos sobre trabajos | Información sobre tareas, requisitos y condiciones
+adaptabilidad de carrera | Recursos para afrontar cambios | Preparación, control, curiosidad y confianza ante transiciones
+@Enseñanza y divulgación de la psicología
+resultado de aprendizaje | Lo que se espera que se sepa hacer | Enunciado observable de logro al terminar
+alineamiento constructivo | Que objetivos, actividades y evaluación coincidan | Principio de diseño curricular coherente
+concepción errónea | Idea equivocada arraigada | Creencia previa incompatible con la evidencia
+aprendizaje activo | Aprender haciendo y pensando | Métodos que exigen procesar y aplicar
+evaluación formativa | Evaluar para mejorar | Retroalimentación durante el aprendizaje
+divulgación científica | Explicar ciencia al público | Comunicación accesible que conserva la incertidumbre
+mito psicológico | Creencia popular falsa | Afirmación extendida sin respaldo o contradicha
+alfabetización científica | Entender cómo se sabe algo | Capacidad de evaluar evidencia y fuentes
+@Salud ocupacional y ergonomía
+salud ocupacional | Salud en el trabajo | Campo que protege el bienestar de quienes trabajan
+ergonomía cognitiva | Ajustar tareas a la mente | Diseño que considera percepción, memoria y decisión
+carga mental | Esfuerzo que exige una tarea | Relación entre demandas y recursos cognitivos
+fatiga laboral | Cansancio que afecta el desempeño | Disminución de capacidad por esfuerzo, horario o sueño
+riesgo psicosocial | Condiciones de trabajo que dañan | Aspectos de organización y relaciones que afectan la salud
+protocolo de vigilancia psicosocial | Norma chilena para medir riesgos | Instrumento del Ministerio de Salud para vigilar riesgos psicosociales en el trabajo
+cultura justa | Aprender de errores sin buscar culpables | Sistema que distingue error, riesgo y conducta temeraria
+reintegro laboral | Volver tras una licencia | Retorno planificado con ajustes
+@Desarrollo organizacional y consultoría
+consultoría | Ayuda externa a una organización | Servicio con contrato, diagnóstico, intervención y evaluación
+cliente organizacional | Quien encarga y quienes se ven afectados | Distinción entre contratante, participantes y beneficiarios
+diagnóstico organizacional | Entender qué pasa en la organización | Evaluación sistemática de procesos, estructura y clima
+clima organizacional | Cómo se percibe trabajar ahí | Percepciones compartidas sobre prácticas y ambiente
+gestión del cambio | Acompañar transformaciones | Planificación de comunicación, participación y apoyos
+coaching | Acompañamiento orientado a metas | Proceso de desarrollo, distinto de la psicoterapia
+facilitación | Ayudar a un equipo a trabajar | Conducción del proceso sin decidir el contenido
+confidencialidad de encuestas | Proteger quién respondió qué | Resguardo que impide identificar respuestas individuales
+@Psicología militar, policial y de seguridad
+selección para funciones de riesgo | Elegir a quienes harán tareas peligrosas | Evaluación de requisitos psicológicos ligados a la función
+entrenamiento en estrés | Prepararse para actuar bajo presión | Exposición progresiva a demandas con práctica de habilidades
+toma de decisiones bajo presión | Decidir con poco tiempo | Juicio en condiciones de alta demanda e incertidumbre
+despliegue | Misión fuera del lugar habitual | Periodo operativo con separación y riesgo
+daño moral | Herida por actos contra los propios valores | Sufrimiento por participar, presenciar o no impedir transgresiones morales
+reintegración a la vida civil | Volver a la vida no militar | Transición de roles, vínculos y empleo
+desescalada | Bajar la tensión de una situación | Técnicas de comunicación para reducir el riesgo de violencia
+doble lealtad | Deberes hacia la persona y la institución | Conflicto en que los derechos humanos ponen un límite irrenunciable
+@Psicología criminológica
+criminología | Estudio del delito | Disciplina sobre causas, control y prevención del delito
+trayectoria delictiva | Historia de la conducta delictiva | Patrón de inicio, persistencia y desistimiento
+desistimiento | Dejar de delinquir | Proceso de abandono sostenido de la conducta delictiva
+reincidencia | Volver a delinquir | Nuevo delito tras una intervención o sanción
+victimización | Sufrir un delito | Experiencia de daño, que puede repetirse
+revictimización | Volver a dañar a la víctima en la atención | Daño secundario por instituciones o procedimientos
+prevención situacional | Dificultar la oportunidad | Medidas que aumentan esfuerzo y riesgo de delinquir
+justicia restaurativa | Reparar el daño con diálogo | Proceso voluntario entre afectados para abordar consecuencias
+@Protección de la niñez y justicia
+derechos de la niñez | Derechos propios de niños y niñas | Conjunto reconocido en la Convención sobre los Derechos del Niño
+autonomía progresiva | Decidir más a medida que se crece | Ejercicio de derechos según la evolución de las facultades
+maltrato infantil | Daño o descuido hacia un niño | Violencia física, psicológica, sexual o negligencia
+negligencia | No cubrir necesidades básicas | Omisión persistente de cuidados
+entrevista videograbada | Registrar el relato una vez | Procedimiento especializado que busca evitar repeticiones
+acogimiento | Cuidado por otra familia o residencia | Medida temporal de protección
+adopción | Crear una filiación nueva | Procedimiento legal que establece vínculo de hijo
+trabajo intersectorial | Coordinar varias instituciones | Articulación entre salud, educación, justicia y protección
+@Pueblos indígenas e interculturalidad en salud
+pueblos originarios | Pueblos anteriores al Estado | Colectivos con identidad, territorio y cultura propios y derechos reconocidos
+interculturalidad | Relación respetuosa entre culturas | Diálogo en condiciones que reconocen asimetrías
+medicina indígena | Saberes y prácticas propios de salud | Sistemas de atención con agentes y concepciones de cada pueblo
+machi | Autoridad espiritual y de sanación mapuche | Agente de salud tradicional del pueblo mapuche
+küme mongen | Buen vivir mapuche | Concepción de equilibrio entre personas, comunidad y entorno
+trauma histórico | Daño colectivo transmitido | Efectos acumulados de violencia y despojo sobre generaciones
+consulta indígena | Consultar antes de decidir lo que les afecta | Obligación derivada del Convenio 169 de la OIT
+soberanía de los datos | El pueblo decide sobre su información | Derecho colectivo sobre recolección y uso de datos
+@Intervención y facilitación de grupos
+taller | Encuentro para trabajar un objetivo | Dispositivo grupal breve con actividades planificadas
+detección de necesidades | Averiguar qué hace falta | Diagnóstico participativo previo al diseño
+técnica participativa | Actividad que involucra a todos | Procedimiento que produce reflexión desde la experiencia
+rol de facilitación | Cuidar el proceso del grupo | Función de encuadrar, activar, contener y sintetizar
+resistencia | Reticencia a participar o cambiar | Señal que puede expresar desconfianza, temor o desacuerdo legítimo
+acuerdo de convivencia | Reglas construidas entre todos | Normas explícitas de participación y cuidado
+cierre | Recoger lo trabajado | Momento de síntesis, evaluación y despedida
+evaluación de un taller | Ver si sirvió | Medición de satisfacción, aprendizaje y aplicación
+@Salud mental y políticas públicas
+política pública | Lo que el Estado decide hacer ante un problema | Conjunto de decisiones, recursos e instrumentos
+red de salud mental | Servicios coordinados | Dispositivos por niveles de complejidad en un territorio
+brecha de tratamiento | Quienes necesitan y no reciben ayuda | Diferencia entre prevalencia y atención efectiva
+determinantes sociales de la salud | Condiciones de vida que influyen en la salud | Circunstancias sociales y económicas que distribuyen riesgos
+promoción de la salud | Fortalecer el bienestar | Acciones que aumentan el control sobre la salud
+prevención | Evitar o reducir problemas | Intervenciones universales, selectivas o indicadas
+tamizaje poblacional | Revisar a muchos para detectar | Cribado que solo se justifica si hay respuesta disponible
+participación de usuarios | Que opinen quienes usan los servicios | Intervención de usuarios en diseño y evaluación
+@Psicología ambiental y del tránsito
+psicología ambiental | Personas y sus entornos | Estudio de la relación recíproca entre conducta y ambiente
+entorno restaurador | Lugar que ayuda a recuperarse | Ambiente que reduce estrés y fatiga atencional
+hacinamiento | Sentir que falta espacio | Experiencia de densidad que excede lo tolerable
+apego al lugar | Vínculo con un sitio | Lazo afectivo e identitario con un entorno
+conducta proambiental | Actos que cuidan el ambiente | Comportamiento que reduce impacto o protege
+percepción del riesgo | Cuán peligroso se siente algo | Juicio subjetivo sobre probabilidad y gravedad
+distracción al conducir | Atender a otra cosa al manejar | Desvío de recursos visuales, manuales o cognitivos
+seguridad vial sistémica | Diseñar para que los errores no maten | Enfoque que reparte la responsabilidad en vías, vehículos, normas y usuarios
+@Psicología de los medios y la comunicación
+efectos de los medios | Cómo influye lo que se consume | Cambios en cognición, emoción o conducta asociados a la exposición
+agenda setting | Los medios señalan de qué hablar | Influencia en la importancia percibida de los temas
+transporte narrativo | Meterse en una historia | Absorción que puede modificar actitudes
+relación parasocial | Sentir cercanía con quien no nos conoce | Vínculo unilateral con figuras mediáticas
+desinformación | Información falsa difundida a propósito | Contenido falso creado o compartido para engañar
+evitación de noticias | Dejar de informarse por malestar | Reducción deliberada de la exposición informativa
+comunicación de riesgo | Informar peligros con claridad | Intercambio que apoya decisiones ante amenazas
+confianza en la ciencia | Creer en sus procesos | Disposición basada en competencia, integridad y transparencia percibidas
+@Práctica profesional y supervisión
+competencia profesional | Saber hacer bien y con criterio | Integración de conocimientos, habilidades y actitudes aplicada al rol
+registro clínico | Lo que se anota de una atención | Documento confidencial, veraz y protegido por la ley
+informe psicológico | Documento con resultados y conclusiones | Comunicación técnica que responde un propósito y declara sus límites
+práctica deliberada | Entrenar habilidades con retroalimentación | Ejercicio dirigido a debilidades concretas
+telepsicología | Atender a distancia | Prestación de servicios mediante tecnologías, con resguardos propios
+incidente crítico | Hecho que obliga a revisar la práctica | Situación significativa usada para aprender y corregir
+autocuidado profesional | Cuidarse para poder atender | Acciones personales y organizacionales contra el desgaste
+honorarios | Pago por el servicio | Retribución acordada e informada de antemano
+@Habilidades profesionales e interpersonales
+escucha reflexiva | Escuchar y devolver lo entendido | Respuesta que comprueba la comprensión
+observación descriptiva | Anotar lo visto sin interpretarlo | Registro de conducta separado de inferencias
+asertividad | Decir lo propio con respeto | Expresión directa de necesidades y límites sin agredir
+retroalimentación | Información para mejorar | Comentario específico sobre conductas observables y sus efectos
+conversación difícil | Hablar de algo tenso | Diálogo preparado sobre desacuerdos o noticias incómodas
+trabajo en equipo | Cooperar hacia una meta | Coordinación con roles, información compartida y confianza
+punto ciego del sesgo | Ver sesgos ajenos y no los propios | Tendencia a creerse menos sesgado que los demás
+oratoria | Exponer ante un público | Comunicación oral organizada según audiencia y propósito
+@Proyecto integrador final
+pregunta de proyecto | Lo que se quiere responder | Interrogante delimitada y contestable
+revisión de la literatura | Ver qué se sabe | Búsqueda y síntesis crítica de estudios previos
+plan de ética | Cómo se protege a las personas | Previsión de riesgos, consentimiento y datos
+comité de ética | Grupo que revisa una investigación | Órgano independiente que evalúa la protección de participantes
+plan de análisis | Cómo se analizarán los datos | Decisiones analíticas definidas antes de verlos
+datos simulados | Datos inventados para practicar | Datos generados artificialmente y declarados como tales
+limitación | Lo que el estudio no puede afirmar | Restricción del diseño o la muestra que acota conclusiones
+defensa | Presentar y responder preguntas | Exposición argumentada del proyecto ante evaluadores
