@@ -491,7 +491,7 @@ def main():
     bs = c.programa()
     mods = c.modulos(bs)
     escritas = [(m, cl) for m in mods for cl in m["clases"] if cl["escrita"]]
-    for carpeta in ["curriculum", "assets/clases", "assets/modulos", "assets/bloques", "glosario", "casos", "laboratorios", "evaluaciones"]:
+    for carpeta in ["curriculum", "assets/docs", "assets/rutas", "assets/clases", "assets/modulos", "assets/bloques", "glosario", "casos", "laboratorios", "evaluaciones"]:
         for viejo in (c.RAIZ / carpeta).rglob("*"):
             if viejo.is_file():
                 viejo.unlink()
