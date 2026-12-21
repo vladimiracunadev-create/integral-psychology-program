@@ -30,10 +30,10 @@ Apoyar en desastres, duelo y situaciones críticas sin causar daño.
 | 4 | [4.11 Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
 | 5 | [8.1 Conceptos de psicopatología](../curriculum/modulos/08-01-conceptos-de-psicopatologia/README.md) | Qué es un trastorno, modelos, DSM y CIE, epidemiología, factores de riesgo, formulación |
 | 6 | [8.4 Ansiedad, obsesiones y trauma](../curriculum/modulos/08-04-ansiedad-obsesiones-y-trauma/README.md) | Fobias, pánico, ansiedad generalizada, TOC, estrés postraumático, disociación, duelo |
-| 7 | [14.4 Psicología comunitaria](../curriculum/modulos/14-04-psicologia-comunitaria/README.md) | Modelo ecológico, redes, participación, prevención, evaluación de programas |
-| 8 | [14.7 Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md) | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta |
-| 9 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
-| 10 | [8.9 Conducta suicida y prevención](../curriculum/modulos/08-09-conducta-suicida-y-prevencion/README.md) | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios *(en preparación)* |
+| 7 | [8.9 Conducta suicida y prevención](../curriculum/modulos/08-09-conducta-suicida-y-prevencion/README.md) | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios *(en preparación)* |
+| 8 | [14.4 Psicología comunitaria](../curriculum/modulos/14-04-psicologia-comunitaria/README.md) | Modelo ecológico, redes, participación, prevención, evaluación de programas |
+| 9 | [14.7 Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md) | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta |
+| 10 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

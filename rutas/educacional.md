@@ -29,20 +29,20 @@ Aplicar la psicología al aprendizaje, la inclusión y la convivencia.
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
 | 4 | [4.2 Atención](../curriculum/modulos/04-02-atencion/README.md) | Selección, búsqueda visual, ceguera inatencional, automatización, control, multitarea, pantallas |
 | 5 | [4.3 Aprendizaje](../curriculum/modulos/04-03-aprendizaje/README.md) | Habituación, condicionamiento clásico y operante, extinción, hábitos, aprendizaje observacional |
-| 6 | [4.5 Memoria](../curriculum/modulos/04-05-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
-| 7 | [4.9 Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) | Teorías de la inteligencia, CI, herencia y ambiente, efecto Flynn, sesgo, creatividad |
-| 8 | [4.11 Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
-| 9 | [5.2 Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
-| 10 | [5.5 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
-| 11 | [11.1 Psicología educacional](../curriculum/modulos/11-01-psicologia-educacional/README.md) | Aprendizaje en el aula, motivación, lectura, inclusión, acoso, neuromitos |
-| 12 | [17.3 Pseudociencia y mitos](../curriculum/modulos/17-03-pseudociencia-y-mitos/README.md) | Señales de alerta, grafología, neuromitos, polígrafo, terapias dañinas, corregir mitos |
-| 13 | [11.4 Orientación vocacional y de carrera](../curriculum/modulos/11-04-orientacion-vocacional-y-de-carrera/README.md) | Intereses, valores, autoeficacia, decisión de carrera, transición al trabajo *(en preparación)* |
-| 14 | [11.3 Psicología de la educación superior](../curriculum/modulos/11-03-psicologia-de-la-educacion-superior/README.md) | Adaptación, aprendizaje universitario, procrastinación, salud mental, permanencia *(en preparación)* |
-| 15 | [5.7 Neurodiversidad y discapacidad](../curriculum/modulos/05-07-neurodiversidad-y-discapacidad/README.md) | Modelos de discapacidad, neurodiversidad, apoyos, vida independiente, accesibilidad *(en preparación)* |
-| 16 | [11.2 Psicología escolar](../curriculum/modulos/11-02-psicologia-escolar/README.md) | El trabajo del psicólogo en la escuela: evaluación, apoyos, convivencia, riesgo, familias e integración escolar *(en preparación)* |
+| 6 | [4.4 Análisis de la conducta](../curriculum/modulos/04-04-analisis-de-la-conducta/README.md) | Ciencia de la conducta, funciones y contingencias, diseños de caso único, conducta verbal, aplicaciones y debates éticos *(en preparación)* |
+| 7 | [4.5 Memoria](../curriculum/modulos/04-05-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
+| 8 | [4.9 Inteligencia y creatividad](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) | Teorías de la inteligencia, CI, herencia y ambiente, efecto Flynn, sesgo, creatividad |
+| 9 | [4.11 Emoción y motivación](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
+| 10 | [5.2 Desarrollo infantil](../curriculum/modulos/05-02-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
+| 11 | [5.5 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
+| 12 | [5.7 Neurodiversidad y discapacidad](../curriculum/modulos/05-07-neurodiversidad-y-discapacidad/README.md) | Modelos de discapacidad, neurodiversidad, apoyos, vida independiente, accesibilidad *(en preparación)* |
+| 13 | [11.1 Psicología educacional](../curriculum/modulos/11-01-psicologia-educacional/README.md) | Aprendizaje en el aula, motivación, lectura, inclusión, acoso, neuromitos |
+| 14 | [11.2 Psicología escolar](../curriculum/modulos/11-02-psicologia-escolar/README.md) | El trabajo del psicólogo en la escuela: evaluación, apoyos, convivencia, riesgo, familias e integración escolar *(en preparación)* |
+| 15 | [11.3 Psicología de la educación superior](../curriculum/modulos/11-03-psicologia-de-la-educacion-superior/README.md) | Adaptación, aprendizaje universitario, procrastinación, salud mental, permanencia *(en preparación)* |
+| 16 | [11.4 Orientación vocacional y de carrera](../curriculum/modulos/11-04-orientacion-vocacional-y-de-carrera/README.md) | Intereses, valores, autoeficacia, decisión de carrera, transición al trabajo *(en preparación)* |
 | 17 | [11.5 Enseñanza y divulgación de la psicología](../curriculum/modulos/11-05-ensenanza-y-divulgacion-de-la-psicologia/README.md) | Enseñar psicología, diseñar cursos, evaluar aprendizajes y comunicar al público sin deformar la evidencia *(en preparación)* |
-| 18 | [4.4 Análisis de la conducta](../curriculum/modulos/04-04-analisis-de-la-conducta/README.md) | Ciencia de la conducta, funciones y contingencias, diseños de caso único, conducta verbal, aplicaciones y debates éticos *(en preparación)* |
-| 19 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
+| 18 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
+| 19 | [17.3 Pseudociencia y mitos](../curriculum/modulos/17-03-pseudociencia-y-mitos/README.md) | Señales de alerta, grafología, neuromitos, polígrafo, terapias dañinas, corregir mitos |
 
 ## 🏁 Proyecto final de la ruta
 

@@ -28,13 +28,13 @@ Comprender envejecimiento, cognición y bienestar en la vejez.
 | 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
 | 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
 | 4 | [4.5 Memoria](../curriculum/modulos/04-05-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
-| 5 | [5.5 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
-| 6 | [5.3 Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md) | Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura |
-| 7 | [8.7 Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos |
-| 8 | [10.1 Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica |
-| 9 | [10.5 Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md) | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación |
-| 10 | [10.8 Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
-| 11 | [5.6 Psicogerontología](../curriculum/modulos/05-06-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
+| 5 | [5.3 Apego y relaciones](../curriculum/modulos/05-03-apego-y-relaciones/README.md) | Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura |
+| 6 | [5.5 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
+| 7 | [5.6 Psicogerontología](../curriculum/modulos/05-06-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
+| 8 | [8.7 Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos |
+| 9 | [10.1 Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica |
+| 10 | [10.5 Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md) | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación |
+| 11 | [10.8 Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
 | 12 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta

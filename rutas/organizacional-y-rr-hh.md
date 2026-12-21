@@ -34,10 +34,10 @@ Trabajar selección, desempeño, liderazgo y salud laboral con rigor.
 | 8 | [7.1 Fundamentos de psicometría](../curriculum/modulos/07-01-fundamentos-de-psicometria/README.md) | Constructos, ítems, teoría clásica, fiabilidad, validez, normas, puntos de corte |
 | 9 | [12.1 Selección y desempeño](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) | Análisis de puestos, selección, capacitación, desempeño, motivación, equipos |
 | 10 | [12.2 Liderazgo, clima y salud en el trabajo](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) | Liderazgo, cultura, estrés y desgaste, acoso, cambio, trabajo remoto, algoritmos |
-| 11 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
-| 12 | [12.3 Salud ocupacional y ergonomía](../curriculum/modulos/12-03-salud-ocupacional-y-ergonomia/README.md) | Factores humanos, carga, turnos, riesgos psicosociales, accidentes, retorno laboral *(en preparación)* |
-| 13 | [12.4 Desarrollo organizacional y consultoría](../curriculum/modulos/12-04-desarrollo-organizacional-y-consultoria/README.md) | Diagnóstico, clima, diseño de intervenciones, facilitación, coaching, ética *(en preparación)* |
-| 14 | [12.5 Psicología militar, policial y de seguridad](../curriculum/modulos/12-05-psicologia-militar-policial-y-de-seguridad/README.md) | Selección, estrés operacional, decisiones bajo presión, salud mental de funcionarios, familias y límites éticos *(en preparación)* |
+| 11 | [12.3 Salud ocupacional y ergonomía](../curriculum/modulos/12-03-salud-ocupacional-y-ergonomia/README.md) | Factores humanos, carga, turnos, riesgos psicosociales, accidentes, retorno laboral *(en preparación)* |
+| 12 | [12.4 Desarrollo organizacional y consultoría](../curriculum/modulos/12-04-desarrollo-organizacional-y-consultoria/README.md) | Diagnóstico, clima, diseño de intervenciones, facilitación, coaching, ética *(en preparación)* |
+| 13 | [12.5 Psicología militar, policial y de seguridad](../curriculum/modulos/12-05-psicologia-militar-policial-y-de-seguridad/README.md) | Selección, estrés operacional, decisiones bajo presión, salud mental de funcionarios, familias y límites éticos *(en preparación)* |
+| 14 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

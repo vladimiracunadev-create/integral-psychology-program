@@ -34,9 +34,9 @@ Conocer el aporte psicológico a la justicia y sus límites.
 | 8 | [8.7 Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos |
 | 9 | [13.1 Psicología del testimonio](../curriculum/modulos/13-01-psicologia-del-testimonio/README.md) | Memoria de testigos, entrevistas, reconocimiento, engaño, confesiones, victimología |
 | 10 | [13.2 Peritaje forense](../curriculum/modulos/13-02-peritaje-forense/README.md) | Informe pericial, imputabilidad, riesgo, cuidado de hijos, justicia juvenil, prisión, reinserción |
-| 11 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
-| 12 | [13.3 Psicología criminológica](../curriculum/modulos/13-03-psicologia-criminologica/README.md) | Teorías del delito, trayectorias, violencia, delitos sexuales, cibercrimen, prevención *(en preparación)* |
-| 13 | [13.4 Protección de la niñez y justicia](../curriculum/modulos/13-04-proteccion-de-la-ninez-y-justicia/README.md) | Sistema de protección, maltrato, acogimiento, adopción, tribunales de familia *(en preparación)* |
+| 11 | [13.3 Psicología criminológica](../curriculum/modulos/13-03-psicologia-criminologica/README.md) | Teorías del delito, trayectorias, violencia, delitos sexuales, cibercrimen, prevención *(en preparación)* |
+| 12 | [13.4 Protección de la niñez y justicia](../curriculum/modulos/13-04-proteccion-de-la-ninez-y-justicia/README.md) | Sistema de protección, maltrato, acogimiento, adopción, tribunales de familia *(en preparación)* |
+| 13 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

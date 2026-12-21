@@ -25,20 +25,20 @@ Diseñar, medir y sintetizar evidencia.
 | Paso | Módulo | Contenido |
 |---:|---|---|
 | 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
-| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
-| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
-| 4 | [7.1 Fundamentos de psicometría](../curriculum/modulos/07-01-fundamentos-de-psicometria/README.md) | Constructos, ítems, teoría clásica, fiabilidad, validez, normas, puntos de corte |
-| 5 | [7.2 Modelos de medida](../curriculum/modulos/07-02-modelos-de-medida/README.md) | Análisis factorial, Rasch y TRI, tests adaptativos, sesgo, invarianza, adaptación cultural |
-| 6 | [7.4 Pruebas psicológicas](../curriculum/modulos/07-04-pruebas-psicologicas/README.md) | Inteligencia, personalidad, síntomas, proyectivas, neuropsicología, equidad |
-| 7 | [17.2 Crisis de replicación](../curriculum/modulos/17-02-crisis-de-replicacion/README.md) | Replicaciones, p-hacking, potencia, fraude, preinscripción, medición e incentivos |
-| 8 | [2.6 Métodos avanzados y causalidad](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) | Inferencia causal, grafos, cuasiexperimentos, metaanálisis, ecuaciones estructurales, modelos bayesianos |
-| 9 | [17.6 Integración experta](../curriculum/modulos/17-06-integracion-experta/README.md) | Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia |
-| 10 | [2.5 Investigación cualitativa](../curriculum/modulos/02-05-investigacion-cualitativa/README.md) | Entrevistas, grupos focales, etnografía, análisis temático, teoría fundamentada, discurso, calidad *(en preparación)* |
-| 11 | [2.1 Lectura y escritura científica](../curriculum/modulos/02-01-lectura-y-escritura-cientifica/README.md) | Buscar, leer y criticar artículos, gestores, informe, normas de citación, autoría, uso de IA *(en preparación)* |
-| 12 | [2.4 Análisis de datos con R y Python](../curriculum/modulos/02-04-analisis-de-datos-con-r-y-python/README.md) | Proyecto reproducible, importar y limpiar, gráficos, informes, regresión y factorial en la práctica *(en preparación)* |
-| 13 | [2.7 Intervención y evaluación de programas como investigación](../curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md) | Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, coste y efectividad *(en preparación)* |
-| 14 | [17.7 Proyecto integrador final](../curriculum/modulos/17-07-proyecto-integrador-final/README.md) | Pregunta, revisión, ética, diseño, análisis, informe, defensa *(en preparación)* |
-| 15 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
+| 2 | [2.1 Lectura y escritura científica](../curriculum/modulos/02-01-lectura-y-escritura-cientifica/README.md) | Buscar, leer y criticar artículos, gestores, informe, normas de citación, autoría, uso de IA *(en preparación)* |
+| 3 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 4 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 5 | [2.4 Análisis de datos con R y Python](../curriculum/modulos/02-04-analisis-de-datos-con-r-y-python/README.md) | Proyecto reproducible, importar y limpiar, gráficos, informes, regresión y factorial en la práctica *(en preparación)* |
+| 6 | [2.5 Investigación cualitativa](../curriculum/modulos/02-05-investigacion-cualitativa/README.md) | Entrevistas, grupos focales, etnografía, análisis temático, teoría fundamentada, discurso, calidad *(en preparación)* |
+| 7 | [2.6 Métodos avanzados y causalidad](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) | Inferencia causal, grafos, cuasiexperimentos, metaanálisis, ecuaciones estructurales, modelos bayesianos |
+| 8 | [2.7 Intervención y evaluación de programas como investigación](../curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md) | Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, coste y efectividad *(en preparación)* |
+| 9 | [7.1 Fundamentos de psicometría](../curriculum/modulos/07-01-fundamentos-de-psicometria/README.md) | Constructos, ítems, teoría clásica, fiabilidad, validez, normas, puntos de corte |
+| 10 | [7.2 Modelos de medida](../curriculum/modulos/07-02-modelos-de-medida/README.md) | Análisis factorial, Rasch y TRI, tests adaptativos, sesgo, invarianza, adaptación cultural |
+| 11 | [7.4 Pruebas psicológicas](../curriculum/modulos/07-04-pruebas-psicologicas/README.md) | Inteligencia, personalidad, síntomas, proyectivas, neuropsicología, equidad |
+| 12 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
+| 13 | [17.2 Crisis de replicación](../curriculum/modulos/17-02-crisis-de-replicacion/README.md) | Replicaciones, p-hacking, potencia, fraude, preinscripción, medición e incentivos |
+| 14 | [17.6 Integración experta](../curriculum/modulos/17-06-integracion-experta/README.md) | Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia |
+| 15 | [17.7 Proyecto integrador final](../curriculum/modulos/17-07-proyecto-integrador-final/README.md) | Pregunta, revisión, ética, diseño, análisis, informe, defensa *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

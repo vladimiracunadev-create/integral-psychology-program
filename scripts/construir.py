@@ -367,6 +367,7 @@ def rutas(bs):
     for nombre, para_que, nums, producto in RUTAS:
         s = c.slug(nombre)
         sub = [por_parte[n] for n in nums] + [por_nombre[x] for x in EXTRA.get(nombre, [])]
+        sub.sort(key=todos.index)
         ruta = f"rutas/{s}.md"
         c.escribir(f"assets/rutas/{s}.svg", f.ruta(nombre, sub))
         cuerpo = (f"![Ruta {nombre}](../assets/rutas/{s}.svg)\n\n## 🎯 Para qué sirve\n\n{para_que}\n\n## 🧭 Recorrido\n\n"
