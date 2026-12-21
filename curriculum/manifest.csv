@@ -33,31 +33,55 @@ clase,bloque,modulo,titulo,pregunta,estado,evidencia,archivo
 01.02.10,"Fundamentos, historia y epistemología",Filosofía de la mente y epistemología,Laboratorio: Filosofía de la mente y epistemología,,PLANIFICADA,,
 01.02.11,"Fundamentos, historia y epistemología",Filosofía de la mente y epistemología,Evaluación aplicada: Filosofía de la mente y epistemología,,PLANIFICADA,,
 01.02.12,"Fundamentos, historia y epistemología",Filosofía de la mente y epistemología,Integración: Filosofía de la mente y epistemología,,PLANIFICADA,,
-01.03.01,"Fundamentos, historia y epistemología",Historia de la psicología,Cómo se escribe la historia de una disciplina,,PLANIFICADA,,
-01.03.02,"Fundamentos, historia y epistemología",Historia de la psicología,Filosofías de la mente antes del laboratorio,,PLANIFICADA,,
-01.03.03,"Fundamentos, historia y epistemología",Historia de la psicología,Los laboratorios fuera de Alemania,,PLANIFICADA,,
-01.03.04,"Fundamentos, historia y epistemología",Historia de la psicología,Las escuelas europeas,,PLANIFICADA,,
-01.03.05,"Fundamentos, historia y epistemología",Historia de la psicología,El auge estadounidense,,PLANIFICADA,,
-01.03.06,"Fundamentos, historia y epistemología",Historia de la psicología,La psicología soviética,,PLANIFICADA,,
-01.03.07,"Fundamentos, historia y epistemología",Historia de la psicología,"Psicometría, eugenesia y usos sociales",,PLANIFICADA,,
-01.03.08,"Fundamentos, historia y epistemología",Historia de la psicología,La profesionalización de la clínica,,PLANIFICADA,,
-01.03.09,"Fundamentos, historia y epistemología",Historia de la psicología,Mujeres en la historia de la psicología,,PLANIFICADA,,
-01.03.10,"Fundamentos, historia y epistemología",Historia de la psicología,Guerras mundiales y expansión aplicada,,PLANIFICADA,,
-01.03.11,"Fundamentos, historia y epistemología",Historia de la psicología,Leer una fuente histórica,,PLANIFICADA,,
-01.03.12,"Fundamentos, historia y epistemología",Historia de la psicología,Laboratorio: Historia de la psicología,,PLANIFICADA,,
-01.03.13,"Fundamentos, historia y epistemología",Historia de la psicología,Evaluación aplicada: Historia de la psicología,,PLANIFICADA,,
-01.03.14,"Fundamentos, historia y epistemología",Historia de la psicología,Integración: Historia de la psicología,,PLANIFICADA,,
-01.04.01,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Primeros laboratorios en la región,,PLANIFICADA,,
-01.04.02,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Orígenes de la psicología en Chile,,PLANIFICADA,,
-01.04.03,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Formación universitaria chilena,,PLANIFICADA,,
-01.04.04,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Dictaduras y derechos humanos en el Cono Sur,,PLANIFICADA,,
-01.04.05,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Psicología de la liberación,,PLANIFICADA,,
-01.04.06,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Colegios profesionales y regulación,,PLANIFICADA,,
-01.04.07,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Salud mental en las políticas chilenas,,PLANIFICADA,,
-01.04.08,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Producción científica regional y sus barreras,,PLANIFICADA,,
-01.04.09,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Laboratorio: Psicología en América Latina y Chile,,PLANIFICADA,,
-01.04.10,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Evaluación aplicada: Psicología en América Latina y Chile,,PLANIFICADA,,
-01.04.11,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Integración: Psicología en América Latina y Chile,,PLANIFICADA,,
+01.03.01,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Qué es un sistema teórico en psicología,,PLANIFICADA,,
+01.03.02,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,La tradición psicodinámica hoy,,PLANIFICADA,,
+01.03.03,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,La tradición conductual y contextual,,PLANIFICADA,,
+01.03.04,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,La tradición cognitiva,,PLANIFICADA,,
+01.03.05,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,La tradición humanista y existencial,,PLANIFICADA,,
+01.03.06,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Pensamiento sistémico y relacional,,PLANIFICADA,,
+01.03.07,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Constructivismo y construccionismo social,,PLANIFICADA,,
+01.03.08,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Enfoques socioculturales,,PLANIFICADA,,
+01.03.09,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Comparar teorías sin caricaturas,,PLANIFICADA,,
+01.03.10,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Integración y eclecticismo,,PLANIFICADA,,
+01.03.11,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Laboratorio: Sistemas teóricos contemporáneos,,PLANIFICADA,,
+01.03.12,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Evaluación aplicada: Sistemas teóricos contemporáneos,,PLANIFICADA,,
+01.03.13,"Fundamentos, historia y epistemología",Sistemas teóricos contemporáneos,Integración: Sistemas teóricos contemporáneos,,PLANIFICADA,,
+01.04.01,"Fundamentos, historia y epistemología",Historia de la psicología,Cómo se escribe la historia de una disciplina,,PLANIFICADA,,
+01.04.02,"Fundamentos, historia y epistemología",Historia de la psicología,Filosofías de la mente antes del laboratorio,,PLANIFICADA,,
+01.04.03,"Fundamentos, historia y epistemología",Historia de la psicología,Los laboratorios fuera de Alemania,,PLANIFICADA,,
+01.04.04,"Fundamentos, historia y epistemología",Historia de la psicología,Las escuelas europeas,,PLANIFICADA,,
+01.04.05,"Fundamentos, historia y epistemología",Historia de la psicología,El auge estadounidense,,PLANIFICADA,,
+01.04.06,"Fundamentos, historia y epistemología",Historia de la psicología,La psicología soviética,,PLANIFICADA,,
+01.04.07,"Fundamentos, historia y epistemología",Historia de la psicología,"Psicometría, eugenesia y usos sociales",,PLANIFICADA,,
+01.04.08,"Fundamentos, historia y epistemología",Historia de la psicología,La profesionalización de la clínica,,PLANIFICADA,,
+01.04.09,"Fundamentos, historia y epistemología",Historia de la psicología,Mujeres en la historia de la psicología,,PLANIFICADA,,
+01.04.10,"Fundamentos, historia y epistemología",Historia de la psicología,Guerras mundiales y expansión aplicada,,PLANIFICADA,,
+01.04.11,"Fundamentos, historia y epistemología",Historia de la psicología,Leer una fuente histórica,,PLANIFICADA,,
+01.04.12,"Fundamentos, historia y epistemología",Historia de la psicología,Laboratorio: Historia de la psicología,,PLANIFICADA,,
+01.04.13,"Fundamentos, historia y epistemología",Historia de la psicología,Evaluación aplicada: Historia de la psicología,,PLANIFICADA,,
+01.04.14,"Fundamentos, historia y epistemología",Historia de la psicología,Integración: Historia de la psicología,,PLANIFICADA,,
+01.05.01,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Primeros laboratorios en la región,,PLANIFICADA,,
+01.05.02,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Orígenes de la psicología en Chile,,PLANIFICADA,,
+01.05.03,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Formación universitaria chilena,,PLANIFICADA,,
+01.05.04,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Dictaduras y derechos humanos en el Cono Sur,,PLANIFICADA,,
+01.05.05,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Psicología de la liberación,,PLANIFICADA,,
+01.05.06,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Colegios profesionales y regulación,,PLANIFICADA,,
+01.05.07,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Salud mental en las políticas chilenas,,PLANIFICADA,,
+01.05.08,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Producción científica regional y sus barreras,,PLANIFICADA,,
+01.05.09,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Laboratorio: Psicología en América Latina y Chile,,PLANIFICADA,,
+01.05.10,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Evaluación aplicada: Psicología en América Latina y Chile,,PLANIFICADA,,
+01.05.11,"Fundamentos, historia y epistemología",Psicología en América Latina y Chile,Integración: Psicología en América Latina y Chile,,PLANIFICADA,,
+01.06.01,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Por qué la psicología necesita las ciencias sociales,,PLANIFICADA,,
+01.06.02,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Estructura social y agencia,,PLANIFICADA,,
+01.06.03,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Socialización e instituciones,,PLANIFICADA,,
+01.06.04,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,"Clase, género y etnicidad",,PLANIFICADA,,
+01.06.05,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Antropología y trabajo de campo,,PLANIFICADA,,
+01.06.06,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,"Modernidad, individualización y vida cotidiana",,PLANIFICADA,,
+01.06.07,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Lenguaje y construcción de la realidad,,PLANIFICADA,,
+01.06.08,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Cambio social en Chile,,PLANIFICADA,,
+01.06.09,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Laboratorio: Bases socioculturales de la psicología,,PLANIFICADA,,
+01.06.10,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Evaluación aplicada: Bases socioculturales de la psicología,,PLANIFICADA,,
+01.06.11,"Fundamentos, historia y epistemología",Bases socioculturales de la psicología,Integración: Bases socioculturales de la psicología,,PLANIFICADA,,
 02.01.01,"Método, datos y comunicación científica",Lectura y escritura científica,Buscar en bases de datos,,PLANIFICADA,,
 02.01.02,"Método, datos y comunicación científica",Lectura y escritura científica,Gestores de referencias,,PLANIFICADA,,
 02.01.03,"Método, datos y comunicación científica",Lectura y escritura científica,Leer un artículo por secciones,,PLANIFICADA,,
@@ -121,9 +145,11 @@ clase,bloque,modulo,titulo,pregunta,estado,evidencia,archivo
 02.03.23,"Método, datos y comunicación científica",Estadística psicológica,Datos perdidos,,PLANIFICADA,,
 02.03.24,"Método, datos y comunicación científica",Estadística psicológica,Remuestreo,,PLANIFICADA,,
 02.03.25,"Método, datos y comunicación científica",Estadística psicológica,Elegir el análisis según la pregunta,,PLANIFICADA,,
-02.03.26,"Método, datos y comunicación científica",Estadística psicológica,Laboratorio: análisis reproducible de principio a fin,¿Puede otra persona rehacer exactamente tu análisis?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/02-03-estadistica-psicologica/26.md
-02.03.27,"Método, datos y comunicación científica",Estadística psicológica,Evaluación aplicada: auditar los resultados de un informe,¿Las cifras presentadas sostienen las conclusiones redactadas?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/02-03-estadistica-psicologica/27.md
-02.03.28,"Método, datos y comunicación científica",Estadística psicológica,Síntesis: de la pregunta al modelo y al relato honesto,¿Cómo elegir un análisis y comunicarlo sin exagerar ni ocultar?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/02-03-estadistica-psicologica/28.md
+02.03.26,"Método, datos y comunicación científica",Estadística psicológica,Análisis multivariado de la varianza y discriminante,,PLANIFICADA,,
+02.03.27,"Método, datos y comunicación científica",Estadística psicológica,Conglomerados y reducción de dimensiones,,PLANIFICADA,,
+02.03.28,"Método, datos y comunicación científica",Estadística psicológica,Laboratorio: análisis reproducible de principio a fin,¿Puede otra persona rehacer exactamente tu análisis?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/02-03-estadistica-psicologica/28.md
+02.03.29,"Método, datos y comunicación científica",Estadística psicológica,Evaluación aplicada: auditar los resultados de un informe,¿Las cifras presentadas sostienen las conclusiones redactadas?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/02-03-estadistica-psicologica/29.md
+02.03.30,"Método, datos y comunicación científica",Estadística psicológica,Síntesis: de la pregunta al modelo y al relato honesto,¿Cómo elegir un análisis y comunicarlo sin exagerar ni ocultar?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/02-03-estadistica-psicologica/30.md
 02.04.01,"Método, datos y comunicación científica",Análisis de datos con R y Python,Proyecto reproducible,,PLANIFICADA,,
 02.04.02,"Método, datos y comunicación científica",Análisis de datos con R y Python,Primeros pasos en R,,PLANIFICADA,,
 02.04.03,"Método, datos y comunicación científica",Análisis de datos con R y Python,Primeros pasos en Python,,PLANIFICADA,,
@@ -191,9 +217,11 @@ clase,bloque,modulo,titulo,pregunta,estado,evidencia,archivo
 02.07.07,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Guías de reporte,,PLANIFICADA,,
 02.07.08,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Evaluación de proceso,,PLANIFICADA,,
 02.07.09,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Coste y efectividad,,PLANIFICADA,,
-02.07.10,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Laboratorio: Intervención y evaluación de programas como investigación,,PLANIFICADA,,
-02.07.11,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Evaluación aplicada: Intervención y evaluación de programas como investigación,,PLANIFICADA,,
-02.07.12,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Integración: Intervención y evaluación de programas como investigación,,PLANIFICADA,,
+02.07.10,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Diseñar un proyecto de intervención psicosocial,,PLANIFICADA,,
+02.07.11,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,"Presupuesto, sostenibilidad y rendición de cuentas",,PLANIFICADA,,
+02.07.12,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Laboratorio: Intervención y evaluación de programas como investigación,,PLANIFICADA,,
+02.07.13,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Evaluación aplicada: Intervención y evaluación de programas como investigación,,PLANIFICADA,,
+02.07.14,"Método, datos y comunicación científica",Intervención y evaluación de programas como investigación,Integración: Intervención y evaluación de programas como investigación,,PLANIFICADA,,
 03.01.01,Bases biológicas y neurociencia,Neurona y sistema nervioso,La neurona y la doctrina neuronal,¿Cuál es la unidad celular del sistema nervioso y cómo se organiza?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/03-01-neurona-y-sistema-nervioso/01.md
 03.01.02,Bases biológicas y neurociencia,Neurona y sistema nervioso,"Glía, mielina y barrera hematoencefálica",¿Qué hacen las células no neuronales por el funcionamiento cerebral?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/03-01-neurona-y-sistema-nervioso/02.md
 03.01.03,Bases biológicas y neurociencia,Neurona y sistema nervioso,Potencial de reposo y gradientes iónicos,¿Por qué una neurona en reposo almacena energía eléctrica?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/03-01-neurona-y-sistema-nervioso/03.md
@@ -238,64 +266,78 @@ clase,bloque,modulo,titulo,pregunta,estado,evidencia,archivo
 03.02.20,Bases biológicas y neurociencia,"Genética, neuroimagen, sueño y conciencia",Laboratorio: cronobiología con datos repetidos,¿Qué puede decir un diario de sueño sobre ritmos y alerta?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/03-02-genetica-neuroimagen-sueno-y-conciencia/20.md
 03.02.21,Bases biológicas y neurociencia,"Genética, neuroimagen, sueño y conciencia",Evaluación aplicada: auditar una promesa genética y cerebral,¿Puedes detectar cuándo la biología se usa como adorno o como sentencia?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/03-02-genetica-neuroimagen-sueno-y-conciencia/21.md
 03.02.22,Bases biológicas y neurociencia,"Genética, neuroimagen, sueño y conciencia",Síntesis: del gen a la experiencia consciente,"¿Cómo se articulan herencia, cerebro, ritmos y conciencia sin saltos injustificados?",GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/03-02-genetica-neuroimagen-sueno-y-conciencia/22.md
-03.03.01,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Selección natural y adaptación,,PLANIFICADA,,
-03.03.02,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Las cuatro preguntas de Tinbergen,,PLANIFICADA,,
-03.03.03,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Etología,,PLANIFICADA,,
-03.03.04,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Cognición animal,,PLANIFICADA,,
-03.03.05,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Aprendizaje social animal,,PLANIFICADA,,
-03.03.06,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Comunicación animal,,PLANIFICADA,,
-03.03.07,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Cooperación y parentesco,,PLANIFICADA,,
-03.03.08,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Selección sexual y sus debates,,PLANIFICADA,,
-03.03.09,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Emociones en otras especies,,PLANIFICADA,,
-03.03.10,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Evolución del lenguaje,,PLANIFICADA,,
-03.03.11,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Cultura acumulativa,,PLANIFICADA,,
-03.03.12,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Críticas a las explicaciones adaptativas,,PLANIFICADA,,
-03.03.13,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Ética con animales,,PLANIFICADA,,
-03.03.14,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Laboratorio: Psicología evolucionista y comparada,,PLANIFICADA,,
-03.03.15,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Evaluación aplicada: Psicología evolucionista y comparada,,PLANIFICADA,,
-03.03.16,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Integración: Psicología evolucionista y comparada,,PLANIFICADA,,
-03.04.01,Bases biológicas y neurociencia,Psicofisiología,Qué se puede medir del cuerpo,,PLANIFICADA,,
-03.04.02,Bases biológicas y neurociencia,Psicofisiología,Actividad electrodérmica,,PLANIFICADA,,
-03.04.03,Bases biológicas y neurociencia,Psicofisiología,Ritmo cardíaco y variabilidad,,PLANIFICADA,,
-03.04.04,Bases biológicas y neurociencia,Psicofisiología,Respiración,,PLANIFICADA,,
-03.04.05,Bases biológicas y neurociencia,Psicofisiología,Electromiografía,,PLANIFICADA,,
-03.04.06,Bases biológicas y neurociencia,Psicofisiología,Movimientos oculares y pupila,,PLANIFICADA,,
-03.04.07,Bases biológicas y neurociencia,Psicofisiología,Hormonas como medida,,PLANIFICADA,,
-03.04.08,Bases biológicas y neurociencia,Psicofisiología,Potenciales relacionados con eventos,,PLANIFICADA,,
-03.04.09,Bases biológicas y neurociencia,Psicofisiología,Artefactos y calidad de señal,,PLANIFICADA,,
-03.04.10,Bases biológicas y neurociencia,Psicofisiología,Inferir estados desde señales,,PLANIFICADA,,
-03.04.11,Bases biológicas y neurociencia,Psicofisiología,Biorretroalimentación y sus aplicaciones,,PLANIFICADA,,
-03.04.12,Bases biológicas y neurociencia,Psicofisiología,Laboratorio: Psicofisiología,,PLANIFICADA,,
-03.04.13,Bases biológicas y neurociencia,Psicofisiología,Evaluación aplicada: Psicofisiología,,PLANIFICADA,,
-03.04.14,Bases biológicas y neurociencia,Psicofisiología,Integración: Psicofisiología,,PLANIFICADA,,
-03.05.01,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Medir el sueño,,PLANIFICADA,,
-03.05.02,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Regulación homeostática y circadiana,,PLANIFICADA,,
-03.05.03,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Sueño a lo largo de la vida,,PLANIFICADA,,
-03.05.04,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Trabajo por turnos,,PLANIFICADA,,
-03.05.05,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Sueño y salud mental,,PLANIFICADA,,
-03.05.06,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Conciencia y teorías actuales,,PLANIFICADA,,
-03.05.07,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Estados meditativos e hipnosis,,PLANIFICADA,,
-03.05.08,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Sustancias y conciencia,,PLANIFICADA,,
-03.05.09,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia","Laboratorio: Sueño, ritmos y conciencia",,PLANIFICADA,,
-03.05.10,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia","Evaluación aplicada: Sueño, ritmos y conciencia",,PLANIFICADA,,
-03.05.11,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia","Integración: Sueño, ritmos y conciencia",,PLANIFICADA,,
-03.06.01,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Qué necesita saber quien no prescribe,,PLANIFICADA,,
-03.06.02,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Farmacocinética básica,,PLANIFICADA,,
-03.06.03,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Receptores y neurotransmisión,,PLANIFICADA,,
-03.06.04,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Antidepresivos,,PLANIFICADA,,
-03.06.05,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Ansiolíticos e hipnóticos,,PLANIFICADA,,
-03.06.06,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Antipsicóticos,,PLANIFICADA,,
-03.06.07,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Estabilizadores del ánimo,,PLANIFICADA,,
-03.06.08,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Fármacos para el TDAH,,PLANIFICADA,,
-03.06.09,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Fármacos para demencias,,PLANIFICADA,,
-03.06.10,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Fármacos en adicciones,,PLANIFICADA,,
-03.06.11,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Efectos adversos que reconocer,,PLANIFICADA,,
-03.06.12,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Adherencia y creencias,,PLANIFICADA,,
-03.06.13,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Psicoterapia y fármacos combinados,,PLANIFICADA,,
-03.06.14,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Publicidad y conflictos de interés,,PLANIFICADA,,
-03.06.15,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Laboratorio: Psicofarmacología para psicólogos,,PLANIFICADA,,
-03.06.16,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Evaluación aplicada: Psicofarmacología para psicólogos,,PLANIFICADA,,
-03.06.17,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Integración: Psicofarmacología para psicólogos,,PLANIFICADA,,
+03.03.01,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Qué intenta explicar la neurociencia cognitiva,,PLANIFICADA,,
+03.03.02,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Mapear funciones sin frenología,,PLANIFICADA,,
+03.03.03,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Percepción y cerebro predictivo,,PLANIFICADA,,
+03.03.04,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Sistemas de memoria,,PLANIFICADA,,
+03.03.05,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Redes del lenguaje,,PLANIFICADA,,
+03.03.06,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Control ejecutivo,,PLANIFICADA,,
+03.03.07,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Valoración y recompensa,,PLANIFICADA,,
+03.03.08,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Circuitos de la emoción,,PLANIFICADA,,
+03.03.09,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,El cerebro social,,PLANIFICADA,,
+03.03.10,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Neurociencia clínica y sus biomarcadores,,PLANIFICADA,,
+03.03.11,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Neuroeducación y neuroderecho: límites,,PLANIFICADA,,
+03.03.12,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Laboratorio: Neurociencia cognitiva y afectiva,,PLANIFICADA,,
+03.03.13,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Evaluación aplicada: Neurociencia cognitiva y afectiva,,PLANIFICADA,,
+03.03.14,Bases biológicas y neurociencia,Neurociencia cognitiva y afectiva,Integración: Neurociencia cognitiva y afectiva,,PLANIFICADA,,
+03.04.01,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Selección natural y adaptación,,PLANIFICADA,,
+03.04.02,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Las cuatro preguntas de Tinbergen,,PLANIFICADA,,
+03.04.03,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Etología,,PLANIFICADA,,
+03.04.04,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Cognición animal,,PLANIFICADA,,
+03.04.05,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Aprendizaje social animal,,PLANIFICADA,,
+03.04.06,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Comunicación animal,,PLANIFICADA,,
+03.04.07,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Cooperación y parentesco,,PLANIFICADA,,
+03.04.08,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Selección sexual y sus debates,,PLANIFICADA,,
+03.04.09,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Emociones en otras especies,,PLANIFICADA,,
+03.04.10,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Evolución del lenguaje,,PLANIFICADA,,
+03.04.11,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Cultura acumulativa,,PLANIFICADA,,
+03.04.12,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Críticas a las explicaciones adaptativas,,PLANIFICADA,,
+03.04.13,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Ética con animales,,PLANIFICADA,,
+03.04.14,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Laboratorio: Psicología evolucionista y comparada,,PLANIFICADA,,
+03.04.15,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Evaluación aplicada: Psicología evolucionista y comparada,,PLANIFICADA,,
+03.04.16,Bases biológicas y neurociencia,Psicología evolucionista y comparada,Integración: Psicología evolucionista y comparada,,PLANIFICADA,,
+03.05.01,Bases biológicas y neurociencia,Psicofisiología,Qué se puede medir del cuerpo,,PLANIFICADA,,
+03.05.02,Bases biológicas y neurociencia,Psicofisiología,Actividad electrodérmica,,PLANIFICADA,,
+03.05.03,Bases biológicas y neurociencia,Psicofisiología,Ritmo cardíaco y variabilidad,,PLANIFICADA,,
+03.05.04,Bases biológicas y neurociencia,Psicofisiología,Respiración,,PLANIFICADA,,
+03.05.05,Bases biológicas y neurociencia,Psicofisiología,Electromiografía,,PLANIFICADA,,
+03.05.06,Bases biológicas y neurociencia,Psicofisiología,Movimientos oculares y pupila,,PLANIFICADA,,
+03.05.07,Bases biológicas y neurociencia,Psicofisiología,Hormonas como medida,,PLANIFICADA,,
+03.05.08,Bases biológicas y neurociencia,Psicofisiología,Potenciales relacionados con eventos,,PLANIFICADA,,
+03.05.09,Bases biológicas y neurociencia,Psicofisiología,Artefactos y calidad de señal,,PLANIFICADA,,
+03.05.10,Bases biológicas y neurociencia,Psicofisiología,Inferir estados desde señales,,PLANIFICADA,,
+03.05.11,Bases biológicas y neurociencia,Psicofisiología,Biorretroalimentación y sus aplicaciones,,PLANIFICADA,,
+03.05.12,Bases biológicas y neurociencia,Psicofisiología,Laboratorio: Psicofisiología,,PLANIFICADA,,
+03.05.13,Bases biológicas y neurociencia,Psicofisiología,Evaluación aplicada: Psicofisiología,,PLANIFICADA,,
+03.05.14,Bases biológicas y neurociencia,Psicofisiología,Integración: Psicofisiología,,PLANIFICADA,,
+03.06.01,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Medir el sueño,,PLANIFICADA,,
+03.06.02,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Regulación homeostática y circadiana,,PLANIFICADA,,
+03.06.03,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Sueño a lo largo de la vida,,PLANIFICADA,,
+03.06.04,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Trabajo por turnos,,PLANIFICADA,,
+03.06.05,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Sueño y salud mental,,PLANIFICADA,,
+03.06.06,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Conciencia y teorías actuales,,PLANIFICADA,,
+03.06.07,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Estados meditativos e hipnosis,,PLANIFICADA,,
+03.06.08,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia",Sustancias y conciencia,,PLANIFICADA,,
+03.06.09,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia","Laboratorio: Sueño, ritmos y conciencia",,PLANIFICADA,,
+03.06.10,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia","Evaluación aplicada: Sueño, ritmos y conciencia",,PLANIFICADA,,
+03.06.11,Bases biológicas y neurociencia,"Sueño, ritmos y conciencia","Integración: Sueño, ritmos y conciencia",,PLANIFICADA,,
+03.07.01,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Qué necesita saber quien no prescribe,,PLANIFICADA,,
+03.07.02,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Farmacocinética básica,,PLANIFICADA,,
+03.07.03,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Receptores y neurotransmisión,,PLANIFICADA,,
+03.07.04,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Antidepresivos,,PLANIFICADA,,
+03.07.05,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Ansiolíticos e hipnóticos,,PLANIFICADA,,
+03.07.06,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Antipsicóticos,,PLANIFICADA,,
+03.07.07,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Estabilizadores del ánimo,,PLANIFICADA,,
+03.07.08,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Fármacos para el TDAH,,PLANIFICADA,,
+03.07.09,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Fármacos para demencias,,PLANIFICADA,,
+03.07.10,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Fármacos en adicciones,,PLANIFICADA,,
+03.07.11,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Efectos adversos que reconocer,,PLANIFICADA,,
+03.07.12,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Adherencia y creencias,,PLANIFICADA,,
+03.07.13,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Psicoterapia y fármacos combinados,,PLANIFICADA,,
+03.07.14,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Publicidad y conflictos de interés,,PLANIFICADA,,
+03.07.15,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Laboratorio: Psicofarmacología para psicólogos,,PLANIFICADA,,
+03.07.16,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Evaluación aplicada: Psicofarmacología para psicólogos,,PLANIFICADA,,
+03.07.17,Bases biológicas y neurociencia,Psicofarmacología para psicólogos,Integración: Psicofarmacología para psicólogos,,PLANIFICADA,,
 04.01.01,Procesos psicológicos,Sensación y percepción,"Sensación, percepción y transducción",¿Cómo se convierte la energía del ambiente en experiencia?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/04-01-sensacion-y-percepcion/01.md
 04.01.02,Procesos psicológicos,Sensación y percepción,"Umbrales, adaptación y psicofísica",¿Qué cambios logra detectar un sistema sensorial?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/04-01-sensacion-y-percepcion/02.md
 04.01.03,Procesos psicológicos,Sensación y percepción,Teoría de detección de señales,¿Cómo separar la capacidad de percibir de la disposición a responder?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/04-01-sensacion-y-percepcion/03.md
@@ -1701,55 +1743,68 @@ clase,bloque,modulo,titulo,pregunta,estado,evidencia,archivo
 14.04.20,"Comunidad, crisis, cultura y sociedad",Psicología comunitaria,Laboratorio de diagnóstico y diseño participativo,¿Cómo construir una intervención pertinente desde el inicio?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-04-psicologia-comunitaria/20.md
 14.04.21,"Comunidad, crisis, cultura y sociedad",Psicología comunitaria,Evaluación aplicada de un programa barrial,¿Qué decidir cuando los resultados son mixtos?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-04-psicologia-comunitaria/21.md
 14.04.22,"Comunidad, crisis, cultura y sociedad",Psicología comunitaria,Integración: actuar con la comunidad y rendir cuentas,"¿Cómo unir evidencia, participación y justicia en una práctica coherente?",GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-04-psicologia-comunitaria/22.md
-14.05.01,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Modelos de atención,,PLANIFICADA,,
-14.05.02,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Atención primaria,,PLANIFICADA,,
-14.05.03,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Red de salud mental en Chile,,PLANIFICADA,,
-14.05.04,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Derechos de las personas usuarias,,PLANIFICADA,,
-14.05.05,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Participación de usuarios,,PLANIFICADA,,
-14.05.06,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Cobertura y brechas,,PLANIFICADA,,
-14.05.07,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Tamizaje poblacional,,PLANIFICADA,,
-14.05.08,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Promoción,,PLANIFICADA,,
-14.05.09,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Evaluar una política,,PLANIFICADA,,
-14.05.10,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Laboratorio: Salud mental y políticas públicas,,PLANIFICADA,,
-14.05.11,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Evaluación aplicada: Salud mental y políticas públicas,,PLANIFICADA,,
-14.05.12,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Integración: Salud mental y políticas públicas,,PLANIFICADA,,
-14.06.01,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Qué convierte un suceso en una crisis,¿Por qué un mismo acontecimiento desorganiza a unas personas y no a otras?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/01.md
-14.06.02,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,El abanico de reacciones tras un golpe grave,¿Qué respuestas son esperables en los primeros días y semanas?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-06-crisis-y-emergencias/02.md
-14.06.03,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Trayectorias de resiliencia y recuperación,¿Cómo evoluciona el funcionamiento después de la adversidad?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/03.md
-14.06.04,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Recursos que se pierden y que se protegen,¿Por qué las pérdidas materiales y sociales pesan tanto en la salud mental?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/04.md
-14.06.05,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Factores que aumentan o amortiguan el riesgo,¿Quién tiene más probabilidad de presentar problemas persistentes?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-06-crisis-y-emergencias/05.md
-14.06.06,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Primeros auxilios psicológicos,¿Cómo acompañar en las primeras horas sin hacer daño?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-06-crisis-y-emergencias/06.md
-14.06.07,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Cinco principios para la intervención temprana,¿Qué objetivos comunes deberían guiar la respuesta tras un desastre?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-06-crisis-y-emergencias/07.md
-14.06.08,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,La pirámide de apoyo psicosocial,¿Cómo organizar apoyos de distinta intensidad para una población?,GUIA_DESARROLLADA,MARCO-NORMATIVO,curriculum/modulos/14-06-crisis-y-emergencias/08.md
-14.06.09,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Por qué se abandonó el debriefing obligatorio,¿Qué enseña la historia del debriefing sobre intervenir con buenas intenciones?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-06-crisis-y-emergencias/09.md
-14.06.10,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Intervención en crisis individual,¿Qué pasos ordenan una conversación con alguien desbordado?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-06-crisis-y-emergencias/10.md
-14.06.11,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Riesgo suicida en contextos de crisis,"¿Cómo preguntar, proteger y derivar de manera responsable?",GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-06-crisis-y-emergencias/11.md
-14.06.12,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Trastornos relacionados con el trauma tras una emergencia,¿Cuándo el malestar requiere evaluación clínica?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/12.md
-14.06.13,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Tratamientos focalizados cuando hay un trastorno,¿Qué intervenciones tienen respaldo para el estrés postraumático?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-06-crisis-y-emergencias/13.md
-14.06.14,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,"Duelo, rituales y pérdidas sin cierre",¿Cómo acompañar la pérdida sin imponer un guion?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/14.md
-14.06.15,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Niñez y adolescencia en emergencias,¿Cómo cambian las necesidades según la etapa del desarrollo?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/15.md
-14.06.16,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Conducta colectiva y comunicación de riesgo,¿Qué hace la gente en una emergencia y cómo debe informársele?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/16.md
-14.06.17,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,El cuidado de quienes responden,¿Cómo proteger la salud mental de los equipos de emergencia?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/17.md
-14.06.18,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Protocolos de emergencia en Chile,,PLANIFICADA,,
-14.06.19,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,"Incendios, terremotos y aluviones",,PLANIFICADA,,
-14.06.20,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Plan escalonado para una comunidad inundada,¿Cómo convertir los principios en un plan verificable?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-06-crisis-y-emergencias/20.md
-14.06.21,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Valoración de una respuesta ante un accidente en una fábrica,"¿Qué se hizo bien, qué dañó y cómo saberlo?",GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-06-crisis-y-emergencias/21.md
-14.06.22,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,De la alarma a la reconstrucción: integrar la respuesta,"¿Cómo articular preparación, apoyo inmediato, atención clínica y recuperación?",GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-06-crisis-y-emergencias/22.md
-14.07.01,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Personas y entornos,,PLANIFICADA,,
-14.07.02,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Percepción ambiental,,PLANIFICADA,,
-14.07.03,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Entornos restauradores,,PLANIFICADA,,
-14.07.04,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Densidad y ruido,,PLANIFICADA,,
-14.07.05,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Conducta proambiental,,PLANIFICADA,,
-14.07.06,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Riesgo climático,,PLANIFICADA,,
-14.07.07,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Factores humanos al conducir,,PLANIFICADA,,
-14.07.08,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Fatiga y distracción,,PLANIFICADA,,
-14.07.09,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Normas viales,,PLANIFICADA,,
-14.07.10,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Intervenciones de seguridad,,PLANIFICADA,,
-14.07.11,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Conservación y relación con la naturaleza,,PLANIFICADA,,
-14.07.12,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,"Población, urbanización y hacinamiento",,PLANIFICADA,,
-14.07.13,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Laboratorio: Psicología ambiental y del tránsito,,PLANIFICADA,,
-14.07.14,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Evaluación aplicada: Psicología ambiental y del tránsito,,PLANIFICADA,,
-14.07.15,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Integración: Psicología ambiental y del tránsito,,PLANIFICADA,,
+14.05.01,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Grupos que no son psicoterapia,,PLANIFICADA,,
+14.05.02,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Diagnosticar la necesidad de un taller,,PLANIFICADA,,
+14.05.03,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Diseñar objetivos y actividades,,PLANIFICADA,,
+14.05.04,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Roles de quien facilita,,PLANIFICADA,,
+14.05.05,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Técnicas participativas,,PLANIFICADA,,
+14.05.06,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Manejar el conflicto y la resistencia,,PLANIFICADA,,
+14.05.07,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Trabajar con organizaciones sociales,,PLANIFICADA,,
+14.05.08,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Talleres en escuelas y empresas,,PLANIFICADA,,
+14.05.09,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Cuidar a quienes participan,,PLANIFICADA,,
+14.05.10,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Evaluar un taller,,PLANIFICADA,,
+14.05.11,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Laboratorio: Intervención y facilitación de grupos,,PLANIFICADA,,
+14.05.12,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Evaluación aplicada: Intervención y facilitación de grupos,,PLANIFICADA,,
+14.05.13,"Comunidad, crisis, cultura y sociedad",Intervención y facilitación de grupos,Integración: Intervención y facilitación de grupos,,PLANIFICADA,,
+14.06.01,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Modelos de atención,,PLANIFICADA,,
+14.06.02,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Atención primaria,,PLANIFICADA,,
+14.06.03,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Red de salud mental en Chile,,PLANIFICADA,,
+14.06.04,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Derechos de las personas usuarias,,PLANIFICADA,,
+14.06.05,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Participación de usuarios,,PLANIFICADA,,
+14.06.06,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Cobertura y brechas,,PLANIFICADA,,
+14.06.07,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Tamizaje poblacional,,PLANIFICADA,,
+14.06.08,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Promoción,,PLANIFICADA,,
+14.06.09,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Evaluar una política,,PLANIFICADA,,
+14.06.10,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Laboratorio: Salud mental y políticas públicas,,PLANIFICADA,,
+14.06.11,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Evaluación aplicada: Salud mental y políticas públicas,,PLANIFICADA,,
+14.06.12,"Comunidad, crisis, cultura y sociedad",Salud mental y políticas públicas,Integración: Salud mental y políticas públicas,,PLANIFICADA,,
+14.07.01,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Qué convierte un suceso en una crisis,¿Por qué un mismo acontecimiento desorganiza a unas personas y no a otras?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/01.md
+14.07.02,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,El abanico de reacciones tras un golpe grave,¿Qué respuestas son esperables en los primeros días y semanas?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-07-crisis-y-emergencias/02.md
+14.07.03,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Trayectorias de resiliencia y recuperación,¿Cómo evoluciona el funcionamiento después de la adversidad?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/03.md
+14.07.04,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Recursos que se pierden y que se protegen,¿Por qué las pérdidas materiales y sociales pesan tanto en la salud mental?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/04.md
+14.07.05,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Factores que aumentan o amortiguan el riesgo,¿Quién tiene más probabilidad de presentar problemas persistentes?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-07-crisis-y-emergencias/05.md
+14.07.06,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Primeros auxilios psicológicos,¿Cómo acompañar en las primeras horas sin hacer daño?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-07-crisis-y-emergencias/06.md
+14.07.07,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Cinco principios para la intervención temprana,¿Qué objetivos comunes deberían guiar la respuesta tras un desastre?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-07-crisis-y-emergencias/07.md
+14.07.08,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,La pirámide de apoyo psicosocial,¿Cómo organizar apoyos de distinta intensidad para una población?,GUIA_DESARROLLADA,MARCO-NORMATIVO,curriculum/modulos/14-07-crisis-y-emergencias/08.md
+14.07.09,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Por qué se abandonó el debriefing obligatorio,¿Qué enseña la historia del debriefing sobre intervenir con buenas intenciones?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-07-crisis-y-emergencias/09.md
+14.07.10,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Intervención en crisis individual,¿Qué pasos ordenan una conversación con alguien desbordado?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-07-crisis-y-emergencias/10.md
+14.07.11,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Riesgo suicida en contextos de crisis,"¿Cómo preguntar, proteger y derivar de manera responsable?",GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-07-crisis-y-emergencias/11.md
+14.07.12,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Trastornos relacionados con el trauma tras una emergencia,¿Cuándo el malestar requiere evaluación clínica?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/12.md
+14.07.13,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Tratamientos focalizados cuando hay un trastorno,¿Qué intervenciones tienen respaldo para el estrés postraumático?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/14-07-crisis-y-emergencias/13.md
+14.07.14,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,"Duelo, rituales y pérdidas sin cierre",¿Cómo acompañar la pérdida sin imponer un guion?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/14.md
+14.07.15,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Niñez y adolescencia en emergencias,¿Cómo cambian las necesidades según la etapa del desarrollo?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/15.md
+14.07.16,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Conducta colectiva y comunicación de riesgo,¿Qué hace la gente en una emergencia y cómo debe informársele?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/16.md
+14.07.17,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,El cuidado de quienes responden,¿Cómo proteger la salud mental de los equipos de emergencia?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/17.md
+14.07.18,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Protocolos de emergencia en Chile,,PLANIFICADA,,
+14.07.19,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,"Incendios, terremotos y aluviones",,PLANIFICADA,,
+14.07.20,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Plan escalonado para una comunidad inundada,¿Cómo convertir los principios en un plan verificable?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-07-crisis-y-emergencias/20.md
+14.07.21,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,Valoración de una respuesta ante un accidente en una fábrica,"¿Qué se hizo bien, qué dañó y cómo saberlo?",GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/14-07-crisis-y-emergencias/21.md
+14.07.22,"Comunidad, crisis, cultura y sociedad",Crisis y emergencias,De la alarma a la reconstrucción: integrar la respuesta,"¿Cómo articular preparación, apoyo inmediato, atención clínica y recuperación?",GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/14-07-crisis-y-emergencias/22.md
+14.08.01,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Personas y entornos,,PLANIFICADA,,
+14.08.02,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Percepción ambiental,,PLANIFICADA,,
+14.08.03,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Entornos restauradores,,PLANIFICADA,,
+14.08.04,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Densidad y ruido,,PLANIFICADA,,
+14.08.05,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Conducta proambiental,,PLANIFICADA,,
+14.08.06,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Riesgo climático,,PLANIFICADA,,
+14.08.07,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Factores humanos al conducir,,PLANIFICADA,,
+14.08.08,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Fatiga y distracción,,PLANIFICADA,,
+14.08.09,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Normas viales,,PLANIFICADA,,
+14.08.10,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Intervenciones de seguridad,,PLANIFICADA,,
+14.08.11,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Conservación y relación con la naturaleza,,PLANIFICADA,,
+14.08.12,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,"Población, urbanización y hacinamiento",,PLANIFICADA,,
+14.08.13,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Laboratorio: Psicología ambiental y del tránsito,,PLANIFICADA,,
+14.08.14,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Evaluación aplicada: Psicología ambiental y del tránsito,,PLANIFICADA,,
+14.08.15,"Comunidad, crisis, cultura y sociedad",Psicología ambiental y del tránsito,Integración: Psicología ambiental y del tránsito,,PLANIFICADA,,
 15.01.01,"Economía, consumo, tecnología y diseño",Consumidor y marketing,El consumo como proceso psicológico,¿Qué estudia la psicología del consumidor más allá de la compra?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/15-01-consumidor-y-marketing/01.md
 15.01.02,"Economía, consumo, tecnología y diseño",Consumidor y marketing,Percepción y atención ante los mensajes comerciales,¿Qué parte de la publicidad llega a procesarse?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/15-01-consumidor-y-marketing/02.md
 15.01.03,"Economía, consumo, tecnología y diseño",Consumidor y marketing,"Memoria, asociaciones y recuerdo de marca",¿Cómo se forman y recuperan los vínculos con una marca?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/15-01-consumidor-y-marketing/03.md
@@ -2000,38 +2055,51 @@ clase,bloque,modulo,titulo,pregunta,estado,evidencia,archivo
 17.04.15,"Profesión, ética, ciencia crítica e integración",Práctica profesional y supervisión,Laboratorio: Práctica profesional y supervisión,,PLANIFICADA,,
 17.04.16,"Profesión, ética, ciencia crítica e integración",Práctica profesional y supervisión,Evaluación aplicada: Práctica profesional y supervisión,,PLANIFICADA,,
 17.04.17,"Profesión, ética, ciencia crítica e integración",Práctica profesional y supervisión,Integración: Práctica profesional y supervisión,,PLANIFICADA,,
-17.05.01,"Profesión, ética, ciencia crítica e integración",Integración experta,Niveles de explicación que se complementan,¿Cómo integrar saberes sin mezclarlo todo?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/01.md
-17.05.02,"Profesión, ética, ciencia crítica e integración",Integración experta,El modelo biopsicosocial puesto a trabajar,¿Cómo evitar que sea solo una lista de factores?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/02.md
-17.05.03,"Profesión, ética, ciencia crítica e integración",Integración experta,Práctica basada en evidencia sin recetas,¿Cómo se combina la investigación con la persona concreta?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/03.md
-17.05.04,"Profesión, ética, ciencia crítica e integración",Integración experta,Formulación integradora de casos,¿Cómo convertir datos dispersos en una hipótesis útil?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-05-integracion-experta/04.md
-17.05.05,"Profesión, ética, ciencia crítica e integración",Integración experta,"Juicio profesional, sesgos y reglas",¿Cuándo confiar en la propia intuición?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/17-05-integracion-experta/05.md
-17.05.06,"Profesión, ética, ciencia crítica e integración",Integración experta,Trabajo en equipos de varias disciplinas,¿Cómo colaborar sin diluir responsabilidades?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/06.md
-17.05.07,"Profesión, ética, ciencia crítica e integración",Integración experta,Derivar y coordinar sin abandonar,¿Cuándo un problema excede lo que puedo ofrecer?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-05-integracion-experta/07.md
-17.05.08,"Profesión, ética, ciencia crítica e integración",Integración experta,Contexto y cultura en cada decisión,¿Cómo adaptar sin estereotipar?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/08.md
-17.05.09,"Profesión, ética, ciencia crítica e integración",Integración experta,Decidir con incertidumbre y preferencias,¿Cómo elegir cuando ninguna opción es segura?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/09.md
-17.05.10,"Profesión, ética, ciencia crítica e integración",Integración experta,Ciencia de la implementación,¿Por qué lo que funciona en un estudio no llega a la práctica?,GUIA_DESARROLLADA,EMERGENTE,curriculum/modulos/17-05-integracion-experta/10.md
-17.05.11,"Profesión, ética, ciencia crítica e integración",Integración experta,Evaluar resultados de forma rutinaria,¿Cómo saber si lo que hacemos está ayudando?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/11.md
-17.05.12,"Profesión, ética, ciencia crítica e integración",Integración experta,Comunicar ciencia a distintos públicos,¿Cómo simplificar sin falsear?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/12.md
-17.05.13,"Profesión, ética, ciencia crítica e integración",Integración experta,Explicar riesgos con números comprensibles,¿Cómo informar probabilidades sin alarmar ni tranquilizar en falso?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/17-05-integracion-experta/13.md
-17.05.14,"Profesión, ética, ciencia crítica e integración",Integración experta,Informes que sirven para decidir,¿Qué necesita saber quien leerá el documento?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-05-integracion-experta/14.md
-17.05.15,"Profesión, ética, ciencia crítica e integración",Integración experta,Inteligencia artificial como apoyo supervisado,¿Qué puede delegarse y qué no en una herramienta?,GUIA_DESARROLLADA,EMERGENTE,curriculum/modulos/17-05-integracion-experta/15.md
-17.05.16,"Profesión, ética, ciencia crítica e integración",Integración experta,Seguir aprendiendo con retroalimentación,¿Cómo se mejora después de terminar de estudiar?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-05-integracion-experta/16.md
-17.05.17,"Profesión, ética, ciencia crítica e integración",Integración experta,Diseñar el proyecto final,¿Cómo plantear un trabajo ambicioso y a la vez factible?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-05-integracion-experta/17.md
-17.05.18,"Profesión, ética, ciencia crítica e integración",Integración experta,Laboratorio aplicado: del caso complejo al plan,¿Cómo se integra todo ante una situación concreta?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-05-integracion-experta/18.md
-17.05.19,"Profesión, ética, ciencia crítica e integración",Integración experta,Evaluación aplicada: defender el proyecto ante un panel,¿Resiste la propuesta preguntas críticas?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-05-integracion-experta/19.md
-17.05.20,"Profesión, ética, ciencia crítica e integración",Integración experta,Síntesis: identidad profesional y responsabilidad tras 1200 clases,¿Qué significa saber psicología al final del recorrido?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-05-integracion-experta/20.md
-17.06.01,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Elegir un problema,,PLANIFICADA,,
-17.06.02,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Delimitar la pregunta,,PLANIFICADA,,
-17.06.03,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Revisar la literatura,,PLANIFICADA,,
-17.06.04,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Plan de ética,,PLANIFICADA,,
-17.06.05,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Diseño,,PLANIFICADA,,
-17.06.06,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Instrumentos,,PLANIFICADA,,
-17.06.07,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Plan de análisis,,PLANIFICADA,,
-17.06.08,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Ejecución con datos simulados,,PLANIFICADA,,
-17.06.09,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Interpretación,,PLANIFICADA,,
-17.06.10,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Límites,,PLANIFICADA,,
-17.06.11,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Informe,,PLANIFICADA,,
-17.06.12,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Defensa,,PLANIFICADA,,
-17.06.13,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Laboratorio: Proyecto integrador final,,PLANIFICADA,,
-17.06.14,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Evaluación aplicada: Proyecto integrador final,,PLANIFICADA,,
-17.06.15,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Integración: Proyecto integrador final,,PLANIFICADA,,
+17.05.01,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Escuchar de verdad,,PLANIFICADA,,
+17.05.02,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Observar sin interpretar de más,,PLANIFICADA,,
+17.05.03,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Preguntar y repreguntar,,PLANIFICADA,,
+17.05.04,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Comunicación asertiva,,PLANIFICADA,,
+17.05.05,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Dar retroalimentación,,PLANIFICADA,,
+17.05.06,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Recibir retroalimentación,,PLANIFICADA,,
+17.05.07,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Conversaciones difíciles,,PLANIFICADA,,
+17.05.08,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Trabajo en equipo,,PLANIFICADA,,
+17.05.09,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Exponer ante un público,,PLANIFICADA,,
+17.05.10,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Conocer los propios sesgos y reacciones,,PLANIFICADA,,
+17.05.11,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Laboratorio: Habilidades profesionales e interpersonales,,PLANIFICADA,,
+17.05.12,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Evaluación aplicada: Habilidades profesionales e interpersonales,,PLANIFICADA,,
+17.05.13,"Profesión, ética, ciencia crítica e integración",Habilidades profesionales e interpersonales,Integración: Habilidades profesionales e interpersonales,,PLANIFICADA,,
+17.06.01,"Profesión, ética, ciencia crítica e integración",Integración experta,Niveles de explicación que se complementan,¿Cómo integrar saberes sin mezclarlo todo?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/01.md
+17.06.02,"Profesión, ética, ciencia crítica e integración",Integración experta,El modelo biopsicosocial puesto a trabajar,¿Cómo evitar que sea solo una lista de factores?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/02.md
+17.06.03,"Profesión, ética, ciencia crítica e integración",Integración experta,Práctica basada en evidencia sin recetas,¿Cómo se combina la investigación con la persona concreta?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/03.md
+17.06.04,"Profesión, ética, ciencia crítica e integración",Integración experta,Formulación integradora de casos,¿Cómo convertir datos dispersos en una hipótesis útil?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-06-integracion-experta/04.md
+17.06.05,"Profesión, ética, ciencia crítica e integración",Integración experta,"Juicio profesional, sesgos y reglas",¿Cuándo confiar en la propia intuición?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/17-06-integracion-experta/05.md
+17.06.06,"Profesión, ética, ciencia crítica e integración",Integración experta,Trabajo en equipos de varias disciplinas,¿Cómo colaborar sin diluir responsabilidades?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/06.md
+17.06.07,"Profesión, ética, ciencia crítica e integración",Integración experta,Derivar y coordinar sin abandonar,¿Cuándo un problema excede lo que puedo ofrecer?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-06-integracion-experta/07.md
+17.06.08,"Profesión, ética, ciencia crítica e integración",Integración experta,Contexto y cultura en cada decisión,¿Cómo adaptar sin estereotipar?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/08.md
+17.06.09,"Profesión, ética, ciencia crítica e integración",Integración experta,Decidir con incertidumbre y preferencias,¿Cómo elegir cuando ninguna opción es segura?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/09.md
+17.06.10,"Profesión, ética, ciencia crítica e integración",Integración experta,Ciencia de la implementación,¿Por qué lo que funciona en un estudio no llega a la práctica?,GUIA_DESARROLLADA,EMERGENTE,curriculum/modulos/17-06-integracion-experta/10.md
+17.06.11,"Profesión, ética, ciencia crítica e integración",Integración experta,Evaluar resultados de forma rutinaria,¿Cómo saber si lo que hacemos está ayudando?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/11.md
+17.06.12,"Profesión, ética, ciencia crítica e integración",Integración experta,Comunicar ciencia a distintos públicos,¿Cómo simplificar sin falsear?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/12.md
+17.06.13,"Profesión, ética, ciencia crítica e integración",Integración experta,Explicar riesgos con números comprensibles,¿Cómo informar probabilidades sin alarmar ni tranquilizar en falso?,GUIA_DESARROLLADA,ROBUSTA,curriculum/modulos/17-06-integracion-experta/13.md
+17.06.14,"Profesión, ética, ciencia crítica e integración",Integración experta,Informes que sirven para decidir,¿Qué necesita saber quien leerá el documento?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-06-integracion-experta/14.md
+17.06.15,"Profesión, ética, ciencia crítica e integración",Integración experta,Inteligencia artificial como apoyo supervisado,¿Qué puede delegarse y qué no en una herramienta?,GUIA_DESARROLLADA,EMERGENTE,curriculum/modulos/17-06-integracion-experta/15.md
+17.06.16,"Profesión, ética, ciencia crítica e integración",Integración experta,Seguir aprendiendo con retroalimentación,¿Cómo se mejora después de terminar de estudiar?,GUIA_DESARROLLADA,CONSISTENTE,curriculum/modulos/17-06-integracion-experta/16.md
+17.06.17,"Profesión, ética, ciencia crítica e integración",Integración experta,Diseñar el proyecto final,¿Cómo plantear un trabajo ambicioso y a la vez factible?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-06-integracion-experta/17.md
+17.06.18,"Profesión, ética, ciencia crítica e integración",Integración experta,Laboratorio aplicado: del caso complejo al plan,¿Cómo se integra todo ante una situación concreta?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-06-integracion-experta/18.md
+17.06.19,"Profesión, ética, ciencia crítica e integración",Integración experta,Evaluación aplicada: defender el proyecto ante un panel,¿Resiste la propuesta preguntas críticas?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-06-integracion-experta/19.md
+17.06.20,"Profesión, ética, ciencia crítica e integración",Integración experta,Síntesis: identidad profesional y responsabilidad tras 1200 clases,¿Qué significa saber psicología al final del recorrido?,GUIA_DESARROLLADA,PRÁCTICA-PROFESIONAL,curriculum/modulos/17-06-integracion-experta/20.md
+17.07.01,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Elegir un problema,,PLANIFICADA,,
+17.07.02,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Delimitar la pregunta,,PLANIFICADA,,
+17.07.03,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Revisar la literatura,,PLANIFICADA,,
+17.07.04,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Plan de ética,,PLANIFICADA,,
+17.07.05,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Diseño,,PLANIFICADA,,
+17.07.06,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Instrumentos,,PLANIFICADA,,
+17.07.07,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Plan de análisis,,PLANIFICADA,,
+17.07.08,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Ejecución con datos simulados,,PLANIFICADA,,
+17.07.09,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Interpretación,,PLANIFICADA,,
+17.07.10,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Límites,,PLANIFICADA,,
+17.07.11,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Informe,,PLANIFICADA,,
+17.07.12,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Defensa,,PLANIFICADA,,
+17.07.13,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Laboratorio: Proyecto integrador final,,PLANIFICADA,,
+17.07.14,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Evaluación aplicada: Proyecto integrador final,,PLANIFICADA,,
+17.07.15,"Profesión, ética, ciencia crítica e integración",Proyecto integrador final,Integración: Proyecto integrador final,,PLANIFICADA,,

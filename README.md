@@ -5,9 +5,9 @@
 ![Portada del programa: clases, módulos, bloques y rutas](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **2.036 clases · 111 módulos · 17 bloques**
+## **2.104 clases · 116 módulos · 17 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-2.036%20·%20111%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-2.104%20·%20116%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de psicología en español: ciencia, evaluación, intervención y aplicación.**
@@ -67,9 +67,9 @@ flowchart LR
 <!-- bloques:inicio -->
 | Bloque | Módulos | Clases | Guía navegable |
 |---|:-:|:-:|---|
-| **1** · Fundamentos, historia y epistemología | 1.1 a 1.4 | 59 | [📘 Bloque 1](curriculum/bloques/01-fundamentos-historia-y-epistemologia.md) |
-| **2** · Método, datos y comunicación científica | 2.1 a 2.7 | 136 | [📘 Bloque 2](curriculum/bloques/02-metodo-datos-y-comunicacion-cientifica.md) |
-| **3** · Bases biológicas y neurociencia | 3.1 a 3.6 | 102 | [📘 Bloque 3](curriculum/bloques/03-bases-biologicas-y-neurociencia.md) |
+| **1** · Fundamentos, historia y epistemología | 1.1 a 1.6 | 83 | [📘 Bloque 1](curriculum/bloques/01-fundamentos-historia-y-epistemologia.md) |
+| **2** · Método, datos y comunicación científica | 2.1 a 2.7 | 140 | [📘 Bloque 2](curriculum/bloques/02-metodo-datos-y-comunicacion-cientifica.md) |
+| **3** · Bases biológicas y neurociencia | 3.1 a 3.7 | 116 | [📘 Bloque 3](curriculum/bloques/03-bases-biologicas-y-neurociencia.md) |
 | **4** · Procesos psicológicos | 4.1 a 4.11 | 215 | [📘 Bloque 4](curriculum/bloques/04-procesos-psicologicos.md) |
 | **5** · Desarrollo y ciclo vital | 5.1 a 5.7 | 122 | [📘 Bloque 5](curriculum/bloques/05-desarrollo-y-ciclo-vital.md) |
 | **6** · Personalidad, relaciones y psicología social | 6.1 a 6.10 | 182 | [📘 Bloque 6](curriculum/bloques/06-personalidad-relaciones-y-psicologia-social.md) |
@@ -80,10 +80,10 @@ flowchart LR
 | **11** · Educación y orientación | 11.1 a 11.5 | 76 | [📘 Bloque 11](curriculum/bloques/11-educacion-y-orientacion.md) |
 | **12** · Trabajo y organizaciones | 12.1 a 12.5 | 81 | [📘 Bloque 12](curriculum/bloques/12-trabajo-y-organizaciones.md) |
 | **13** · Jurídica, forense y criminológica | 13.1 a 13.4 | 69 | [📘 Bloque 13](curriculum/bloques/13-juridica-forense-y-criminologica.md) |
-| **14** · Comunidad, crisis, cultura y sociedad | 14.1 a 14.7 | 125 | [📘 Bloque 14](curriculum/bloques/14-comunidad-crisis-cultura-y-sociedad.md) |
+| **14** · Comunidad, crisis, cultura y sociedad | 14.1 a 14.8 | 138 | [📘 Bloque 14](curriculum/bloques/14-comunidad-crisis-cultura-y-sociedad.md) |
 | **15** · Economía, consumo, tecnología y diseño | 15.1 a 15.5 | 101 | [📘 Bloque 15](curriculum/bloques/15-economia-consumo-tecnologia-y-diseno.md) |
 | **16** · Inteligencia artificial y psicología computacional | 16.1 a 16.3 | 67 | [📘 Bloque 16](curriculum/bloques/16-inteligencia-artificial-y-psicologia-computacional.md) |
-| **17** · Profesión, ética, ciencia crítica e integración | 17.1 a 17.6 | 117 | [📘 Bloque 17](curriculum/bloques/17-profesion-etica-ciencia-critica-e-integracion.md) |
+| **17** · Profesión, ética, ciencia crítica e integración | 17.1 a 17.7 | 130 | [📘 Bloque 17](curriculum/bloques/17-profesion-etica-ciencia-critica-e-integracion.md) |
 <!-- bloques:fin -->
 
 ### Todos los módulos
@@ -93,21 +93,24 @@ flowchart LR
 |:-:|---|:-:|:-:|---|
 | 1.1 | **[Fundamentos de la psicología](curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md)**<br><sub>Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión</sub> | 1 | 22 | 20/22 con guía |
 | 1.2 | **[Filosofía de la mente y epistemología](curriculum/modulos/01-02-filosofia-de-la-mente-y-epistemologia/README.md)**<br><sub>Mente y cuerpo, funcionalismo, conciencia, libre albedrío, explicación y valores en la ciencia</sub> | 1 | 12 | 0/12 con guía |
-| 1.3 | **[Historia de la psicología](curriculum/modulos/01-03-historia-de-la-psicologia/README.md)**<br><sub>Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounidense y soviética, mujeres, guerras y expansión aplicada</sub> | 1 | 14 | 0/14 con guía |
-| 1.4 | **[Psicología en América Latina y Chile](curriculum/modulos/01-04-psicologia-en-america-latina-y-chile/README.md)**<br><sub>Orígenes en la región y en Chile, universidades, dictaduras, psicología de la liberación, regulación</sub> | 1 | 11 | 0/11 con guía |
+| 1.3 | **[Sistemas teóricos contemporáneos](curriculum/modulos/01-03-sistemas-teoricos-contemporaneos/README.md)**<br><sub>Tradiciones psicodinámica, conductual, cognitiva, humanista, sistémica y constructivista: supuestos, métodos y diálogo</sub> | 1 | 13 | 0/13 con guía |
+| 1.4 | **[Historia de la psicología](curriculum/modulos/01-04-historia-de-la-psicologia/README.md)**<br><sub>Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounidense y soviética, mujeres, guerras y expansión aplicada</sub> | 1 | 14 | 0/14 con guía |
+| 1.5 | **[Psicología en América Latina y Chile](curriculum/modulos/01-05-psicologia-en-america-latina-y-chile/README.md)**<br><sub>Orígenes en la región y en Chile, universidades, dictaduras, psicología de la liberación, regulación</sub> | 1 | 11 | 0/11 con guía |
+| 1.6 | **[Bases socioculturales de la psicología](curriculum/modulos/01-06-bases-socioculturales-de-la-psicologia/README.md)**<br><sub>Lo que aportan sociología y antropología: estructura social, instituciones, socialización, desigualdad y cultura</sub> | 1 | 11 | 0/11 con guía |
 | 2.1 | **[Lectura y escritura científica](curriculum/modulos/02-01-lectura-y-escritura-cientifica/README.md)**<br><sub>Buscar, leer y criticar artículos, gestores, informe, normas de citación, autoría, uso de IA</sub> | 2 | 15 | 0/15 con guía |
 | 2.2 | **[Método científico](curriculum/modulos/02-02-metodo-cientifico/README.md)**<br><sub>Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación</sub> | 2 | 23 | 20/23 con guía |
-| 2.3 | **[Estadística psicológica](curriculum/modulos/02-03-estadistica-psicologica/README.md)**<br><sub>Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana</sub> | 2 | 28 | 20/28 con guía |
+| 2.3 | **[Estadística psicológica](curriculum/modulos/02-03-estadistica-psicologica/README.md)**<br><sub>Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana</sub> | 2 | 30 | 20/30 con guía |
 | 2.4 | **[Análisis de datos con R y Python](curriculum/modulos/02-04-analisis-de-datos-con-r-y-python/README.md)**<br><sub>Proyecto reproducible, importar y limpiar, gráficos, informes, regresión y factorial en la práctica</sub> | 2 | 18 | 0/18 con guía |
 | 2.5 | **[Investigación cualitativa](curriculum/modulos/02-05-investigacion-cualitativa/README.md)**<br><sub>Entrevistas, grupos focales, etnografía, análisis temático, teoría fundamentada, discurso, calidad</sub> | 2 | 17 | 0/17 con guía |
 | 2.6 | **[Métodos avanzados y causalidad](curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md)**<br><sub>Inferencia causal, grafos, cuasiexperimentos, metaanálisis, ecuaciones estructurales, modelos bayesianos</sub> | 2 | 23 | 20/23 con guía |
-| 2.7 | **[Intervención y evaluación de programas como investigación](curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md)**<br><sub>Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, coste y efectividad</sub> | 2 | 12 | 0/12 con guía |
+| 2.7 | **[Intervención y evaluación de programas como investigación](curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md)**<br><sub>Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, coste y efectividad</sub> | 2 | 14 | 0/14 con guía |
 | 3.1 | **[Neurona y sistema nervioso](curriculum/modulos/03-01-neurona-y-sistema-nervioso/README.md)**<br><sub>Neurona, sinapsis, neurotransmisores, anatomía, corteza, sistema endocrino, plasticidad</sub> | 3 | 22 | 20/22 con guía |
 | 3.2 | **[Genética, neuroimagen, sueño y conciencia](curriculum/modulos/03-02-genetica-neuroimagen-sueno-y-conciencia/README.md)**<br><sub>Genes y ambiente, epigenética, EEG, resonancia, lesiones, sueño, estados de conciencia</sub> | 3 | 22 | 20/22 con guía |
-| 3.3 | **[Psicología evolucionista y comparada](curriculum/modulos/03-03-psicologia-evolucionista-y-comparada/README.md)**<br><sub>Selección natural, etología, cognición y comunicación animal, cooperación, críticas</sub> | 3 | 16 | 0/16 con guía |
-| 3.4 | **[Psicofisiología](curriculum/modulos/03-04-psicofisiologia/README.md)**<br><sub>Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal</sub> | 3 | 14 | 0/14 con guía |
-| 3.5 | **[Sueño, ritmos y conciencia](curriculum/modulos/03-05-sueno-ritmos-y-conciencia/README.md)**<br><sub>Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnosis, sustancias</sub> | 3 | 11 | 0/11 con guía |
-| 3.6 | **[Psicofarmacología para psicólogos](curriculum/modulos/03-06-psicofarmacologia-para-psicologos/README.md)**<br><sub>Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe</sub> | 3 | 17 | 0/17 con guía |
+| 3.3 | **[Neurociencia cognitiva y afectiva](curriculum/modulos/03-03-neurociencia-cognitiva-y-afectiva/README.md)**<br><sub>Bases cerebrales de percepción, atención, memoria, lenguaje, control, emoción y cognición social</sub> | 3 | 14 | 0/14 con guía |
+| 3.4 | **[Psicología evolucionista y comparada](curriculum/modulos/03-04-psicologia-evolucionista-y-comparada/README.md)**<br><sub>Selección natural, etología, cognición y comunicación animal, cooperación, críticas</sub> | 3 | 16 | 0/16 con guía |
+| 3.5 | **[Psicofisiología](curriculum/modulos/03-05-psicofisiologia/README.md)**<br><sub>Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal</sub> | 3 | 14 | 0/14 con guía |
+| 3.6 | **[Sueño, ritmos y conciencia](curriculum/modulos/03-06-sueno-ritmos-y-conciencia/README.md)**<br><sub>Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnosis, sustancias</sub> | 3 | 11 | 0/11 con guía |
+| 3.7 | **[Psicofarmacología para psicólogos](curriculum/modulos/03-07-psicofarmacologia-para-psicologos/README.md)**<br><sub>Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe</sub> | 3 | 17 | 0/17 con guía |
 | 4.1 | **[Sensación y percepción](curriculum/modulos/04-01-sensacion-y-percepcion/README.md)**<br><sub>Umbrales, visión, color, objetos y rostros, audición, sentidos químicos, tacto, dolor</sub> | 4 | 22 | 20/22 con guía |
 | 4.2 | **[Atención](curriculum/modulos/04-02-atencion/README.md)**<br><sub>Selección, búsqueda visual, ceguera inatencional, automatización, control, multitarea, pantallas</sub> | 4 | 21 | 20/21 con guía |
 | 4.3 | **[Aprendizaje](curriculum/modulos/04-03-aprendizaje/README.md)**<br><sub>Habituación, condicionamiento clásico y operante, extinción, hábitos, aprendizaje observacional</sub> | 4 | 23 | 20/23 con guía |
@@ -185,9 +188,10 @@ flowchart LR
 | 14.2 | **[Pueblos indígenas e interculturalidad en salud](curriculum/modulos/14-02-pueblos-indigenas-e-interculturalidad-en-salud/README.md)**<br><sub>Pueblos originarios en Chile, concepciones de salud, trauma colectivo, consulta, lengua</sub> | 14 | 10 | 0/10 con guía |
 | 14.3 | **[Problemas sociales](curriculum/modulos/14-03-problemas-sociales/README.md)**<br><sub>Pobreza, desempleo, desigualdad, exclusión, violencia, personas sin hogar, reinserción</sub> | 14 | 22 | 20/22 con guía |
 | 14.4 | **[Psicología comunitaria](curriculum/modulos/14-04-psicologia-comunitaria/README.md)**<br><sub>Modelo ecológico, redes, participación, prevención, evaluación de programas</sub> | 14 | 22 | 20/22 con guía |
-| 14.5 | **[Salud mental y políticas públicas](curriculum/modulos/14-05-salud-mental-y-politicas-publicas/README.md)**<br><sub>Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción</sub> | 14 | 12 | 0/12 con guía |
-| 14.6 | **[Crisis y emergencias](curriculum/modulos/14-06-crisis-y-emergencias/README.md)**<br><sub>Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta</sub> | 14 | 22 | 20/22 con guía |
-| 14.7 | **[Psicología ambiental y del tránsito](curriculum/modulos/14-07-psicologia-ambiental-y-del-transito/README.md)**<br><sub>Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial</sub> | 14 | 15 | 0/15 con guía |
+| 14.5 | **[Intervención y facilitación de grupos](curriculum/modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md)**<br><sub>Grupos formativos y psicosociales: diseño de talleres, facilitación, participación, conflicto y evaluación</sub> | 14 | 13 | 0/13 con guía |
+| 14.6 | **[Salud mental y políticas públicas](curriculum/modulos/14-06-salud-mental-y-politicas-publicas/README.md)**<br><sub>Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción</sub> | 14 | 12 | 0/12 con guía |
+| 14.7 | **[Crisis y emergencias](curriculum/modulos/14-07-crisis-y-emergencias/README.md)**<br><sub>Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta</sub> | 14 | 22 | 20/22 con guía |
+| 14.8 | **[Psicología ambiental y del tránsito](curriculum/modulos/14-08-psicologia-ambiental-y-del-transito/README.md)**<br><sub>Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial</sub> | 14 | 15 | 0/15 con guía |
 | 15.1 | **[Consumidor y marketing](curriculum/modulos/15-01-consumidor-y-marketing/README.md)**<br><sub>Percepción de marcas, persuasión, precio, decisiones, publicidad digital, ética</sub> | 15 | 22 | 20/22 con guía |
 | 15.2 | **[Psicología económica](curriculum/modulos/15-02-psicologia-economica/README.md)**<br><sub>Heurísticos, ahorro, deuda, riesgo, inversión, impuestos, apuestas, fraudes</sub> | 15 | 22 | 20/22 con guía |
 | 15.3 | **[Experiencia de usuario e interacción](curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/README.md)**<br><sub>Factores humanos, diseño centrado en personas, usabilidad, accesibilidad, experimentos, privacidad</sub> | 15 | 23 | 20/23 con guía |
@@ -200,8 +204,9 @@ flowchart LR
 | 17.2 | **[Crisis de replicación](curriculum/modulos/17-02-crisis-de-replicacion/README.md)**<br><sub>Replicaciones, p-hacking, potencia, fraude, preinscripción, medición e incentivos</sub> | 17 | 21 | 20/21 con guía |
 | 17.3 | **[Pseudociencia y mitos](curriculum/modulos/17-03-pseudociencia-y-mitos/README.md)**<br><sub>Señales de alerta, grafología, neuromitos, polígrafo, terapias dañinas, corregir mitos</sub> | 17 | 22 | 20/22 con guía |
 | 17.4 | **[Práctica profesional y supervisión](curriculum/modulos/17-04-practica-profesional-y-supervision/README.md)**<br><sub>Competencias, supervisión, registro, informes, errores, derivación, autocuidado</sub> | 17 | 17 | 0/17 con guía |
-| 17.5 | **[Integración experta](curriculum/modulos/17-05-integracion-experta/README.md)**<br><sub>Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia</sub> | 17 | 20 | 20/20 con guía |
-| 17.6 | **[Proyecto integrador final](curriculum/modulos/17-06-proyecto-integrador-final/README.md)**<br><sub>Pregunta, revisión, ética, diseño, análisis, informe, defensa</sub> | 17 | 15 | 0/15 con guía |
+| 17.5 | **[Habilidades profesionales e interpersonales](curriculum/modulos/17-05-habilidades-profesionales-e-interpersonales/README.md)**<br><sub>Relacionarse, observar, entrevistar, comunicar, dar y recibir retroalimentación y trabajar en equipo</sub> | 17 | 13 | 0/13 con guía |
+| 17.6 | **[Integración experta](curriculum/modulos/17-06-integracion-experta/README.md)**<br><sub>Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia</sub> | 17 | 20 | 20/20 con guía |
+| 17.7 | **[Proyecto integrador final](curriculum/modulos/17-07-proyecto-integrador-final/README.md)**<br><sub>Pregunta, revisión, ética, diseño, análisis, informe, defensa</sub> | 17 | 15 | 0/15 con guía |
 <!-- modulos:fin -->
 
 ➡️ **[Ver el índice completo de clases](curriculum/INDEX.md)** · [Programa académico](docs/PROGRAMA.md) · [Programa en texto](data/programa.txt) · [Plan en CSV](curriculum/manifest.csv)
@@ -214,15 +219,15 @@ No hay que hacer todas las clases. Cada [ruta](rutas/README.md) reúne los módu
 
 ### 🧱 Base e investigación
 
-- 🔬 **[Investigación y psicometría](rutas/investigacion-y-psicometria.md)** → Módulos 1.1, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 7.1, 7.2, 7.4, 17.2, 17.5 · diseñar, medir y sintetizar evidencia.
-- 🧠 **[Cognitiva y experimental](rutas/cognitiva-y-experimental.md)** → Módulos 1.1, 2.2, 2.3, 2.4, 2.6, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 16.3, 17.2 · estudiar procesos mentales con diseños experimentales.
-- 🧬 **[Neuropsicología](rutas/neuropsicologia.md)** → Módulos 1.1, 2.2, 2.3, 3.1, 3.2, 3.4, 3.6, 4.1, 4.2, 4.5, 5.2, 5.5, 7.1, 7.4, 8.7, 10.5, 10.6 · relacionar cerebro y conducta y entender la evaluación neuropsicológica.
+- 🔬 **[Investigación y psicometría](rutas/investigacion-y-psicometria.md)** → Módulos 1.1, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 7.1, 7.2, 7.4, 17.2, 17.6 · diseñar, medir y sintetizar evidencia.
+- 🧠 **[Cognitiva y experimental](rutas/cognitiva-y-experimental.md)** → Módulos 1.1, 2.2, 2.3, 2.4, 2.6, 3.3, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 16.3, 17.2 · estudiar procesos mentales con diseños experimentales.
+- 🧬 **[Neuropsicología](rutas/neuropsicologia.md)** → Módulos 1.1, 2.2, 2.3, 3.1, 3.2, 3.3, 3.5, 3.7, 4.1, 4.2, 4.5, 5.2, 5.5, 7.1, 7.4, 8.7, 10.5, 10.6 · relacionar cerebro y conducta y entender la evaluación neuropsicológica.
 
 ### 🩺 Clínica y salud
 
-- 🛋️ **[Clínica](rutas/clinica.md)** → Módulos 1.1, 2.2, 2.3, 7.1, 7.3, 7.6, 8.1, 8.2, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 17.1, 17.4 · comprender evaluación, psicopatología e intervención con criterio de evidencia.
+- 🛋️ **[Clínica](rutas/clinica.md)** → Módulos 1.1, 2.2, 2.3, 7.1, 7.3, 7.6, 8.1, 8.2, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 17.1, 17.4, 17.5 · comprender evaluación, psicopatología e intervención con criterio de evidencia.
 - ❤️ **[Salud](rutas/salud.md)** → Módulos 1.1, 2.2, 2.3, 3.1, 4.11, 5.1, 7.3, 8.5, 9.1, 9.4, 10.1, 10.2, 10.3, 10.4, 10.8 · relacionar conducta, enfermedad, dolor y adherencia.
-- 🚨 **[Crisis y emergencias](rutas/crisis-y-emergencias.md)** → Módulos 1.1, 2.2, 2.3, 4.11, 8.1, 8.4, 8.9, 14.4, 14.6, 17.1 · apoyar en desastres, duelo y situaciones críticas sin causar daño.
+- 🚨 **[Crisis y emergencias](rutas/crisis-y-emergencias.md)** → Módulos 1.1, 2.2, 2.3, 4.11, 8.1, 8.4, 8.9, 14.4, 14.7, 17.1 · apoyar en desastres, duelo y situaciones críticas sin causar daño.
 
 ### 🌱 Ciclo vital y educación
 
@@ -239,8 +244,8 @@ No hay que hacer todas las clases. Cada [ruta](rutas/README.md) reúne los módu
 ### ⚖️ Justicia y sociedad
 
 - ⚖️ **[Forense y jurídica](rutas/forense-y-juridica.md)** → Módulos 1.1, 2.2, 2.3, 4.5, 7.1, 7.3, 8.1, 8.7, 13.1, 13.2, 13.3, 13.4, 17.1 · conocer el aporte psicológico a la justicia y sus límites.
-- 👥 **[Social](rutas/social.md)** → Módulos 1.1, 2.2, 2.3, 6.3, 6.4, 6.5, 6.6, 6.8, 6.9, 14.1, 14.3, 17.2 · entender actitudes, influencia, grupos y conflicto.
-- 🤝 **[Comunitaria](rutas/comunitaria.md)** → Módulos 1.1, 2.2, 2.3, 6.3, 6.4, 8.8, 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 17.1 · intervenir con participación, prevención y redes.
+- 👥 **[Social](rutas/social.md)** → Módulos 1.1, 1.6, 2.2, 2.3, 6.3, 6.4, 6.5, 6.6, 6.8, 6.9, 14.1, 14.3, 14.5, 17.2 · entender actitudes, influencia, grupos y conflicto.
+- 🤝 **[Comunitaria](rutas/comunitaria.md)** → Módulos 1.1, 1.6, 2.2, 2.3, 6.3, 6.4, 8.8, 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 17.1 · intervenir con participación, prevención y redes.
 
 ### 💻 Tecnología
 

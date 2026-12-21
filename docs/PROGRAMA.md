@@ -3,9 +3,9 @@
 
 # Programa académico
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -68,7 +68,25 @@ Mente y cuerpo, funcionalismo, conciencia, libre albedrío, explicación y valor
 11. Evaluación aplicada: Filosofía de la mente y epistemología *(por redactar)*
 12. Integración: Filosofía de la mente y epistemología *(por redactar)*
 
-### [1.3 Historia de la psicología](../curriculum/modulos/01-03-historia-de-la-psicologia/README.md)
+### [1.3 Sistemas teóricos contemporáneos](../curriculum/modulos/01-03-sistemas-teoricos-contemporaneos/README.md)
+
+Tradiciones psicodinámica, conductual, cognitiva, humanista, sistémica y constructivista: supuestos, métodos y diálogo.
+
+1. Qué es un sistema teórico en psicología *(por redactar)*
+2. La tradición psicodinámica hoy *(por redactar)*
+3. La tradición conductual y contextual *(por redactar)*
+4. La tradición cognitiva *(por redactar)*
+5. La tradición humanista y existencial *(por redactar)*
+6. Pensamiento sistémico y relacional *(por redactar)*
+7. Constructivismo y construccionismo social *(por redactar)*
+8. Enfoques socioculturales *(por redactar)*
+9. Comparar teorías sin caricaturas *(por redactar)*
+10. Integración y eclecticismo *(por redactar)*
+11. Laboratorio: Sistemas teóricos contemporáneos *(por redactar)*
+12. Evaluación aplicada: Sistemas teóricos contemporáneos *(por redactar)*
+13. Integración: Sistemas teóricos contemporáneos *(por redactar)*
+
+### [1.4 Historia de la psicología](../curriculum/modulos/01-04-historia-de-la-psicologia/README.md)
 
 Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounidense y soviética, mujeres, guerras y expansión aplicada.
 
@@ -87,7 +105,7 @@ Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounide
 13. Evaluación aplicada: Historia de la psicología *(por redactar)*
 14. Integración: Historia de la psicología *(por redactar)*
 
-### [1.4 Psicología en América Latina y Chile](../curriculum/modulos/01-04-psicologia-en-america-latina-y-chile/README.md)
+### [1.5 Psicología en América Latina y Chile](../curriculum/modulos/01-05-psicologia-en-america-latina-y-chile/README.md)
 
 Orígenes en la región y en Chile, universidades, dictaduras, psicología de la liberación, regulación.
 
@@ -102,6 +120,22 @@ Orígenes en la región y en Chile, universidades, dictaduras, psicología de la
 9. Laboratorio: Psicología en América Latina y Chile *(por redactar)*
 10. Evaluación aplicada: Psicología en América Latina y Chile *(por redactar)*
 11. Integración: Psicología en América Latina y Chile *(por redactar)*
+
+### [1.6 Bases socioculturales de la psicología](../curriculum/modulos/01-06-bases-socioculturales-de-la-psicologia/README.md)
+
+Lo que aportan sociología y antropología: estructura social, instituciones, socialización, desigualdad y cultura.
+
+1. Por qué la psicología necesita las ciencias sociales *(por redactar)*
+2. Estructura social y agencia *(por redactar)*
+3. Socialización e instituciones *(por redactar)*
+4. Clase, género y etnicidad *(por redactar)*
+5. Antropología y trabajo de campo *(por redactar)*
+6. Modernidad, individualización y vida cotidiana *(por redactar)*
+7. Lenguaje y construcción de la realidad *(por redactar)*
+8. Cambio social en Chile *(por redactar)*
+9. Laboratorio: Bases socioculturales de la psicología *(por redactar)*
+10. Evaluación aplicada: Bases socioculturales de la psicología *(por redactar)*
+11. Integración: Bases socioculturales de la psicología *(por redactar)*
 
 ## Bloque 2 · Método, datos y comunicación científica
 
@@ -188,9 +222,11 @@ Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, r
 23. Datos perdidos *(por redactar)*
 24. Remuestreo *(por redactar)*
 25. Elegir el análisis según la pregunta *(por redactar)*
-26. Laboratorio: análisis reproducible de principio a fin
-27. Evaluación aplicada: auditar los resultados de un informe
-28. Síntesis: de la pregunta al modelo y al relato honesto
+26. Análisis multivariado de la varianza y discriminante *(por redactar)*
+27. Conglomerados y reducción de dimensiones *(por redactar)*
+28. Laboratorio: análisis reproducible de principio a fin
+29. Evaluación aplicada: auditar los resultados de un informe
+30. Síntesis: de la pregunta al modelo y al relato honesto
 
 ### [2.4 Análisis de datos con R y Python](../curriculum/modulos/02-04-analisis-de-datos-con-r-y-python/README.md)
 
@@ -280,9 +316,11 @@ Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, c
 7. Guías de reporte *(por redactar)*
 8. Evaluación de proceso *(por redactar)*
 9. Coste y efectividad *(por redactar)*
-10. Laboratorio: Intervención y evaluación de programas como investigación *(por redactar)*
-11. Evaluación aplicada: Intervención y evaluación de programas como investigación *(por redactar)*
-12. Integración: Intervención y evaluación de programas como investigación *(por redactar)*
+10. Diseñar un proyecto de intervención psicosocial *(por redactar)*
+11. Presupuesto, sostenibilidad y rendición de cuentas *(por redactar)*
+12. Laboratorio: Intervención y evaluación de programas como investigación *(por redactar)*
+13. Evaluación aplicada: Intervención y evaluación de programas como investigación *(por redactar)*
+14. Integración: Intervención y evaluación de programas como investigación *(por redactar)*
 
 ## Bloque 3 · Bases biológicas y neurociencia
 
@@ -346,7 +384,26 @@ Genes y ambiente, epigenética, EEG, resonancia, lesiones, sueño, estados de co
 21. Evaluación aplicada: auditar una promesa genética y cerebral
 22. Síntesis: del gen a la experiencia consciente
 
-### [3.3 Psicología evolucionista y comparada](../curriculum/modulos/03-03-psicologia-evolucionista-y-comparada/README.md)
+### [3.3 Neurociencia cognitiva y afectiva](../curriculum/modulos/03-03-neurociencia-cognitiva-y-afectiva/README.md)
+
+Bases cerebrales de percepción, atención, memoria, lenguaje, control, emoción y cognición social.
+
+1. Qué intenta explicar la neurociencia cognitiva *(por redactar)*
+2. Mapear funciones sin frenología *(por redactar)*
+3. Percepción y cerebro predictivo *(por redactar)*
+4. Sistemas de memoria *(por redactar)*
+5. Redes del lenguaje *(por redactar)*
+6. Control ejecutivo *(por redactar)*
+7. Valoración y recompensa *(por redactar)*
+8. Circuitos de la emoción *(por redactar)*
+9. El cerebro social *(por redactar)*
+10. Neurociencia clínica y sus biomarcadores *(por redactar)*
+11. Neuroeducación y neuroderecho: límites *(por redactar)*
+12. Laboratorio: Neurociencia cognitiva y afectiva *(por redactar)*
+13. Evaluación aplicada: Neurociencia cognitiva y afectiva *(por redactar)*
+14. Integración: Neurociencia cognitiva y afectiva *(por redactar)*
+
+### [3.4 Psicología evolucionista y comparada](../curriculum/modulos/03-04-psicologia-evolucionista-y-comparada/README.md)
 
 Selección natural, etología, cognición y comunicación animal, cooperación, críticas.
 
@@ -367,7 +424,7 @@ Selección natural, etología, cognición y comunicación animal, cooperación, 
 15. Evaluación aplicada: Psicología evolucionista y comparada *(por redactar)*
 16. Integración: Psicología evolucionista y comparada *(por redactar)*
 
-### [3.4 Psicofisiología](../curriculum/modulos/03-04-psicofisiologia/README.md)
+### [3.5 Psicofisiología](../curriculum/modulos/03-05-psicofisiologia/README.md)
 
 Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal.
 
@@ -386,7 +443,7 @@ Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, 
 13. Evaluación aplicada: Psicofisiología *(por redactar)*
 14. Integración: Psicofisiología *(por redactar)*
 
-### [3.5 Sueño, ritmos y conciencia](../curriculum/modulos/03-05-sueno-ritmos-y-conciencia/README.md)
+### [3.6 Sueño, ritmos y conciencia](../curriculum/modulos/03-06-sueno-ritmos-y-conciencia/README.md)
 
 Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnosis, sustancias.
 
@@ -402,7 +459,7 @@ Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnos
 10. Evaluación aplicada: Sueño, ritmos y conciencia *(por redactar)*
 11. Integración: Sueño, ritmos y conciencia *(por redactar)*
 
-### [3.6 Psicofarmacología para psicólogos](../curriculum/modulos/03-06-psicofarmacologia-para-psicologos/README.md)
+### [3.7 Psicofarmacología para psicólogos](../curriculum/modulos/03-07-psicofarmacologia-para-psicologos/README.md)
 
 Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe.
 
@@ -2342,7 +2399,25 @@ Modelo ecológico, redes, participación, prevención, evaluación de programas.
 21. Evaluación aplicada de un programa barrial
 22. Integración: actuar con la comunidad y rendir cuentas
 
-### [14.5 Salud mental y políticas públicas](../curriculum/modulos/14-05-salud-mental-y-politicas-publicas/README.md)
+### [14.5 Intervención y facilitación de grupos](../curriculum/modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md)
+
+Grupos formativos y psicosociales: diseño de talleres, facilitación, participación, conflicto y evaluación.
+
+1. Grupos que no son psicoterapia *(por redactar)*
+2. Diagnosticar la necesidad de un taller *(por redactar)*
+3. Diseñar objetivos y actividades *(por redactar)*
+4. Roles de quien facilita *(por redactar)*
+5. Técnicas participativas *(por redactar)*
+6. Manejar el conflicto y la resistencia *(por redactar)*
+7. Trabajar con organizaciones sociales *(por redactar)*
+8. Talleres en escuelas y empresas *(por redactar)*
+9. Cuidar a quienes participan *(por redactar)*
+10. Evaluar un taller *(por redactar)*
+11. Laboratorio: Intervención y facilitación de grupos *(por redactar)*
+12. Evaluación aplicada: Intervención y facilitación de grupos *(por redactar)*
+13. Integración: Intervención y facilitación de grupos *(por redactar)*
+
+### [14.6 Salud mental y políticas públicas](../curriculum/modulos/14-06-salud-mental-y-politicas-publicas/README.md)
 
 Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción.
 
@@ -2359,7 +2434,7 @@ Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción.
 11. Evaluación aplicada: Salud mental y políticas públicas *(por redactar)*
 12. Integración: Salud mental y políticas públicas *(por redactar)*
 
-### [14.6 Crisis y emergencias](../curriculum/modulos/14-06-crisis-y-emergencias/README.md)
+### [14.7 Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md)
 
 Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta.
 
@@ -2388,7 +2463,7 @@ Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos
 21. Valoración de una respuesta ante un accidente en una fábrica
 22. De la alarma a la reconstrucción: integrar la respuesta
 
-### [14.7 Psicología ambiental y del tránsito](../curriculum/modulos/14-07-psicologia-ambiental-y-del-transito/README.md)
+### [14.8 Psicología ambiental y del tránsito](../curriculum/modulos/14-08-psicologia-ambiental-y-del-transito/README.md)
 
 Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial.
 
@@ -2750,7 +2825,25 @@ Competencias, supervisión, registro, informes, errores, derivación, autocuidad
 16. Evaluación aplicada: Práctica profesional y supervisión *(por redactar)*
 17. Integración: Práctica profesional y supervisión *(por redactar)*
 
-### [17.5 Integración experta](../curriculum/modulos/17-05-integracion-experta/README.md)
+### [17.5 Habilidades profesionales e interpersonales](../curriculum/modulos/17-05-habilidades-profesionales-e-interpersonales/README.md)
+
+Relacionarse, observar, entrevistar, comunicar, dar y recibir retroalimentación y trabajar en equipo.
+
+1. Escuchar de verdad *(por redactar)*
+2. Observar sin interpretar de más *(por redactar)*
+3. Preguntar y repreguntar *(por redactar)*
+4. Comunicación asertiva *(por redactar)*
+5. Dar retroalimentación *(por redactar)*
+6. Recibir retroalimentación *(por redactar)*
+7. Conversaciones difíciles *(por redactar)*
+8. Trabajo en equipo *(por redactar)*
+9. Exponer ante un público *(por redactar)*
+10. Conocer los propios sesgos y reacciones *(por redactar)*
+11. Laboratorio: Habilidades profesionales e interpersonales *(por redactar)*
+12. Evaluación aplicada: Habilidades profesionales e interpersonales *(por redactar)*
+13. Integración: Habilidades profesionales e interpersonales *(por redactar)*
+
+### [17.6 Integración experta](../curriculum/modulos/17-06-integracion-experta/README.md)
 
 Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia.
 
@@ -2777,7 +2870,7 @@ Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar 
 19. Evaluación aplicada: defender el proyecto ante un panel
 20. Síntesis: identidad profesional y responsabilidad tras 1200 clases
 
-### [17.6 Proyecto integrador final](../curriculum/modulos/17-06-proyecto-integrador-final/README.md)
+### [17.7 Proyecto integrador final](../curriculum/modulos/17-07-proyecto-integrador-final/README.md)
 
 Pregunta, revisión, ética, diseño, análisis, informe, defensa.
 

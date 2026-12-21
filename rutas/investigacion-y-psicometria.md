@@ -3,9 +3,9 @@
 
 # Ruta · Investigación y psicometría
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -32,7 +32,7 @@ Diseñar, medir y sintetizar evidencia.
 | 6 | [7.4 Pruebas psicológicas](../curriculum/modulos/07-04-pruebas-psicologicas/README.md) | Inteligencia, personalidad, síntomas, proyectivas, neuropsicología, equidad |
 | 7 | [17.2 Crisis de replicación](../curriculum/modulos/17-02-crisis-de-replicacion/README.md) | Replicaciones, p-hacking, potencia, fraude, preinscripción, medición e incentivos |
 | 8 | [2.6 Métodos avanzados y causalidad](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) | Inferencia causal, grafos, cuasiexperimentos, metaanálisis, ecuaciones estructurales, modelos bayesianos |
-| 9 | [17.5 Integración experta](../curriculum/modulos/17-05-integracion-experta/README.md) | Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia |
+| 9 | [17.6 Integración experta](../curriculum/modulos/17-06-integracion-experta/README.md) | Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia |
 | 10 | [2.5 Investigación cualitativa](../curriculum/modulos/02-05-investigacion-cualitativa/README.md) | Entrevistas, grupos focales, etnografía, análisis temático, teoría fundamentada, discurso, calidad *(en preparación)* |
 | 11 | [2.1 Lectura y escritura científica](../curriculum/modulos/02-01-lectura-y-escritura-cientifica/README.md) | Buscar, leer y criticar artículos, gestores, informe, normas de citación, autoría, uso de IA *(en preparación)* |
 | 12 | [2.4 Análisis de datos con R y Python](../curriculum/modulos/02-04-analisis-de-datos-con-r-y-python/README.md) | Proyecto reproducible, importar y limpiar, gráficos, informes, regresión y factorial en la práctica *(en preparación)* |

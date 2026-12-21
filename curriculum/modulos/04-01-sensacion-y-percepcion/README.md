@@ -3,9 +3,9 @@
 
 # Módulo 4.1 · Sensación y percepción
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 4 · Procesos psicológicos** · 22 clases
 
-[← Módulo 3.6](../03-06-psicofarmacologia-para-psicologos/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.2 →](../04-02-atencion/README.md)
+[← Módulo 3.7](../03-07-psicofarmacologia-para-psicologos/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.2 →](../04-02-atencion/README.md)
 
 ## 📌 Contenido
 
@@ -129,7 +129,7 @@ Estimar de manera sencilla la diferencia apenas perceptible y examinar la influe
 | Hubel, David H. y Wiesel, Torsten N. | 1962 | *Receptive Fields, Binocular Interaction and Functional Architecture in the Cat's Visual Cortex* | primaria |
 | Melzack, Ronald y Wall, Patrick D. | 1965 | *Pain Mechanisms: A New Theory* | primaria |
 
-[← Módulo 3.6](../03-06-psicofarmacologia-para-psicologos/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.2 →](../04-02-atencion/README.md)
+[← Módulo 3.7](../03-07-psicofarmacologia-para-psicologos/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.2 →](../04-02-atencion/README.md)
 
 ---
 

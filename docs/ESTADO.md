@@ -3,9 +3,9 @@
 
 # Estado del contenido
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -31,8 +31,10 @@ Esta página se calcula desde los datos al construir.
 |---|---|---|---|
 | 1.1 | [Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | En parte | No |
 | 1.2 | [Filosofía de la mente y epistemología](../curriculum/modulos/01-02-filosofia-de-la-mente-y-epistemologia/README.md) | No | — |
-| 1.3 | [Historia de la psicología](../curriculum/modulos/01-03-historia-de-la-psicologia/README.md) | No | — |
-| 1.4 | [Psicología en América Latina y Chile](../curriculum/modulos/01-04-psicologia-en-america-latina-y-chile/README.md) | No | — |
+| 1.3 | [Sistemas teóricos contemporáneos](../curriculum/modulos/01-03-sistemas-teoricos-contemporaneos/README.md) | No | — |
+| 1.4 | [Historia de la psicología](../curriculum/modulos/01-04-historia-de-la-psicologia/README.md) | No | — |
+| 1.5 | [Psicología en América Latina y Chile](../curriculum/modulos/01-05-psicologia-en-america-latina-y-chile/README.md) | No | — |
+| 1.6 | [Bases socioculturales de la psicología](../curriculum/modulos/01-06-bases-socioculturales-de-la-psicologia/README.md) | No | — |
 | 2.1 | [Lectura y escritura científica](../curriculum/modulos/02-01-lectura-y-escritura-cientifica/README.md) | No | — |
 | 2.2 | [Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | En parte | No |
 | 2.3 | [Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | En parte | No |
@@ -42,10 +44,11 @@ Esta página se calcula desde los datos al construir.
 | 2.7 | [Intervención y evaluación de programas como investigación](../curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md) | No | — |
 | 3.1 | [Neurona y sistema nervioso](../curriculum/modulos/03-01-neurona-y-sistema-nervioso/README.md) | En parte | No |
 | 3.2 | [Genética, neuroimagen, sueño y conciencia](../curriculum/modulos/03-02-genetica-neuroimagen-sueno-y-conciencia/README.md) | En parte | No |
-| 3.3 | [Psicología evolucionista y comparada](../curriculum/modulos/03-03-psicologia-evolucionista-y-comparada/README.md) | No | — |
-| 3.4 | [Psicofisiología](../curriculum/modulos/03-04-psicofisiologia/README.md) | No | — |
-| 3.5 | [Sueño, ritmos y conciencia](../curriculum/modulos/03-05-sueno-ritmos-y-conciencia/README.md) | No | — |
-| 3.6 | [Psicofarmacología para psicólogos](../curriculum/modulos/03-06-psicofarmacologia-para-psicologos/README.md) | No | — |
+| 3.3 | [Neurociencia cognitiva y afectiva](../curriculum/modulos/03-03-neurociencia-cognitiva-y-afectiva/README.md) | No | — |
+| 3.4 | [Psicología evolucionista y comparada](../curriculum/modulos/03-04-psicologia-evolucionista-y-comparada/README.md) | No | — |
+| 3.5 | [Psicofisiología](../curriculum/modulos/03-05-psicofisiologia/README.md) | No | — |
+| 3.6 | [Sueño, ritmos y conciencia](../curriculum/modulos/03-06-sueno-ritmos-y-conciencia/README.md) | No | — |
+| 3.7 | [Psicofarmacología para psicólogos](../curriculum/modulos/03-07-psicofarmacologia-para-psicologos/README.md) | No | — |
 | 4.1 | [Sensación y percepción](../curriculum/modulos/04-01-sensacion-y-percepcion/README.md) | En parte | No |
 | 4.2 | [Atención](../curriculum/modulos/04-02-atencion/README.md) | En parte | No |
 | 4.3 | [Aprendizaje](../curriculum/modulos/04-03-aprendizaje/README.md) | En parte | No |
@@ -123,9 +126,10 @@ Esta página se calcula desde los datos al construir.
 | 14.2 | [Pueblos indígenas e interculturalidad en salud](../curriculum/modulos/14-02-pueblos-indigenas-e-interculturalidad-en-salud/README.md) | No | — |
 | 14.3 | [Problemas sociales](../curriculum/modulos/14-03-problemas-sociales/README.md) | En parte | No |
 | 14.4 | [Psicología comunitaria](../curriculum/modulos/14-04-psicologia-comunitaria/README.md) | En parte | No |
-| 14.5 | [Salud mental y políticas públicas](../curriculum/modulos/14-05-salud-mental-y-politicas-publicas/README.md) | No | — |
-| 14.6 | [Crisis y emergencias](../curriculum/modulos/14-06-crisis-y-emergencias/README.md) | En parte | No |
-| 14.7 | [Psicología ambiental y del tránsito](../curriculum/modulos/14-07-psicologia-ambiental-y-del-transito/README.md) | No | — |
+| 14.5 | [Intervención y facilitación de grupos](../curriculum/modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md) | No | — |
+| 14.6 | [Salud mental y políticas públicas](../curriculum/modulos/14-06-salud-mental-y-politicas-publicas/README.md) | No | — |
+| 14.7 | [Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md) | En parte | No |
+| 14.8 | [Psicología ambiental y del tránsito](../curriculum/modulos/14-08-psicologia-ambiental-y-del-transito/README.md) | No | — |
 | 15.1 | [Consumidor y marketing](../curriculum/modulos/15-01-consumidor-y-marketing/README.md) | En parte | No |
 | 15.2 | [Psicología económica](../curriculum/modulos/15-02-psicologia-economica/README.md) | En parte | No |
 | 15.3 | [Experiencia de usuario e interacción](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/README.md) | En parte | No |
@@ -138,8 +142,9 @@ Esta página se calcula desde los datos al construir.
 | 17.2 | [Crisis de replicación](../curriculum/modulos/17-02-crisis-de-replicacion/README.md) | En parte | No |
 | 17.3 | [Pseudociencia y mitos](../curriculum/modulos/17-03-pseudociencia-y-mitos/README.md) | En parte | No |
 | 17.4 | [Práctica profesional y supervisión](../curriculum/modulos/17-04-practica-profesional-y-supervision/README.md) | No | — |
-| 17.5 | [Integración experta](../curriculum/modulos/17-05-integracion-experta/README.md) | Sí | No |
-| 17.6 | [Proyecto integrador final](../curriculum/modulos/17-06-proyecto-integrador-final/README.md) | No | — |
+| 17.5 | [Habilidades profesionales e interpersonales](../curriculum/modulos/17-05-habilidades-profesionales-e-interpersonales/README.md) | No | — |
+| 17.6 | [Integración experta](../curriculum/modulos/17-06-integracion-experta/README.md) | Sí | No |
+| 17.7 | [Proyecto integrador final](../curriculum/modulos/17-07-proyecto-integrador-final/README.md) | No | — |
 
 ---
 

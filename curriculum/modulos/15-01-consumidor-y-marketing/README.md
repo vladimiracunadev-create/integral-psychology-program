@@ -3,9 +3,9 @@
 
 # Módulo 15.1 · Consumidor y marketing
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 **Bloque 15 · Economía, consumo, tecnología y diseño** · 22 clases
 
-[← Módulo 14.7](../14-07-psicologia-ambiental-y-del-transito/README.md) · [📘 Bloque 15](../../bloques/15-economia-consumo-tecnologia-y-diseno.md) · [📋 Índice](../../INDEX.md) · [Módulo 15.2 →](../15-02-psicologia-economica/README.md)
+[← Módulo 14.8](../14-08-psicologia-ambiental-y-del-transito/README.md) · [📘 Bloque 15](../../bloques/15-economia-consumo-tecnologia-y-diseno.md) · [📋 Índice](../../INDEX.md) · [Módulo 15.2 →](../15-02-psicologia-economica/README.md)
 
 ## 📌 Contenido
 
@@ -131,7 +131,7 @@ Diseñar un experimento que compare dos mensajes veraces sobre un producto ficti
 | Kahneman, D. y Tversky, A. | 1979 | *Prospect theory: An analysis of decision under risk* | primaria |
 | Thaler, R. H. y Sunstein, C. R. | 2008 | *Nudge: Improving Decisions About Health, Wealth, and Happiness* | manual |
 
-[← Módulo 14.7](../14-07-psicologia-ambiental-y-del-transito/README.md) · [📘 Bloque 15](../../bloques/15-economia-consumo-tecnologia-y-diseno.md) · [📋 Índice](../../INDEX.md) · [Módulo 15.2 →](../15-02-psicologia-economica/README.md)
+[← Módulo 14.8](../14-08-psicologia-ambiental-y-del-transito/README.md) · [📘 Bloque 15](../../bloques/15-economia-consumo-tecnologia-y-diseno.md) · [📋 Índice](../../INDEX.md) · [Módulo 15.2 →](../15-02-psicologia-economica/README.md)
 
 ---
 

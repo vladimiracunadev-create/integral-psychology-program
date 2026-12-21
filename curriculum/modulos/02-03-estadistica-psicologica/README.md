@@ -3,9 +3,9 @@
 
 # Módulo 2.3 · Estadística psicológica
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 2.3](../../../assets/modulos/2.3.svg)
 
-**Bloque 2 · Método, datos y comunicación científica** · 28 clases
+**Bloque 2 · Método, datos y comunicación científica** · 30 clases
 
 [← Módulo 2.2](../02-02-metodo-cientifico/README.md) · [📘 Bloque 2](../../bloques/02-metodo-datos-y-comunicacion-cientifica.md) · [📋 Índice](../../INDEX.md) · [Módulo 2.4 →](../02-04-analisis-de-datos-con-r-y-python/README.md)
 
@@ -73,9 +73,11 @@ Repasa fracciones, porcentajes, potencias y raíces. Instala, si quieres, una ho
 - 02.03.23 · Datos perdidos — *por redactar*
 - 02.03.24 · Remuestreo — *por redactar*
 - 02.03.25 · Elegir el análisis según la pregunta — *por redactar*
-- **[02.03.26 · Laboratorio: análisis reproducible de principio a fin](26.md)** 🟣 — ¿Puede otra persona rehacer exactamente tu análisis?
-- **[02.03.27 · Evaluación aplicada: auditar los resultados de un informe](27.md)** 🟣 — ¿Las cifras presentadas sostienen las conclusiones redactadas?
-- **[02.03.28 · Síntesis: de la pregunta al modelo y al relato honesto](28.md)** 🔵 — ¿Cómo elegir un análisis y comunicarlo sin exagerar ni ocultar?
+- 02.03.26 · Análisis multivariado de la varianza y discriminante — *por redactar*
+- 02.03.27 · Conglomerados y reducción de dimensiones — *por redactar*
+- **[02.03.28 · Laboratorio: análisis reproducible de principio a fin](28.md)** 🟣 — ¿Puede otra persona rehacer exactamente tu análisis?
+- **[02.03.29 · Evaluación aplicada: auditar los resultados de un informe](29.md)** 🟣 — ¿Las cifras presentadas sostienen las conclusiones redactadas?
+- **[02.03.30 · Síntesis: de la pregunta al modelo y al relato honesto](30.md)** 🔵 — ¿Cómo elegir un análisis y comunicarlo sin exagerar ni ocultar?
 
 ## ⚖️ Debate central
 

@@ -3,9 +3,9 @@
 
 # Ruta · Social
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -36,6 +36,8 @@ Entender actitudes, influencia, grupos y conflicto.
 | 10 | [6.9 Psicología de género](../curriculum/modulos/06-09-psicologia-de-genero/README.md) | Sexo y género, socialización, sexismo, masculinidades, violencia, interseccionalidad *(en preparación)* |
 | 11 | [6.6 Psicología política y de la paz](../curriculum/modulos/06-06-psicologia-politica-y-de-la-paz/README.md) | Ideología, liderazgo, voto, autoritarismo, protesta, mediación, justicia transicional *(en preparación)* |
 | 12 | [6.8 Psicología de la familia](../curriculum/modulos/06-08-psicologia-de-la-familia/README.md) | Sistema familiar, diversidad, parentalidad, separación, cuidados, violencia, migración *(en preparación)* |
+| 13 | [1.6 Bases socioculturales de la psicología](../curriculum/modulos/01-06-bases-socioculturales-de-la-psicologia/README.md) | Lo que aportan sociología y antropología: estructura social, instituciones, socialización, desigualdad y cultura *(en preparación)* |
+| 14 | [14.5 Intervención y facilitación de grupos](../curriculum/modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md) | Grupos formativos y psicosociales: diseño de talleres, facilitación, participación, conflicto y evaluación *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

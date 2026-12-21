@@ -3,9 +3,9 @@
 
 # Evaluaciones · Bloque 14 — Comunidad, crisis, cultura y sociedad
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -48,14 +48,14 @@ Se evalúa transferencia y razonamiento, no solo memoria. Para aprobar se requie
 | Integradora | [Integración: actuar con la comunidad y rendir cuentas](../curriculum/modulos/14-04-psicologia-comunitaria/22.md) |
 | Entregable | Informe de tres páginas con mapa de actores, activos, problema priorizado, teoría de cambio y plan de evaluación participativa. |
 
-## Módulo 14.6 · [Crisis y emergencias](../curriculum/modulos/14-06-crisis-y-emergencias/README.md)
+## Módulo 14.7 · [Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md)
 
 | Momento | Actividad |
 |---|---|
 | Diagnóstica | ¿De qué depende que un suceso produzca crisis? |
 | Formativa | Autoevaluaciones de las clases del módulo |
-| Aplicada | [Valoración de una respuesta ante un accidente en una fábrica](../curriculum/modulos/14-06-crisis-y-emergencias/21.md) |
-| Integradora | [De la alarma a la reconstrucción: integrar la respuesta](../curriculum/modulos/14-06-crisis-y-emergencias/22.md) |
+| Aplicada | [Valoración de una respuesta ante un accidente en una fábrica](../curriculum/modulos/14-07-crisis-y-emergencias/21.md) |
+| Integradora | [De la alarma a la reconstrucción: integrar la respuesta](../curriculum/modulos/14-07-crisis-y-emergencias/22.md) |
 | Entregable | Plan de cinco páginas con mapa de recursos, matriz por niveles, mensaje público, circuito de derivación y cuidado del equipo. |
 
 ---

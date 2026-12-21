@@ -3,9 +3,9 @@
 
 # Ruta · Crisis y emergencias
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -31,7 +31,7 @@ Apoyar en desastres, duelo y situaciones críticas sin causar daño.
 | 5 | [8.1 Conceptos de psicopatología](../curriculum/modulos/08-01-conceptos-de-psicopatologia/README.md) | Qué es un trastorno, modelos, DSM y CIE, epidemiología, factores de riesgo, formulación |
 | 6 | [8.4 Ansiedad, obsesiones y trauma](../curriculum/modulos/08-04-ansiedad-obsesiones-y-trauma/README.md) | Fobias, pánico, ansiedad generalizada, TOC, estrés postraumático, disociación, duelo |
 | 7 | [14.4 Psicología comunitaria](../curriculum/modulos/14-04-psicologia-comunitaria/README.md) | Modelo ecológico, redes, participación, prevención, evaluación de programas |
-| 8 | [14.6 Crisis y emergencias](../curriculum/modulos/14-06-crisis-y-emergencias/README.md) | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta |
+| 8 | [14.7 Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md) | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta |
 | 9 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 | 10 | [8.9 Conducta suicida y prevención](../curriculum/modulos/08-09-conducta-suicida-y-prevencion/README.md) | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios *(en preparación)* |
 

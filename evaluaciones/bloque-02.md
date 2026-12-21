@@ -3,9 +3,9 @@
 
 # Evaluaciones · Bloque 2 — Método, datos y comunicación científica
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -34,8 +34,8 @@ Se evalúa transferencia y razonamiento, no solo memoria. Para aprobar se requie
 |---|---|
 | Diagnóstica | ¿Por qué no codificar ausencia como cero? |
 | Formativa | Autoevaluaciones de las clases del módulo |
-| Aplicada | [Evaluación aplicada: auditar los resultados de un informe](../curriculum/modulos/02-03-estadistica-psicologica/27.md) |
-| Integradora | [Síntesis: de la pregunta al modelo y al relato honesto](../curriculum/modulos/02-03-estadistica-psicologica/28.md) |
+| Aplicada | [Evaluación aplicada: auditar los resultados de un informe](../curriculum/modulos/02-03-estadistica-psicologica/29.md) |
+| Integradora | [Síntesis: de la pregunta al modelo y al relato honesto](../curriculum/modulos/02-03-estadistica-psicologica/30.md) |
 | Entregable | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
 
 ## Módulo 2.6 · [Métodos avanzados y causalidad](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md)

@@ -3,9 +3,9 @@
 
 # Ruta · Neuropsicología
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -39,8 +39,9 @@ Relacionar cerebro y conducta y entender la evaluación neuropsicológica.
 | 13 | [8.7 Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos |
 | 14 | [10.5 Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md) | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación |
 | 15 | [10.6 Rehabilitación neuropsicológica](../curriculum/modulos/10-06-rehabilitacion-neuropsicologica/README.md) | Atención, memoria, lenguaje y funciones ejecutivas tras daño cerebral, familia, retorno *(en preparación)* |
-| 16 | [3.6 Psicofarmacología para psicólogos](../curriculum/modulos/03-06-psicofarmacologia-para-psicologos/README.md) | Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe *(en preparación)* |
-| 17 | [3.4 Psicofisiología](../curriculum/modulos/03-04-psicofisiologia/README.md) | Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal *(en preparación)* |
+| 16 | [3.7 Psicofarmacología para psicólogos](../curriculum/modulos/03-07-psicofarmacologia-para-psicologos/README.md) | Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe *(en preparación)* |
+| 17 | [3.5 Psicofisiología](../curriculum/modulos/03-05-psicofisiologia/README.md) | Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal *(en preparación)* |
+| 18 | [3.3 Neurociencia cognitiva y afectiva](../curriculum/modulos/03-03-neurociencia-cognitiva-y-afectiva/README.md) | Bases cerebrales de percepción, atención, memoria, lenguaje, control, emoción y cognición social *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

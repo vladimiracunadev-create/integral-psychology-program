@@ -3,9 +3,9 @@
 
 # Índice de clases
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -69,43 +69,83 @@
 </details>
 
 <details>
-<summary><b>1.3 Historia de la psicología</b> — 14 clases</summary>
+<summary><b>1.3 Sistemas teóricos contemporáneos</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/01-03-historia-de-la-psicologia/README.md)
+[Abrir el módulo](modulos/01-03-sistemas-teoricos-contemporaneos/README.md)
 
-- 01.03.01 · Cómo se escribe la historia de una disciplina *(por redactar)*
-- 01.03.02 · Filosofías de la mente antes del laboratorio *(por redactar)*
-- 01.03.03 · Los laboratorios fuera de Alemania *(por redactar)*
-- 01.03.04 · Las escuelas europeas *(por redactar)*
-- 01.03.05 · El auge estadounidense *(por redactar)*
-- 01.03.06 · La psicología soviética *(por redactar)*
-- 01.03.07 · Psicometría, eugenesia y usos sociales *(por redactar)*
-- 01.03.08 · La profesionalización de la clínica *(por redactar)*
-- 01.03.09 · Mujeres en la historia de la psicología *(por redactar)*
-- 01.03.10 · Guerras mundiales y expansión aplicada *(por redactar)*
-- 01.03.11 · Leer una fuente histórica *(por redactar)*
-- 01.03.12 · Laboratorio: Historia de la psicología *(por redactar)*
-- 01.03.13 · Evaluación aplicada: Historia de la psicología *(por redactar)*
-- 01.03.14 · Integración: Historia de la psicología *(por redactar)*
+- 01.03.01 · Qué es un sistema teórico en psicología *(por redactar)*
+- 01.03.02 · La tradición psicodinámica hoy *(por redactar)*
+- 01.03.03 · La tradición conductual y contextual *(por redactar)*
+- 01.03.04 · La tradición cognitiva *(por redactar)*
+- 01.03.05 · La tradición humanista y existencial *(por redactar)*
+- 01.03.06 · Pensamiento sistémico y relacional *(por redactar)*
+- 01.03.07 · Constructivismo y construccionismo social *(por redactar)*
+- 01.03.08 · Enfoques socioculturales *(por redactar)*
+- 01.03.09 · Comparar teorías sin caricaturas *(por redactar)*
+- 01.03.10 · Integración y eclecticismo *(por redactar)*
+- 01.03.11 · Laboratorio: Sistemas teóricos contemporáneos *(por redactar)*
+- 01.03.12 · Evaluación aplicada: Sistemas teóricos contemporáneos *(por redactar)*
+- 01.03.13 · Integración: Sistemas teóricos contemporáneos *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>1.4 Psicología en América Latina y Chile</b> — 11 clases</summary>
+<summary><b>1.4 Historia de la psicología</b> — 14 clases</summary>
 
-[Abrir el módulo](modulos/01-04-psicologia-en-america-latina-y-chile/README.md)
+[Abrir el módulo](modulos/01-04-historia-de-la-psicologia/README.md)
 
-- 01.04.01 · Primeros laboratorios en la región *(por redactar)*
-- 01.04.02 · Orígenes de la psicología en Chile *(por redactar)*
-- 01.04.03 · Formación universitaria chilena *(por redactar)*
-- 01.04.04 · Dictaduras y derechos humanos en el Cono Sur *(por redactar)*
-- 01.04.05 · Psicología de la liberación *(por redactar)*
-- 01.04.06 · Colegios profesionales y regulación *(por redactar)*
-- 01.04.07 · Salud mental en las políticas chilenas *(por redactar)*
-- 01.04.08 · Producción científica regional y sus barreras *(por redactar)*
-- 01.04.09 · Laboratorio: Psicología en América Latina y Chile *(por redactar)*
-- 01.04.10 · Evaluación aplicada: Psicología en América Latina y Chile *(por redactar)*
-- 01.04.11 · Integración: Psicología en América Latina y Chile *(por redactar)*
+- 01.04.01 · Cómo se escribe la historia de una disciplina *(por redactar)*
+- 01.04.02 · Filosofías de la mente antes del laboratorio *(por redactar)*
+- 01.04.03 · Los laboratorios fuera de Alemania *(por redactar)*
+- 01.04.04 · Las escuelas europeas *(por redactar)*
+- 01.04.05 · El auge estadounidense *(por redactar)*
+- 01.04.06 · La psicología soviética *(por redactar)*
+- 01.04.07 · Psicometría, eugenesia y usos sociales *(por redactar)*
+- 01.04.08 · La profesionalización de la clínica *(por redactar)*
+- 01.04.09 · Mujeres en la historia de la psicología *(por redactar)*
+- 01.04.10 · Guerras mundiales y expansión aplicada *(por redactar)*
+- 01.04.11 · Leer una fuente histórica *(por redactar)*
+- 01.04.12 · Laboratorio: Historia de la psicología *(por redactar)*
+- 01.04.13 · Evaluación aplicada: Historia de la psicología *(por redactar)*
+- 01.04.14 · Integración: Historia de la psicología *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>1.5 Psicología en América Latina y Chile</b> — 11 clases</summary>
+
+[Abrir el módulo](modulos/01-05-psicologia-en-america-latina-y-chile/README.md)
+
+- 01.05.01 · Primeros laboratorios en la región *(por redactar)*
+- 01.05.02 · Orígenes de la psicología en Chile *(por redactar)*
+- 01.05.03 · Formación universitaria chilena *(por redactar)*
+- 01.05.04 · Dictaduras y derechos humanos en el Cono Sur *(por redactar)*
+- 01.05.05 · Psicología de la liberación *(por redactar)*
+- 01.05.06 · Colegios profesionales y regulación *(por redactar)*
+- 01.05.07 · Salud mental en las políticas chilenas *(por redactar)*
+- 01.05.08 · Producción científica regional y sus barreras *(por redactar)*
+- 01.05.09 · Laboratorio: Psicología en América Latina y Chile *(por redactar)*
+- 01.05.10 · Evaluación aplicada: Psicología en América Latina y Chile *(por redactar)*
+- 01.05.11 · Integración: Psicología en América Latina y Chile *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>1.6 Bases socioculturales de la psicología</b> — 11 clases</summary>
+
+[Abrir el módulo](modulos/01-06-bases-socioculturales-de-la-psicologia/README.md)
+
+- 01.06.01 · Por qué la psicología necesita las ciencias sociales *(por redactar)*
+- 01.06.02 · Estructura social y agencia *(por redactar)*
+- 01.06.03 · Socialización e instituciones *(por redactar)*
+- 01.06.04 · Clase, género y etnicidad *(por redactar)*
+- 01.06.05 · Antropología y trabajo de campo *(por redactar)*
+- 01.06.06 · Modernidad, individualización y vida cotidiana *(por redactar)*
+- 01.06.07 · Lenguaje y construcción de la realidad *(por redactar)*
+- 01.06.08 · Cambio social en Chile *(por redactar)*
+- 01.06.09 · Laboratorio: Bases socioculturales de la psicología *(por redactar)*
+- 01.06.10 · Evaluación aplicada: Bases socioculturales de la psicología *(por redactar)*
+- 01.06.11 · Integración: Bases socioculturales de la psicología *(por redactar)*
 
 </details>
 
@@ -166,7 +206,7 @@
 </details>
 
 <details>
-<summary><b>2.3 Estadística psicológica</b> — 28 clases</summary>
+<summary><b>2.3 Estadística psicológica</b> — 30 clases</summary>
 
 [Abrir el módulo](modulos/02-03-estadistica-psicologica/README.md)
 
@@ -195,9 +235,11 @@
 - 02.03.23 · Datos perdidos *(por redactar)*
 - 02.03.24 · Remuestreo *(por redactar)*
 - 02.03.25 · Elegir el análisis según la pregunta *(por redactar)*
-- [02.03.26 · Laboratorio: análisis reproducible de principio a fin](modulos/02-03-estadistica-psicologica/26.md)
-- [02.03.27 · Evaluación aplicada: auditar los resultados de un informe](modulos/02-03-estadistica-psicologica/27.md)
-- [02.03.28 · Síntesis: de la pregunta al modelo y al relato honesto](modulos/02-03-estadistica-psicologica/28.md)
+- 02.03.26 · Análisis multivariado de la varianza y discriminante *(por redactar)*
+- 02.03.27 · Conglomerados y reducción de dimensiones *(por redactar)*
+- [02.03.28 · Laboratorio: análisis reproducible de principio a fin](modulos/02-03-estadistica-psicologica/28.md)
+- [02.03.29 · Evaluación aplicada: auditar los resultados de un informe](modulos/02-03-estadistica-psicologica/29.md)
+- [02.03.30 · Síntesis: de la pregunta al modelo y al relato honesto](modulos/02-03-estadistica-psicologica/30.md)
 
 </details>
 
@@ -284,7 +326,7 @@
 </details>
 
 <details>
-<summary><b>2.7 Intervención y evaluación de programas como investigación</b> — 12 clases</summary>
+<summary><b>2.7 Intervención y evaluación de programas como investigación</b> — 14 clases</summary>
 
 [Abrir el módulo](modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md)
 
@@ -297,9 +339,11 @@
 - 02.07.07 · Guías de reporte *(por redactar)*
 - 02.07.08 · Evaluación de proceso *(por redactar)*
 - 02.07.09 · Coste y efectividad *(por redactar)*
-- 02.07.10 · Laboratorio: Intervención y evaluación de programas como investigación *(por redactar)*
-- 02.07.11 · Evaluación aplicada: Intervención y evaluación de programas como investigación *(por redactar)*
-- 02.07.12 · Integración: Intervención y evaluación de programas como investigación *(por redactar)*
+- 02.07.10 · Diseñar un proyecto de intervención psicosocial *(por redactar)*
+- 02.07.11 · Presupuesto, sostenibilidad y rendición de cuentas *(por redactar)*
+- 02.07.12 · Laboratorio: Intervención y evaluación de programas como investigación *(por redactar)*
+- 02.07.13 · Evaluación aplicada: Intervención y evaluación de programas como investigación *(por redactar)*
+- 02.07.14 · Integración: Intervención y evaluación de programas como investigación *(por redactar)*
 
 </details>
 
@@ -366,92 +410,114 @@
 </details>
 
 <details>
-<summary><b>3.3 Psicología evolucionista y comparada</b> — 16 clases</summary>
+<summary><b>3.3 Neurociencia cognitiva y afectiva</b> — 14 clases</summary>
 
-[Abrir el módulo](modulos/03-03-psicologia-evolucionista-y-comparada/README.md)
+[Abrir el módulo](modulos/03-03-neurociencia-cognitiva-y-afectiva/README.md)
 
-- 03.03.01 · Selección natural y adaptación *(por redactar)*
-- 03.03.02 · Las cuatro preguntas de Tinbergen *(por redactar)*
-- 03.03.03 · Etología *(por redactar)*
-- 03.03.04 · Cognición animal *(por redactar)*
-- 03.03.05 · Aprendizaje social animal *(por redactar)*
-- 03.03.06 · Comunicación animal *(por redactar)*
-- 03.03.07 · Cooperación y parentesco *(por redactar)*
-- 03.03.08 · Selección sexual y sus debates *(por redactar)*
-- 03.03.09 · Emociones en otras especies *(por redactar)*
-- 03.03.10 · Evolución del lenguaje *(por redactar)*
-- 03.03.11 · Cultura acumulativa *(por redactar)*
-- 03.03.12 · Críticas a las explicaciones adaptativas *(por redactar)*
-- 03.03.13 · Ética con animales *(por redactar)*
-- 03.03.14 · Laboratorio: Psicología evolucionista y comparada *(por redactar)*
-- 03.03.15 · Evaluación aplicada: Psicología evolucionista y comparada *(por redactar)*
-- 03.03.16 · Integración: Psicología evolucionista y comparada *(por redactar)*
+- 03.03.01 · Qué intenta explicar la neurociencia cognitiva *(por redactar)*
+- 03.03.02 · Mapear funciones sin frenología *(por redactar)*
+- 03.03.03 · Percepción y cerebro predictivo *(por redactar)*
+- 03.03.04 · Sistemas de memoria *(por redactar)*
+- 03.03.05 · Redes del lenguaje *(por redactar)*
+- 03.03.06 · Control ejecutivo *(por redactar)*
+- 03.03.07 · Valoración y recompensa *(por redactar)*
+- 03.03.08 · Circuitos de la emoción *(por redactar)*
+- 03.03.09 · El cerebro social *(por redactar)*
+- 03.03.10 · Neurociencia clínica y sus biomarcadores *(por redactar)*
+- 03.03.11 · Neuroeducación y neuroderecho: límites *(por redactar)*
+- 03.03.12 · Laboratorio: Neurociencia cognitiva y afectiva *(por redactar)*
+- 03.03.13 · Evaluación aplicada: Neurociencia cognitiva y afectiva *(por redactar)*
+- 03.03.14 · Integración: Neurociencia cognitiva y afectiva *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>3.4 Psicofisiología</b> — 14 clases</summary>
+<summary><b>3.4 Psicología evolucionista y comparada</b> — 16 clases</summary>
 
-[Abrir el módulo](modulos/03-04-psicofisiologia/README.md)
+[Abrir el módulo](modulos/03-04-psicologia-evolucionista-y-comparada/README.md)
 
-- 03.04.01 · Qué se puede medir del cuerpo *(por redactar)*
-- 03.04.02 · Actividad electrodérmica *(por redactar)*
-- 03.04.03 · Ritmo cardíaco y variabilidad *(por redactar)*
-- 03.04.04 · Respiración *(por redactar)*
-- 03.04.05 · Electromiografía *(por redactar)*
-- 03.04.06 · Movimientos oculares y pupila *(por redactar)*
-- 03.04.07 · Hormonas como medida *(por redactar)*
-- 03.04.08 · Potenciales relacionados con eventos *(por redactar)*
-- 03.04.09 · Artefactos y calidad de señal *(por redactar)*
-- 03.04.10 · Inferir estados desde señales *(por redactar)*
-- 03.04.11 · Biorretroalimentación y sus aplicaciones *(por redactar)*
-- 03.04.12 · Laboratorio: Psicofisiología *(por redactar)*
-- 03.04.13 · Evaluación aplicada: Psicofisiología *(por redactar)*
-- 03.04.14 · Integración: Psicofisiología *(por redactar)*
-
-</details>
-
-<details>
-<summary><b>3.5 Sueño, ritmos y conciencia</b> — 11 clases</summary>
-
-[Abrir el módulo](modulos/03-05-sueno-ritmos-y-conciencia/README.md)
-
-- 03.05.01 · Medir el sueño *(por redactar)*
-- 03.05.02 · Regulación homeostática y circadiana *(por redactar)*
-- 03.05.03 · Sueño a lo largo de la vida *(por redactar)*
-- 03.05.04 · Trabajo por turnos *(por redactar)*
-- 03.05.05 · Sueño y salud mental *(por redactar)*
-- 03.05.06 · Conciencia y teorías actuales *(por redactar)*
-- 03.05.07 · Estados meditativos e hipnosis *(por redactar)*
-- 03.05.08 · Sustancias y conciencia *(por redactar)*
-- 03.05.09 · Laboratorio: Sueño, ritmos y conciencia *(por redactar)*
-- 03.05.10 · Evaluación aplicada: Sueño, ritmos y conciencia *(por redactar)*
-- 03.05.11 · Integración: Sueño, ritmos y conciencia *(por redactar)*
+- 03.04.01 · Selección natural y adaptación *(por redactar)*
+- 03.04.02 · Las cuatro preguntas de Tinbergen *(por redactar)*
+- 03.04.03 · Etología *(por redactar)*
+- 03.04.04 · Cognición animal *(por redactar)*
+- 03.04.05 · Aprendizaje social animal *(por redactar)*
+- 03.04.06 · Comunicación animal *(por redactar)*
+- 03.04.07 · Cooperación y parentesco *(por redactar)*
+- 03.04.08 · Selección sexual y sus debates *(por redactar)*
+- 03.04.09 · Emociones en otras especies *(por redactar)*
+- 03.04.10 · Evolución del lenguaje *(por redactar)*
+- 03.04.11 · Cultura acumulativa *(por redactar)*
+- 03.04.12 · Críticas a las explicaciones adaptativas *(por redactar)*
+- 03.04.13 · Ética con animales *(por redactar)*
+- 03.04.14 · Laboratorio: Psicología evolucionista y comparada *(por redactar)*
+- 03.04.15 · Evaluación aplicada: Psicología evolucionista y comparada *(por redactar)*
+- 03.04.16 · Integración: Psicología evolucionista y comparada *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>3.6 Psicofarmacología para psicólogos</b> — 17 clases</summary>
+<summary><b>3.5 Psicofisiología</b> — 14 clases</summary>
 
-[Abrir el módulo](modulos/03-06-psicofarmacologia-para-psicologos/README.md)
+[Abrir el módulo](modulos/03-05-psicofisiologia/README.md)
 
-- 03.06.01 · Qué necesita saber quien no prescribe *(por redactar)*
-- 03.06.02 · Farmacocinética básica *(por redactar)*
-- 03.06.03 · Receptores y neurotransmisión *(por redactar)*
-- 03.06.04 · Antidepresivos *(por redactar)*
-- 03.06.05 · Ansiolíticos e hipnóticos *(por redactar)*
-- 03.06.06 · Antipsicóticos *(por redactar)*
-- 03.06.07 · Estabilizadores del ánimo *(por redactar)*
-- 03.06.08 · Fármacos para el TDAH *(por redactar)*
-- 03.06.09 · Fármacos para demencias *(por redactar)*
-- 03.06.10 · Fármacos en adicciones *(por redactar)*
-- 03.06.11 · Efectos adversos que reconocer *(por redactar)*
-- 03.06.12 · Adherencia y creencias *(por redactar)*
-- 03.06.13 · Psicoterapia y fármacos combinados *(por redactar)*
-- 03.06.14 · Publicidad y conflictos de interés *(por redactar)*
-- 03.06.15 · Laboratorio: Psicofarmacología para psicólogos *(por redactar)*
-- 03.06.16 · Evaluación aplicada: Psicofarmacología para psicólogos *(por redactar)*
-- 03.06.17 · Integración: Psicofarmacología para psicólogos *(por redactar)*
+- 03.05.01 · Qué se puede medir del cuerpo *(por redactar)*
+- 03.05.02 · Actividad electrodérmica *(por redactar)*
+- 03.05.03 · Ritmo cardíaco y variabilidad *(por redactar)*
+- 03.05.04 · Respiración *(por redactar)*
+- 03.05.05 · Electromiografía *(por redactar)*
+- 03.05.06 · Movimientos oculares y pupila *(por redactar)*
+- 03.05.07 · Hormonas como medida *(por redactar)*
+- 03.05.08 · Potenciales relacionados con eventos *(por redactar)*
+- 03.05.09 · Artefactos y calidad de señal *(por redactar)*
+- 03.05.10 · Inferir estados desde señales *(por redactar)*
+- 03.05.11 · Biorretroalimentación y sus aplicaciones *(por redactar)*
+- 03.05.12 · Laboratorio: Psicofisiología *(por redactar)*
+- 03.05.13 · Evaluación aplicada: Psicofisiología *(por redactar)*
+- 03.05.14 · Integración: Psicofisiología *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>3.6 Sueño, ritmos y conciencia</b> — 11 clases</summary>
+
+[Abrir el módulo](modulos/03-06-sueno-ritmos-y-conciencia/README.md)
+
+- 03.06.01 · Medir el sueño *(por redactar)*
+- 03.06.02 · Regulación homeostática y circadiana *(por redactar)*
+- 03.06.03 · Sueño a lo largo de la vida *(por redactar)*
+- 03.06.04 · Trabajo por turnos *(por redactar)*
+- 03.06.05 · Sueño y salud mental *(por redactar)*
+- 03.06.06 · Conciencia y teorías actuales *(por redactar)*
+- 03.06.07 · Estados meditativos e hipnosis *(por redactar)*
+- 03.06.08 · Sustancias y conciencia *(por redactar)*
+- 03.06.09 · Laboratorio: Sueño, ritmos y conciencia *(por redactar)*
+- 03.06.10 · Evaluación aplicada: Sueño, ritmos y conciencia *(por redactar)*
+- 03.06.11 · Integración: Sueño, ritmos y conciencia *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>3.7 Psicofarmacología para psicólogos</b> — 17 clases</summary>
+
+[Abrir el módulo](modulos/03-07-psicofarmacologia-para-psicologos/README.md)
+
+- 03.07.01 · Qué necesita saber quien no prescribe *(por redactar)*
+- 03.07.02 · Farmacocinética básica *(por redactar)*
+- 03.07.03 · Receptores y neurotransmisión *(por redactar)*
+- 03.07.04 · Antidepresivos *(por redactar)*
+- 03.07.05 · Ansiolíticos e hipnóticos *(por redactar)*
+- 03.07.06 · Antipsicóticos *(por redactar)*
+- 03.07.07 · Estabilizadores del ánimo *(por redactar)*
+- 03.07.08 · Fármacos para el TDAH *(por redactar)*
+- 03.07.09 · Fármacos para demencias *(por redactar)*
+- 03.07.10 · Fármacos en adicciones *(por redactar)*
+- 03.07.11 · Efectos adversos que reconocer *(por redactar)*
+- 03.07.12 · Adherencia y creencias *(por redactar)*
+- 03.07.13 · Psicoterapia y fármacos combinados *(por redactar)*
+- 03.07.14 · Publicidad y conflictos de interés *(por redactar)*
+- 03.07.15 · Laboratorio: Psicofarmacología para psicólogos *(por redactar)*
+- 03.07.16 · Evaluación aplicada: Psicofarmacología para psicólogos *(por redactar)*
+- 03.07.17 · Integración: Psicofarmacología para psicólogos *(por redactar)*
 
 </details>
 
@@ -2499,75 +2565,96 @@
 </details>
 
 <details>
-<summary><b>14.5 Salud mental y políticas públicas</b> — 12 clases</summary>
+<summary><b>14.5 Intervención y facilitación de grupos</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/14-05-salud-mental-y-politicas-publicas/README.md)
+[Abrir el módulo](modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md)
 
-- 14.05.01 · Modelos de atención *(por redactar)*
-- 14.05.02 · Atención primaria *(por redactar)*
-- 14.05.03 · Red de salud mental en Chile *(por redactar)*
-- 14.05.04 · Derechos de las personas usuarias *(por redactar)*
-- 14.05.05 · Participación de usuarios *(por redactar)*
-- 14.05.06 · Cobertura y brechas *(por redactar)*
-- 14.05.07 · Tamizaje poblacional *(por redactar)*
-- 14.05.08 · Promoción *(por redactar)*
-- 14.05.09 · Evaluar una política *(por redactar)*
-- 14.05.10 · Laboratorio: Salud mental y políticas públicas *(por redactar)*
-- 14.05.11 · Evaluación aplicada: Salud mental y políticas públicas *(por redactar)*
-- 14.05.12 · Integración: Salud mental y políticas públicas *(por redactar)*
-
-</details>
-
-<details>
-<summary><b>14.6 Crisis y emergencias</b> — 22 clases</summary>
-
-[Abrir el módulo](modulos/14-06-crisis-y-emergencias/README.md)
-
-- [14.06.01 · Qué convierte un suceso en una crisis](modulos/14-06-crisis-y-emergencias/01.md)
-- [14.06.02 · El abanico de reacciones tras un golpe grave](modulos/14-06-crisis-y-emergencias/02.md)
-- [14.06.03 · Trayectorias de resiliencia y recuperación](modulos/14-06-crisis-y-emergencias/03.md)
-- [14.06.04 · Recursos que se pierden y que se protegen](modulos/14-06-crisis-y-emergencias/04.md)
-- [14.06.05 · Factores que aumentan o amortiguan el riesgo](modulos/14-06-crisis-y-emergencias/05.md)
-- [14.06.06 · Primeros auxilios psicológicos](modulos/14-06-crisis-y-emergencias/06.md)
-- [14.06.07 · Cinco principios para la intervención temprana](modulos/14-06-crisis-y-emergencias/07.md)
-- [14.06.08 · La pirámide de apoyo psicosocial](modulos/14-06-crisis-y-emergencias/08.md)
-- [14.06.09 · Por qué se abandonó el debriefing obligatorio](modulos/14-06-crisis-y-emergencias/09.md)
-- [14.06.10 · Intervención en crisis individual](modulos/14-06-crisis-y-emergencias/10.md)
-- [14.06.11 · Riesgo suicida en contextos de crisis](modulos/14-06-crisis-y-emergencias/11.md)
-- [14.06.12 · Trastornos relacionados con el trauma tras una emergencia](modulos/14-06-crisis-y-emergencias/12.md)
-- [14.06.13 · Tratamientos focalizados cuando hay un trastorno](modulos/14-06-crisis-y-emergencias/13.md)
-- [14.06.14 · Duelo, rituales y pérdidas sin cierre](modulos/14-06-crisis-y-emergencias/14.md)
-- [14.06.15 · Niñez y adolescencia en emergencias](modulos/14-06-crisis-y-emergencias/15.md)
-- [14.06.16 · Conducta colectiva y comunicación de riesgo](modulos/14-06-crisis-y-emergencias/16.md)
-- [14.06.17 · El cuidado de quienes responden](modulos/14-06-crisis-y-emergencias/17.md)
-- 14.06.18 · Protocolos de emergencia en Chile *(por redactar)*
-- 14.06.19 · Incendios, terremotos y aluviones *(por redactar)*
-- [14.06.20 · Plan escalonado para una comunidad inundada](modulos/14-06-crisis-y-emergencias/20.md)
-- [14.06.21 · Valoración de una respuesta ante un accidente en una fábrica](modulos/14-06-crisis-y-emergencias/21.md)
-- [14.06.22 · De la alarma a la reconstrucción: integrar la respuesta](modulos/14-06-crisis-y-emergencias/22.md)
+- 14.05.01 · Grupos que no son psicoterapia *(por redactar)*
+- 14.05.02 · Diagnosticar la necesidad de un taller *(por redactar)*
+- 14.05.03 · Diseñar objetivos y actividades *(por redactar)*
+- 14.05.04 · Roles de quien facilita *(por redactar)*
+- 14.05.05 · Técnicas participativas *(por redactar)*
+- 14.05.06 · Manejar el conflicto y la resistencia *(por redactar)*
+- 14.05.07 · Trabajar con organizaciones sociales *(por redactar)*
+- 14.05.08 · Talleres en escuelas y empresas *(por redactar)*
+- 14.05.09 · Cuidar a quienes participan *(por redactar)*
+- 14.05.10 · Evaluar un taller *(por redactar)*
+- 14.05.11 · Laboratorio: Intervención y facilitación de grupos *(por redactar)*
+- 14.05.12 · Evaluación aplicada: Intervención y facilitación de grupos *(por redactar)*
+- 14.05.13 · Integración: Intervención y facilitación de grupos *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>14.7 Psicología ambiental y del tránsito</b> — 15 clases</summary>
+<summary><b>14.6 Salud mental y políticas públicas</b> — 12 clases</summary>
 
-[Abrir el módulo](modulos/14-07-psicologia-ambiental-y-del-transito/README.md)
+[Abrir el módulo](modulos/14-06-salud-mental-y-politicas-publicas/README.md)
 
-- 14.07.01 · Personas y entornos *(por redactar)*
-- 14.07.02 · Percepción ambiental *(por redactar)*
-- 14.07.03 · Entornos restauradores *(por redactar)*
-- 14.07.04 · Densidad y ruido *(por redactar)*
-- 14.07.05 · Conducta proambiental *(por redactar)*
-- 14.07.06 · Riesgo climático *(por redactar)*
-- 14.07.07 · Factores humanos al conducir *(por redactar)*
-- 14.07.08 · Fatiga y distracción *(por redactar)*
-- 14.07.09 · Normas viales *(por redactar)*
-- 14.07.10 · Intervenciones de seguridad *(por redactar)*
-- 14.07.11 · Conservación y relación con la naturaleza *(por redactar)*
-- 14.07.12 · Población, urbanización y hacinamiento *(por redactar)*
-- 14.07.13 · Laboratorio: Psicología ambiental y del tránsito *(por redactar)*
-- 14.07.14 · Evaluación aplicada: Psicología ambiental y del tránsito *(por redactar)*
-- 14.07.15 · Integración: Psicología ambiental y del tránsito *(por redactar)*
+- 14.06.01 · Modelos de atención *(por redactar)*
+- 14.06.02 · Atención primaria *(por redactar)*
+- 14.06.03 · Red de salud mental en Chile *(por redactar)*
+- 14.06.04 · Derechos de las personas usuarias *(por redactar)*
+- 14.06.05 · Participación de usuarios *(por redactar)*
+- 14.06.06 · Cobertura y brechas *(por redactar)*
+- 14.06.07 · Tamizaje poblacional *(por redactar)*
+- 14.06.08 · Promoción *(por redactar)*
+- 14.06.09 · Evaluar una política *(por redactar)*
+- 14.06.10 · Laboratorio: Salud mental y políticas públicas *(por redactar)*
+- 14.06.11 · Evaluación aplicada: Salud mental y políticas públicas *(por redactar)*
+- 14.06.12 · Integración: Salud mental y políticas públicas *(por redactar)*
+
+</details>
+
+<details>
+<summary><b>14.7 Crisis y emergencias</b> — 22 clases</summary>
+
+[Abrir el módulo](modulos/14-07-crisis-y-emergencias/README.md)
+
+- [14.07.01 · Qué convierte un suceso en una crisis](modulos/14-07-crisis-y-emergencias/01.md)
+- [14.07.02 · El abanico de reacciones tras un golpe grave](modulos/14-07-crisis-y-emergencias/02.md)
+- [14.07.03 · Trayectorias de resiliencia y recuperación](modulos/14-07-crisis-y-emergencias/03.md)
+- [14.07.04 · Recursos que se pierden y que se protegen](modulos/14-07-crisis-y-emergencias/04.md)
+- [14.07.05 · Factores que aumentan o amortiguan el riesgo](modulos/14-07-crisis-y-emergencias/05.md)
+- [14.07.06 · Primeros auxilios psicológicos](modulos/14-07-crisis-y-emergencias/06.md)
+- [14.07.07 · Cinco principios para la intervención temprana](modulos/14-07-crisis-y-emergencias/07.md)
+- [14.07.08 · La pirámide de apoyo psicosocial](modulos/14-07-crisis-y-emergencias/08.md)
+- [14.07.09 · Por qué se abandonó el debriefing obligatorio](modulos/14-07-crisis-y-emergencias/09.md)
+- [14.07.10 · Intervención en crisis individual](modulos/14-07-crisis-y-emergencias/10.md)
+- [14.07.11 · Riesgo suicida en contextos de crisis](modulos/14-07-crisis-y-emergencias/11.md)
+- [14.07.12 · Trastornos relacionados con el trauma tras una emergencia](modulos/14-07-crisis-y-emergencias/12.md)
+- [14.07.13 · Tratamientos focalizados cuando hay un trastorno](modulos/14-07-crisis-y-emergencias/13.md)
+- [14.07.14 · Duelo, rituales y pérdidas sin cierre](modulos/14-07-crisis-y-emergencias/14.md)
+- [14.07.15 · Niñez y adolescencia en emergencias](modulos/14-07-crisis-y-emergencias/15.md)
+- [14.07.16 · Conducta colectiva y comunicación de riesgo](modulos/14-07-crisis-y-emergencias/16.md)
+- [14.07.17 · El cuidado de quienes responden](modulos/14-07-crisis-y-emergencias/17.md)
+- 14.07.18 · Protocolos de emergencia en Chile *(por redactar)*
+- 14.07.19 · Incendios, terremotos y aluviones *(por redactar)*
+- [14.07.20 · Plan escalonado para una comunidad inundada](modulos/14-07-crisis-y-emergencias/20.md)
+- [14.07.21 · Valoración de una respuesta ante un accidente en una fábrica](modulos/14-07-crisis-y-emergencias/21.md)
+- [14.07.22 · De la alarma a la reconstrucción: integrar la respuesta](modulos/14-07-crisis-y-emergencias/22.md)
+
+</details>
+
+<details>
+<summary><b>14.8 Psicología ambiental y del tránsito</b> — 15 clases</summary>
+
+[Abrir el módulo](modulos/14-08-psicologia-ambiental-y-del-transito/README.md)
+
+- 14.08.01 · Personas y entornos *(por redactar)*
+- 14.08.02 · Percepción ambiental *(por redactar)*
+- 14.08.03 · Entornos restauradores *(por redactar)*
+- 14.08.04 · Densidad y ruido *(por redactar)*
+- 14.08.05 · Conducta proambiental *(por redactar)*
+- 14.08.06 · Riesgo climático *(por redactar)*
+- 14.08.07 · Factores humanos al conducir *(por redactar)*
+- 14.08.08 · Fatiga y distracción *(por redactar)*
+- 14.08.09 · Normas viales *(por redactar)*
+- 14.08.10 · Intervenciones de seguridad *(por redactar)*
+- 14.08.11 · Conservación y relación con la naturaleza *(por redactar)*
+- 14.08.12 · Población, urbanización y hacinamiento *(por redactar)*
+- 14.08.13 · Laboratorio: Psicología ambiental y del tránsito *(por redactar)*
+- 14.08.14 · Evaluación aplicada: Psicología ambiental y del tránsito *(por redactar)*
+- 14.08.15 · Integración: Psicología ambiental y del tránsito *(por redactar)*
 
 </details>
 
@@ -2924,53 +3011,74 @@
 </details>
 
 <details>
-<summary><b>17.5 Integración experta</b> — 20 clases</summary>
+<summary><b>17.5 Habilidades profesionales e interpersonales</b> — 13 clases</summary>
 
-[Abrir el módulo](modulos/17-05-integracion-experta/README.md)
+[Abrir el módulo](modulos/17-05-habilidades-profesionales-e-interpersonales/README.md)
 
-- [17.05.01 · Niveles de explicación que se complementan](modulos/17-05-integracion-experta/01.md)
-- [17.05.02 · El modelo biopsicosocial puesto a trabajar](modulos/17-05-integracion-experta/02.md)
-- [17.05.03 · Práctica basada en evidencia sin recetas](modulos/17-05-integracion-experta/03.md)
-- [17.05.04 · Formulación integradora de casos](modulos/17-05-integracion-experta/04.md)
-- [17.05.05 · Juicio profesional, sesgos y reglas](modulos/17-05-integracion-experta/05.md)
-- [17.05.06 · Trabajo en equipos de varias disciplinas](modulos/17-05-integracion-experta/06.md)
-- [17.05.07 · Derivar y coordinar sin abandonar](modulos/17-05-integracion-experta/07.md)
-- [17.05.08 · Contexto y cultura en cada decisión](modulos/17-05-integracion-experta/08.md)
-- [17.05.09 · Decidir con incertidumbre y preferencias](modulos/17-05-integracion-experta/09.md)
-- [17.05.10 · Ciencia de la implementación](modulos/17-05-integracion-experta/10.md)
-- [17.05.11 · Evaluar resultados de forma rutinaria](modulos/17-05-integracion-experta/11.md)
-- [17.05.12 · Comunicar ciencia a distintos públicos](modulos/17-05-integracion-experta/12.md)
-- [17.05.13 · Explicar riesgos con números comprensibles](modulos/17-05-integracion-experta/13.md)
-- [17.05.14 · Informes que sirven para decidir](modulos/17-05-integracion-experta/14.md)
-- [17.05.15 · Inteligencia artificial como apoyo supervisado](modulos/17-05-integracion-experta/15.md)
-- [17.05.16 · Seguir aprendiendo con retroalimentación](modulos/17-05-integracion-experta/16.md)
-- [17.05.17 · Diseñar el proyecto final](modulos/17-05-integracion-experta/17.md)
-- [17.05.18 · Laboratorio aplicado: del caso complejo al plan](modulos/17-05-integracion-experta/18.md)
-- [17.05.19 · Evaluación aplicada: defender el proyecto ante un panel](modulos/17-05-integracion-experta/19.md)
-- [17.05.20 · Síntesis: identidad profesional y responsabilidad tras 1200 clases](modulos/17-05-integracion-experta/20.md)
+- 17.05.01 · Escuchar de verdad *(por redactar)*
+- 17.05.02 · Observar sin interpretar de más *(por redactar)*
+- 17.05.03 · Preguntar y repreguntar *(por redactar)*
+- 17.05.04 · Comunicación asertiva *(por redactar)*
+- 17.05.05 · Dar retroalimentación *(por redactar)*
+- 17.05.06 · Recibir retroalimentación *(por redactar)*
+- 17.05.07 · Conversaciones difíciles *(por redactar)*
+- 17.05.08 · Trabajo en equipo *(por redactar)*
+- 17.05.09 · Exponer ante un público *(por redactar)*
+- 17.05.10 · Conocer los propios sesgos y reacciones *(por redactar)*
+- 17.05.11 · Laboratorio: Habilidades profesionales e interpersonales *(por redactar)*
+- 17.05.12 · Evaluación aplicada: Habilidades profesionales e interpersonales *(por redactar)*
+- 17.05.13 · Integración: Habilidades profesionales e interpersonales *(por redactar)*
 
 </details>
 
 <details>
-<summary><b>17.6 Proyecto integrador final</b> — 15 clases</summary>
+<summary><b>17.6 Integración experta</b> — 20 clases</summary>
 
-[Abrir el módulo](modulos/17-06-proyecto-integrador-final/README.md)
+[Abrir el módulo](modulos/17-06-integracion-experta/README.md)
 
-- 17.06.01 · Elegir un problema *(por redactar)*
-- 17.06.02 · Delimitar la pregunta *(por redactar)*
-- 17.06.03 · Revisar la literatura *(por redactar)*
-- 17.06.04 · Plan de ética *(por redactar)*
-- 17.06.05 · Diseño *(por redactar)*
-- 17.06.06 · Instrumentos *(por redactar)*
-- 17.06.07 · Plan de análisis *(por redactar)*
-- 17.06.08 · Ejecución con datos simulados *(por redactar)*
-- 17.06.09 · Interpretación *(por redactar)*
-- 17.06.10 · Límites *(por redactar)*
-- 17.06.11 · Informe *(por redactar)*
-- 17.06.12 · Defensa *(por redactar)*
-- 17.06.13 · Laboratorio: Proyecto integrador final *(por redactar)*
-- 17.06.14 · Evaluación aplicada: Proyecto integrador final *(por redactar)*
-- 17.06.15 · Integración: Proyecto integrador final *(por redactar)*
+- [17.06.01 · Niveles de explicación que se complementan](modulos/17-06-integracion-experta/01.md)
+- [17.06.02 · El modelo biopsicosocial puesto a trabajar](modulos/17-06-integracion-experta/02.md)
+- [17.06.03 · Práctica basada en evidencia sin recetas](modulos/17-06-integracion-experta/03.md)
+- [17.06.04 · Formulación integradora de casos](modulos/17-06-integracion-experta/04.md)
+- [17.06.05 · Juicio profesional, sesgos y reglas](modulos/17-06-integracion-experta/05.md)
+- [17.06.06 · Trabajo en equipos de varias disciplinas](modulos/17-06-integracion-experta/06.md)
+- [17.06.07 · Derivar y coordinar sin abandonar](modulos/17-06-integracion-experta/07.md)
+- [17.06.08 · Contexto y cultura en cada decisión](modulos/17-06-integracion-experta/08.md)
+- [17.06.09 · Decidir con incertidumbre y preferencias](modulos/17-06-integracion-experta/09.md)
+- [17.06.10 · Ciencia de la implementación](modulos/17-06-integracion-experta/10.md)
+- [17.06.11 · Evaluar resultados de forma rutinaria](modulos/17-06-integracion-experta/11.md)
+- [17.06.12 · Comunicar ciencia a distintos públicos](modulos/17-06-integracion-experta/12.md)
+- [17.06.13 · Explicar riesgos con números comprensibles](modulos/17-06-integracion-experta/13.md)
+- [17.06.14 · Informes que sirven para decidir](modulos/17-06-integracion-experta/14.md)
+- [17.06.15 · Inteligencia artificial como apoyo supervisado](modulos/17-06-integracion-experta/15.md)
+- [17.06.16 · Seguir aprendiendo con retroalimentación](modulos/17-06-integracion-experta/16.md)
+- [17.06.17 · Diseñar el proyecto final](modulos/17-06-integracion-experta/17.md)
+- [17.06.18 · Laboratorio aplicado: del caso complejo al plan](modulos/17-06-integracion-experta/18.md)
+- [17.06.19 · Evaluación aplicada: defender el proyecto ante un panel](modulos/17-06-integracion-experta/19.md)
+- [17.06.20 · Síntesis: identidad profesional y responsabilidad tras 1200 clases](modulos/17-06-integracion-experta/20.md)
+
+</details>
+
+<details>
+<summary><b>17.7 Proyecto integrador final</b> — 15 clases</summary>
+
+[Abrir el módulo](modulos/17-07-proyecto-integrador-final/README.md)
+
+- 17.07.01 · Elegir un problema *(por redactar)*
+- 17.07.02 · Delimitar la pregunta *(por redactar)*
+- 17.07.03 · Revisar la literatura *(por redactar)*
+- 17.07.04 · Plan de ética *(por redactar)*
+- 17.07.05 · Diseño *(por redactar)*
+- 17.07.06 · Instrumentos *(por redactar)*
+- 17.07.07 · Plan de análisis *(por redactar)*
+- 17.07.08 · Ejecución con datos simulados *(por redactar)*
+- 17.07.09 · Interpretación *(por redactar)*
+- 17.07.10 · Límites *(por redactar)*
+- 17.07.11 · Informe *(por redactar)*
+- 17.07.12 · Defensa *(por redactar)*
+- 17.07.13 · Laboratorio: Proyecto integrador final *(por redactar)*
+- 17.07.14 · Evaluación aplicada: Proyecto integrador final *(por redactar)*
+- 17.07.15 · Integración: Proyecto integrador final *(por redactar)*
 
 </details>
 

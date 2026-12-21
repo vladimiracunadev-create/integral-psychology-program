@@ -3,9 +3,9 @@
 
 # Ruta · Comunitaria
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -30,13 +30,15 @@ Intervenir con participación, prevención y redes.
 | 4 | [6.3 Cognición social e influencia](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) | Atribución, actitudes, disonancia, persuasión, conformidad, obediencia, ayuda, agresión |
 | 5 | [6.4 Grupos, prejuicio y conflicto](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) | Normas, decisiones en grupo, identidad social, estereotipos, discriminación, conflicto |
 | 6 | [14.4 Psicología comunitaria](../curriculum/modulos/14-04-psicologia-comunitaria/README.md) | Modelo ecológico, redes, participación, prevención, evaluación de programas |
-| 7 | [14.6 Crisis y emergencias](../curriculum/modulos/14-06-crisis-y-emergencias/README.md) | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta |
+| 7 | [14.7 Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md) | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta |
 | 8 | [14.1 Cultura e interculturalidad](../curriculum/modulos/14-01-cultura-e-interculturalidad/README.md) | Universalismo, muestras WEIRD, yo y cultura, migración, racismo, humildad cultural |
 | 9 | [14.3 Problemas sociales](../curriculum/modulos/14-03-problemas-sociales/README.md) | Pobreza, desempleo, desigualdad, exclusión, violencia, personas sin hogar, reinserción |
 | 10 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
-| 11 | [14.5 Salud mental y políticas públicas](../curriculum/modulos/14-05-salud-mental-y-politicas-publicas/README.md) | Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción *(en preparación)* |
+| 11 | [14.6 Salud mental y políticas públicas](../curriculum/modulos/14-06-salud-mental-y-politicas-publicas/README.md) | Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción *(en preparación)* |
 | 12 | [14.2 Pueblos indígenas e interculturalidad en salud](../curriculum/modulos/14-02-pueblos-indigenas-e-interculturalidad-en-salud/README.md) | Pueblos originarios en Chile, concepciones de salud, trauma colectivo, consulta, lengua *(en preparación)* |
 | 13 | [8.8 Trastornos mentales graves y recuperación](../curriculum/modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md) | Enfermedad mental grave, rehabilitación psicosocial, apoyos en la comunidad, derechos y modelo de recuperación *(en preparación)* |
+| 14 | [1.6 Bases socioculturales de la psicología](../curriculum/modulos/01-06-bases-socioculturales-de-la-psicologia/README.md) | Lo que aportan sociología y antropología: estructura social, instituciones, socialización, desigualdad y cultura *(en preparación)* |
+| 15 | [14.5 Intervención y facilitación de grupos](../curriculum/modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md) | Grupos formativos y psicosociales: diseño de talleres, facilitación, participación, conflicto y evaluación *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

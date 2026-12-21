@@ -3,9 +3,9 @@
 
 # Bibliografía de partida
 
-**Integral Psychology Program · 17 bloques · 111 módulos · 2.036 clases**
+**Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.036-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-111-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -439,7 +439,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Sampson, Robert J., Raudenbush, Stephen W. y Earls, Felton (1997). *Neighborhoods and violent crime: A multilevel study of collective efficacy*. — primaria — ⏳ por verificar
 - Durlak, Joseph A. y DuPre, Emily P. (2008). *Implementation matters: A review of research on the influence of implementation on program outcomes*. — revisión — ⏳ por verificar
 
-## 14.6 · [Crisis y emergencias](../curriculum/modulos/14-06-crisis-y-emergencias/README.md)
+## 14.7 · [Crisis y emergencias](../curriculum/modulos/14-07-crisis-y-emergencias/README.md)
 
 - Lindemann, E. (1944). *Symptomatology and management of acute grief*. — primaria — ⏳ por verificar
 - Caplan, G. (1964). *Principles of Preventive Psychiatry*. — manual — ⏳ por verificar
@@ -537,7 +537,7 @@ Obras de partida por módulo. ✅ indica una referencia comprobada (con DOI o UR
 - Pashler, H., McDaniel, M., Rohrer, D. y Bjork, R. (2008). *Learning styles: Concepts and evidence*. — revisión — ⏳ por verificar
 - National Research Council (2003). *The Polygraph and Lie Detection*. — revisión — ⏳ por verificar
 
-## 17.5 · [Integración experta](../curriculum/modulos/17-05-integracion-experta/README.md)
+## 17.6 · [Integración experta](../curriculum/modulos/17-06-integracion-experta/README.md)
 
 - Engel, G. L. (1977). *The need for a new medical model: A challenge for biomedicine*. — primaria — ⏳ por verificar
 - APA Presidential Task Force on Evidence-Based Practice (2006). *Evidence-based practice in psychology*. — guía — ⏳ por verificar
