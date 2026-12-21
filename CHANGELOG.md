@@ -6,7 +6,7 @@
 
 **Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.104-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-116-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📖 Docs](docs/README.md) · [📚 Glosario](glosario/README.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -17,33 +17,22 @@
 
 ![Cambios](assets/docs/cambios.svg)
 
-## Sin publicar
+## 0.1.0 — 2026-12-21
+
+Primera versión.
 
 ### Programa
-- Nueva organización en bloques y módulos, con módulos ordenados en secuencia de aprendizaje y sin cuota fija de clases.
-- Módulos nuevos definidos por sus títulos, en preparación.
-
-- Se añaden análisis de la conducta, arte y estética, psicología perinatal, trastornos mentales graves, consejería, psicología pediátrica, psicología escolar, enseñanza y divulgación, psicología militar y policial, y medios y comunicación.
-
-- Tras cotejar mallas chilenas y EuroPsy se añaden sistemas teóricos, bases socioculturales, neurociencia cognitiva y afectiva, facilitación de grupos y habilidades profesionales.
+- Bloques y módulos en secuencia de aprendizaje, sin cuota fija de clases, cotejados con áreas de la APA, EuroPsy y mallas chilenas.
+- Módulos redactados con guías de clase; el resto definido por sus títulos.
 
 ### Contenido
+- Guías de clase con caso, práctica, autoevaluación y solución.
+- Glosario, casos, laboratorios, evaluaciones, rutas y bibliografía de partida.
 - Comprobación parcial de referencias, con [informe](fuentes/VERIFICACION_E_F.md).
 
-### Documentación
-- Documentación reescrita y README nuevo.
-
-## 0.2.0 — 2026-12-21
-
-- 1.200 guías de clase con título y pregunta propios, caso, práctica, autoevaluación y solución.
-- 60 guías de parte y 10 de bloque.
-- Figuras SVG por clase, parte, bloque, ruta y documento.
-- Glosario, casos, laboratorios, evaluaciones, 16 rutas y bibliografía de partida.
-- Generador y validadores sin dependencias; flujo de CI.
-
-## 0.1.0 — 2026-10-03
-
-- Estructura preliminar: mapa, manifiesto, plantilla y políticas.
+### Documentación y herramientas
+- Documentación, README y figuras SVG.
+- Generador y validadores sin dependencias; integración continua.
 
 ---
 

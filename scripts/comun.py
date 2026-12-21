@@ -9,7 +9,7 @@ from xml.sax.saxutils import escape
 RAIZ = Path(__file__).resolve().parent.parent
 NOMBRE = "Integral Psychology Program"
 REPO = "vladimiracunadev-create/integral-psychology-program"
-VERSION = "0.2.0"
+VERSION = "0.1.0"
 
 COLORES = ["#1d4ed8", "#4338ca", "#7c3aed", "#9333ea", "#0f766e", "#047857", "#0369a1", "#b91c1c", "#be185d",
            "#c2410c", "#b45309", "#a16207", "#475569", "#4d7c0f", "#0e7490", "#6d28d9", "#92400e"]

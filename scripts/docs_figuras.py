@@ -20,7 +20,7 @@ FIGURAS = {
     "soporte": ("Dónde pedir ayuda", ["Revisa la FAQ", "Busca en issues", "Abre un issue", "Ayuda clínica: servicios de salud"]),
     "politica_seg": ("Reporte responsable", ["Detecta", "Reporta en privado", "Se evalúa", "Se corrige", "Se publica"]),
     "roadmap": ("Hoja de ruta", ["Estructura", "Guías", "Fuentes", "Revisión experta", "Completo"]),
-    "cambios": ("Versiones", ["0.1.0 Preliminar", "0.2.0 Guías y figuras", "Siguiente: fuentes"]),
+    "cambios": ("Versiones", ["0.1.0 Primera versión", "Siguiente: fuentes"]),
     "licencia": ("Licencias", ["Código: MIT", "Contenido: CC BY-NC-SA 4.0", "Obras citadas: sus titulares"]),
     "alcance": ("Qué es y qué no es", ["Estudio abierto", "No es título", "No es terapia", "No es fuente primaria"]),
     "competencias": ("De la clase a la competencia", ["Comprender", "Leer evidencia", "Razonar casos", "Comunicar", "Reconocer límites"]),

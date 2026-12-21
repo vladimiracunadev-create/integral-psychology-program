@@ -16,7 +16,7 @@ Evidencia antes que popularidad, controversias a la vista y límites profesional
 [![Validación](https://github.com/vladimiracunadev-create/integral-psychology-program/actions/workflows/test.yml/badge.svg)](https://github.com/vladimiracunadev-create/integral-psychology-program/actions/workflows/test.yml)
 
 [![Idioma](https://img.shields.io/badge/idioma-español-7c3aed?style=for-the-badge)](curriculum/INDEX.md)
-[![Versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=for-the-badge)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-0f766e?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
 
