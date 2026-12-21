@@ -425,30 +425,47 @@ def estado_contenido(bs):
     pagina(ruta, "Estado del contenido", cuerpo)
 
 
-ETAPAS = [("I · Fundamentos", "Qué es la psicología y cómo produce conocimiento.", (1, 2)),
-          ("II · Bases y procesos", "De qué está hecha la conducta y cómo funciona la mente.", (3, 4)),
-          ("III · La persona y los otros", "Cómo cambia, en qué se diferencia y cómo convive.", (5, 6)),
-          ("IV · Evaluación y clínica", "Medir, comprender el malestar e intervenir.", (7, 8, 9)),
-          ("V · Ámbitos de aplicación", "La disciplina puesta a trabajar.", (10, 11, 12, 13, 14, 15, 16)),
-          ("VI · Profesión e integración", "Ejercer con ética y unir lo aprendido.", (17,))]
+GRUPOS_RUTAS = [("🧱 Base e investigación", [("🔬", "Investigación y psicometría"), ("🧠", "Cognitiva y experimental"), ("🧬", "Neuropsicología")]),
+                ("🩺 Clínica y salud", [("🛋️", "Clínica"), ("❤️", "Salud"), ("🚨", "Crisis y emergencias")]),
+                ("🌱 Ciclo vital y educación", [("🧒", "Desarrollo"), ("🎓", "Educacional"), ("🧓", "Gerontología")]),
+                ("💼 Trabajo, consumo y rendimiento", [("🏢", "Organizacional y RR. HH."), ("🛒", "UX y consumidor"), ("🏅", "Deporte")]),
+                ("⚖️ Justicia y sociedad", [("⚖️", "Forense y jurídica"), ("👥", "Social"), ("🤝", "Comunitaria")]),
+                ("💻 Tecnología", [("🤖", "Psicología computacional e IA")])]
+
+
+def reemplazar(t, marca, cuerpo):
+    ini, fin = f"<!-- {marca}:inicio -->", f"<!-- {marca}:fin -->"
+    antes, resto = t.split(ini)
+    return antes + ini + "\n" + cuerpo + "\n" + fin + resto.split(fin)[1]
 
 
 def readme(bs):
-    """Escribe en el README el programa: etapas, bloques y módulos."""
+    """Escribe en el README las cifras, los bloques, los módulos y las rutas."""
     ruta = c.RAIZ / "README.md"
     t = ruta.read_text(encoding="utf-8")
-    ini, fin = "<!-- programa:inicio -->", "<!-- programa:fin -->"
-    antes, resto = t.split(ini)
-    despues = resto.split(fin)[1]
+    ms = c.modulos(bs)
+    total = c.num(sum(len(m["clases"]) for m in ms))
+    t = reemplazar(t, "cifras", f"## **{total} clases · {len(ms)} módulos · {len(bs)} bloques**\n\n"
+                   f"[![Clases](https://img.shields.io/badge/clases-{total}%20·%20{len(ms)}%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)")
+    filas = "\n".join(f"| **{b['num']}** · {b['nombre']} | {b['modulos'][0]['code']} a {b['modulos'][-1]['code']} | {sum(len(m['clases']) for m in b['modulos'])} | [📘 Bloque {b['num']}]({b['pagina']}) |" for b in bs)
+    t = reemplazar(t, "bloques", "| Bloque | Módulos | Clases | Guía navegable |\n|---|:-:|:-:|---|\n" + filas)
+    filas = "\n".join(f"| {m['code']} | **[{m['nombre']}]({m['dir']}/README.md)**<br><sub>{m['contenido']}</sub> | {m['bloque']['num']} | {len(m['clases'])} | "
+                      f"{sum(cl['escrita'] for cl in m['clases'])}/{len(m['clases'])} con guía |" for m in ms)
+    t = reemplazar(t, "modulos", "| # | Módulo | Bloque | Clases | Cobertura |\n|:-:|---|:-:|:-:|---|\n" + filas)
+    por_parte = {m["datos"]["parte"]: m for m in ms if m["datos"]}
+    por_nombre = {m["nombre"]: m for m in ms}
+    definidas = {r[0]: r for r in RUTAS}
+    assert sorted(n for _, g_ in GRUPOS_RUTAS for _, n in g_) == sorted(definidas), "rutas sin agrupar"
+    orden = {m["code"]: i for i, m in enumerate(ms)}
     cuerpo = ""
-    for etapa, para, nums in ETAPAS:
-        cuerpo += f"\n### Etapa {etapa}\n\n{para}\n"
-        for n in nums:
-            b = bs[n - 1]
-            filas = "\n".join(f"| {m['code']} | [{m['nombre']}]({m['dir']}/README.md){'' if m['datos'] else ' 📝'} | {m['contenido']} | {len(m['clases'])} |"
-                              for m in b["modulos"])
-            cuerpo += f"\n#### Bloque {n} · [{b['nombre']}]({b['pagina']})\n\n| | Módulo | Qué se estudia | Clases |\n|---|---|---|---:|\n{filas}\n"
-    ruta.write_text(antes + ini + "\n" + cuerpo + "\n" + fin + despues, encoding="utf-8")
+    for grupo, lista_ in GRUPOS_RUTAS:
+        cuerpo += f"\n### {grupo}\n\n"
+        for icono, nombre in lista_:
+            _, para_que, nums, _ = definidas[nombre]
+            sub = sorted([por_parte[n] for n in nums] + [por_nombre[x] for x in EXTRA.get(nombre, [])], key=lambda m: orden[m["code"]])
+            cuerpo += f"- {icono} **[{nombre}](rutas/{c.slug(nombre)}.md)** → Módulos {', '.join(m['code'] for m in sub)} · {para_que[0].lower() + para_que[1:]}\n"
+    t = reemplazar(t, "rutas", cuerpo)
+    ruta.write_text(t, encoding="utf-8")
 
 
 def estaticos():
