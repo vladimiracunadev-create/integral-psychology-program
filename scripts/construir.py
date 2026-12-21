@@ -5,6 +5,7 @@ Uso: python3 scripts/construir.py
 import collections
 import csv
 import io
+import json
 import re
 
 import comun as c
@@ -467,6 +468,48 @@ def estado_contenido(ps):
     pagina(ruta, "Estado del contenido", cuerpo)
 
 
+def pauta(ps):
+    """Pauta del curso (solo títulos) y tabla de clases por bloque del README."""
+    prop = json.loads((c.RAIZ / "data" / "pauta_propuesta.json").read_text(encoding="utf-8"))
+    filas, totales = [], [0, 0, 0, 0]
+    for letra, nombre, rango, *_ in c.BLOQUES:
+        nuevas = [x for x in prop if x["bloque"] == letra]
+        v = [len(rango), sum(len(ps[n - 1]["clases"]) for n in rango), len(nuevas), sum(len(x["clases"]) for x in nuevas)]
+        totales = [a + b for a, b in zip(totales, v)]
+        filas.append(f"| {letra} · {nombre} | {v[0]} | {c.num(v[1])} | {'+' + str(v[2]) if v[2] else '—'} | "
+                     f"{'+' + str(v[3]) if v[3] else '—'} | **{c.num(v[1] + v[3])}** |")
+    tabla = ("| Bloque | Partes hoy | Clases hoy | Partes propuestas | Clases propuestas | Total si se aprueba |\n"
+             "|---|---:|---:|---:|---:|---:|\n" + "\n".join(filas)
+             + f"\n| **Total** | **{totales[0]}** | **{c.num(totales[1])}** | **+{totales[2]}** | **+{totales[3]}** | **{c.num(totales[1] + totales[3])}** |")
+
+    ruta = "docs/PAUTA.md"
+    cuerpo = ("![Pauta del curso](../assets/docs/pauta.svg)\n\nSolo la estructura: bloques, partes y títulos de clase, sin desarrollar. "
+              "Sirve para afinar el programa antes de redactar.\n\n> Lo marcado como **propuesta** no existe todavía y espera aprobación. "
+              "Se edita en `data/pauta_propuesta.json`.\n\n## Clases por bloque\n\n" + tabla + "\n\n## Observaciones sobre la pauta actual\n\n"
+              "- Las 60 partes tienen exactamente 20 clases: es una cuota, no responde a la extensión de cada tema.\n"
+              "- En cada parte, las tres últimas clases son laboratorio, evaluación e integración.\n"
+              "- La propuesta usa tamaños distintos según el tema.\n"
+              "- No se ha cotejado contra planes de estudio oficiales.\n")
+    for letra, nombre, rango, *_ in c.BLOQUES:
+        nuevas = [x for x in prop if x["bloque"] == letra]
+        cuerpo += f"\n## Bloque {letra} · {nombre}\n"
+        for n in rango:
+            p = ps[n - 1]
+            cuerpo += (f"\n<details>\n<summary><b>Parte {n:02d} · {p['nombre']}</b> — {len(p['clases'])} clases</summary>\n\n"
+                       + "\n".join(f"{i}. {cl['titulo']}" for i, cl in enumerate(p["clases"], 1)) + "\n\n</details>\n")
+        for x in nuevas:
+            cuerpo += (f"\n<details>\n<summary><b>Propuesta · {x['nombre']}</b> — {len(x['clases'])} clases</summary>\n\n"
+                       f"*Motivo: {x['motivo']}.*\n\n" + "\n".join(f"{i}. {t}" for i, t in enumerate(x["clases"], 1)) + "\n\n</details>\n")
+    pagina(ruta, "Pauta del curso", cuerpo)
+
+    readme = c.RAIZ / "README.md"
+    t = readme.read_text(encoding="utf-8")
+    ini, fin = "<!-- pauta:inicio -->", "<!-- pauta:fin -->"
+    antes, resto = t.split(ini)
+    despues = resto.split(fin)[1]
+    readme.write_text(antes + ini + "\n" + tabla + "\n" + fin + despues, encoding="utf-8")
+
+
 def estaticos():
     """Pone cabecera y pie comunes a los documentos escritos a mano (bloques marcados)."""
     n = 0
@@ -504,6 +547,7 @@ def main():
     fuentes(ps)
     programa(ps)
     estado_contenido(ps)
+    pauta(ps)
     for nombre, (titulo, pasos) in FIGURAS.items():
         c.escribir(f"assets/docs/{nombre}.svg", f.banda(titulo, pasos, f"{titulo}: " + ", ".join(pasos)))
     print(f"{len(ps)} partes, {len(todas)} clases, {estaticos()} documentos estáticos")

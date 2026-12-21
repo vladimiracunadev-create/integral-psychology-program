@@ -27,6 +27,26 @@ Evidencia antes que popularidad, controversias a la vista y límites profesional
 > [!NOTE]
 > **Estado honesto:** las 1.200 clases tienen su guía de estudio desarrollada, redactada con asistencia de IA. Las referencias de las partes 26–33 están [comprobadas](fuentes/VERIFICACION_E_F.md); las del resto y las etiquetas de evidencia siguen **por verificar**, y falta revisión experta. Ver el [estándar de clase](docs/ESTANDAR_CLASE.md).
 
+## 📊 Clases por bloque
+
+<!-- pauta:inicio -->
+| Bloque | Partes hoy | Clases hoy | Partes propuestas | Clases propuestas | Total si se aprueba |
+|---|---:|---:|---:|---:|---:|
+| A · Fundamentos y método | 3 | 60 | +4 | +60 | **120** |
+| B · Biología y procesos psicológicos | 9 | 180 | +3 | +47 | **227** |
+| C · Desarrollo, personalidad y sociedad | 7 | 140 | — | — | **140** |
+| D · Medición y evaluación | 4 | 80 | — | — | **80** |
+| E · Psicopatología | 5 | 100 | +2 | +30 | **130** |
+| F · Intervención | 5 | 100 | +3 | +46 | **146** |
+| G · Ámbitos aplicados | 14 | 280 | +5 | +68 | **348** |
+| H · IA y psicología computacional | 3 | 60 | — | — | **60** |
+| I · Bienestar, cultura y problemas sociales | 5 | 100 | — | — | **100** |
+| J · Ética, ciencia crítica e integración | 5 | 100 | +1 | +12 | **112** |
+| **Total** | **60** | **1.200** | **+18** | **+263** | **1.463** |
+<!-- pauta:fin -->
+
+**[📋 Ver la pauta completa, clase por clase](docs/PAUTA.md)** · Las columnas «propuestas» aún no existen: son una ampliación por aprobar.
+
 ## 👥 Para quién es
 
 | Si eres… | Te sirve para… | Empieza por |

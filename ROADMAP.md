@@ -26,6 +26,10 @@
 | 0.5.0 | Sitio web navegable | ⏳ |
 | 1.0.0 | Clases completas según los 30 puntos | ⏳ |
 
+## Antes de redactar más
+
+Afinar y aprobar la [pauta del curso](docs/PAUTA.md): cuántas clases necesita cada parte y qué partes nuevas entran.
+
 ## Siguiente en 0.3.0
 
 1. Partes 24, 25, 28 y 29, para cerrar los bloques E y F.

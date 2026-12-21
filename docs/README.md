@@ -25,6 +25,7 @@ Toda la documentación del programa, ordenada según el momento en que se necesi
 |---|---|---|
 | [Empieza aquí](EMPIEZA-AQUI.md) | Todos | ¿Por dónde parto? |
 | [Alcance](ALCANCE.md) | Todos | ¿Qué es y qué no es este programa? |
+| [Pauta del curso](PAUTA.md) | Todos | ¿Cuántas clases hay por bloque y qué falta? |
 | [Programa académico](PROGRAMA.md) | Todos | ¿Qué se estudia, parte por parte? |
 | [Competencias](COMPETENCIAS.md) | Estudiantes y docentes | ¿Qué sabré hacer al terminar? |
 | [Rutas](../rutas/README.md) | Todos | ¿Qué recorrido me conviene? |

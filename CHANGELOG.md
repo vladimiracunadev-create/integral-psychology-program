@@ -26,6 +26,9 @@
 - Campos `verificada`, `doi` y `url` en las fuentes, validados y mostrados en las páginas.
 - Páginas generadas de programa académico y estado del contenido.
 
+### Pauta
+- Pauta del curso con clases por bloque y propuesta de ampliación, sin desarrollar.
+
 ### Documentación
 - Documentación reescrita y ampliada de principio a fin.
 - Nuevos documentos: alcance, competencias, metodología, instalación, validación, accesibilidad y gobernanza.

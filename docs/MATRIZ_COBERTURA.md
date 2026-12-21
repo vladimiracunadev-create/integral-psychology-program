@@ -36,6 +36,8 @@ La fuente única es [manifest_1200.csv](../curriculum/manifest_1200.csv): ID, pa
 
 ## Vacíos por auditar
 
+La propuesta de partes nuevas, con sus clases, está en la [pauta del curso](PAUTA.md).
+
 | Tema | Situación |
 |---|---|
 | Psicofarmacología para psicólogos | Repartida, sin parte propia |

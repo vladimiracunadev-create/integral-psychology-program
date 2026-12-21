@@ -32,5 +32,6 @@ FIGURAS = {
     "programa": ("Recorrido del programa", ["Fundamentos A–D", "Clínica E–F", "Aplicada G", "IA y sociedad H–I", "Integración J"]),
     "estado": ("Del borrador a la clase completa", ["Guía desarrollada", "Referencias", "Afirmaciones", "Revisión experta", "Completa"]),
     "verificacion": ("Comprobación de referencias", ["Listar", "Buscar", "Comparar", "Corregir", "Declarar pendientes"]),
+    "pauta": ("Afinar antes de redactar", ["Pauta actual", "Vacíos", "Propuesta", "Aprobación", "Redacción"]),
     "agentes": ("Trabajo de un agente", ["Lee reglas", "Audita", "Edita data/", "Construye", "Valida"]),
 }
