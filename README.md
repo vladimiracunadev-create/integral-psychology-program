@@ -37,264 +37,192 @@ Evidencia antes que popularidad, controversias a la vista y límites profesional
 | Clases | 1.200 | 1.895 |
 | Clases por módulo | 20 en todos | de 10 a 28 |
 
-| Bloque propuesto | Módulos | Clases hoy | Clases propuestas |
-|---|---:|---:|---:|
-| 1. Fundamentos, historia y epistemología | 4 | 20 | **59** |
-| 2. Método, datos y comunicación científica | 7 | 60 | **136** |
-| 3. Bases biológicas y neurociencia | 6 | 40 | **101** |
-| 4. Procesos psicológicos | 9 | 140 | **185** |
-| 5. Desarrollo y ciclo vital | 6 | 60 | **109** |
-| 6. Personalidad, relaciones y psicología social | 10 | 120 | **182** |
-| 7. Medición y evaluación | 6 | 80 | **111** |
-| 8. Psicopatología | 8 | 100 | **159** |
-| 9. Intervención y psicoterapias | 7 | 100 | **143** |
-| 10. Salud, neuropsicología y rehabilitación | 7 | 80 | **127** |
-| 11. Educación y orientación | 3 | 20 | **52** |
-| 12. Trabajo y organizaciones | 4 | 40 | **68** |
-| 13. Jurídica, forense y criminológica | 4 | 40 | **69** |
-| 14. Comunidad, crisis, cultura y sociedad | 7 | 80 | **123** |
-| 15. Economía, consumo, tecnología y diseño | 4 | 80 | **89** |
-| 16. Inteligencia artificial y psicología computacional | 3 | 60 | **67** |
-| 17. Profesión, ética, ciencia crítica e integración | 6 | 80 | **115** |
+### Bloque 1 · Fundamentos, historia y epistemología (59 clases)
 
-### Módulos de cada bloque
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **1.1 Fundamentos de la psicología** | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión | 22 |
+| **1.2 Historia de la psicología 🆕** | Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounidense y soviética, mujeres, guerras y expansión aplicada | 14 |
+| **1.3 Psicología en América Latina y Chile 🆕** | Orígenes en la región y en Chile, universidades, dictaduras, psicología de la liberación, regulación | 11 |
+| **1.4 Filosofía de la mente y epistemología 🆕** | Mente y cuerpo, funcionalismo, conciencia, libre albedrío, explicación y valores en la ciencia | 12 |
 
-<details>
-<summary><b>1. Fundamentos, historia y epistemología</b> — 4 módulos · 59 clases</summary>
+### Bloque 2 · Método, datos y comunicación científica (136 clases)
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 1.1 | [Fundamentos de la Psicología](curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | 20 | 22 |
-| 1.2 | Historia de la psicología 🆕 | — | 14 |
-| 1.3 | Psicología en América Latina y Chile 🆕 | — | 11 |
-| 1.4 | Filosofía de la mente y epistemología 🆕 | — | 12 |
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **2.1 Método científico** | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación | 23 |
+| **2.2 Estadística psicológica** | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana | 28 |
+| **2.3 Análisis de datos con R y Python 🆕** | Proyecto reproducible, importar y limpiar, gráficos, informes, regresión y factorial en la práctica | 18 |
+| **2.4 Investigación cualitativa 🆕** | Entrevistas, grupos focales, etnografía, análisis temático, teoría fundamentada, discurso, calidad | 17 |
+| **2.5 Lectura y escritura científica 🆕** | Buscar, leer y criticar artículos, gestores, informe, normas de citación, autoría, uso de IA | 15 |
+| **2.6 Métodos avanzados y causalidad** | Inferencia causal, grafos, cuasiexperimentos, metaanálisis, ecuaciones estructurales, modelos bayesianos | 23 |
+| **2.7 Intervención y evaluación de programas como investigación 🆕** | Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, coste y efectividad | 12 |
 
-</details>
+### Bloque 3 · Bases biológicas y neurociencia (101 clases)
 
-<details>
-<summary><b>2. Método, datos y comunicación científica</b> — 7 módulos · 136 clases</summary>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **3.1 Neurona y sistema nervioso** | Neurona, sinapsis, neurotransmisores, anatomía, corteza, sistema endocrino, plasticidad | 22 |
+| **3.2 Genética, neuroimagen, sueño y conciencia** | Genes y ambiente, epigenética, EEG, resonancia, lesiones, sueño, estados de conciencia | 22 |
+| **3.3 Psicofisiología 🆕** | Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal | 13 |
+| **3.4 Psicofarmacología para psicólogos 🆕** | Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe | 17 |
+| **3.5 Sueño, ritmos y conciencia 🆕** | Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnosis, sustancias | 11 |
+| **3.6 Psicología evolucionista y comparada 🆕** | Selección natural, etología, cognición y comunicación animal, cooperación, críticas | 16 |
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 2.1 | [Método científico](curriculum/partes/02-metodo-cientifico/README.md) | 20 | 23 |
-| 2.2 | [Estadística psicológica](curriculum/partes/03-estadistica-psicologica/README.md) | 20 | 28 |
-| 2.3 | Análisis de datos con R y Python 🆕 | — | 18 |
-| 2.4 | Investigación cualitativa 🆕 | — | 17 |
-| 2.5 | Lectura y escritura científica 🆕 | — | 15 |
-| 2.6 | [Investigación avanzada](curriculum/partes/59-investigacion-avanzada/README.md) | 20 | 23 |
-| 2.7 | Intervención y evaluación de programas como investigación 🆕 | — | 12 |
+### Bloque 4 · Procesos psicológicos (185 clases)
 
-</details>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **4.1 Sensación y percepción** | Umbrales, visión, color, objetos y rostros, audición, sentidos químicos, tacto, dolor | 22 |
+| **4.2 Atención** | Selección, búsqueda visual, ceguera inatencional, automatización, control, multitarea, pantallas | 21 |
+| **4.3 Aprendizaje** | Habituación, condicionamiento clásico y operante, extinción, hábitos, aprendizaje observacional | 23 |
+| **4.4 Memoria** | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos | 23 |
+| **4.5 Cognición y lenguaje** | Conceptos, imágenes, resolución de problemas, razonamiento, heurísticos, lenguaje | 22 |
+| **4.6 Juicio y toma de decisiones 🆕** | Modelos de decisión, riesgo y ambigüedad, teoría prospectiva, calibración, decisión experta y grupal | 14 |
+| **4.7 Psicolingüística 🆕** | Habla, léxico, oraciones, discurso, lectura, segundas lenguas, señas, lenguaje y cerebro | 14 |
+| **4.8 Inteligencia y creatividad** | Teorías de la inteligencia, CI, herencia y ambiente, efecto Flynn, sesgo, creatividad | 22 |
+| **4.9 Emoción y motivación** | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos | 24 |
 
-<details>
-<summary><b>3. Bases biológicas y neurociencia</b> — 6 módulos · 101 clases</summary>
+### Bloque 5 · Desarrollo y ciclo vital (109 clases)
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 3.1 | [Bases biológicas I](curriculum/partes/04-bases-biologicas-i/README.md) | 20 | 22 |
-| 3.2 | [Bases biológicas II](curriculum/partes/05-bases-biologicas-ii/README.md) | 20 | 22 |
-| 3.3 | Psicofisiología 🆕 | — | 13 |
-| 3.4 | Psicofarmacología para psicólogos 🆕 | — | 17 |
-| 3.5 | Sueño, ritmos y conciencia 🆕 | — | 11 |
-| 3.6 | Psicología evolucionista y comparada 🆕 | — | 16 |
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **5.1 Desarrollo infantil** | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar | 22 |
+| **5.2 Desarrollo de la adolescencia a la vejez** | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo | 22 |
+| **5.3 Apego y relaciones** | Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura | 21 |
+| **5.4 Psicología de la adolescencia 🆕** | Teorías, cambios puberales, autonomía, escuela, vida digital, riesgo y protección | 13 |
+| **5.5 Psicogerontología 🆕** | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos | 15 |
+| **5.6 Neurodiversidad y discapacidad 🆕** | Modelos de discapacidad, neurodiversidad, apoyos, vida independiente, accesibilidad | 16 |
 
-</details>
+### Bloque 6 · Personalidad, relaciones y psicología social (182 clases)
 
-<details>
-<summary><b>4. Procesos psicológicos</b> — 9 módulos · 185 clases</summary>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **6.1 Teorías de la personalidad** | Freud, neofreudianos, conductuales, humanistas, existenciales, Kelly, teorías de rasgos | 21 |
+| **6.2 Rasgos de personalidad** | Cinco grandes, HEXACO, medición, herencia, estabilidad, predicción, identidad y cultura | 21 |
+| **6.3 Cognición social e influencia** | Atribución, actitudes, disonancia, persuasión, conformidad, obediencia, ayuda, agresión | 23 |
+| **6.4 Grupos, prejuicio y conflicto** | Normas, decisiones en grupo, identidad social, estereotipos, discriminación, conflicto | 22 |
+| **6.5 Sexualidad y relaciones** | Salud sexual, consentimiento, orientación e identidad, dificultades, violencia sexual, cultura | 22 |
+| **6.6 Conducta colectiva** | Masas, rumores, movimientos sociales, propaganda, desinformación, radicalización | 21 |
+| **6.7 Psicología de la familia 🆕** | Sistema familiar, diversidad, parentalidad, separación, cuidados, violencia, migración | 13 |
+| **6.8 Psicología de género 🆕** | Sexo y género, socialización, sexismo, masculinidades, violencia, interseccionalidad | 12 |
+| **6.9 Psicología política y de la paz 🆕** | Ideología, liderazgo, voto, autoritarismo, protesta, mediación, justicia transicional | 16 |
+| **6.10 Psicología de la religión y la espiritualidad 🆕** | Creencias, rituales, afrontamiento, experiencias extraordinarias, salud | 11 |
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 4.1 | [Sensación y percepción](curriculum/partes/06-sensacion-y-percepcion/README.md) | 20 | 22 |
-| 4.2 | [Atención](curriculum/partes/07-atencion/README.md) | 20 | 21 |
-| 4.3 | [Aprendizaje](curriculum/partes/08-aprendizaje/README.md) | 20 | 23 |
-| 4.4 | [Memoria](curriculum/partes/09-memoria/README.md) | 20 | 23 |
-| 4.5 | [Cognición y lenguaje](curriculum/partes/10-cognicion-y-lenguaje/README.md) | 20 | 22 |
-| 4.6 | Juicio y toma de decisiones 🆕 | — | 14 |
-| 4.7 | Psicolingüística 🆕 | — | 14 |
-| 4.8 | [Inteligencia y creatividad](curriculum/partes/11-inteligencia-y-creatividad/README.md) | 20 | 22 |
-| 4.9 | [Emoción y motivación](curriculum/partes/12-emocion-y-motivacion/README.md) | 20 | 24 |
+### Bloque 7 · Medición y evaluación (111 clases)
 
-</details>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **7.1 Fundamentos de psicometría** | Constructos, ítems, teoría clásica, fiabilidad, validez, normas, puntos de corte | 21 |
+| **7.2 Modelos de medida** | Análisis factorial, Rasch y TRI, tests adaptativos, sesgo, invarianza, adaptación cultural | 23 |
+| **7.3 Entrevista y observación** | Encargo, consentimiento, entrevistas, estado mental, riesgo, observación, juicio clínico | 22 |
+| **7.4 Pruebas psicológicas** | Inteligencia, personalidad, síntomas, proyectivas, neuropsicología, equidad | 21 |
+| **7.5 Psicodiagnóstico y formulación 🆕** | Proceso diagnóstico, integración de datos, formulación desde distintos enfoques, devolución | 13 |
+| **7.6 Evaluación infantojuvenil 🆕** | Desarrollo, evaluación escolar y socioemocional, juego, familia, informes | 11 |
 
-<details>
-<summary><b>5. Desarrollo y ciclo vital</b> — 6 módulos · 109 clases</summary>
+### Bloque 8 · Psicopatología (159 clases)
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 5.1 | [Desarrollo I](curriculum/partes/13-desarrollo-i/README.md) | 20 | 22 |
-| 5.2 | [Desarrollo II](curriculum/partes/14-desarrollo-ii/README.md) | 20 | 22 |
-| 5.3 | [Apego y relaciones](curriculum/partes/15-apego-y-relaciones/README.md) | 20 | 21 |
-| 5.4 | Psicología de la adolescencia 🆕 | — | 13 |
-| 5.5 | Psicogerontología 🆕 | — | 15 |
-| 5.6 | Neurodiversidad y discapacidad 🆕 | — | 16 |
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **8.1 Conceptos de psicopatología** | Qué es un trastorno, modelos, DSM y CIE, epidemiología, factores de riesgo, formulación | 23 |
+| **8.2 Neurodesarrollo, psicosis y ánimo** | Discapacidad intelectual, autismo, TDAH, psicosis, depresión, bipolaridad | 22 |
+| **8.3 Ansiedad, obsesiones y trauma** | Fobias, pánico, ansiedad generalizada, TOC, estrés postraumático, disociación, duelo | 22 |
+| **8.4 Alimentación, sueño y consumo** | Trastornos alimentarios, insomnio y otros del sueño, sustancias, juego | 22 |
+| **8.5 Personalidad y trastornos neurocognitivos** | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos | 21 |
+| **8.6 Psicopatología infantil y adolescente 🆕** | Ansiedad, depresión, conducta, trauma, alimentación y consumo en niñez y adolescencia | 17 |
+| **8.7 Conducta suicida y prevención 🆕** | Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medios | 15 |
+| **8.8 Adicciones 🆕** | Modelos, evaluación, alcohol, tabaco y otras sustancias, conductuales, tratamientos, políticas | 17 |
 
-</details>
+### Bloque 9 · Intervención y psicoterapias (143 clases)
 
-<details>
-<summary><b>6. Personalidad, relaciones y psicología social</b> — 10 módulos · 182 clases</summary>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **9.1 Proceso psicoterapéutico** | Evidencia, encuadre, primera entrevista, alianza, objetivos, resultados, riesgo y cierre | 22 |
+| **9.2 Terapias conductuales y cognitivas** | Análisis funcional, activación, exposición, habilidades, modelo cognitivo, esquemas, recaídas | 23 |
+| **9.3 Terapias de aceptación, mindfulness y DBT** | ACT, mindfulness, terapia cognitiva con mindfulness, terapia dialéctica conductual | 22 |
+| **9.4 Terapias psicodinámicas y humanistas** | Psicoanálisis, relaciones objetales, mentalización, Rogers, Gestalt, emociones, existencial | 22 |
+| **9.5 Terapias familiares, de pareja y breves** | Sistémica, narrativa, pareja, interpersonal, soluciones, entrevista motivacional | 21 |
+| **9.6 Psicoterapia con niñas, niños y adolescentes 🆕** | Asentimiento, juego, familia, terapia cognitivo-conductual infantil, escuela, protección | 16 |
+| **9.7 Psicoterapia de grupo 🆕** | Factores terapéuticos, selección, etapas, tipos de grupo, coterapia, riesgos | 17 |
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 6.1 | [Personalidad I](curriculum/partes/16-personalidad-i/README.md) | 20 | 21 |
-| 6.2 | [Personalidad II](curriculum/partes/17-personalidad-ii/README.md) | 20 | 21 |
-| 6.3 | [Psicología social I](curriculum/partes/18-psicologia-social-i/README.md) | 20 | 23 |
-| 6.4 | [Psicología social II](curriculum/partes/19-psicologia-social-ii/README.md) | 20 | 22 |
-| 6.5 | [Sexualidad y relaciones](curriculum/partes/52-sexualidad-y-relaciones/README.md) | 20 | 22 |
-| 6.6 | [Conducta colectiva](curriculum/partes/54-conducta-colectiva/README.md) | 20 | 21 |
-| 6.7 | Psicología de la familia 🆕 | — | 13 |
-| 6.8 | Psicología de género 🆕 | — | 12 |
-| 6.9 | Psicología política y de la paz 🆕 | — | 16 |
-| 6.10 | Psicología de la religión y la espiritualidad 🆕 | — | 11 |
+### Bloque 10 · Salud, neuropsicología y rehabilitación (127 clases)
 
-</details>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **10.1 Psicología de la salud** | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica | 22 |
+| **10.2 Neuropsicología** | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación | 22 |
+| **10.3 Rehabilitación neuropsicológica 🆕** | Atención, memoria, lenguaje y funciones ejecutivas tras daño cerebral, familia, retorno | 14 |
+| **10.4 Psicooncología y cuidados paliativos 🆕** | Diagnóstico, malas noticias, malestar, dolor, familias, final de la vida, equipos | 14 |
+| **10.5 Psicología hospitalaria e interconsulta 🆕** | Rol en el hospital, procedimientos, cardiovascular, diabetes, trasplante, cuidados intensivos | 13 |
+| **10.6 Deporte y rendimiento** | Motivación, metas, ansiedad, atención, equipos, lesiones, salud mental del deportista | 21 |
+| **10.7 Psicología positiva y bienestar** | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas | 21 |
 
-<details>
-<summary><b>7. Medición y evaluación</b> — 6 módulos · 111 clases</summary>
+### Bloque 11 · Educación y orientación (52 clases)
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 7.1 | [Psicometría I](curriculum/partes/20-psicometria-i/README.md) | 20 | 21 |
-| 7.2 | [Psicometría II](curriculum/partes/21-psicometria-ii/README.md) | 20 | 23 |
-| 7.3 | [Evaluación psicológica I](curriculum/partes/22-evaluacion-psicologica-i/README.md) | 20 | 22 |
-| 7.4 | [Evaluación psicológica II](curriculum/partes/23-evaluacion-psicologica-ii/README.md) | 20 | 21 |
-| 7.5 | Psicodiagnóstico y formulación 🆕 | — | 13 |
-| 7.6 | Evaluación infantojuvenil 🆕 | — | 11 |
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **11.1 Psicología educacional** | Aprendizaje en el aula, motivación, lectura, inclusión, acoso, neuromitos | 28 |
+| **11.2 Orientación vocacional y de carrera 🆕** | Intereses, valores, autoeficacia, decisión de carrera, transición al trabajo | 13 |
+| **11.3 Psicología de la educación superior 🆕** | Adaptación, aprendizaje universitario, procrastinación, salud mental, permanencia | 11 |
 
-</details>
+### Bloque 12 · Trabajo y organizaciones (68 clases)
 
-<details>
-<summary><b>8. Psicopatología</b> — 8 módulos · 159 clases</summary>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **12.1 Selección y desempeño** | Análisis de puestos, selección, capacitación, desempeño, motivación, equipos | 22 |
+| **12.2 Liderazgo, clima y salud en el trabajo** | Liderazgo, cultura, estrés y desgaste, acoso, cambio, trabajo remoto, algoritmos | 23 |
+| **12.3 Salud ocupacional y ergonomía 🆕** | Factores humanos, carga, turnos, riesgos psicosociales, accidentes, retorno laboral | 12 |
+| **12.4 Desarrollo organizacional y consultoría 🆕** | Diagnóstico, clima, diseño de intervenciones, facilitación, coaching, ética | 11 |
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 8.1 | [Psicopatología I](curriculum/partes/24-psicopatologia-i/README.md) | 20 | 23 |
-| 8.2 | [Psicopatología II](curriculum/partes/25-psicopatologia-ii/README.md) | 20 | 22 |
-| 8.3 | [Psicopatología III](curriculum/partes/26-psicopatologia-iii/README.md) | 20 | 22 |
-| 8.4 | [Psicopatología IV](curriculum/partes/27-psicopatologia-iv/README.md) | 20 | 22 |
-| 8.5 | [Psicopatología V](curriculum/partes/28-psicopatologia-v/README.md) | 20 | 21 |
-| 8.6 | Psicopatología infantil y adolescente 🆕 | — | 17 |
-| 8.7 | Conducta suicida y prevención 🆕 | — | 15 |
-| 8.8 | Adicciones 🆕 | — | 17 |
+### Bloque 13 · Jurídica, forense y criminológica (69 clases)
 
-</details>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **13.1 Psicología del testimonio** | Memoria de testigos, entrevistas, reconocimiento, engaño, confesiones, victimología | 21 |
+| **13.2 Peritaje forense** | Informe pericial, imputabilidad, riesgo, cuidado de hijos, justicia juvenil, prisión, reinserción | 24 |
+| **13.3 Psicología criminológica 🆕** | Teorías del delito, trayectorias, violencia, delitos sexuales, cibercrimen, prevención | 13 |
+| **13.4 Protección de la niñez y justicia 🆕** | Sistema de protección, maltrato, acogimiento, adopción, tribunales de familia | 11 |
 
-<details>
-<summary><b>9. Intervención y psicoterapias</b> — 7 módulos · 143 clases</summary>
+### Bloque 14 · Comunidad, crisis, cultura y sociedad (123 clases)
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 9.1 | [Intervención I](curriculum/partes/29-intervencion-i/README.md) | 20 | 22 |
-| 9.2 | [Intervención II](curriculum/partes/30-intervencion-ii/README.md) | 20 | 23 |
-| 9.3 | [Intervención III](curriculum/partes/31-intervencion-iii/README.md) | 20 | 22 |
-| 9.4 | [Intervención IV](curriculum/partes/32-intervencion-iv/README.md) | 20 | 22 |
-| 9.5 | [Intervención V](curriculum/partes/33-intervencion-v/README.md) | 20 | 21 |
-| 9.6 | Psicoterapia con niñas, niños y adolescentes 🆕 | — | 16 |
-| 9.7 | Psicoterapia de grupo 🆕 | — | 17 |
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **14.1 Psicología comunitaria** | Modelo ecológico, redes, participación, prevención, evaluación de programas | 22 |
+| **14.2 Crisis y emergencias** | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta | 22 |
+| **14.3 Cultura e interculturalidad** | Universalismo, muestras WEIRD, yo y cultura, migración, racismo, humildad cultural | 22 |
+| **14.4 Problemas sociales** | Pobreza, desempleo, desigualdad, exclusión, violencia, personas sin hogar, reinserción | 22 |
+| **14.5 Salud mental y políticas públicas 🆕** | Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción | 12 |
+| **14.6 Pueblos indígenas e interculturalidad en salud 🆕** | Pueblos originarios en Chile, concepciones de salud, trauma colectivo, consulta, lengua | 10 |
+| **14.7 Psicología ambiental y del tránsito 🆕** | Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial | 13 |
 
-</details>
+### Bloque 15 · Economía, consumo, tecnología y diseño (89 clases)
 
-<details>
-<summary><b>10. Salud, neuropsicología y rehabilitación</b> — 7 módulos · 127 clases</summary>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **15.1 Consumidor y marketing** | Percepción de marcas, persuasión, precio, decisiones, publicidad digital, ética | 22 |
+| **15.2 Psicología económica** | Heurísticos, ahorro, deuda, riesgo, inversión, impuestos, apuestas, fraudes | 22 |
+| **15.3 Experiencia de usuario e interacción** | Factores humanos, diseño centrado en personas, usabilidad, accesibilidad, experimentos, privacidad | 23 |
+| **15.4 Cibersicología** | Comunicación en línea, identidad, redes, videojuegos, ciberacoso, desinformación, privacidad | 22 |
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 10.1 | [Psicología de la salud](curriculum/partes/39-psicologia-de-la-salud/README.md) | 20 | 22 |
-| 10.2 | [Neuropsicología](curriculum/partes/40-neuropsicologia/README.md) | 20 | 22 |
-| 10.3 | Rehabilitación neuropsicológica 🆕 | — | 14 |
-| 10.4 | Psicooncología y cuidados paliativos 🆕 | — | 14 |
-| 10.5 | Psicología hospitalaria e interconsulta 🆕 | — | 13 |
-| 10.6 | [Deporte y rendimiento](curriculum/partes/41-deporte-y-rendimiento/README.md) | 20 | 21 |
-| 10.7 | [Psicología positiva](curriculum/partes/51-psicologia-positiva/README.md) | 20 | 21 |
+### Bloque 16 · Inteligencia artificial y psicología computacional (67 clases)
 
-</details>
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **16.1 Personas e inteligencia artificial** | Antropomorfismo, confianza, sesgo de automatización, explicaciones, compañía artificial | 22 |
+| **16.2 IA en salud mental** | Agentes conversacionales, seguridad, cribado, sesgos, datos, gobernanza | 22 |
+| **16.3 Psicología computacional** | Modelos cognitivos, aprendizaje por refuerzo, redes, ajuste de modelos, psiquiatría computacional | 23 |
 
-<details>
-<summary><b>11. Educación y orientación</b> — 3 módulos · 52 clases</summary>
+### Bloque 17 · Profesión, ética, ciencia crítica e integración (115 clases)
 
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 11.1 | [Psicología educacional](curriculum/partes/34-psicologia-educacional/README.md) | 20 | 28 |
-| 11.2 | Orientación vocacional y de carrera 🆕 | — | 13 |
-| 11.3 | Psicología de la educación superior 🆕 | — | 11 |
+| Módulo | Contenido | Clases |
+|---|---|---:|
+| **17.1 Ética profesional** | Principios, consentimiento, confidencialidad, límites, registros, investigación | 22 |
+| **17.2 Crisis de replicación** | Replicaciones, p-hacking, potencia, fraude, preinscripción, medición e incentivos | 21 |
+| **17.3 Pseudociencia y mitos** | Señales de alerta, grafología, neuromitos, polígrafo, terapias dañinas, corregir mitos | 22 |
+| **17.4 Práctica profesional y supervisión 🆕** | Competencias, supervisión, registro, informes, errores, derivación, autocuidado | 15 |
+| **17.5 Integración experta** | Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar ciencia | 20 |
+| **17.6 Proyecto integrador final 🆕** | Pregunta, revisión, ética, diseño, análisis, informe, defensa | 15 |
 
-</details>
-
-<details>
-<summary><b>12. Trabajo y organizaciones</b> — 4 módulos · 68 clases</summary>
-
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 12.1 | [Organizacional I](curriculum/partes/35-organizacional-i/README.md) | 20 | 22 |
-| 12.2 | [Organizacional II](curriculum/partes/36-organizacional-ii/README.md) | 20 | 23 |
-| 12.3 | Salud ocupacional y ergonomía 🆕 | — | 12 |
-| 12.4 | Desarrollo organizacional y consultoría 🆕 | — | 11 |
-
-</details>
-
-<details>
-<summary><b>13. Jurídica, forense y criminológica</b> — 4 módulos · 69 clases</summary>
-
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 13.1 | [Jurídica y forense I](curriculum/partes/37-juridica-y-forense-i/README.md) | 20 | 21 |
-| 13.2 | [Jurídica y forense II](curriculum/partes/38-juridica-y-forense-ii/README.md) | 20 | 24 |
-| 13.3 | Psicología criminológica 🆕 | — | 13 |
-| 13.4 | Protección de la niñez y justicia 🆕 | — | 11 |
-
-</details>
-
-<details>
-<summary><b>14. Comunidad, crisis, cultura y sociedad</b> — 7 módulos · 123 clases</summary>
-
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 14.1 | [Psicología comunitaria](curriculum/partes/42-psicologia-comunitaria/README.md) | 20 | 22 |
-| 14.2 | [Crisis y emergencias](curriculum/partes/43-crisis-y-emergencias/README.md) | 20 | 22 |
-| 14.3 | [Cultura e interculturalidad](curriculum/partes/53-cultura-e-interculturalidad/README.md) | 20 | 22 |
-| 14.4 | [Problemas sociales](curriculum/partes/55-problemas-sociales/README.md) | 20 | 22 |
-| 14.5 | Salud mental y políticas públicas 🆕 | — | 12 |
-| 14.6 | Pueblos indígenas e interculturalidad en salud 🆕 | — | 10 |
-| 14.7 | Psicología ambiental y del tránsito 🆕 | — | 13 |
-
-</details>
-
-<details>
-<summary><b>15. Economía, consumo, tecnología y diseño</b> — 4 módulos · 89 clases</summary>
-
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 15.1 | [Consumidor y marketing](curriculum/partes/44-consumidor-y-marketing/README.md) | 20 | 22 |
-| 15.2 | [Psicología económica](curriculum/partes/45-psicologia-economica/README.md) | 20 | 22 |
-| 15.3 | [UX y HCI](curriculum/partes/46-ux-y-hci/README.md) | 20 | 23 |
-| 15.4 | [Cibersicología](curriculum/partes/47-cibersicologia/README.md) | 20 | 22 |
-
-</details>
-
-<details>
-<summary><b>16. Inteligencia artificial y psicología computacional</b> — 3 módulos · 67 clases</summary>
-
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 16.1 | [Psicología e IA I](curriculum/partes/48-psicologia-e-ia-i/README.md) | 20 | 22 |
-| 16.2 | [Psicología e IA II](curriculum/partes/49-psicologia-e-ia-ii/README.md) | 20 | 22 |
-| 16.3 | [Psicología computacional](curriculum/partes/50-psicologia-computacional/README.md) | 20 | 23 |
-
-</details>
-
-<details>
-<summary><b>17. Profesión, ética, ciencia crítica e integración</b> — 6 módulos · 115 clases</summary>
-
-| N.º | Módulo | Hoy | Propuesta |
-|---|---|---:|---:|
-| 17.1 | [Ética profesional](curriculum/partes/56-etica-profesional/README.md) | 20 | 22 |
-| 17.2 | [Crisis de la ciencia psicológica](curriculum/partes/57-crisis-de-la-ciencia-psicologica/README.md) | 20 | 21 |
-| 17.3 | [Pseudociencia y mitos](curriculum/partes/58-pseudociencia-y-mitos/README.md) | 20 | 22 |
-| 17.4 | Práctica profesional y supervisión 🆕 | — | 15 |
-| 17.5 | [Integración experta](curriculum/partes/60-integracion-experta/README.md) | 20 | 20 |
-| 17.6 | Proyecto integrador final 🆕 | — | 15 |
-
-</details>
 <!-- pauta:fin -->
 
 **[📋 Ver la pauta completa, clase por clase](docs/PAUTA.md)** · La propuesta aún no está redactada ni aprobada; el contenido publicado sigue en 10 bloques y 60 partes.

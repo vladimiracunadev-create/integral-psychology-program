@@ -508,9 +508,20 @@ def pauta(ps):
             + f" | {hoy(m) or '—'} | {total(m)} |" for j, m in enumerate(ms, 1))
         return "| N.º | Módulo | Hoy | Propuesta |\n|---|---|---:|---:|\n" + filas
 
-    detalle = "\n".join(
-        f"\n<details>\n<summary><b>{i}. {n}</b> — {len(ms)} módulos · {sum(map(total, ms))} clases</summary>\n\n{modulos(i, ms, 'README.md')}\n\n</details>"
-        for i, (n, ms) in enumerate(prop, 1))
+    contenido = {}
+    for linea in (c.RAIZ / "data" / "pauta_contenidos.txt").read_text(encoding="utf-8").splitlines():
+        if linea and not linea.startswith("#"):
+            clave, visible, texto_ = linea.split("|")
+            contenido[clave] = (visible, texto_)
+
+    def ficha(m):
+        visible, texto_ = contenido[f"{m[1]['parte']:02d}" if m[1] else m[0]]
+        return (visible or m[0]) + ("" if m[1] else " 🆕"), texto_
+
+    detalle = ""
+    for i, (n, ms) in enumerate(prop, 1):
+        detalle += f"\n### Bloque {i} · {n} ({sum(map(total, ms))} clases)\n\n| Módulo | Contenido | Clases |\n|---|---|---:|\n"
+        detalle += "".join(f"| **{i}.{j} {ficha(m)[0]}** | {ficha(m)[1]} | {total(m)} |\n" for j, m in enumerate(ms, 1))
 
     ruta = "docs/PAUTA.md"
     cuerpo = ("![Pauta del curso](../assets/docs/pauta.svg)\n\nBloques, módulos y títulos de clase, **sin desarrollar**. "
@@ -532,7 +543,7 @@ def pauta(ps):
     ini, fin = "<!-- pauta:inicio -->", "<!-- pauta:fin -->"
     antes, resto = t.split(ini)
     despues = resto.split(fin)[1]
-    readme.write_text(antes + ini + "\n" + resumen + "\n\n" + tabla + "\n\n### Módulos de cada bloque\n" + detalle + "\n" + fin + despues, encoding="utf-8")
+    readme.write_text(antes + ini + "\n" + resumen + "\n" + detalle + "\n" + fin + despues, encoding="utf-8")
 
 
 def estaticos():
