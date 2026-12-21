@@ -38,7 +38,7 @@ El cierre es un proyecto en el que cada estudiante formula una pregunta, revisa 
 
 ## 🧭 Por qué está en ese lugar
 
-Es la última parte porque supone todas las anteriores: fundamentos, métodos, procesos, desarrollo, evaluación, psicopatología, intervención, contextos aplicados, ética y crítica de la evidencia. No prepara otra parte, sino la formación profesional supervisada y el aprendizaje permanente. También conecta esos aprendizajes con la responsabilidad pública.
+Supone el recorrido anterior: fundamentos, métodos, procesos, desarrollo, evaluación, psicopatología, intervención, ámbitos aplicados, ética y crítica de la evidencia. Prepara el proyecto integrador final y la formación profesional supervisada.
 
 ## 🧰 Antes de empezar
 
@@ -67,7 +67,7 @@ Reúne tus trabajos de laboratorio anteriores y anota dos áreas fuertes y dos d
 - **[17.06.17 · Diseñar el proyecto final](17.md)** 🟣 — ¿Cómo plantear un trabajo ambicioso y a la vez factible?
 - **[17.06.18 · Laboratorio aplicado: del caso complejo al plan](18.md)** 🟣 — ¿Cómo se integra todo ante una situación concreta?
 - **[17.06.19 · Evaluación aplicada: defender el proyecto ante un panel](19.md)** 🟣 — ¿Resiste la propuesta preguntas críticas?
-- **[17.06.20 · Síntesis: identidad profesional y responsabilidad tras 1200 clases](20.md)** 🟣 — ¿Qué significa saber psicología al final del recorrido?
+- **[17.06.20 · Síntesis: identidad profesional y responsabilidad al cerrar el programa](20.md)** 🟣 — ¿Qué significa saber psicología al final del recorrido?
 
 ## ⚖️ Debate central
 

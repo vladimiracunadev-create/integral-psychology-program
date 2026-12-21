@@ -38,7 +38,7 @@ Además de comprender, el módulo enseña a intervenir con prudencia. Se examina
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en desarrollo, psicología social, comunitaria, cultura y conducta colectiva. Aplica esos conocimientos a problemas reales y prepara la ética profesional, la investigación causal y la integración experta, donde habrá que decidir qué puede y qué no puede resolver la psicología. También aporta criterios para leer noticias y políticas con prudencia.
+Se apoya en desarrollo, psicología social, conducta colectiva y cultura. Aplica esos conocimientos a problemas reales y prepara la psicología comunitaria y las políticas de salud mental, donde habrá que decidir qué puede y qué no puede resolver la psicología.
 
 ## 🧰 Antes de empezar
 

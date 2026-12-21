@@ -38,7 +38,7 @@ Por último se entrenan habilidades prácticas: formular preguntas comprobables,
 
 ## 🧭 Por qué está en ese lugar
 
-Aprovecha método, estadística, psicometría y la crisis de replicación. Permite aplicar criterios de evidencia a afirmaciones públicas y prepara la integración experta, donde habrá que comunicar ciencia, asesorar decisiones y rechazar prácticas sin fundamento. También fortalece la protección de quienes buscan ayuda.
+Aprovecha método, estadística, psicometría y la crisis de replicación. Permite aplicar criterios de evidencia a afirmaciones públicas y fortalece la protección de quienes buscan ayuda.
 
 ## 🧰 Antes de empezar
 

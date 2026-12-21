@@ -38,7 +38,7 @@ El último bloque estudia la terapia interpersonal de Klerman y Weissman, la ter
 
 ## 🧭 Por qué está en ese lugar
 
-Completa la serie de intervención tras los modelos individuales de los módulos 9.4, 9.5 y 9.3 y aprovecha apego, grupos y alianza. Prepara su uso en educación, módulo 11.1, y en organizaciones, donde el pensamiento sistémico reaparece. También ofrece herramientas para trabajos comunitarios.
+Completa el recorrido por los modelos de psicoterapia y aprovecha apego, familia, grupos y alianza. Prepara la psicoterapia de grupo y con niñas, niños y adolescentes, y ofrece herramientas para el trabajo escolar y comunitario.
 
 ## 🧰 Antes de empezar
 

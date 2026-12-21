@@ -38,7 +38,7 @@ La parte final trata la evaluación y la rehabilitación: entrevista, pruebas y 
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere neuroanatomía, atención, memoria, lenguaje, psicometría y evaluación cognitiva. Prepara la rehabilitación en salud, el análisis de conmociones en deporte, el peritaje y la investigación avanzada sobre cerebro y conducta. Aporta además una mirada funcional útil para equipos de salud.
+Requiere neuroanatomía, atención, memoria, lenguaje, psicometría y pruebas psicológicas. Prepara la rehabilitación neuropsicológica, el análisis de conmociones en el deporte y el peritaje. Aporta una mirada funcional útil para los equipos de salud.
 
 ## 🧰 Antes de empezar
 

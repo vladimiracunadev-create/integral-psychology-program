@@ -38,7 +38,7 @@ El tercer eje es crítico. Varios hallazgos populares tienen efectos menores de 
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere cognición, decisiones, motivación, emoción, estadística básica y psicología del consumidor. Prepara el estudio del diseño de interfaces, la conducta en línea, las conductas colectivas y los problemas sociales como pobreza y desempleo. Ofrece además criterios para no confundir limitaciones individuales con condiciones sociales.
+Requiere cognición, juicio y toma de decisiones, motivación, emoción, estadística y psicología del consumidor. Prepara el diseño de interfaces y la conducta en línea, y ofrece criterios para no confundir limitaciones individuales con condiciones sociales.
 
 ## 🧰 Antes de empezar
 

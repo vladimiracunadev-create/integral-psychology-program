@@ -45,7 +45,7 @@ Se evalúa transferencia y razonamiento, no solo memoria. Para aprobar se requie
 | Diagnóstica | ¿Qué aportaron los estudios de cabinas? |
 | Formativa | Autoevaluaciones de las clases del módulo |
 | Aplicada | [Dictamen sobre una aplicación de salud mal diseñada](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/22.md) |
-| Integradora | [Diseñar para personas: integración de UX y HCI](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/23.md) |
+| Integradora | [Diseñar para personas: integración de experiencia e interacción](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/23.md) |
 | Entregable | Informe con tareas, hallazgos priorizados, evidencias observadas, prototipo corregido y límites de la muestra. |
 
 ## Módulo 15.4 · [Cibersicología](../curriculum/modulos/15-04-cibersicologia/README.md)

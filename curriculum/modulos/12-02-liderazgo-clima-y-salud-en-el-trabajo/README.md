@@ -38,7 +38,7 @@ El tramo final trata la gestión del cambio, el trabajo remoto e híbrido y la i
 
 ## 🧭 Por qué está en ese lugar
 
-Continúa el módulo 12.1, que aportó selección, motivación, justicia y equipos, y usa psicología social, estrés y ética. Prepara salud, comunidad y los estudios específicos sobre interacción entre personas e inteligencia artificial. Aporta además criterios para evaluar decisiones que afectan a muchas personas.
+Continúa Selección y desempeño, que aportó selección, motivación, justicia y equipos, y usa psicología social y estrés. Prepara la salud ocupacional, el desarrollo organizacional y la reflexión posterior sobre inteligencia artificial en el trabajo.
 
 ## 🧰 Antes de empezar
 

@@ -38,7 +38,7 @@ El bloque final se ocupa de equipos, liderazgo y clima, y de la salud: recuperac
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere aprendizaje, atención, emoción y motivación, psicología social e intervención cognitivo-conductual. Prepara la psicología positiva, el análisis de equipos y las intervenciones de salud basadas en actividad física. Permite además aplicar la evaluación de casos individuales a metas de desempeño.
+Requiere aprendizaje, atención, emoción y motivación, psicología social e intervención conductual y cognitiva. Prepara la psicología positiva y permite aplicar el análisis de casos individuales a metas de desempeño.
 
 ## 🧰 Antes de empezar
 

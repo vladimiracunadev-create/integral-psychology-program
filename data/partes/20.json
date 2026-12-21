@@ -1,13 +1,13 @@
 {
 "parte": 20,
-"nombre": "Psicometría I",
+"nombre": "Fundamentos de psicometría",
 "objetivo": "Comprender cómo se construyen e interpretan las puntuaciones psicológicas, y juzgar su confiabilidad y la validez de sus usos con argumentos y evidencia explícitos.",
 "de_que_trata": [
 "Este módulo estudia la medición en psicología desde sus fundamentos. Parte de una pregunta incómoda: qué significa asignar números a atributos que no se observan directamente, como la ansiedad o el razonamiento. Revisa la historia de los tests, las escalas de medida, la definición de constructos y el proceso de redactar, revisar y pilotar reactivos. El propósito es entender una puntuación como resultado de decisiones humanas que pueden y deben justificarse.",
 "El núcleo técnico presenta la teoría clásica de los tests y la confiabilidad. Se analizan el error de medición, la estabilidad temporal, la consistencia interna, el acuerdo entre evaluadores y la teoría de la generalizabilidad. También se aprende a traducir un coeficiente en algo útil para decidir: el error típico y los intervalos alrededor de una puntuación individual. Se discuten los límites de reglas populares, como considerar suficiente cualquier alfa superior a cierto valor.",
 "La tercera sección aborda la validez como argumento sobre interpretaciones y usos, no como una propiedad fija del instrumento. Se examinan las fuentes de evidencia basadas en contenido, procesos de respuesta, estructura interna, relaciones con otras variables y consecuencias. Finalmente se estudian normas, puntuaciones estándar, puntos de corte y decisiones, para cerrar con la lectura crítica de manuales y la redacción de informes prudentes y comprensibles para quien los recibe."
 ],
-"por_que_aqui": "Requiere estadística descriptiva, correlación, regresión y diseño de investigación. Proporciona el lenguaje necesario para Psicometría II, las dos partes de evaluación psicológica, neuropsicología, selección organizacional y peritaje. También sostiene la lectura crítica de cualquier estudio que mida atributos. Cierra con ética.",
+"por_que_aqui": "Abre la medición y la evaluación y requiere estadística descriptiva, correlación, regresión y diseño de investigación. Proporciona el lenguaje para Modelos de medida, la entrevista, las pruebas psicológicas, la neuropsicología, la selección de personas y el peritaje.",
 "antes_de_empezar": "Repasa media, desviación típica, varianza, correlación y distribución normal. Ten a mano una hoja de cálculo. Los ejemplos usan reactivos inventados; no se reproducen ni deben difundirse ítems de instrumentos protegidos. Basta un nivel introductorio para seguir los cálculos que se proponen.",
 "debate_central": "¿Los atributos psicológicos son realmente cuantitativos y medibles, o las puntuaciones son solo ordenamientos útiles? Michell sostiene que la psicología suele asumir sin probar la estructura cuantitativa de sus atributos. Otros defienden que los modelos latentes y la utilidad predictiva justifican un uso cuidadoso de los números. La respuesta condiciona qué operaciones, comparaciones e interpretaciones sobre las puntuaciones resultan legítimas.",
 "errores_frecuentes": [

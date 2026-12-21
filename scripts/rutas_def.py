@@ -20,21 +20,22 @@ RUTAS = [
     ("Psicología computacional e IA", "Modelar la mente y evaluar la relación humano-IA.", B + [10, 46, 47, 48, 49, 50, 59], "Evaluación de riesgos de un asistente conversacional ficticio."),
 ]
 
-# Módulos sin redactar que se suman a cada ruta, por nombre.
+# Módulos que se suman a cada ruta, por nombre.
 EXTRA = {
-    "Clínica": ["Conducta suicida y prevención", "Adicciones", "Psicoterapia de grupo", "Psicodiagnóstico y formulación", "Práctica profesional y supervisión", "Trastornos mentales graves y recuperación", "Consejería y acompañamiento psicológico", "Habilidades profesionales e interpersonales"],
-    "Neuropsicología": ["Rehabilitación neuropsicológica", "Psicofarmacología para psicólogos", "Psicofisiología", "Neurociencia cognitiva y afectiva"],
-    "Cognitiva y experimental": ["Juicio y toma de decisiones", "Psicolingüística", "Análisis de datos con R y Python", "Análisis de la conducta", "Psicología del arte, la estética y la música", "Neurociencia cognitiva y afectiva"],
-    "Desarrollo": ["Psicología de la adolescencia", "Psicogerontología", "Psicopatología infantil y adolescente", "Psicología perinatal y reproductiva"],
-    "Educacional": ["Orientación vocacional y de carrera", "Psicología de la educación superior", "Neurodiversidad y discapacidad", "Psicología escolar", "Enseñanza y divulgación de la psicología", "Análisis de la conducta"],
+    "Clínica": ["Conducta suicida y prevención", "Adicciones", "Psicoterapia de grupo", "Psicodiagnóstico y formulación", "Práctica profesional y supervisión", "Trastornos mentales graves y recuperación", "Consejería y acompañamiento psicológico", "Habilidades profesionales e interpersonales", "Psicopatología infantil y adolescente", "Evaluación infantojuvenil", "Psicoterapia con niñas, niños y adolescentes"],
+    "Neuropsicología": ["Rehabilitación neuropsicológica", "Psicofarmacología para psicólogos", "Psicofisiología", "Neurociencia cognitiva y afectiva", "Psicología evolucionista y comparada", "Sueño, ritmos y conciencia", "Ética profesional"],
+    "Cognitiva y experimental": ["Juicio y toma de decisiones", "Psicolingüística", "Análisis de datos con R y Python", "Análisis de la conducta", "Psicología del arte, la estética y la música", "Neurociencia cognitiva y afectiva", "Filosofía de la mente y epistemología", "Sistemas teóricos contemporáneos", "Historia de la psicología", "Psicología evolucionista y comparada", "Sueño, ritmos y conciencia", "Ética profesional"],
+    "Desarrollo": ["Psicología de la adolescencia", "Psicogerontología", "Psicopatología infantil y adolescente", "Psicología perinatal y reproductiva", "Evaluación infantojuvenil", "Psicoterapia con niñas, niños y adolescentes", "Ética profesional"],
+    "Educacional": ["Orientación vocacional y de carrera", "Psicología de la educación superior", "Neurodiversidad y discapacidad", "Psicología escolar", "Enseñanza y divulgación de la psicología", "Análisis de la conducta", "Ética profesional"],
     "Organizacional y RR. HH.": ["Salud ocupacional y ergonomía", "Desarrollo organizacional y consultoría", "Psicología militar, policial y de seguridad"],
-    "Social": ["Psicología de género", "Psicología política y de la paz", "Psicología de la familia", "Bases socioculturales de la psicología", "Intervención y facilitación de grupos"],
+    "Social": ["Psicología de género", "Psicología política y de la paz", "Psicología de la familia", "Bases socioculturales de la psicología", "Intervención y facilitación de grupos", "Psicología de la religión y la espiritualidad", "Sexualidad y relaciones", "Psicología ambiental y del tránsito", "Historia de la psicología", "Ética profesional"],
     "Forense y jurídica": ["Psicología criminológica", "Protección de la niñez y justicia"],
-    "Salud": ["Psicooncología y cuidados paliativos", "Psicología hospitalaria e interconsulta", "Psicología pediátrica", "Psicología perinatal y reproductiva"],
-    "Comunitaria": ["Salud mental y políticas públicas", "Pueblos indígenas e interculturalidad en salud", "Trastornos mentales graves y recuperación", "Bases socioculturales de la psicología", "Intervención y facilitación de grupos"],
-    "Investigación y psicometría": ["Investigación cualitativa", "Lectura y escritura científica", "Análisis de datos con R y Python"],
+    "Salud": ["Psicooncología y cuidados paliativos", "Psicología hospitalaria e interconsulta", "Psicología pediátrica", "Psicología perinatal y reproductiva", "Sueño, ritmos y conciencia", "Sexualidad y relaciones", "Ética profesional"],
+    "Comunitaria": ["Salud mental y políticas públicas", "Pueblos indígenas e interculturalidad en salud", "Trastornos mentales graves y recuperación", "Bases socioculturales de la psicología", "Intervención y facilitación de grupos", "Psicología en América Latina y Chile", "Intervención y evaluación de programas como investigación", "Psicología ambiental y del tránsito"],
+    "Investigación y psicometría": ["Investigación cualitativa", "Lectura y escritura científica", "Análisis de datos con R y Python", "Intervención y evaluación de programas como investigación", "Proyecto integrador final", "Ética profesional"],
     "Crisis y emergencias": ["Conducta suicida y prevención"],
-    "UX y consumidor": ["Psicología de los medios y la comunicación"],
-    "Psicología computacional e IA": [],
-    "Gerontología": ["Psicogerontología"],
+    "UX y consumidor": ["Psicología de los medios y la comunicación", "Ética profesional"],
+    "Psicología computacional e IA": ["Ética profesional"],
+    "Gerontología": ["Psicogerontología", "Ética profesional"],
+    "Deporte": ["Ética profesional"],
 }

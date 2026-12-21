@@ -2747,7 +2747,7 @@
 - 15.03.20 · Diseño de servicios *(por redactar)*
 - [15.03.21 · Laboratorio de evaluación de una reserva en línea](modulos/15-03-experiencia-de-usuario-e-interaccion/21.md)
 - [15.03.22 · Dictamen sobre una aplicación de salud mal diseñada](modulos/15-03-experiencia-de-usuario-e-interaccion/22.md)
-- [15.03.23 · Diseñar para personas: integración de UX y HCI](modulos/15-03-experiencia-de-usuario-e-interaccion/23.md)
+- [15.03.23 · Diseñar para personas: integración de experiencia e interacción](modulos/15-03-experiencia-de-usuario-e-interaccion/23.md)
 
 </details>
 
@@ -3055,7 +3055,7 @@
 - [17.06.17 · Diseñar el proyecto final](modulos/17-06-integracion-experta/17.md)
 - [17.06.18 · Laboratorio aplicado: del caso complejo al plan](modulos/17-06-integracion-experta/18.md)
 - [17.06.19 · Evaluación aplicada: defender el proyecto ante un panel](modulos/17-06-integracion-experta/19.md)
-- [17.06.20 · Síntesis: identidad profesional y responsabilidad tras 1200 clases](modulos/17-06-integracion-experta/20.md)
+- [17.06.20 · Síntesis: identidad profesional y responsabilidad al cerrar el programa](modulos/17-06-integracion-experta/20.md)
 
 </details>
 

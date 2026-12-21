@@ -38,7 +38,7 @@ El tramo final trata la gestión del aula, la convivencia, el acoso escolar, la 
 
 ## 🧭 Por qué está en ese lugar
 
-Aplica lo aprendido sobre aprendizaje, memoria, motivación, desarrollo e intervención sistémica a un campo profesional concreto. Prepara la comprensión de capacitación y aprendizaje en organizaciones, de la tecnología digital y de la prevención comunitaria. También aporta criterios para evaluar programas antes de adoptarlos.
+Aplica lo aprendido sobre aprendizaje, memoria, motivación, desarrollo e intervención sistémica a un campo concreto. Prepara la psicología escolar, la educación superior, la orientación vocacional y la capacitación en organizaciones.
 
 ## 🧰 Antes de empezar
 

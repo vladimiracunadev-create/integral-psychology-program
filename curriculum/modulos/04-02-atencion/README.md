@@ -38,7 +38,7 @@ Por último se trasladan los hallazgos a problemas aplicados: el diseño de mate
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en el método científico, la estadística, las bases biológicas y la percepción. Prepara el estudio del aprendizaje, la memoria y la cognición, donde lo que se atiende condiciona lo que se adquiere, se recuerda y se usa para decidir.
+Se apoya en el método, la estadística, las bases biológicas y la percepción. Prepara el estudio del aprendizaje, la memoria y la cognición, donde lo que se atiende condiciona lo que se adquiere, se recuerda y se usa para decidir.
 
 ## 🧰 Antes de empezar
 

@@ -38,7 +38,7 @@ La tercera sección enseña observación y evaluación conductual: definir condu
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere fundamentos de psicometría, confiabilidad, validez y ética básica. Prepara la evaluación cognitiva y de personalidad, la psicopatología, la formulación de casos, las intervenciones conductuales y las aplicaciones educativas, forenses y organizacionales. También ofrece criterios para revisar informes ajenos.
+Requiere fiabilidad, validez y ética básica, vistas en psicometría. Prepara las pruebas psicológicas, la evaluación infantojuvenil, el psicodiagnóstico, la psicopatología y las aplicaciones educativas, forenses y organizacionales.
 
 ## 🧰 Antes de empezar
 

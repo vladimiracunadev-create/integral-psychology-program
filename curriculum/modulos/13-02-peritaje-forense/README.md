@@ -30,7 +30,7 @@ Planificar y examinar críticamente evaluaciones periciales, valoraciones de rie
 
 ## 📖 De qué trata
 
-La segunda parte forense se centra en lo que hace un psicólogo cuando un tribunal o una institución le encarga una evaluación. Se estudia cómo se transforma un encargo en preguntas contestables, qué fuentes deben contrastarse, por qué el consentimiento tiene condiciones particulares y cómo se escribe y defiende un informe. La pericia se trata como una argumentación transparente, donde cada conclusión debe poder rastrearse hasta datos y métodos.
+Este módulo se centra en lo que hace un psicólogo cuando un tribunal o una institución le encarga una evaluación. Se estudia cómo se transforma un encargo en preguntas contestables, qué fuentes deben contrastarse, por qué el consentimiento tiene condiciones particulares y cómo se escribe y defiende un informe. La pericia se trata como una argumentación transparente, donde cada conclusión debe poder rastrearse hasta datos y métodos.
 
 Luego se abordan la imputabilidad, las capacidades procesales, la simulación y la valoración del riesgo de violencia y reincidencia. Se comparan el juicio clínico libre, los instrumentos actuariales y el juicio profesional estructurado, mostrando su capacidad moderada y el problema de las tasas base. Se examinan también las disputas de cuidado personal, la violencia en la pareja y la protección de la niñez, ámbitos donde el daño de una mala evaluación puede ser profundo y duradero.
 
@@ -38,7 +38,7 @@ El bloque final entra en la prisión y la justicia juvenil: efectos del encarcel
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere la primera parte forense, psicometría, evaluación psicológica y psicopatología. Prepara la ética profesional, el trabajo con problemas sociales y la integración experta, donde distintas disciplinas deben comunicar incertidumbre. También conecta la medición psicológica con decisiones que afectan derechos fundamentales.
+Continúa Psicología del testimonio y requiere psicometría, evaluación psicológica y psicopatología. Prepara la psicología criminológica, la protección de la niñez y la ética, y conecta la medición con decisiones que afectan derechos.
 
 ## 🧰 Antes de empezar
 

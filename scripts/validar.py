@@ -22,6 +22,21 @@ for cl in clases:
         errores.append(f"título repetido: {titulos[k]} y {cl['id']}: {cl['titulo']}")
     titulos[k] = cl["id"]
 
+from rutas_def import EXTRA, RUTAS
+
+en_ruta = {m["nombre"] for _, _, nums, _ in RUTAS for m in mods if m["datos"] and m["datos"]["parte"] in nums}
+en_ruta |= {x for v in EXTRA.values() for x in v}
+errores += [f"módulo sin ninguna ruta: {m['code']} {m['nombre']}" for m in mods if m["nombre"] not in en_ruta]
+VIEJO = re.compile(r"módulos? \d+\.\d+|\b\d[\d.]* clases\b|(primera|segunda|tercera|última) parte\b(?! de un estímulo)|(Bases biológicas|Psicopatología|Intervención|Psicometría|Personalidad|Desarrollo) (I{1,3}|IV|V)\b")
+for m in mods:
+    d = m["datos"]
+    if d:
+        if d["nombre"] != m["nombre"]:
+            errores.append(f"data/partes/{d['parte']:02d}.json: el nombre no coincide con programa.txt")
+        x = VIEJO.search((c.RAIZ / "data" / "partes" / f"{d['parte']:02d}.json").read_text(encoding="utf-8"))
+        if x:
+            errores.append(f"data/partes/{d['parte']:02d}.json: referencia frágil u obsoleta: {x[0]}")
+
 secciones = None
 for cl in todas:
     s = re.findall(r"^## .+$", (c.RAIZ / cl["ruta"]).read_text(encoding="utf-8"), re.M)

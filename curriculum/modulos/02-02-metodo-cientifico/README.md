@@ -38,7 +38,7 @@ La última sección sitúa cada estudio dentro de un cuerpo de evidencia. Se rev
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere los criterios epistemológicos de Fundamentos. Es la base para Estadística psicológica, Psicometría y la lectura de evidencia en todas las áreas sustantivas y aplicadas del programa. También entrega el lenguaje común para juzgar intervenciones, instrumentos y afirmaciones públicas sobre la conducta.
+Requiere los criterios epistemológicos de Fundamentos de la psicología y se apoya en la lectura científica. Es la base de Estadística psicológica, de la medición y de la lectura de evidencia en todas las áreas. También entrega el lenguaje común para juzgar intervenciones, instrumentos y afirmaciones públicas sobre la conducta.
 
 ## 🧰 Antes de empezar
 

@@ -38,7 +38,7 @@ El módulo concede peso a las críticas: el riesgo de convertir la felicidad en 
 
 ## 🧭 Por qué está en ese lugar
 
-Aprovecha emoción y motivación, personalidad, desarrollo, psicología social, psicometría y clínica. Complementa la psicopatología y prepara los temas de relaciones, cultura y problemas sociales. Ofrece además un terreno útil para ejercitar la lectura crítica de promesas comerciales y de evidencia sobre intervenciones psicológicas.
+Cierra el bloque de salud y aprovecha emoción y motivación, personalidad, desarrollo, psicología social, psicometría y clínica. Complementa la psicopatología y es un buen terreno para leer críticamente promesas comerciales y evidencia sobre intervenciones.
 
 ## 🧰 Antes de empezar
 

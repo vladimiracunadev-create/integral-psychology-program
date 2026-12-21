@@ -38,7 +38,7 @@ El tercer bloque introduce la inferencia bayesiana: distribuciones previas, actu
 
 ## 🧭 Por qué está en ese lugar
 
-Exige método, estadística, psicometría y las lecciones de la crisis de replicación. Entrega herramientas para evaluar literatura compleja y diseñar estudios, y alimenta la integración experta, donde la evidencia debe convertirse en decisiones justificadas y proyectos. Ayuda además a saber cuándo pedir apoyo especializado.
+Cierra el recorrido de método: exige método y estadística, y se aprovecha mejor con nociones de psicometría y de la crisis de replicación, que aparecen más adelante; puede retomarse después de ellas. Entrega herramientas para evaluar literatura compleja y diseñar estudios.
 
 ## 🧰 Antes de empezar
 

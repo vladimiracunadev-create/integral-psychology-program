@@ -2573,7 +2573,7 @@ Factores humanos, diseño centrado en personas, usabilidad, accesibilidad, exper
 20. Diseño de servicios *(por redactar)*
 21. Laboratorio de evaluación de una reserva en línea
 22. Dictamen sobre una aplicación de salud mal diseñada
-23. Diseñar para personas: integración de UX y HCI
+23. Diseñar para personas: integración de experiencia e interacción
 
 ### [15.4 Cibersicología](../curriculum/modulos/15-04-cibersicologia/README.md)
 
@@ -2868,7 +2868,7 @@ Formulación integradora, juicio profesional, equipos, incertidumbre, comunicar 
 17. Diseñar el proyecto final
 18. Laboratorio aplicado: del caso complejo al plan
 19. Evaluación aplicada: defender el proyecto ante un panel
-20. Síntesis: identidad profesional y responsabilidad tras 1200 clases
+20. Síntesis: identidad profesional y responsabilidad al cerrar el programa
 
 ### [17.7 Proyecto integrador final](../curriculum/modulos/17-07-proyecto-integrador-final/README.md)
 

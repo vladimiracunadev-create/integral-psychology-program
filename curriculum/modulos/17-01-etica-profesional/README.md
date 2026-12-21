@@ -38,7 +38,7 @@ El módulo enseña además un método: reconocer el problema, identificar a las 
 
 ## 🧭 Por qué está en ese lugar
 
-Presupone evaluación, intervención, investigación y contextos aplicados ya estudiados, donde surgieron dilemas parciales. Aquí se sistematizan y preparan el examen crítico de la ciencia, de la pseudociencia y la integración experta, que exigen integridad y responsabilidad pública. La ética acompaña todas esas decisiones y obliga a justificarlas.
+Abre el último bloque y presupone evaluación, intervención, investigación y los ámbitos aplicados, donde surgieron dilemas parciales. Aquí se sistematizan. La ética acompaña todo el programa, así que conviene revisar este módulo también al principio.
 
 ## 🧰 Antes de empezar
 

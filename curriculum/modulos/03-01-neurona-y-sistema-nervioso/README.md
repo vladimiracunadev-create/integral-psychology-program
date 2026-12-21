@@ -38,7 +38,7 @@ El tramo final integra el sistema endocrino, los ejes hormonales, la respuesta d
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere nociones de método para valorar evidencia de lesiones y experimentos. Prepara Bases biológicas II, Sensación y percepción, Atención, Emoción y motivación, Psicopatología, Psicología de la salud y Neuropsicología. Ofrece además un vocabulario compartido para dialogar con medicina, enfermería y otras profesiones de salud.
+Abre las bases biológicas y requiere las nociones de método para valorar evidencia de lesiones y experimentos. Prepara el estudio de genética, neuroimagen y neurociencia cognitiva, los procesos psicológicos, la psicofarmacología y la neuropsicología. Ofrece además un vocabulario compartido con las profesiones de salud.
 
 ## 🧰 Antes de empezar
 

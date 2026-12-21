@@ -38,7 +38,7 @@ Por último se aborda la gobernanza: consentimiento, supervisión humana, respon
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere la interacción humano-IA del módulo 16.1, además de método, estadística, psicometría y psicopatología. Prepara la psicología computacional del módulo 16.3 y los debates éticos del módulo 17.1. También ofrece criterios para valorar herramientas automatizadas en educación, trabajo y atención clínica.
+Requiere la interacción entre personas e inteligencia artificial, además de método, estadística, psicometría y psicopatología. Prepara la psicología computacional y los debates de ética profesional.
 
 ## 🧰 Antes de empezar
 

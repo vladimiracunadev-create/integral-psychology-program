@@ -36,6 +36,7 @@ Diseñar para personas sin manipularlas.
 | 10 | [15.3 Experiencia de usuario e interacción](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/README.md) | Factores humanos, diseño centrado en personas, usabilidad, accesibilidad, experimentos, privacidad |
 | 11 | [15.4 Cibersicología](../curriculum/modulos/15-04-cibersicologia/README.md) | Comunicación en línea, identidad, redes, videojuegos, ciberacoso, desinformación, privacidad |
 | 12 | [15.5 Psicología de los medios y la comunicación](../curriculum/modulos/15-05-psicologia-de-los-medios-y-la-comunicacion/README.md) | Efectos de los medios, noticias, publicidad social, entretenimiento, representación y comunicación de riesgos *(en preparación)* |
+| 13 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

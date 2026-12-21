@@ -38,7 +38,7 @@ El tramo final trata la tradición existencial: libertad, responsabilidad, muert
 
 ## 🧭 Por qué está en ese lugar
 
-Sigue a los modelos conductuales y contextuales de los módulos 9.4 y 9.5 y permite contrastar supuestos sobre el cambio. Se apoya en alianza y formulación del módulo 9.1 y prepara los enfoques sistémicos e interpersonales del módulo 9.6.
+Es el primero de los modelos de psicoterapia, en orden histórico. Se apoya en la alianza y la formulación vistas en Proceso psicoterapéutico y en la teoría del apego, y permite contrastar después sus supuestos sobre el cambio con los enfoques conductuales, contextuales y sistémicos.
 
 ## 🧰 Antes de empezar
 

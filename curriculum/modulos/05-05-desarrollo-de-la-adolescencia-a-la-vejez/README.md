@@ -38,7 +38,7 @@ Finalmente se estudian la comprensión de la muerte, los cuidados paliativos y e
 
 ## 🧭 Por qué está en ese lugar
 
-Continúa Desarrollo I y usa método, neurociencia, memoria, emoción y motivación. Prepara el estudio del apego y las relaciones, la personalidad, la psicopatología, la neuropsicología, la psicología de la salud y el trabajo con crisis y duelo. También ofrece la base evolutiva para interpretar síntomas según la edad.
+Recoge lo visto en desarrollo infantil, apego y adolescencia y usa método, neurociencia, memoria, emoción y motivación. Prepara la psicogerontología, la personalidad, la psicopatología, la neuropsicología y el trabajo con crisis y duelo.
 
 ## 🧰 Antes de empezar
 

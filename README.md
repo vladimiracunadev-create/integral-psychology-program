@@ -219,37 +219,37 @@ No hay que hacer todas las clases. Cada [ruta](rutas/README.md) reúne los módu
 
 ### 🧱 Base e investigación
 
-- 🔬 **[Investigación y psicometría](rutas/investigacion-y-psicometria.md)** → Módulos 1.1, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 7.1, 7.2, 7.4, 17.2, 17.6 · diseñar, medir y sintetizar evidencia.
-- 🧠 **[Cognitiva y experimental](rutas/cognitiva-y-experimental.md)** → Módulos 1.1, 2.2, 2.3, 2.4, 2.6, 3.3, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 16.3, 17.2 · estudiar procesos mentales con diseños experimentales.
-- 🧬 **[Neuropsicología](rutas/neuropsicologia.md)** → Módulos 1.1, 2.2, 2.3, 3.1, 3.2, 3.3, 3.5, 3.7, 4.1, 4.2, 4.5, 5.2, 5.5, 7.1, 7.4, 8.7, 10.5, 10.6 · relacionar cerebro y conducta y entender la evaluación neuropsicológica.
+- 🔬 **[Investigación y psicometría](rutas/investigacion-y-psicometria.md)** → Módulos 1.1, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 7.1, 7.2, 7.4, 17.1, 17.2, 17.6, 17.7 · diseñar, medir y sintetizar evidencia.
+- 🧠 **[Cognitiva y experimental](rutas/cognitiva-y-experimental.md)** → Módulos 1.1, 1.2, 1.3, 1.4, 2.2, 2.3, 2.4, 2.6, 3.3, 3.4, 3.6, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 16.3, 17.1, 17.2 · estudiar procesos mentales con diseños experimentales.
+- 🧬 **[Neuropsicología](rutas/neuropsicologia.md)** → Módulos 1.1, 2.2, 2.3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 4.1, 4.2, 4.5, 5.2, 5.5, 7.1, 7.4, 8.7, 10.5, 10.6, 17.1 · relacionar cerebro y conducta y entender la evaluación neuropsicológica.
 
 ### 🩺 Clínica y salud
 
-- 🛋️ **[Clínica](rutas/clinica.md)** → Módulos 1.1, 2.2, 2.3, 7.1, 7.3, 7.6, 8.1, 8.2, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 17.1, 17.4, 17.5 · comprender evaluación, psicopatología e intervención con criterio de evidencia.
-- ❤️ **[Salud](rutas/salud.md)** → Módulos 1.1, 2.2, 2.3, 3.1, 4.11, 5.1, 7.3, 8.5, 9.1, 9.4, 10.1, 10.2, 10.3, 10.4, 10.8 · relacionar conducta, enfermedad, dolor y adherencia.
+- 🛋️ **[Clínica](rutas/clinica.md)** → Módulos 1.1, 2.2, 2.3, 7.1, 7.3, 7.5, 7.6, 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 17.1, 17.4, 17.5 · comprender evaluación, psicopatología e intervención con criterio de evidencia.
+- ❤️ **[Salud](rutas/salud.md)** → Módulos 1.1, 2.2, 2.3, 3.1, 3.6, 4.11, 5.1, 6.10, 7.3, 8.5, 9.1, 9.4, 10.1, 10.2, 10.3, 10.4, 10.8, 17.1 · relacionar conducta, enfermedad, dolor y adherencia.
 - 🚨 **[Crisis y emergencias](rutas/crisis-y-emergencias.md)** → Módulos 1.1, 2.2, 2.3, 4.11, 8.1, 8.4, 8.9, 14.4, 14.7, 17.1 · apoyar en desastres, duelo y situaciones críticas sin causar daño.
 
 ### 🌱 Ciclo vital y educación
 
-- 🧒 **[Desarrollo](rutas/desarrollo.md)** → Módulos 1.1, 2.2, 2.3, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 6.1, 6.2, 8.2, 8.3, 14.1 · seguir el cambio psicológico desde lo prenatal hasta la vejez.
-- 🎓 **[Educacional](rutas/educacional.md)** → Módulos 1.1, 2.2, 2.3, 4.2, 4.3, 4.4, 4.5, 4.9, 4.11, 5.2, 5.5, 5.7, 11.1, 11.2, 11.3, 11.4, 11.5, 17.3 · aplicar la psicología al aprendizaje, la inclusión y la convivencia.
-- 🧓 **[Gerontología](rutas/gerontologia.md)** → Módulos 1.1, 2.2, 2.3, 4.5, 5.3, 5.5, 5.6, 8.7, 10.1, 10.5, 10.8 · comprender envejecimiento, cognición y bienestar en la vejez.
+- 🧒 **[Desarrollo](rutas/desarrollo.md)** → Módulos 1.1, 2.2, 2.3, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 6.1, 6.2, 7.5, 8.2, 8.3, 9.8, 14.1, 17.1 · seguir el cambio psicológico desde lo prenatal hasta la vejez.
+- 🎓 **[Educacional](rutas/educacional.md)** → Módulos 1.1, 2.2, 2.3, 4.2, 4.3, 4.4, 4.5, 4.9, 4.11, 5.2, 5.5, 5.7, 11.1, 11.2, 11.3, 11.4, 11.5, 17.1, 17.3 · aplicar la psicología al aprendizaje, la inclusión y la convivencia.
+- 🧓 **[Gerontología](rutas/gerontologia.md)** → Módulos 1.1, 2.2, 2.3, 4.5, 5.3, 5.5, 5.6, 8.7, 10.1, 10.5, 10.8, 17.1 · comprender envejecimiento, cognición y bienestar en la vejez.
 
 ### 💼 Trabajo, consumo y rendimiento
 
 - 🏢 **[Organizacional y RR. HH.](rutas/organizacional-y-rr-hh.md)** → Módulos 1.1, 2.2, 2.3, 4.11, 6.2, 6.3, 6.4, 7.1, 12.1, 12.2, 12.3, 12.4, 12.5, 17.1 · trabajar selección, desempeño, liderazgo y salud laboral con rigor.
-- 🛒 **[UX y consumidor](rutas/ux-y-consumidor.md)** → Módulos 1.1, 2.2, 2.3, 4.1, 4.2, 4.6, 6.3, 15.1, 15.2, 15.3, 15.4, 15.5 · diseñar para personas sin manipularlas.
-- 🏅 **[Deporte](rutas/deporte.md)** → Módulos 1.1, 2.2, 2.3, 4.2, 4.11, 6.4, 10.1, 10.7, 10.8 · aplicar la psicología al rendimiento y la recuperación.
+- 🛒 **[UX y consumidor](rutas/ux-y-consumidor.md)** → Módulos 1.1, 2.2, 2.3, 4.1, 4.2, 4.6, 6.3, 15.1, 15.2, 15.3, 15.4, 15.5, 17.1 · diseñar para personas sin manipularlas.
+- 🏅 **[Deporte](rutas/deporte.md)** → Módulos 1.1, 2.2, 2.3, 4.2, 4.11, 6.4, 10.1, 10.7, 10.8, 17.1 · aplicar la psicología al rendimiento y la recuperación.
 
 ### ⚖️ Justicia y sociedad
 
 - ⚖️ **[Forense y jurídica](rutas/forense-y-juridica.md)** → Módulos 1.1, 2.2, 2.3, 4.5, 7.1, 7.3, 8.1, 8.7, 13.1, 13.2, 13.3, 13.4, 17.1 · conocer el aporte psicológico a la justicia y sus límites.
-- 👥 **[Social](rutas/social.md)** → Módulos 1.1, 1.6, 2.2, 2.3, 6.3, 6.4, 6.5, 6.6, 6.8, 6.9, 14.1, 14.3, 14.5, 17.2 · entender actitudes, influencia, grupos y conflicto.
-- 🤝 **[Comunitaria](rutas/comunitaria.md)** → Módulos 1.1, 1.6, 2.2, 2.3, 6.3, 6.4, 8.8, 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 17.1 · intervenir con participación, prevención y redes.
+- 👥 **[Social](rutas/social.md)** → Módulos 1.1, 1.4, 1.6, 2.2, 2.3, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 14.1, 14.3, 14.5, 14.8, 17.1, 17.2 · entender actitudes, influencia, grupos y conflicto.
+- 🤝 **[Comunitaria](rutas/comunitaria.md)** → Módulos 1.1, 1.5, 1.6, 2.2, 2.3, 2.7, 6.3, 6.4, 8.8, 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 17.1 · intervenir con participación, prevención y redes.
 
 ### 💻 Tecnología
 
-- 🤖 **[Psicología computacional e IA](rutas/psicologia-computacional-e-ia.md)** → Módulos 1.1, 2.2, 2.3, 2.6, 4.6, 15.3, 15.4, 16.1, 16.2, 16.3 · modelar la mente y evaluar la relación humano-IA.
+- 🤖 **[Psicología computacional e IA](rutas/psicologia-computacional-e-ia.md)** → Módulos 1.1, 2.2, 2.3, 2.6, 4.6, 15.3, 15.4, 16.1, 16.2, 16.3, 17.1 · modelar la mente y evaluar la relación humano-IA.
 
 <!-- rutas:fin -->
 

@@ -38,6 +38,9 @@ Seguir el cambio psicológico desde lo prenatal hasta la vejez.
 | 12 | [5.6 Psicogerontología](../curriculum/modulos/05-06-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
 | 13 | [8.3 Psicopatología infantil y adolescente](../curriculum/modulos/08-03-psicopatologia-infantil-y-adolescente/README.md) | Ansiedad, depresión, conducta, trauma, alimentación y consumo en niñez y adolescencia *(en preparación)* |
 | 14 | [5.1 Psicología perinatal y reproductiva](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md) | Decisión de tener hijos, infertilidad, embarazo, parto, pérdidas, posparto y vínculo temprano *(en preparación)* |
+| 15 | [7.5 Evaluación infantojuvenil](../curriculum/modulos/07-05-evaluacion-infantojuvenil/README.md) | Desarrollo, evaluación escolar y socioemocional, juego, familia, informes *(en preparación)* |
+| 16 | [9.8 Psicoterapia con niñas, niños y adolescentes](../curriculum/modulos/09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) | Asentimiento, juego, familia, terapia cognitivo-conductual infantil, escuela, protección *(en preparación)* |
+| 17 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

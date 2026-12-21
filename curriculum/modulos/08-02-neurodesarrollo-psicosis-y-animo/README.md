@@ -38,7 +38,7 @@ La tercera familia corresponde al estado de ánimo: depresión mayor, depresión
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere las nociones de normalidad, clasificación y formulación de Psicopatología I, además de desarrollo, biología y evaluación. Prepara el estudio de ansiedad, trauma, adicciones y personalidad, así como los módulos de intervención psicológica.
+Requiere las nociones de normalidad, clasificación y formulación vistas en Conceptos de psicopatología, además de desarrollo y biología. Prepara la psicopatología infantil, la ansiedad y el trauma, las adicciones, la personalidad y la intervención.
 
 ## 🧰 Antes de empezar
 

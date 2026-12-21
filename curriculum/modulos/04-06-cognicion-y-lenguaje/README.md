@@ -38,7 +38,7 @@ El tercer bloque aborda el lenguaje: su estructura, la adquisición en la infanc
 
 ## 🧭 Por qué está en ese lugar
 
-Aprovecha percepción, atención, aprendizaje y memoria, y la estadística para entender probabilidades. Prepara inteligencia y creatividad, desarrollo, psicología social, evaluación neuropsicológica, economía, UX e interacción con inteligencia artificial. Aporta además criterios para leer con prudencia afirmaciones sobre sesgos y racionalidad.
+Aprovecha percepción, atención, aprendizaje y memoria, y la estadística para entender probabilidades. Prepara psicolingüística, juicio y toma de decisiones, inteligencia y creatividad, y más adelante la psicología social, la economía, la experiencia de usuario y la inteligencia artificial.
 
 ## 🧰 Antes de empezar
 

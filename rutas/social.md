@@ -38,6 +38,11 @@ Entender actitudes, influencia, grupos y conflicto.
 | 12 | [6.8 Psicología de la familia](../curriculum/modulos/06-08-psicologia-de-la-familia/README.md) | Sistema familiar, diversidad, parentalidad, separación, cuidados, violencia, migración *(en preparación)* |
 | 13 | [1.6 Bases socioculturales de la psicología](../curriculum/modulos/01-06-bases-socioculturales-de-la-psicologia/README.md) | Lo que aportan sociología y antropología: estructura social, instituciones, socialización, desigualdad y cultura *(en preparación)* |
 | 14 | [14.5 Intervención y facilitación de grupos](../curriculum/modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md) | Grupos formativos y psicosociales: diseño de talleres, facilitación, participación, conflicto y evaluación *(en preparación)* |
+| 15 | [6.7 Psicología de la religión y la espiritualidad](../curriculum/modulos/06-07-psicologia-de-la-religion-y-la-espiritualidad/README.md) | Creencias, rituales, afrontamiento, experiencias extraordinarias, salud *(en preparación)* |
+| 16 | [6.10 Sexualidad y relaciones](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) | Salud sexual, consentimiento, orientación e identidad, dificultades, violencia sexual, cultura |
+| 17 | [14.8 Psicología ambiental y del tránsito](../curriculum/modulos/14-08-psicologia-ambiental-y-del-transito/README.md) | Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial *(en preparación)* |
+| 18 | [1.4 Historia de la psicología](../curriculum/modulos/01-04-historia-de-la-psicologia/README.md) | Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounidense y soviética, mujeres, guerras y expansión aplicada *(en preparación)* |
+| 19 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

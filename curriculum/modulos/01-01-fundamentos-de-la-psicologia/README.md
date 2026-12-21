@@ -38,7 +38,7 @@ La parte final aborda la epistemología y la profesión. Se discute qué hace qu
 
 ## 🧭 Por qué está en ese lugar
 
-Es la puerta de entrada y no requiere conocimientos previos. Aporta el vocabulario, el mapa histórico y los criterios epistemológicos que usan los módulos siguientes, en especial método científico, estadística y bases biológicas, y anticipa los debates éticos de la práctica.
+Es la puerta de entrada y no requiere conocimientos previos. Aporta el vocabulario, el mapa histórico y los criterios epistemológicos que usan los módulos siguientes, y anticipa los debates éticos de la práctica.
 
 ## 🧰 Antes de empezar
 

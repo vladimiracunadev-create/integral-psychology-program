@@ -38,7 +38,7 @@ El último tramo aborda falsos recuerdos, testimonio y la controversia sobre rec
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en atención y aprendizaje, además de las bases biológicas. Prepara cognición, lenguaje, desarrollo, psicología jurídica, neuropsicología y psicopatología, donde las alteraciones y distorsiones del recuerdo tienen consecuencias prácticas. También ofrece herramientas directas para estudiar mejor en el resto del programa.
+Se apoya en atención y aprendizaje, además de las bases biológicas. Prepara cognición y lenguaje, desarrollo, neuropsicología, psicopatología y psicología del testimonio, donde las distorsiones del recuerdo tienen consecuencias prácticas. También ofrece herramientas directas para estudiar mejor.
 
 ## 🧰 Antes de empezar
 

@@ -38,7 +38,7 @@ El tramo final aborda motivación, fijación de metas, diseño del trabajo, sati
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere estadística, psicometría, motivación y psicología social de grupos. Extiende lo visto sobre aprendizaje en el módulo 11.1 a la formación laboral y prepara el estudio del liderazgo, la cultura, el desgaste y la inteligencia artificial del módulo 12.2.
+Abre el bloque de trabajo y requiere estadística, psicometría, motivación y psicología de grupos. Extiende lo visto en psicología educacional a la formación laboral y prepara el liderazgo, la salud ocupacional y el desarrollo organizacional.
 
 ## 🧰 Antes de empezar
 

@@ -39,6 +39,9 @@ Intervenir con participación, prevención y redes.
 | 13 | [8.8 Trastornos mentales graves y recuperación](../curriculum/modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md) | Enfermedad mental grave, rehabilitación psicosocial, apoyos en la comunidad, derechos y modelo de recuperación *(en preparación)* |
 | 14 | [1.6 Bases socioculturales de la psicología](../curriculum/modulos/01-06-bases-socioculturales-de-la-psicologia/README.md) | Lo que aportan sociología y antropología: estructura social, instituciones, socialización, desigualdad y cultura *(en preparación)* |
 | 15 | [14.5 Intervención y facilitación de grupos](../curriculum/modulos/14-05-intervencion-y-facilitacion-de-grupos/README.md) | Grupos formativos y psicosociales: diseño de talleres, facilitación, participación, conflicto y evaluación *(en preparación)* |
+| 16 | [1.5 Psicología en América Latina y Chile](../curriculum/modulos/01-05-psicologia-en-america-latina-y-chile/README.md) | Orígenes en la región y en Chile, universidades, dictaduras, psicología de la liberación, regulación *(en preparación)* |
+| 17 | [2.7 Intervención y evaluación de programas como investigación](../curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md) | Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, coste y efectividad *(en preparación)* |
+| 18 | [14.8 Psicología ambiental y del tránsito](../curriculum/modulos/14-08-psicologia-ambiental-y-del-transito/README.md) | Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

@@ -38,7 +38,7 @@ El último bloque aborda el fenotipado digital y la psiquiatría computacional: 
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en estadística, aprendizaje, memoria, cognición, psicometría y en los módulos 16.1 y 16.2 sobre IA. Prepara la investigación avanzada del módulo 2.6 y la integración final. También entrega herramientas para leer críticamente estudios que anuncian predicciones de conducta o salud.
+Se apoya en estadística, aprendizaje, memoria, cognición, psicometría y en los dos módulos anteriores sobre inteligencia artificial. Entrega herramientas para leer críticamente estudios que anuncian predicciones de conducta o salud.
 
 ## 🧰 Antes de empezar
 

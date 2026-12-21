@@ -1,13 +1,13 @@
 {
 "parte": 4,
-"nombre": "Bases biológicas I",
+"nombre": "Neurona y sistema nervioso",
 "objetivo": "Explicar cómo las neuronas, la glía, los sistemas nerviosos y el sistema endocrino participan en la conducta y la experiencia, sin caer en reduccionismos ni neuromitos.",
 "de_que_trata": [
 "Este módulo estudia la maquinaria celular de la conducta. Comienza por las neuronas y las células gliales, continúa con el potencial de membrana, el potencial de acción y la comunicación sináptica, y revisa los principales sistemas de neurotransmisión. Cada mecanismo se presenta con su lógica funcional y con la prudencia necesaria: una molécula no corresponde a una emoción ni un solo circuito agota una capacidad psicológica compleja.",
 "El segundo bloque recorre la organización anatómica: ejes y planos, médula espinal, tronco encefálico, cerebelo, diencéfalo, sistema límbico, ganglios basales y corteza, junto con el sistema nervioso periférico y autónomo. Se usan casos ficticios para relacionar estructura y función, siempre distinguiendo lo que muestran las lesiones, los registros y la estimulación, y lo que solo sugieren las correlaciones entre actividad cerebral y conducta.",
 "El tramo final integra el sistema endocrino, los ejes hormonales, la respuesta de estrés, la plasticidad y las interacciones con el sistema inmunitario. Se discuten afirmaciones populares sobre dopamina, oxitocina, cortisol y hemisferios. El módulo cierra con un laboratorio de modelado de circuitos, una evaluación con caso y una síntesis que prepara genética, neuroimagen, sueño, percepción y neuropsicología. Cada estructura se vincula además con una función observable."
 ],
-"por_que_aqui": "Requiere nociones de método para valorar evidencia de lesiones y experimentos. Prepara Bases biológicas II, Sensación y percepción, Atención, Emoción y motivación, Psicopatología, Psicología de la salud y Neuropsicología. Ofrece además un vocabulario compartido para dialogar con medicina, enfermería y otras profesiones de salud.",
+"por_que_aqui": "Abre las bases biológicas y requiere las nociones de método para valorar evidencia de lesiones y experimentos. Prepara el estudio de genética, neuroimagen y neurociencia cognitiva, los procesos psicológicos, la psicofarmacología y la neuropsicología. Ofrece además un vocabulario compartido con las profesiones de salud.",
 "antes_de_empezar": "Repasa qué es una célula, una membrana y un ion. Ten papel para dibujar esquemas: rotular una neurona, una sinapsis y un corte del encéfalo ayuda más que memorizar listas. No hace falta saber química avanzada, pero sí curiosidad por cómo funciona el cuerpo.",
 "debate_central": "¿En qué medida las funciones psicológicas están localizadas en regiones concretas o surgen de redes distribuidas? Las lesiones focales producen déficits específicos, lo que apoya la especialización; sin embargo, una misma región participa en tareas diversas y las funciones complejas requieren interacción amplia. La investigación actual combina ambas ideas, pero discute cómo definir unidades funcionales y qué inferencias permiten los distintos métodos.",
 "errores_frecuentes": [

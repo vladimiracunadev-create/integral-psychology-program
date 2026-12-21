@@ -1,13 +1,13 @@
 {
  "parte": 48,
- "nombre": "Psicología e IA I",
+ "nombre": "Personas e inteligencia artificial",
  "objetivo": "Comprender cómo las personas perciben, atribuyen mente, confían y colaboran con sistemas de inteligencia artificial, y evaluar esas interacciones con criterios empíricos y éticos.",
  "de_que_trata": [
   "Este módulo estudia el lado humano de la inteligencia artificial: qué creemos que hace un sistema, cuándo le atribuimos comprensión, intención o emoción, y cómo esas creencias cambian lo que hacemos. Se explican lo justo del aprendizaje automático y de los modelos de lenguaje para entender su conducta, sin convertir el curso en ingeniería. La fluidez con que un sistema conversa no basta para saber qué entiende ni cuán fiable es.",
   "Se recorren el efecto ELIZA, el antropomorfismo, la teoría de los ordenadores como actores sociales, la percepción de mente, la confianza calibrada, la aversión y la apreciación algorítmicas, el sesgo de automatización, las explicaciones y la incertidumbre. También se analizan la colaboración entre personas y sistemas, la descarga cognitiva, el aprendizaje de habilidades, la persuasión conversacional, los compañeros artificiales y los efectos sobre la responsabilidad y la identidad profesional.",
   "Es un campo que cambia con rapidez, donde muchos resultados proceden de sistemas ya superados, tareas breves y muestras poco diversas. Por eso cada tema indica qué parece estable por apoyarse en psicología general y qué es provisional. Se practica el diseño de evaluaciones de la interacción, no solo del modelo, con atención a personas vulnerables, transparencia, supervisión humana efectiva y marcos normativos en evolución que conviene consultar en su versión vigente."
  ],
- "por_que_aqui": "Integra cognición, psicología social, psicometría, experiencia de usuario y ciberpsicología. Es la base de la segunda parte sobre salud mental, sesgos, privacidad y gobernanza, y conversa con la psicología computacional. Entrena además a distinguir impresiones convincentes de capacidades comprobadas. También exige leer evidencia reciente.",
+ "por_que_aqui": "Abre el bloque de inteligencia artificial e integra cognición, psicología social, psicometría, experiencia de usuario y ciberpsicología. Es la base de IA en salud mental y conversa con la psicología computacional.",
  "antes_de_empezar": "Repasa sesgos de decisión, confianza en la automatización, teoría de la mente y diseño experimental. No se necesita programar. Anota qué asistentes o recomendadores usas y qué supones sobre su funcionamiento. Basta curiosidad y disposición a verificar. Ayuda dudar de las impresiones.",
  "debate_central": "Se discute si la conducta lingüística sofisticada de los modelos actuales implica alguna forma de comprensión o teoría de la mente, o si refleja regularidades estadísticas sin ellas. Superar pruebas diseñadas para humanos no prueba los mismos mecanismos, y pequeñas variaciones pueden cambiar el resultado. A la vez, las personas responden socialmente a estos sistemas sea cual sea la respuesta filosófica, lo que exige estudiar consecuencias.",
  "errores_frecuentes": [

@@ -30,15 +30,15 @@ Comprender los trastornos de personalidad y neurocognitivos y dominar un procedi
 
 ## 📖 De qué trata
 
-La primera parte examina los trastornos de personalidad. Se compara el modelo categorial de diez tipos en tres grupos con el modelo alternativo del DSM-5 y el enfoque dimensional de la CIE-11, que gradúa la gravedad del funcionamiento del self y las relaciones. Se revisan las presentaciones más estudiadas, su desarrollo, su curso más favorable de lo que se creía y los tratamientos psicológicos disponibles, sin convertir rasgos ni etiquetas en juicios morales sobre las personas.
+La primera sección examina los trastornos de personalidad. Se compara el modelo categorial de diez tipos en tres grupos con el modelo alternativo del DSM-5 y el enfoque dimensional de la CIE-11, que gradúa la gravedad del funcionamiento del self y las relaciones. Se revisan las presentaciones más estudiadas, su desarrollo, su curso más favorable de lo que se creía y los tratamientos psicológicos disponibles, sin convertir rasgos ni etiquetas en juicios morales sobre las personas.
 
-La segunda parte se ocupa de los trastornos neurocognitivos. Se distingue el síndrome confusional, agudo y potencialmente urgente, del deterioro leve y mayor, y se repasan la enfermedad de Alzheimer, la demencia vascular, la de cuerpos de Lewy, la frontotemporal y las secuelas de lesiones cerebrales. Se estudian la evaluación cognitiva y funcional, los síntomas conductuales, el apoyo a cuidadores, las intervenciones no farmacológicas, los factores modificables y las decisiones sobre autonomía y capacidad.
+La segunda sección se ocupa de los trastornos neurocognitivos. Se distingue el síndrome confusional, agudo y potencialmente urgente, del deterioro leve y mayor, y se repasan la enfermedad de Alzheimer, la demencia vascular, la de cuerpos de Lewy, la frontotemporal y las secuelas de lesiones cerebrales. Se estudian la evaluación cognitiva y funcional, los síntomas conductuales, el apoyo a cuidadores, las intervenciones no farmacológicas, los factores modificables y las decisiones sobre autonomía y capacidad.
 
-La tercera parte integra toda la psicopatología en el diagnóstico diferencial. Se propone una secuencia: verificar la calidad de la información, descartar simulación, sustancias y condiciones médicas, delimitar síndromes, valorar adaptación y comorbilidad y decidir si hay trastorno. Se analizan los sesgos del juicio clínico, las tasas base, la incertidumbre, la formulación cultural y la comunicación de resultados. El objetivo es razonar de manera transparente, revisable y útil para quien consulta.
+La tercera sección integra la psicopatología estudiada en el diagnóstico diferencial. Se propone una secuencia: verificar la calidad de la información, descartar simulación, sustancias y condiciones médicas, delimitar síndromes, valorar adaptación y comorbilidad y decidir si hay trastorno. Se analizan los sesgos del juicio clínico, las tasas base, la incertidumbre, la formulación cultural y la comunicación de resultados. El objetivo es razonar de manera transparente, revisable y útil para quien consulta.
 
 ## 🧭 Por qué está en ese lugar
 
-Cierra el bloque de psicopatología e integra personalidad, neurociencia, desarrollo, evaluación y las cuatro partes anteriores. Prepara intervención, neuropsicología y peritaje, donde distinguir hipótesis alternativas resulta decisivo.
+Integra personalidad, neurociencia, desarrollo, evaluación y los módulos anteriores de psicopatología, antes de los trastornos mentales graves y la conducta suicida. Prepara la intervención, la neuropsicología y el peritaje, donde distinguir hipótesis alternativas resulta decisivo.
 
 ## 🧰 Antes de empezar
 

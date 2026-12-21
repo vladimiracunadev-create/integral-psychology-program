@@ -48,6 +48,9 @@ Comprender evaluación, psicopatología e intervención con criterio de evidenci
 | 22 | [8.8 Trastornos mentales graves y recuperación](../curriculum/modulos/08-08-trastornos-mentales-graves-y-recuperacion/README.md) | Enfermedad mental grave, rehabilitación psicosocial, apoyos en la comunidad, derechos y modelo de recuperación *(en preparación)* |
 | 23 | [9.2 Consejería y acompañamiento psicológico](../curriculum/modulos/09-02-consejeria-y-acompanamiento-psicologico/README.md) | Ayuda ante transiciones y problemas vitales, fortalezas, consejería breve, diversidad y diferencias con la psicoterapia *(en preparación)* |
 | 24 | [17.5 Habilidades profesionales e interpersonales](../curriculum/modulos/17-05-habilidades-profesionales-e-interpersonales/README.md) | Relacionarse, observar, entrevistar, comunicar, dar y recibir retroalimentación y trabajar en equipo *(en preparación)* |
+| 25 | [8.3 Psicopatología infantil y adolescente](../curriculum/modulos/08-03-psicopatologia-infantil-y-adolescente/README.md) | Ansiedad, depresión, conducta, trauma, alimentación y consumo en niñez y adolescencia *(en preparación)* |
+| 26 | [7.5 Evaluación infantojuvenil](../curriculum/modulos/07-05-evaluacion-infantojuvenil/README.md) | Desarrollo, evaluación escolar y socioemocional, juego, familia, informes *(en preparación)* |
+| 27 | [9.8 Psicoterapia con niñas, niños y adolescentes](../curriculum/modulos/09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md) | Asentimiento, juego, familia, terapia cognitivo-conductual infantil, escuela, protección *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

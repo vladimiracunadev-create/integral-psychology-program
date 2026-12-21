@@ -38,7 +38,7 @@ El último bloque se ocupa de la migración, la aculturación, el refugio, los p
 
 ## 🧭 Por qué está en ese lugar
 
-Integra psicología social, desarrollo, personalidad, psicometría, psicopatología y comunitaria. Prepara conducta colectiva, problemas sociales, ética y la crítica de la ciencia psicológica. Entrega además criterios para atender e investigar con personas cuyas vidas difieren de las descritas en la mayoría de los manuales disponibles.
+Abre el bloque de comunidad y sociedad e integra psicología social, desarrollo, personalidad, psicometría y psicopatología. Prepara la interculturalidad en salud, los problemas sociales y la psicología comunitaria, con criterios para trabajar con personas cuyas vidas difieren de las que describen la mayoría de los manuales.
 
 ## 🧰 Antes de empezar
 

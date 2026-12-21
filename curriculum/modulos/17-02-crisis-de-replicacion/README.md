@@ -38,7 +38,7 @@ La última dimensión son las soluciones y sus límites: preinscripción, inform
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere método, estadística y psicometría, y haber recorrido áreas donde aparecen hallazgos populares. Permite reevaluarlos, prepara el análisis de pseudociencia y conduce a los métodos avanzados de síntesis y causalidad de la investigación experta. Esa mirada protege además las decisiones profesionales que se apoyan en investigaciones.
+Requiere método, estadística y psicometría, y haber recorrido áreas donde aparecen hallazgos populares. Permite reevaluarlos, prepara el análisis de la pseudociencia y complementa los métodos avanzados y causalidad.
 
 ## 🧰 Antes de empezar
 

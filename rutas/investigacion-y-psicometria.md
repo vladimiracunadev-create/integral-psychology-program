@@ -36,6 +36,9 @@ Diseñar, medir y sintetizar evidencia.
 | 10 | [2.5 Investigación cualitativa](../curriculum/modulos/02-05-investigacion-cualitativa/README.md) | Entrevistas, grupos focales, etnografía, análisis temático, teoría fundamentada, discurso, calidad *(en preparación)* |
 | 11 | [2.1 Lectura y escritura científica](../curriculum/modulos/02-01-lectura-y-escritura-cientifica/README.md) | Buscar, leer y criticar artículos, gestores, informe, normas de citación, autoría, uso de IA *(en preparación)* |
 | 12 | [2.4 Análisis de datos con R y Python](../curriculum/modulos/02-04-analisis-de-datos-con-r-y-python/README.md) | Proyecto reproducible, importar y limpiar, gráficos, informes, regresión y factorial en la práctica *(en preparación)* |
+| 13 | [2.7 Intervención y evaluación de programas como investigación](../curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md) | Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, coste y efectividad *(en preparación)* |
+| 14 | [17.7 Proyecto integrador final](../curriculum/modulos/17-07-proyecto-integrador-final/README.md) | Pregunta, revisión, ética, diseño, análisis, informe, defensa *(en preparación)* |
+| 15 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

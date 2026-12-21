@@ -34,11 +34,11 @@ Este módulo presenta las grandes respuestas a una pregunta antigua: por qué la
 
 No se trata de un desfile de autores ni de elegir una escuela favorita. Cada modelo se examina con criterios comunes: claridad de sus conceptos, posibilidad de refutarlo, calidad de sus observaciones, capacidad de predicción, utilidad y sesgos culturales o de género. Así se entiende por qué algunas ideas sobreviven transformadas, otras tienen sobre todo valor histórico y algunas prácticas populares carecen de fundamento pese a parecer convincentes.
 
-El recorrido termina con la llegada de los modelos factoriales y la llamada crisis de la consistencia, que prepara la segunda parte, dedicada a rasgos, identidad, temperamento y cultura. Se practica el análisis de un mismo caso ficticio desde varias perspectivas, se revisa la ilusión de validez que producen las descripciones vagas y se insiste en que ninguna teoría autoriza a diagnosticar o encasillar a una persona.
+El recorrido termina con la llegada de los modelos factoriales y la llamada crisis de la consistencia, que prepara Rasgos de personalidad, dedicado a rasgos, identidad, temperamento y cultura. Se practica el análisis de un mismo caso ficticio desde varias perspectivas, se revisa la ilusión de validez que producen las descripciones vagas y se insiste en que ninguna teoría autoriza a diagnosticar o encasillar a una persona.
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere historia de la psicología, método, estadística básica, aprendizaje, cognición y desarrollo. Prepara Personalidad II, psicometría, evaluación psicológica, psicopatología y las intervenciones psicodinámicas, humanistas y cognitivo-conductuales. Ofrece además un vocabulario histórico que todavía aparece en la práctica y en la cultura popular.
+Abre el estudio de la persona y requiere historia de la psicología, método, estadística, aprendizaje, cognición y desarrollo. Prepara Rasgos de personalidad, la medición, la evaluación, la psicopatología y las psicoterapias. Ofrece un vocabulario histórico que todavía aparece en la práctica y en la cultura popular.
 
 ## 🧰 Antes de empezar
 

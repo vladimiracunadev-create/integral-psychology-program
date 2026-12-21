@@ -38,7 +38,7 @@ El recorrido incluye privacidad, seguridad, protección de menores, salud mental
 
 ## 🧭 Por qué está en ese lugar
 
-Necesita desarrollo, psicología social, psicopatología, método e interacción persona-ordenador. Prepara la psicología e inteligencia artificial, la conducta colectiva, la ética y el estudio de la desinformación y la coerción. Aporta además criterios para leer noticias sobre tecnología con prudencia. También ordena criterios de protección.
+Necesita desarrollo, psicología social, psicopatología, método y experiencia de usuario. Prepara la psicología de los medios, la relación con la inteligencia artificial y el estudio de la desinformación.
 
 ## 🧰 Antes de empezar
 

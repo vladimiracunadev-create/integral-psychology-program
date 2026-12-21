@@ -1,13 +1,13 @@
 {
 "parte": 35,
-"nombre": "Organizacional I",
+"nombre": "Selección y desempeño",
 "objetivo": "Aplicar la psicología del trabajo al análisis de cargos, la selección, la formación, el desempeño, la motivación y los equipos, con criterios de validez, equidad y respeto por las personas.",
 "de_que_trata": [
 "Este módulo introduce la psicología del trabajo y de las organizaciones, desde la psicotecnia y los estudios de Hawthorne hasta la investigación contemporánea. Comienza con el análisis de puestos y competencias, que da fundamento a casi todas las decisiones posteriores, y continúa con el reclutamiento y la selección: qué significa predecir el desempeño, cómo se estima la validez de un método y por qué las cifras clásicas han sido revisadas en años recientes.",
 "El segundo bloque examina entrevistas estructuradas, pruebas cognitivas y de personalidad, equidad e impacto adverso, incorporación de personas nuevas, capacitación y transferencia al puesto. Luego se estudia la medición del desempeño, sus sesgos habituales y la retroalimentación, que no siempre mejora los resultados. Se insiste en que evaluar a personas en el trabajo tiene consecuencias sobre su sustento y exige pertinencia, confidencialidad y posibilidad de revisión.",
 "El tramo final aborda motivación, fijación de metas, diseño del trabajo, satisfacción, compromiso, justicia organizacional, desarrollo y composición de equipos y seguridad psicológica. Se distingue la investigación sólida de modelos populares con escaso apoyo. El módulo cierra con un laboratorio de diseño de un proceso de selección, una evaluación aplicada a un caso ficticio y una síntesis que relaciona rendimiento, bienestar y justicia."
 ],
-"por_que_aqui": "Requiere estadística, psicometría, motivación y psicología social de grupos. Extiende lo visto sobre aprendizaje en el módulo 11.1 a la formación laboral y prepara el estudio del liderazgo, la cultura, el desgaste y la inteligencia artificial del módulo 12.2.",
+"por_que_aqui": "Abre el bloque de trabajo y requiere estadística, psicometría, motivación y psicología de grupos. Extiende lo visto en psicología educacional a la formación laboral y prepara el liderazgo, la salud ocupacional y el desarrollo organizacional.",
 "antes_de_empezar": "Repasa correlación, confiabilidad, validez, sesgo de medición, motivación y dinámica de grupos. No uses pruebas ni entrevistas de este módulo para decidir sobre personas reales: la selección profesional exige instrumentos autorizados, formación y cumplimiento de la normativa local. Anota también qué prácticas de tu experiencia te parecen discutibles.",
 "debate_central": "Se discute cuán bien pueden predecirse el desempeño y con qué costos para la equidad. Las estimaciones clásicas de Schmidt y Hunter situaban a la capacidad cognitiva entre los mejores predictores; la revisión de Sackett y colaboradores de 2022 argumentó que las correcciones estadísticas habían inflado varias validades y puso en primer lugar la entrevista estructurada. Persiste además la tensión entre validez, diversidad y lo que se entiende por buen desempeño.",
 "errores_frecuentes": [

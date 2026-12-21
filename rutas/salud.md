@@ -39,6 +39,9 @@ Relacionar conducta, enfermedad, dolor y adherencia.
 | 13 | [10.2 Psicología hospitalaria e interconsulta](../curriculum/modulos/10-02-psicologia-hospitalaria-e-interconsulta/README.md) | Rol en el hospital, procedimientos, cardiovascular, diabetes, trasplante, cuidados intensivos *(en preparación)* |
 | 14 | [10.3 Psicología pediátrica](../curriculum/modulos/10-03-psicologia-pediatrica/README.md) | Salud y enfermedad en la niñez, procedimientos, dolor, adherencia, familia, hospitalización y transición *(en preparación)* |
 | 15 | [5.1 Psicología perinatal y reproductiva](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md) | Decisión de tener hijos, infertilidad, embarazo, parto, pérdidas, posparto y vínculo temprano *(en preparación)* |
+| 16 | [3.6 Sueño, ritmos y conciencia](../curriculum/modulos/03-06-sueno-ritmos-y-conciencia/README.md) | Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnosis, sustancias *(en preparación)* |
+| 17 | [6.10 Sexualidad y relaciones](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) | Salud sexual, consentimiento, orientación e identidad, dificultades, violencia sexual, cultura |
+| 18 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

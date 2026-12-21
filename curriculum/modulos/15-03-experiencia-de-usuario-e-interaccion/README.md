@@ -38,7 +38,7 @@ El último eje aborda la influencia del diseño sobre la conducta: tecnología p
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en percepción, atención, memoria, aprendizaje, método y consumo. Aporta herramientas para comprender la conducta en línea, la interacción con inteligencia artificial, la salud digital y la ética del diseño. Conecta así la teoría psicológica con decisiones verificables de diseño.
+Se apoya en percepción, atención, memoria, aprendizaje, método y consumo. Aporta herramientas para comprender la conducta en línea, la interacción con inteligencia artificial, la salud digital y la ética del diseño.
 
 ## 🧰 Antes de empezar
 
@@ -70,7 +70,7 @@ Repasa atención, memoria de trabajo, condicionamiento y diseño experimental. E
 - 15.03.20 · Diseño de servicios — *por redactar*
 - **[15.03.21 · Laboratorio de evaluación de una reserva en línea](21.md)** 🟣 — ¿Cómo pasar de observaciones a mejoras priorizadas?
 - **[15.03.22 · Dictamen sobre una aplicación de salud mal diseñada](22.md)** 🟣 — ¿Cómo evaluar usabilidad, seguridad y ética a la vez?
-- **[15.03.23 · Diseñar para personas: integración de UX y HCI](23.md)** 🔵 — ¿Cómo se articulan cognición, métodos, inclusión y responsabilidad?
+- **[15.03.23 · Diseñar para personas: integración de experiencia e interacción](23.md)** 🔵 — ¿Cómo se articulan cognición, métodos, inclusión y responsabilidad?
 
 ## ⚖️ Debate central
 

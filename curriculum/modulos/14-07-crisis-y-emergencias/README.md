@@ -38,7 +38,7 @@ El tercer eje amplía la mirada hacia poblaciones y contextos: niñez, personas 
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en emoción, psicopatología del trauma, intervención y psicología comunitaria. Aporta criterios de actuación escalonada que se reutilizan después en salud mental digital, ética profesional, problemas sociales y casos integradores. También entrena a pensar en niveles de apoyo y en coordinación entre sectores.
+Se apoya en emoción, psicopatología del trauma, intervención y psicología comunitaria. Aporta criterios de actuación escalonada y entrena a pensar en niveles de apoyo y en coordinación entre sectores.
 
 ## 🧰 Antes de empezar
 

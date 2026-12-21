@@ -55,7 +55,7 @@ Se evalúa transferencia y razonamiento, no solo memoria. Para aprobar se requie
 | Diagnóstica | ¿Por qué no compiten siempre dos explicaciones? |
 | Formativa | Autoevaluaciones de las clases del módulo |
 | Aplicada | [Evaluación aplicada: defender el proyecto ante un panel](../curriculum/modulos/17-06-integracion-experta/19.md) |
-| Integradora | [Síntesis: identidad profesional y responsabilidad tras 1200 clases](../curriculum/modulos/17-06-integracion-experta/20.md) |
+| Integradora | [Síntesis: identidad profesional y responsabilidad al cerrar el programa](../curriculum/modulos/17-06-integracion-experta/20.md) |
 | Entregable | Plan integrado de dos páginas con formulación, alternativas, matriz de responsabilidades, acuerdos de información compartida e indicadores. |
 
 ---

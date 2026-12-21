@@ -42,6 +42,12 @@ Estudiar procesos mentales con diseños experimentales.
 | 16 | [4.4 Análisis de la conducta](../curriculum/modulos/04-04-analisis-de-la-conducta/README.md) | Ciencia de la conducta, funciones y contingencias, diseños de caso único, conducta verbal, aplicaciones y debates éticos *(en preparación)* |
 | 17 | [4.10 Psicología del arte, la estética y la música](../curriculum/modulos/04-10-psicologia-del-arte-la-estetica-y-la-musica/README.md) | Experiencia estética, percepción de imágenes y música, creación artística, emoción y usos en salud *(en preparación)* |
 | 18 | [3.3 Neurociencia cognitiva y afectiva](../curriculum/modulos/03-03-neurociencia-cognitiva-y-afectiva/README.md) | Bases cerebrales de percepción, atención, memoria, lenguaje, control, emoción y cognición social *(en preparación)* |
+| 19 | [1.2 Filosofía de la mente y epistemología](../curriculum/modulos/01-02-filosofia-de-la-mente-y-epistemologia/README.md) | Mente y cuerpo, funcionalismo, conciencia, libre albedrío, explicación y valores en la ciencia *(en preparación)* |
+| 20 | [1.3 Sistemas teóricos contemporáneos](../curriculum/modulos/01-03-sistemas-teoricos-contemporaneos/README.md) | Tradiciones psicodinámica, conductual, cognitiva, humanista, sistémica y constructivista: supuestos, métodos y diálogo *(en preparación)* |
+| 21 | [1.4 Historia de la psicología](../curriculum/modulos/01-04-historia-de-la-psicologia/README.md) | Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounidense y soviética, mujeres, guerras y expansión aplicada *(en preparación)* |
+| 22 | [3.4 Psicología evolucionista y comparada](../curriculum/modulos/03-04-psicologia-evolucionista-y-comparada/README.md) | Selección natural, etología, cognición y comunicación animal, cooperación, críticas *(en preparación)* |
+| 23 | [3.6 Sueño, ritmos y conciencia](../curriculum/modulos/03-06-sueno-ritmos-y-conciencia/README.md) | Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnosis, sustancias *(en preparación)* |
+| 24 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

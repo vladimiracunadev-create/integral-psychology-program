@@ -42,6 +42,7 @@ Aplicar la psicología al aprendizaje, la inclusión y la convivencia.
 | 16 | [11.2 Psicología escolar](../curriculum/modulos/11-02-psicologia-escolar/README.md) | El trabajo del psicólogo en la escuela: evaluación, apoyos, convivencia, riesgo, familias e integración escolar *(en preparación)* |
 | 17 | [11.5 Enseñanza y divulgación de la psicología](../curriculum/modulos/11-05-ensenanza-y-divulgacion-de-la-psicologia/README.md) | Enseñar psicología, diseñar cursos, evaluar aprendizajes y comunicar al público sin deformar la evidencia *(en preparación)* |
 | 18 | [4.4 Análisis de la conducta](../curriculum/modulos/04-04-analisis-de-la-conducta/README.md) | Ciencia de la conducta, funciones y contingencias, diseños de caso único, conducta verbal, aplicaciones y debates éticos *(en preparación)* |
+| 19 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

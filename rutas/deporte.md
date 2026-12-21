@@ -33,6 +33,7 @@ Aplicar la psicología al rendimiento y la recuperación.
 | 7 | [10.1 Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica |
 | 8 | [10.7 Deporte y rendimiento](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) | Motivación, metas, ansiedad, atención, equipos, lesiones, salud mental del deportista |
 | 9 | [10.8 Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
+| 10 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

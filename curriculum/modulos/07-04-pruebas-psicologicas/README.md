@@ -38,7 +38,7 @@ La tercera sección presenta la evaluación neuropsicológica: razonamiento sobr
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere ambas partes de psicometría, Evaluación psicológica I y bases biológicas. Aporta herramientas para psicopatología, neuropsicología, psicología educacional y forense, donde las puntuaciones deben integrarse en formulaciones y decisiones responsables. También ofrece criterios para leer informes especializados.
+Requiere la psicometría, la entrevista y la observación, y las bases biológicas. Aporta herramientas para el psicodiagnóstico, la neuropsicología y la psicología educacional y forense, donde las puntuaciones deben integrarse en decisiones responsables.
 
 ## 🧰 Antes de empezar
 

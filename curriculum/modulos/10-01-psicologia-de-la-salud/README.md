@@ -38,7 +38,7 @@ El último bloque se ocupa de vivir con enfermedad: adherencia, dolor, enfermeda
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere bases biológicas, estadística, aprendizaje, motivación e intervención cognitivo-conductual. Prepara neuropsicología, deporte, psicología comunitaria y la salud mental digital, donde conducta y contexto vuelven a encontrarse. Aporta además un lenguaje común para colaborar con equipos sanitarios y comunidades. Sirve de base.
+Abre el bloque de salud y requiere bases biológicas, estadística, aprendizaje, motivación e intervención conductual y cognitiva. Prepara la psicología hospitalaria, pediátrica y oncológica, la neuropsicología y el deporte.
 
 ## 🧰 Antes de empezar
 

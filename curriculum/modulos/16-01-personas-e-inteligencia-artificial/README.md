@@ -38,7 +38,7 @@ Es un campo que cambia con rapidez, donde muchos resultados proceden de sistemas
 
 ## 🧭 Por qué está en ese lugar
 
-Integra cognición, psicología social, psicometría, experiencia de usuario y ciberpsicología. Es la base de la segunda parte sobre salud mental, sesgos, privacidad y gobernanza, y conversa con la psicología computacional. Entrena además a distinguir impresiones convincentes de capacidades comprobadas. También exige leer evidencia reciente.
+Abre el bloque de inteligencia artificial e integra cognición, psicología social, psicometría, experiencia de usuario y ciberpsicología. Es la base de IA en salud mental y conversa con la psicología computacional.
 
 ## 🧰 Antes de empezar
 

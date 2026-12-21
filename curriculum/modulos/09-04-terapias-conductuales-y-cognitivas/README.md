@@ -38,7 +38,7 @@ La tercera etapa aplica estas herramientas a distintos problemas y contextos: de
 
 ## 🧭 Por qué está en ese lugar
 
-Aplica el aprendizaje, la psicopatología y los fundamentos de Intervención I. Es la base para comprender las terapias contextuales del módulo siguiente, que surgen en diálogo crítico con la tradición cognitivo-conductual.
+Sigue a las terapias psicodinámicas y humanistas y aplica el aprendizaje, la psicopatología y el proceso psicoterapéutico. Es la base para comprender las terapias de aceptación, mindfulness y DBT, que surgen en diálogo crítico con esta tradición.
 
 ## 🧰 Antes de empezar
 

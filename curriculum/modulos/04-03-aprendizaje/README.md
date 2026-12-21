@@ -38,7 +38,7 @@ Finalmente se consideran el aprendizaje latente, los mapas cognitivos y el apren
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere método experimental, bases biológicas, percepción y atención. Prepara el estudio de la memoria, la motivación, los hábitos, la psicopatología y las intervenciones conductuales y cognitivo-conductuales, que aplican directamente estos principios. Sin estas bases sería difícil entender cómo se evalúa y modifica una conducta.
+Requiere método experimental, bases biológicas, percepción y atención. Prepara el análisis de la conducta, la memoria, la motivación, los hábitos, la psicopatología y las terapias conductuales y cognitivas, que aplican directamente estos principios.
 
 ## 🧰 Antes de empezar
 

@@ -38,7 +38,7 @@ El tercer bloque aborda las sustancias y las adicciones. Se diferencian uso, con
 
 ## 🧭 Por qué está en ese lugar
 
-Aprovecha las bases de aprendizaje, motivación, biología, sueño y formulación, y la comorbilidad con ánimo, ansiedad y trauma vista antes. Prepara el estudio de personalidad y diagnóstico diferencial, la psicología de la salud y las intervenciones.
+Aprovecha las bases de aprendizaje, motivación, biología, sueño y formulación, y la comorbilidad con ánimo, ansiedad y trauma vista antes. Prepara las adicciones, el diagnóstico diferencial, la psicología de la salud y las intervenciones.
 
 ## 🧰 Antes de empezar
 

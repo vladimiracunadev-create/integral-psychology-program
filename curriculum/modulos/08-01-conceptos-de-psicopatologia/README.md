@@ -34,11 +34,11 @@ Este módulo inicia el estudio de la psicopatología por sus preguntas de fondo:
 
 El segundo bloque introduce la epidemiología psiquiátrica. Se aprende a interpretar prevalencia, incidencia, comorbilidad, carga de enfermedad y diseños de encuesta, y a preguntarse por qué las cifras varían entre estudios. Se revisan factores de riesgo y protección, la interacción entre genes y ambiente, el papel de la adversidad, los determinantes sociales, las trayectorias a lo largo del desarrollo y la prevención, evitando confundir asociaciones estadísticas con destinos individuales.
 
-La tercera sección se centra en comprender casos. Presenta los mecanismos transdiagnósticos que pueden mantener los problemas, la formulación como hipótesis compartida con la persona, el diagnóstico diferencial general y la relación entre salud mental y física. Atraviesan toda el módulo el estigma, la voz de quienes han vivido trastornos, la cultura y los derechos. No ofrece herramientas de autodiagnóstico: su finalidad es comprender con rigor y respeto.
+La tercera sección se centra en comprender casos. Presenta los mecanismos transdiagnósticos que pueden mantener los problemas, la formulación como hipótesis compartida con la persona, el diagnóstico diferencial general y la relación entre salud mental y física. Atraviesan todo el módulo el estigma, la voz de quienes han vivido trastornos, la cultura y los derechos. No ofrece herramientas de autodiagnóstico: su finalidad es comprender con rigor y respeto.
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere método científico, bases biológicas, desarrollo, personalidad y evaluación psicológica. Proporciona el marco conceptual para las cuatro módulos siguientes de psicopatología y para la formulación, las intervenciones, la psicología de la salud y la práctica forense. También ordena el vocabulario común que usarán todas ellas.
+Abre la psicopatología y requiere método, bases biológicas, desarrollo, personalidad y evaluación psicológica. Proporciona el marco conceptual para el resto del bloque y para las intervenciones, la salud y la práctica forense.
 
 ## 🧰 Antes de empezar
 

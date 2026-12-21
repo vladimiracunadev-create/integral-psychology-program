@@ -38,7 +38,7 @@ El tramo final compara los enfoques frecuentista y bayesiano, trata la multiplic
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere Método científico, porque el análisis depende del diseño. Prepara Psicometría, la interpretación de evidencia en todas las áreas y el módulo de investigación avanzada con metaanálisis, modelos estructurales, multinivel y Bayes. Permite además distinguir entre lo que un número muestra y lo que solo parece mostrar.
+Requiere Método científico, porque el análisis depende del diseño. Prepara el análisis de datos con R y Python, los métodos avanzados, la psicometría y la lectura de resultados en todas las áreas. Permite además distinguir entre lo que un número muestra y lo que solo parece mostrar.
 
 ## 🧰 Antes de empezar
 

@@ -35,6 +35,7 @@ Comprender envejecimiento, cognición y bienestar en la vejez.
 | 9 | [10.5 Neuropsicología](../curriculum/modulos/10-05-neuropsicologia/README.md) | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación |
 | 10 | [10.8 Psicología positiva y bienestar](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
 | 11 | [5.6 Psicogerontología](../curriculum/modulos/05-06-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
+| 12 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

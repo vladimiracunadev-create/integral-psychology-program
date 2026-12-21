@@ -38,7 +38,7 @@ El tramo final trata la creatividad: cómo definirla, cómo evaluarla, qué proc
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere estadística, memoria, atención y cognición. Prepara psicometría, evaluación cognitiva y neuropsicológica, psicología educacional y organizacional, y el análisis de controversias sobre sesgo, herencia y uso social de las mediciones. Ofrece además un terreno exigente para aplicar lo aprendido sobre medición y causalidad.
+Requiere estadística, memoria, atención y cognición. Prepara la psicometría, las pruebas psicológicas, la neuropsicología, la psicología educacional y la selección de personas, y el análisis de controversias sobre sesgo, herencia y uso social de las mediciones.
 
 ## 🧰 Antes de empezar
 

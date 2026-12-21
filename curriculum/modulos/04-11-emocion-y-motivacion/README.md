@@ -38,7 +38,7 @@ El módulo termina con la autorregulación y los hábitos: cómo pasar de la int
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en bases biológicas, aprendizaje, memoria, cognición y diferencias individuales. Cierra los procesos básicos y prepara desarrollo, personalidad, psicología social, psicopatología, intervenciones, salud, trabajo y deporte. Ofrece además el vocabulario afectivo y motivacional que usan casi todas las áreas posteriores.
+Cierra los procesos psicológicos y se apoya en bases biológicas, aprendizaje, memoria y cognición. Prepara desarrollo, personalidad, psicología social, psicopatología, intervención, salud, trabajo y deporte, con un vocabulario afectivo y motivacional que usan casi todas las áreas posteriores.
 
 ## 🧰 Antes de empezar
 

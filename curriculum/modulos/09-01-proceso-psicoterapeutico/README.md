@@ -38,7 +38,7 @@ El tercer eje trata de saber si la ayuda funciona. Se revisan la práctica basad
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en evaluación, psicometría y psicopatología. Antecede a los modelos conductuales, contextuales, psicodinámicos, humanistas y sistémicos, porque alianza, formulación y seguimiento atraviesan a todos ellos.
+Abre la intervención y se apoya en evaluación, psicometría y psicopatología. Antecede a la consejería y a los modelos psicodinámicos, conductuales, contextuales y sistémicos, porque alianza, formulación y seguimiento atraviesan a todos.
 
 ## 🧰 Antes de empezar
 

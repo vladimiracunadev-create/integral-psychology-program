@@ -38,7 +38,7 @@ El tercer bloque aborda las respuestas a la adversidad: estrés agudo, trastorno
 
 ## 🧭 Por qué está en ese lugar
 
-Aplica el aprendizaje, la memoria, la emoción y la formulación ya estudiados. Sigue a los trastornos del ánimo, con los que hay alta comorbilidad, y prepara las partes de adicciones, intervención cognitivo-conductual y psicología de crisis.
+Aplica el aprendizaje, la memoria, la emoción y la formulación ya estudiados. Sigue a los trastornos del ánimo, con los que hay alta comorbilidad, y prepara las adicciones, las terapias conductuales y cognitivas y la intervención en crisis.
 
 ## 🧰 Antes de empezar
 

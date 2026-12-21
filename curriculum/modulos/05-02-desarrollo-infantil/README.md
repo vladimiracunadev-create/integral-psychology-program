@@ -38,7 +38,7 @@ El módulo insiste en tres cautelas. Los hitos describen rangos amplios y no cal
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere método científico, bases biológicas, percepción, aprendizaje, memoria, lenguaje y emoción. Integra esos procesos en el tiempo y prepara el estudio de la adolescencia y la adultez, el apego, la personalidad, la psicopatología del neurodesarrollo y la psicología educacional. Aporta además el marco temporal que esas materias suelen dar por supuesto.
+Sigue a la psicología perinatal y requiere método, bases biológicas y procesos psicológicos. Integra esos procesos en el tiempo y prepara el apego, la adolescencia y la adultez, la personalidad, la psicopatología infantil y la psicología educacional.
 
 ## 🧰 Antes de empezar
 

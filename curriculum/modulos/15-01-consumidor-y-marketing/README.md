@@ -38,7 +38,7 @@ El último eje es metodológico y ético. Se aprende a distinguir correlación d
 
 ## 🧭 Por qué está en ese lugar
 
-Aprovecha percepción, atención, memoria, emoción, motivación y psicología social. Prepara la psicología económica, la experiencia de usuario, la ciberpsicología y las discusiones posteriores sobre inteligencia artificial, privacidad y ética. Ayuda además a leer con prudencia promesas comerciales y técnicas muy divulgadas.
+Abre el bloque de consumo y tecnología y aprovecha percepción, atención, memoria, emoción, motivación y psicología social. Prepara la psicología económica, la experiencia de usuario, la ciberpsicología y la psicología de los medios.
 
 ## 🧰 Antes de empezar
 

@@ -42,6 +42,9 @@ Relacionar cerebro y conducta y entender la evaluación neuropsicológica.
 | 16 | [3.7 Psicofarmacología para psicólogos](../curriculum/modulos/03-07-psicofarmacologia-para-psicologos/README.md) | Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, trabajo con quien prescribe *(en preparación)* |
 | 17 | [3.5 Psicofisiología](../curriculum/modulos/03-05-psicofisiologia/README.md) | Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, calidad de señal *(en preparación)* |
 | 18 | [3.3 Neurociencia cognitiva y afectiva](../curriculum/modulos/03-03-neurociencia-cognitiva-y-afectiva/README.md) | Bases cerebrales de percepción, atención, memoria, lenguaje, control, emoción y cognición social *(en preparación)* |
+| 19 | [3.4 Psicología evolucionista y comparada](../curriculum/modulos/03-04-psicologia-evolucionista-y-comparada/README.md) | Selección natural, etología, cognición y comunicación animal, cooperación, críticas *(en preparación)* |
+| 20 | [3.6 Sueño, ritmos y conciencia](../curriculum/modulos/03-06-sueno-ritmos-y-conciencia/README.md) | Medición del sueño, ritmos, turnos, sueño y salud mental, meditación, hipnosis, sustancias *(en preparación)* |
+| 21 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

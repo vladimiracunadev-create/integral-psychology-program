@@ -38,7 +38,7 @@ La última sección trata la percepción como inferencia: organización, constan
 
 ## 🧭 Por qué está en ese lugar
 
-Aplica las bases biológicas sobre neuronas, corteza y métodos, y usa conceptos de estadística y experimentación. Prepara Atención, Memoria, Cognición, UX y HCI, Neuropsicología y el análisis crítico del testimonio. Muestra además con claridad cómo se relacionan un mecanismo biológico y una experiencia.
+Abre los procesos psicológicos y aplica las bases biológicas, la estadística y la experimentación. Prepara Atención, Memoria, Cognición y lenguaje, la experiencia de usuario, la neuropsicología y el análisis del testimonio. Muestra con claridad cómo se relacionan un mecanismo biológico y una experiencia.
 
 ## 🧰 Antes de empezar
 

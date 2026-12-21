@@ -34,6 +34,7 @@ Modelar la mente y evaluar la relación humano-IA.
 | 8 | [16.2 IA en salud mental](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) | Agentes conversacionales, seguridad, cribado, sesgos, datos, gobernanza |
 | 9 | [16.3 Psicología computacional](../curriculum/modulos/16-03-psicologia-computacional/README.md) | Modelos cognitivos, aprendizaje por refuerzo, redes, ajuste de modelos, psiquiatría computacional |
 | 10 | [2.6 Métodos avanzados y causalidad](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) | Inferencia causal, grafos, cuasiexperimentos, metaanálisis, ecuaciones estructurales, modelos bayesianos |
+| 11 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
 
 ## 🏁 Proyecto final de la ruta
 

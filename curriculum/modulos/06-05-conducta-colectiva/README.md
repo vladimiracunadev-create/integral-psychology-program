@@ -38,7 +38,7 @@ El tercer bloque aborda la coerción: sectas o grupos de alto control, radicaliz
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en psicología social, cognición, emoción, comunitaria, cibersicología y cultura. Prepara el estudio de problemas sociales, ética profesional y pensamiento crítico frente a pseudociencias. Entrega además herramientas para informar, moderar espacios, acompañar familias y reconocer riesgos sin estigmatizar a ningún colectivo ni creencia.
+Continúa la cognición social y los grupos, y usa lo visto sobre emoción. Prepara la psicología política, los problemas sociales, la ciberpsicología, los medios y el pensamiento crítico frente a pseudociencias. Ayuda a reconocer riesgos sin estigmatizar a ningún colectivo ni creencia.
 
 ## 🧰 Antes de empezar
 

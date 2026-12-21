@@ -38,7 +38,7 @@ El bloque final aborda la prevención universal, selectiva e indicada, la promoc
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere método científico, psicología social, desarrollo y salud. Prepara la intervención en crisis y emergencias, el estudio de cultura y problemas sociales, y la ética de trabajar con grupos en situación de vulnerabilidad. Aporta además herramientas para trabajar con organizaciones y servicios locales.
+Sigue a cultura y problemas sociales y requiere método, psicología social, desarrollo y salud. Prepara la facilitación de grupos, las políticas de salud mental y la intervención en crisis, y la ética de trabajar en situaciones de vulnerabilidad.
 
 ## 🧰 Antes de empezar
 

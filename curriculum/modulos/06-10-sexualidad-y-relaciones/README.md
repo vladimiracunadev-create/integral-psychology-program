@@ -38,7 +38,7 @@ La parte finaliza con prevención de la violencia sexual y de pareja, educación
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en desarrollo, apego, psicología social, personalidad, psicopatología y salud. Prepara cultura, conducta colectiva y ética profesional, donde reaparecen diversidad, poder y consentimiento. Entrega además bases para atender consultas sobre relaciones con respeto, rigor y claridad sobre los límites profesionales.
+Cierra el bloque de personalidad y vida social y se apoya en desarrollo, apego, familia, género y personalidad. Prepara la psicopatología, las terapias de pareja y la ética profesional, donde reaparecen diversidad, poder y consentimiento.
 
 ## 🧰 Antes de empezar
 

@@ -38,7 +38,7 @@ El tramo final se dedica a la terapia dialéctico-conductual, creada para person
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere formulación de casos, alianza terapéutica y modelos conductuales y cognitivos de los módulos 9.1 y 9.4. Prepara la comparación con enfoques psicodinámicos, humanistas y sistémicos de los módulos 9.3 y 9.6, y el análisis crítico de la evidencia posterior.
+Requiere la formulación de casos, la alianza y los modelos conductuales y cognitivos. Permite compararlos con los enfoques psicodinámicos y humanistas ya vistos y con los sistémicos que vienen después.
 
 ## 🧰 Antes de empezar
 

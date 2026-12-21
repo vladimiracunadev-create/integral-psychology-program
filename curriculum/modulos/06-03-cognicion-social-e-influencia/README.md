@@ -38,7 +38,7 @@ Muchos experimentos célebres se han contado como lecciones simples y definitiva
 
 ## 🧭 Por qué está en ese lugar
 
-Usa método, estadística, cognición, aprendizaje, emoción y personalidad. Prepara Psicología social II sobre grupos y prejuicio, además de consumidor y marketing, salud, jurídica, organizacional, conducta colectiva y crisis de la ciencia psicológica. Ofrece además herramientas para analizar situaciones cotidianas donde otras personas influyen sin que lo notemos.
+Usa método, estadística, cognición, aprendizaje, emoción y personalidad. Prepara Grupos, prejuicio y conflicto, la conducta colectiva y, más adelante, el consumo, la salud, la justicia, las organizaciones y la crisis de replicación.
 
 ## 🧰 Antes de empezar
 

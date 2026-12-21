@@ -38,7 +38,7 @@ Finalmente se abordan motivos, valores, rasgos socialmente aversivos, autoconcep
 
 ## 🧭 Por qué está en ese lugar
 
-Continúa Personalidad I y requiere estadística, correlación, factores, desarrollo y apego. Prepara psicología social, psicometría, evaluación, psicopatología de la personalidad, organizacional y estudios culturales. Aporta además criterios para leer informes de personalidad que circulan en empresas, escuelas y medios de comunicación.
+Continúa Teorías de la personalidad y requiere estadística, correlación, factores, desarrollo y apego. Prepara la psicología social, la psicometría, la evaluación, la psicopatología de la personalidad y el trabajo en organizaciones. Aporta criterios para leer informes que circulan en empresas, escuelas y medios.
 
 ## 🧰 Antes de empezar
 

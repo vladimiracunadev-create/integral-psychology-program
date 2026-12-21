@@ -38,7 +38,7 @@ La tercera sección estudia ritmos circadianos, arquitectura y funciones del sue
 
 ## 🧭 Por qué está en ese lugar
 
-Continúa Bases biológicas I y requiere método y estadística para interpretar heredabilidad e imagen. Prepara Sensación y percepción, Atención, Desarrollo, Psicopatología, Psicología de la salud, Neuropsicología y Psicología computacional. Aporta además criterios para evaluar promesas comerciales que invocan genes, escáneres o sueño.
+Continúa Neurona y sistema nervioso y requiere método y estadística para interpretar heredabilidad e imagen. Prepara la neurociencia cognitiva y afectiva, los procesos psicológicos, el desarrollo, la psicopatología y la neuropsicología. Aporta criterios para evaluar promesas comerciales que invocan genes, escáneres o sueño.
 
 ## 🧰 Antes de empezar
 

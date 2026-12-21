@@ -38,7 +38,7 @@ La tercera sección aborda la validez como argumento sobre interpretaciones y us
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere estadística descriptiva, correlación, regresión y diseño de investigación. Proporciona el lenguaje necesario para Psicometría II, las dos partes de evaluación psicológica, neuropsicología, selección organizacional y peritaje. También sostiene la lectura crítica de cualquier estudio que mida atributos. Cierra con ética.
+Abre la medición y la evaluación y requiere estadística descriptiva, correlación, regresión y diseño de investigación. Proporciona el lenguaje para Modelos de medida, la entrevista, las pruebas psicológicas, la neuropsicología, la selección de personas y el peritaje.
 
 ## 🧰 Antes de empezar
 

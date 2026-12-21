@@ -38,7 +38,7 @@ El módulo pone límites claros a la divulgación. Los estilos de apego no son t
 
 ## 🧭 Por qué está en ese lugar
 
-Se apoya en desarrollo, emoción, motivación, aprendizaje y método. Conecta la infancia con la adultez y prepara personalidad, psicología social, psicopatología, terapia de pareja y familia, psicología forense y sexualidad. Ofrece además herramientas para describir interacciones sin convertirlas en etiquetas personales.
+Sigue al desarrollo infantil y se apoya en emoción, motivación, aprendizaje y método. Conecta la infancia con la vida adulta y prepara personalidad, familia, sexualidad, psicopatología, terapia de pareja y familia y psicología forense.
 
 ## 🧰 Antes de empezar
 

@@ -1,13 +1,13 @@
 {
  "parte": 46,
- "nombre": "UX y HCI",
+ "nombre": "Experiencia de usuario e interacción",
  "objetivo": "Aplicar la psicología cognitiva, motivacional y social al diseño y la evaluación de sistemas interactivos usables, accesibles y respetuosos con las personas.",
  "de_que_trata": [
   "La interacción persona-ordenador estudia cómo las personas usan sistemas digitales y cómo el diseño facilita o dificulta sus metas. Este módulo conecta percepción, atención, memoria, control motor, error y aprendizaje con interfaces concretas. Parte de una idea sencilla: cuando alguien se equivoca con frecuencia, conviene revisar el sistema antes de culpar al usuario, y la forma de saberlo es observar uso real con métodos sistemáticos en lugar de confiar en opiniones del equipo.",
   "Se estudian el diseño centrado en las personas, las nociones de affordance y significante, las leyes de Fitts y Hick-Hyman, los modelos mentales, la carga cognitiva, las heurísticas de Nielsen, las pruebas de usabilidad, los cuestionarios, la investigación contextual y los experimentos en línea. La accesibilidad se trata como requisito desde el inicio, apoyada en las pautas WCAG y en la participación de personas con discapacidad, no como un arreglo posterior ni como un favor.",
   "El último eje aborda la influencia del diseño sobre la conducta: tecnología persuasiva, hábitos, notificaciones, gamificación, patrones engañosos, privacidad y confianza. Se discute qué diferencia un apoyo legítimo de una captura de la atención, qué métricas pueden pervertir un producto y qué responsabilidades tiene quien diseña. Se revisan además cifras y reglas populares que se repiten sin respaldo suficiente, para aprender a tratarlas con prudencia."
  ],
- "por_que_aqui": "Se apoya en percepción, atención, memoria, aprendizaje, método y consumo. Aporta herramientas para comprender la conducta en línea, la interacción con inteligencia artificial, la salud digital y la ética del diseño. Conecta así la teoría psicológica con decisiones verificables de diseño.",
+ "por_que_aqui": "Se apoya en percepción, atención, memoria, aprendizaje, método y consumo. Aporta herramientas para comprender la conducta en línea, la interacción con inteligencia artificial, la salud digital y la ética del diseño.",
  "antes_de_empezar": "Repasa atención, memoria de trabajo, condicionamiento y diseño experimental. Elige una aplicación o trámite cotidiano que te resulte difícil; servirá como material de observación a lo largo del módulo. No se requiere saber programar para realizar las actividades. Basta papel.",
  "debate_central": "Se discute hasta dónde el diseño debe optimizar la facilidad y la permanencia. Reducir fricción ayuda a completar tareas, pero también facilita gastos, cesiones de datos o uso compulsivo; añadir fricción puede proteger o excluir. Además se debate el rigor de métodos habituales: muestras muy pequeñas, métricas de conveniencia y principios repetidos como leyes pueden guiar iteraciones útiles sin demostrar afirmaciones generales.",
  "errores_frecuentes": [
@@ -984,7 +984,7 @@
    "nivel": "PRÁCTICA-PROFESIONAL"
   },
   {
-   "titulo": "Diseñar para personas: integración de UX y HCI",
+   "titulo": "Diseñar para personas: integración de experiencia e interacción",
    "pregunta": "¿Cómo se articulan cognición, métodos, inclusión y responsabilidad?",
    "explicacion": "La integración recorre percepción, memoria, acción, modelos mentales, error, prototipado, inspección, observación, medición, accesibilidad, experimentos y ética. Un proceso maduro formula la meta de las personas, combina métodos según la pregunta, documenta decisiones y vigila efectos tras el lanzamiento. Las leyes y heurísticas orientan, pero no sustituyen la evaluación en contexto. La responsabilidad alcanza a quienes usan, a terceros afectados y a quienes quedan excluidos. La hoja de ruta se revisa cuando cambian usuarios, tareas o tecnología.",
    "contexto": "El campo ha pasado de optimizar tareas individuales a examinar ecosistemas, valores y consecuencias sociales de la tecnología. La sostenibilidad y la equidad aparecen hoy entre las preocupaciones emergentes.",

@@ -38,7 +38,7 @@ El último bloque aborda la victimología: trayectorias de afectación, victimiz
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere método científico, memoria, desarrollo, cognición social y fundamentos de evaluación y trauma. Prepara el peritaje, la evaluación de riesgo, la intervención en familia y prisión, y las discusiones éticas de la segunda parte forense. Conecta además la investigación básica sobre memoria con decisiones institucionales.
+Abre el bloque jurídico y requiere método, memoria, desarrollo, cognición social, evaluación y trauma. Prepara el peritaje, la psicología criminológica y la protección de la niñez, y conecta la investigación sobre memoria con decisiones institucionales.
 
 ## 🧰 Antes de empezar
 

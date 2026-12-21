@@ -38,7 +38,7 @@ Finalmente se estudian la cooperación, el poder y el conflicto. Los dilemas soc
 
 ## 🧭 Por qué está en ese lugar
 
-Requiere cognición social, actitudes e influencia vistas en Psicología social I, además de nociones de diseño y estadística. Prepara la psicología organizacional, comunitaria, educacional, la conducta colectiva y el estudio de problemas sociales. También aporta criterios para evaluar intervenciones colectivas.
+Requiere las actitudes y la influencia vistas en Cognición social e influencia, además de nociones de diseño y estadística. Prepara la conducta colectiva, la psicología política, la comunitaria, la educacional, la organizacional y el estudio de problemas sociales.
 
 ## 🧰 Antes de empezar
 

@@ -38,7 +38,7 @@ La última sección trata de la justicia en la medición. Se distinguen diferenc
 
 ## 🧭 Por qué está en ese lugar
 
-Continúa Psicometría I y requiere correlación, regresión, álgebra básica y nociones de estimación. Prepara la evaluación cognitiva y de personalidad, la investigación avanzada con ecuaciones estructurales y el uso responsable de medidas en contextos interculturales. También entrega criterios para revisar artículos que publican instrumentos.
+Continúa Fundamentos de psicometría y requiere correlación, regresión y nociones de estimación. Prepara la evaluación cognitiva y de personalidad, la investigación con ecuaciones estructurales y el uso responsable de medidas entre culturas.
 
 ## 🧰 Antes de empezar
 
