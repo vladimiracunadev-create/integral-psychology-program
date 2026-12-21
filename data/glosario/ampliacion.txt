@@ -1,0 +1,44 @@
+# término | módulo | en palabras simples | definición técnica
+intencionalidad | Filosofía de la mente y epistemología | Que los pensamientos tratan sobre algo | Propiedad de los estados mentales de referirse a objetos o estados de cosas
+historiografía | Historia de la psicología | Cómo se escribe la historia | Estudio de los métodos y enfoques con que se construye el relato histórico
+psicología de la liberación | Psicología en América Latina y Chile | Psicología comprometida con las mayorías oprimidas | Corriente latinoamericana que sitúa el quehacer psicológico en las condiciones históricas de injusticia
+socialización | Bases socioculturales de la psicología | Aprender a vivir en una sociedad | Proceso por el que se incorporan normas, roles y significados de un grupo
+saturación | Investigación cualitativa | Cuando nuevos datos ya no aportan ideas | Criterio de muestreo referido a la ausencia de propiedades nuevas en las categorías
+ensayo pragmático | Intervención y evaluación de programas como investigación | Probar algo en condiciones reales | Ensayo diseñado para estimar efectividad en la práctica habitual
+representación predictiva | Neurociencia cognitiva y afectiva | El cerebro anticipa lo que viene | Enfoque según el cual la percepción combina predicciones y error sensorial
+aptitud biológica | Psicología evolucionista y comparada | Cuánta descendencia viable se deja | Éxito reproductivo relativo de un genotipo o rasgo
+actividad electrodérmica | Psicofisiología | Cambios de la piel al sudar | Variación de la conductancia cutánea ligada a la activación simpática
+farmacocinética | Psicofarmacología para psicólogos | Lo que el cuerpo hace con un fármaco | Absorción, distribución, metabolismo y eliminación
+operación motivadora | Análisis de la conducta | Lo que hace más o menos valiosa una consecuencia | Condición que altera la eficacia de un reforzador y la frecuencia de la conducta relacionada
+experiencia estética | Psicología del arte, la estética y la música | Lo que se vive al apreciar una obra | Respuesta perceptiva, afectiva y evaluativa ante objetos apreciados por sí mismos
+matrescencia | Psicología perinatal y reproductiva | La transición a ser madre | Término para los cambios identitarios, corporales y sociales de convertirse en madre
+periodo perinatal | Psicología perinatal y reproductiva | El tiempo alrededor del nacimiento | Embarazo y primer año posterior al parto, según el uso en salud mental
+autonomía adolescente | Psicología de la adolescencia | Aprender a decidir por sí mismo | Desarrollo de autogobierno emocional, conductual y de valores sin romper los vínculos
+optimización selectiva con compensación | Psicogerontología | Elegir, mejorar y suplir al envejecer | Modelo de adaptación a las pérdidas mediante selección, optimización y compensación
+neurodiversidad | Neurodiversidad y discapacidad | La variedad de formas de funcionar | Enfoque que considera las diferencias neurológicas parte de la variación humana, sin negar necesidades de apoyo
+ajuste razonable | Neurodiversidad y discapacidad | Cambio necesario para participar | Adaptación pertinente que garantiza el ejercicio de derechos en igualdad
+autoritarismo | Psicología política y de la paz | Preferencia por obedecer y castigar lo distinto | Orientación que combina sumisión, agresión autoritaria y convencionalismo
+afrontamiento religioso | Psicología de la religión y la espiritualidad | Apoyarse en la fe ante problemas | Uso de creencias y prácticas religiosas para manejar estresores
+coparentalidad | Psicología de la familia | Criar en equipo | Coordinación y apoyo entre quienes comparten la crianza
+irritabilidad crónica | Psicopatología infantil y adolescente | Enfado fácil y persistente | Propensión sostenida a la ira desproporcionada respecto de la edad y la situación
+plan de seguridad | Conducta suicida y prevención | Pasos acordados para una crisis | Intervención breve y colaborativa que ordena señales, apoyos, contactos y medidas de protección
+posvención | Conducta suicida y prevención | Apoyo tras un suicidio | Acciones dirigidas a las personas afectadas por una muerte por suicidio
+habilidades de ayuda | Consejería y acompañamiento psicológico | Formas de acompañar bien | Destrezas de exploración, comprensión y acción en una relación de ayuda
+cohesión grupal | Psicoterapia de grupo | Sentirse parte del grupo | Vínculo entre miembros y con el grupo, asociado al resultado
+interconsulta | Psicología hospitalaria e interconsulta | Pedir opinión a otra especialidad | Solicitud de evaluación o apoyo entre equipos en un servicio de salud
+detección escalonada | Psicología escolar | Apoyos según la necesidad | Modelo de niveles que aumenta la intensidad del apoyo según la respuesta
+alfabetización psicológica | Enseñanza y divulgación de la psicología | Usar la psicología con criterio | Capacidad de aplicar conocimiento psicológico a problemas personales y sociales
+madurez vocacional | Orientación vocacional y de carrera | Estar listo para decidir carrera | Disposición para afrontar las tareas de desarrollo de carrera propias de la etapa
+permanencia | Psicología de la educación superior | Seguir estudiando | Continuidad del estudiante en el programa o la institución
+factores humanos | Salud ocupacional y ergonomía | Diseñar pensando en las capacidades humanas | Disciplina que ajusta sistemas y tareas a las características de las personas
+consultoría de procesos | Desarrollo organizacional y consultoría | Ayudar a que el equipo se entienda | Intervención en la que el consultor facilita el diagnóstico y la mejora por el propio cliente
+estrés operacional | Psicología militar, policial y de seguridad | Tensión propia de misiones exigentes | Reacciones asociadas a las demandas de operaciones militares o policiales
+criminogénico | Psicología criminológica | Que aumenta el riesgo de delinquir | Necesidad o factor dinámico asociado a la reincidencia y modificable
+interés superior del niño | Protección de la niñez y justicia | Decidir por lo que más protege al niño | Principio jurídico que exige considerar primordialmente sus derechos en las decisiones que le afectan
+pertinencia cultural | Pueblos indígenas e interculturalidad en salud | Atención que respeta la cultura | Adecuación de un servicio a la lengua, los saberes y las prácticas de un pueblo
+talleres participativos | Intervención y facilitación de grupos | Aprender haciendo en grupo | Dispositivo grupal estructurado con objetivos, actividades y evaluación
+atención primaria | Salud mental y políticas públicas | El primer nivel de salud | Nivel de atención cercano y continuo que coordina cuidados
+restauración de la atención | Psicología ambiental y del tránsito | Descansar la mente en la naturaleza | Hipótesis de que ciertos entornos facilitan recuperar recursos atencionales
+encuadre mediático | Psicología de los medios y la comunicación | La forma de presentar una noticia | Selección y énfasis de aspectos que orientan su interpretación
+supervisión clínica | Práctica profesional y supervisión | Aprender con alguien más experto | Relación formativa y evaluativa que resguarda la calidad y a quienes consultan
+escucha activa | Habilidades profesionales e interpersonales | Escuchar y comprobar lo entendido | Atención deliberada con parafraseo, preguntas y reflejo

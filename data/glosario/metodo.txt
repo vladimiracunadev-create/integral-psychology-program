@@ -1,0 +1,45 @@
+# término o símbolo | en palabras simples | definición técnica
+alfa de Cronbach (α) | Indica si las preguntas de una escala varían juntas | Coeficiente de consistencia interna que depende de las covarianzas entre ítems y de su número; no demuestra unidimensionalidad
+aleatorización | Repartir participantes al azar | Asignación a condiciones por un mecanismo aleatorio que equilibra en promedio las variables conocidas y desconocidas
+análisis por intención de tratar | Contar a cada persona en el grupo al que fue asignada | Análisis que conserva la asignación aleatoria aunque haya abandono o incumplimiento
+atenuación por error de medida | El ruido hace que las relaciones parezcan más débiles | Reducción de una correlación observada respecto de la correlación entre puntuaciones verdaderas por falta de fiabilidad
+cegamiento | Ocultar quién recibe qué | Procedimiento para que participantes, profesionales o evaluadores ignoren la condición asignada
+coeficiente de correlación (r) | Cuánto se mueven juntas dos variables | Índice entre −1 y 1 de la fuerza y dirección de una relación lineal
+coeficiente de determinación (R²) | Cuánta variación explica el modelo | Proporción de la varianza de la variable dependiente asociada a los predictores del modelo
+colisionador | Variable afectada por otras dos; controlarla crea asociaciones falsas | Variable de un grafo causal que recibe flechas de dos causas y cuyo condicionamiento induce sesgo
+confusor | Tercera variable que explica en parte una relación | Causa común de la exposición y del resultado que distorsiona la estimación del efecto
+constructo | Aquello que se quiere medir y no se ve directamente | Concepto teórico definido por su relación con indicadores observables y con otros conceptos
+contrabalanceo | Cambiar el orden de las condiciones entre personas | Control experimental de efectos de orden y práctica en diseños intrasujeto
+d de Cohen | Diferencia entre dos grupos en desviaciones estándar | Diferencia estandarizada de medias, calculada habitualmente con una desviación típica combinada
+desviación estándar (DE) | Cuánto se alejan los datos del promedio | Raíz cuadrada de la varianza
+diseño intrasujeto | La misma persona pasa por todas las condiciones | Diseño de medidas repetidas en que cada participante sirve como su propio control
+diseño entre sujetos | Cada persona pasa por una sola condición | Diseño que compara grupos independientes
+efecto de práctica | Se mejora solo por repetir la tarea | Cambio en el rendimiento atribuible a la exposición previa a la medida
+efecto techo | Casi todos sacan el máximo y no se distinguen | Acumulación de puntuaciones en el extremo superior que limita la discriminación y la detección de cambios
+error estándar | Cuánto variaría una estimación entre muestras | Desviación típica de la distribución muestral de un estadístico
+error tipo I | Creer que hay efecto cuando no lo hay | Rechazo de una hipótesis nula verdadera
+error tipo II | No detectar un efecto que existe | No rechazo de una hipótesis nula falsa
+especificidad | Cuántos casos sin el problema salen bien descartados | Proporción de verdaderos negativos entre quienes no presentan la condición
+heterogeneidad (I²) | Cuánto difieren los estudios entre sí | En un metaanálisis, porcentaje de la variabilidad atribuible a diferencias reales más que al muestreo
+hipótesis nula | La afirmación de que no hay diferencia o relación | Hipótesis que se somete a contraste en la inferencia frecuentista
+media | El promedio | Suma de los valores dividida por su número
+mediación | Una variable explica cómo actúa otra | Parte del efecto de una causa que se transmite a través de una variable intermedia
+mediana | El valor del medio | Percentil 50 de una distribución ordenada
+metaanálisis | Juntar estadísticamente varios estudios | Síntesis cuantitativa de estimaciones de efecto ponderadas por su precisión
+moderación | El efecto cambia según otra variable | Interacción en la que la magnitud o dirección de una relación depende de un tercer factor
+muestra | El grupo que realmente se estudia | Subconjunto de una población del que se obtienen datos
+población | El grupo sobre el que se quiere concluir | Conjunto de unidades al que se pretende generalizar
+potencia estadística | La probabilidad de detectar un efecto que existe | Complemento de la probabilidad de error tipo II para un tamaño de efecto, muestra y criterio dados
+prerregistro | Dejar escrito el plan antes de ver los datos | Registro fechado de hipótesis, diseño y análisis previo a su ejecución
+puntuación z | A cuántas desviaciones está un dato del promedio | Puntuación estandarizada con media 0 y desviación típica 1
+puntuación T | Escala estándar con promedio 50 | Transformación lineal con media 50 y desviación típica 10
+regresión a la media | Los valores extremos tienden a moderarse al repetir | Fenómeno estadístico derivado de la correlación imperfecta entre mediciones
+sensibilidad | Cuántos casos reales detecta una prueba | Proporción de verdaderos positivos entre quienes presentan la condición
+sesgo de publicación | Se publican más los resultados llamativos | Distorsión de la literatura porque la probabilidad de publicar depende del resultado
+tamaño del efecto | Qué tan grande es la diferencia o relación | Medida cuantitativa de magnitud independiente en parte del tamaño muestral
+tasa base | Cuán frecuente es algo antes de evaluar | Prevalencia previa de una condición en la población considerada
+validez interna | Si la conclusión causal es creíble | Grado en que el diseño permite descartar explicaciones alternativas
+validez externa | Si el resultado vale en otros contextos | Grado de generalización a otras personas, lugares, tratamientos y momentos
+valor p | Cuán raros serían los datos si no hubiera efecto | Probabilidad, bajo la hipótesis nula y el modelo, de un estadístico al menos tan extremo como el observado; no es la probabilidad de que la hipótesis sea cierta
+valor predictivo positivo | Si sale positivo, qué probabilidad hay de que sea cierto | Proporción de positivos verdaderos entre los resultados positivos; depende de la tasa base
+varianza | Medida de dispersión de los datos | Promedio de las desviaciones cuadráticas respecto de la media, con corrección según se trate de muestra o población

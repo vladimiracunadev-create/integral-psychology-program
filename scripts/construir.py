@@ -9,6 +9,7 @@ import re
 
 import comun as c
 import figuras as f
+import glosarios
 from docs_figuras import FIGURAS
 from rutas_def import EXTRA, RUTAS
 
@@ -284,39 +285,6 @@ def indice(bs):
     c.escribir("curriculum/manifest.csv", out.getvalue())
 
 
-def glosario(bs):
-    filas = []
-    for b in bs:
-        nombre = f"bloque-{b['num']:02d}.md"
-        ruta = f"glosario/{nombre}"
-        terminos = sorted(((g, m) for m in b["modulos"] if m["datos"] for g in m["datos"]["glosario"]), key=lambda x: c.slug(x[0]["termino"]))
-        if not terminos:
-            continue
-        cuerpo = f"![Bloque {b['num']}](../assets/bloques/{b['num']:02d}.svg)\n\n| Término | Definición técnica | En palabras simples | Módulo |\n|---|---|---|---|\n"
-        cuerpo += "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} | [{m['code']}]({c.rel(m['dir'] + '/README.md', ruta)}) |" for g, m in terminos)
-        pagina(ruta, f"Glosario · Bloque {b['num']} — {b['nombre']}", cuerpo)
-        filas.append(f"| [Bloque {b['num']}]({nombre}) | {b['nombre']} |")
-    pagina("glosario/README.md", "Glosario maestro", """
-![Cómo usar el glosario](../assets/docs/glosario.svg)
-
-Cada término trae una definición técnica, una versión accesible y el módulo donde se estudia. Se organiza por bloque porque un mismo término puede cambiar de sentido según el área. Los módulos en preparación todavía no aportan términos.
-
-## Glosarios por bloque
-
-| Glosario | Área |
-|---|---|
-""" + "\n".join(filas) + """
-
-## Cómo estudiarlo
-
-1. Tapa la columna técnica y reconstruye el término desde la versión simple.
-2. Escribe un ejemplo propio y un contraejemplo.
-3. Anota con qué término vecino se confunde.
-4. Repasa a los 7 y a los 30 días.
-""")
-    c.escribir("assets/docs/glosario.svg", f.banda("Cómo usar el glosario", ["Lee la versión simple", "Pasa a la técnica", "Crea un ejemplo", "Crea un contraejemplo", "Repasa"], "Cinco pasos de estudio."))
-
-
 def colecciones(bs):
     """Casos, laboratorios y evaluaciones: un documento por bloque y un índice."""
     conf = {
@@ -505,7 +473,7 @@ def main():
         clase(m, cl, escritas[i - 1][1] if i else None, escritas[i + 1][1] if i + 1 < len(escritas) else None)
     bloques(bs)
     indice(bs)
-    glosario(bs)
+    glosarios.generar(bs, pagina)
     colecciones(bs)
     rutas(bs)
     fuentes(bs)

@@ -27,7 +27,8 @@ Primera versión.
 
 ### Contenido
 - Guías de clase con caso, práctica, autoevaluación y solución.
-- Glosario, casos, laboratorios, evaluaciones, rutas y bibliografía de partida.
+- Ocho glosarios temáticos y uno por bloque: sencillo, técnico, clínico, estadística y método, autores, siglas, inglés–español y conceptos que se confunden.
+- Casos, laboratorios, evaluaciones, rutas y bibliografía de partida.
 - Comprobación parcial de referencias, con [informe](fuentes/VERIFICACION_E_F.md).
 
 ### Documentación y herramientas

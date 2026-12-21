@@ -20,7 +20,7 @@ Evidencia antes que popularidad, controversias a la vista y límites profesional
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-0f766e?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
 
-[👋 Empieza aquí](docs/EMPIEZA-AQUI.md) · [📋 Índice de clases](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📚 Glosario](glosario/README.md) · [🗂️ Casos](casos/README.md) · [🧪 Laboratorios](laboratorios/README.md) · [💯 Evaluaciones](evaluaciones/README.md) · [🏛️ Fuentes](fuentes/POLITICA_DE_FUENTES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md) · [🗺️ Roadmap](ROADMAP.md) · [🤝 Contribuir](CONTRIBUTING.md)
+[👋 Empieza aquí](docs/EMPIEZA-AQUI.md) · [📋 Índice de clases](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📚 Glosarios](glosario/README.md) · [🗂️ Casos](casos/README.md) · [🧪 Laboratorios](laboratorios/README.md) · [💯 Evaluaciones](evaluaciones/README.md) · [🏛️ Fuentes](fuentes/POLITICA_DE_FUENTES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md) · [🗺️ Roadmap](ROADMAP.md) · [🤝 Contribuir](CONTRIBUTING.md)
 
 </div>
 
@@ -287,7 +287,7 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | [📋 Clases](curriculum/INDEX.md) | Todas las clases, por bloque y módulo |
 | [🎓 Programa académico](docs/PROGRAMA.md) | Bloques, módulos y títulos de cada clase |
 | [🧭 Rutas](rutas/README.md) | Recorridos por interés |
-| [📚 Glosario](glosario/README.md) | Definición técnica y en palabras simples |
+| [📚 Glosarios](glosario/README.md) | Sencillo, técnico, clínico, estadística y método, autores, siglas, inglés–español, conceptos que se confunden y uno por bloque |
 | [🗂️ Casos](casos/README.md) | Un caso ficticio y su contracaso por módulo redactado |
 | [🧪 Laboratorios](laboratorios/README.md) | Uno por módulo redactado |
 | [💯 Evaluaciones](evaluaciones/README.md) | Diagnóstica, formativa, aplicada e integradora |

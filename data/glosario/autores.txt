@@ -1,0 +1,65 @@
+# autor o autora | tradición | aporte por el que se le estudia
+Alfred Adler | Psicología individual | Sentimiento de inferioridad e interés social
+Mary Ainsworth | Apego | Situación Extraña y patrones de apego infantil
+Gordon Allport | Personalidad y psicología social | Teoría de rasgos y estudio del prejuicio
+Anne Anastasi | Psicometría | Obra de referencia sobre tests psicológicos
+Solomon Asch | Psicología social | Conformidad ante una mayoría
+Alan Baddeley | Cognitiva | Modelo de memoria de trabajo
+Albert Bandura | Sociocognitiva | Aprendizaje observacional y autoeficacia
+Frederic Bartlett | Cognitiva | Memoria reconstructiva y esquemas
+Aaron T. Beck | Terapia cognitiva | Modelo cognitivo de la depresión
+Alfred Binet | Evaluación | Primera escala práctica de inteligencia junto a Théodore Simon
+John Bowlby | Apego | Teoría del apego
+Urie Bronfenbrenner | Desarrollo | Modelo ecológico del desarrollo
+Jerome Bruner | Cognitiva y educación | Aprendizaje por descubrimiento y narrativa
+Raymond Cattell | Personalidad e inteligencia | Análisis factorial; inteligencia fluida y cristalizada
+Mary Whiton Calkins | Funcionalismo | Método de pares asociados; primera mujer en presidir la APA
+Kenneth y Mamie Clark | Psicología social | Estudios sobre identidad racial en la niñez
+Hermann Ebbinghaus | Experimental | Curva del olvido
+Albert Ellis | Terapia racional emotiva | Creencias irracionales y cambio
+Erik Erikson | Psicosocial | Etapas del desarrollo a lo largo de la vida
+Hans Eysenck | Personalidad | Dimensiones de la personalidad
+Gustav Fechner | Psicofísica | Métodos para medir la sensación
+Leon Festinger | Psicología social | Disonancia cognitiva
+Viktor Frankl | Existencial | Logoterapia y búsqueda de sentido
+Anna Freud | Psicoanálisis | Mecanismos de defensa y análisis infantil
+Sigmund Freud | Psicoanálisis | Inconsciente, conflicto y cura por la palabra
+Francis Galton | Diferencias individuales | Medición y correlación; también promotor de la eugenesia
+James J. Gibson | Percepción ecológica | Affordances
+Carol Gilligan | Desarrollo moral | Ética del cuidado
+Donald Hebb | Neurociencia | Principio de plasticidad sináptica asociativa
+Karen Horney | Psicoanálisis cultural | Crítica al enfoque de Freud sobre la mujer
+Clark Hull | Neoconductismo | Teoría de la reducción del impulso
+William James | Funcionalismo | Principios de psicología
+Carl Gustav Jung | Psicología analítica | Inconsciente colectivo y tipos psicológicos
+Daniel Kahneman | Juicio y decisión | Heurísticos, sesgos y teoría prospectiva con Amos Tversky
+George Kelly | Constructivismo | Constructos personales
+Wolfgang Köhler | Gestalt | Insight en la resolución de problemas
+Lawrence Kohlberg | Desarrollo moral | Etapas del razonamiento moral
+Richard Lazarus | Estrés y emoción | Valoración y afrontamiento
+Kurt Lewin | Psicología social | Teoría de campo e investigación-acción
+Marsha Linehan | Conductual contextual | Terapia dialéctico-conductual
+Elizabeth Loftus | Memoria | Efecto de la información posterior en el testimonio
+Alexander Luria | Neuropsicología | Sistemas funcionales cerebrales
+Ignacio Martín-Baró | Psicología de la liberación | Psicología social desde América Latina
+Abraham Maslow | Humanista | Jerarquía de necesidades
+Stanley Milgram | Psicología social | Obediencia a la autoridad
+George Miller | Cognitiva | Límites de la memoria inmediata
+Salvador Minuchin | Terapia familiar | Enfoque estructural
+Iván Pávlov | Fisiología y aprendizaje | Condicionamiento clásico
+Jean Piaget | Desarrollo | Etapas del desarrollo cognitivo
+Santiago Ramón y Cajal | Neurociencia | Doctrina de la neurona
+Carl Rogers | Humanista | Terapia centrada en la persona
+B. F. Skinner | Análisis de la conducta | Condicionamiento operante
+Charles Spearman | Psicometría | Factor general de inteligencia y análisis factorial
+Edward Thorndike | Aprendizaje | Ley del efecto
+Louis Thurstone | Psicometría | Capacidades primarias y escalas de actitudes
+Edward Titchener | Estructuralismo | Introspección en el laboratorio
+Amos Tversky | Juicio y decisión | Heurísticos, sesgos y teoría prospectiva
+Lev Vygotsky | Sociocultural | Zona de desarrollo próximo y mediación
+John B. Watson | Conductismo | Manifiesto conductista
+David Wechsler | Evaluación | Escalas de inteligencia
+Max Wertheimer | Gestalt | Movimiento aparente y organización perceptiva
+Donald Winnicott | Relaciones objetales | Objeto transicional
+Wilhelm Wundt | Psicología experimental | Laboratorio de Leipzig
+Irvin Yalom | Existencial y grupos | Factores terapéuticos del grupo

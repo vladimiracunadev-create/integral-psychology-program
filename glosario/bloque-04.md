@@ -16,6 +16,8 @@
 
 ![Bloque 4](../assets/bloques/04.svg)
 
+[📚 Todos los glosarios](README.md)
+
 | Término | Definición técnica | En palabras simples | Módulo |
 |---|---|---|---|
 | **Activación** | Dimensión del afecto que varía desde la calma hasta la excitación fisiológica y subjetiva. | Cuán encendido o apagado se está. | [4.11](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) |
@@ -46,20 +48,20 @@
 | **Estímulo condicionado** | Estímulo inicialmente neutro que adquiere capacidad de provocar respuesta por su relación con otro. | Una señal que aprendimos que anuncia algo. | [4.3](../curriculum/modulos/04-03-aprendizaje/README.md) |
 | **Estímulo discriminativo** | Antecedente que señala la disponibilidad de una consecuencia para una respuesta. | La pista de que ahora conviene hacer algo. | [4.3](../curriculum/modulos/04-03-aprendizaje/README.md) |
 | **Estímulo incondicionado** | Estímulo que provoca una respuesta sin entrenamiento previo específico. | Algo que produce una reacción de forma natural. | [4.3](../curriculum/modulos/04-03-aprendizaje/README.md) |
+| **experiencia estética** | Respuesta perceptiva, afectiva y evaluativa ante objetos apreciados por sí mismos | Lo que se vive al apreciar una obra | [4.10](../curriculum/modulos/04-10-psicologia-del-arte-la-estetica-y-la-musica/README.md) |
 | **Extinción** | Reducción de la respuesta aprendida al dejar de presentarse el estímulo incondicionado o el reforzador. | La respuesta baja cuando lo esperado ya no llega. | [4.3](../curriculum/modulos/04-03-aprendizaje/README.md) |
 | **Factor g** | Factor general que resume la covarianza positiva entre pruebas cognitivas diversas. | Lo común a rendir bien en tareas muy distintas. | [4.9](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) |
 | **Falso recuerdo** | Recuerdo subjetivamente experimentado de un detalle o suceso que no ocurrió así. | Recordar con convicción algo que no pasó. | [4.5](../curriculum/modulos/04-05-memoria/README.md) |
 | **Fonema** | Unidad sonora o gestual mínima que distingue significados en una lengua. | La pieza más pequeña que cambia una palabra. | [4.6](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md) |
 | **Hábito** | Respuesta activada por claves del contexto tras repetición, con poca dependencia de la intención momentánea. | Lo que se hace casi solo en cierta situación. | [4.11](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) |
 | **Habituación** | Disminución de la respuesta ante la presentación repetida de un estímulo, no atribuible a fatiga sensorial o motora. | Dejar de sobresaltarse con algo que se repite. | [4.3](../curriculum/modulos/04-03-aprendizaje/README.md) |
-| **Heredabilidad** | Proporción de la varianza de un rasgo en una población asociada a diferencias genéticas en un ambiente dado. | Cuánto de las diferencias entre personas se relaciona con sus genes, ahí y entonces. | [4.9](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) |
+| **Heredabilidad** | Proporción de la varianza fenotípica de una población asociada a varianza genética. | Cuánto de las diferencias de un grupo se relaciona con genes. | [4.9](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) |
 | **Heurística** | Regla de juicio o búsqueda que reduce el esfuerzo sin garantizar la solución correcta. | Un atajo para decidir. | [4.6](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md) |
 | **Homeostasis** | Mantenimiento de variables internas dentro de rangos mediante mecanismos de regulación. | El cuerpo corrige para mantenerse estable. | [4.11](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) |
 | **Incentivo** | Estímulo o resultado anticipado que energiza y orienta la conducta. | Lo que tira de nosotros desde fuera. | [4.11](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) |
 | **Inteligencia cristalizada** | Amplitud y uso de conocimientos y habilidades adquiridos culturalmente. | Lo que se ha aprendido y se sabe usar. | [4.9](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) |
 | **Inteligencia fluida** | Capacidad para razonar y resolver problemas relativamente nuevos. | Ingeniárselas ante lo desconocido. | [4.9](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) |
-| **Interferencia** | Deterioro del desempeño causado por información o respuestas irrelevantes que compiten con las pertinentes. | Algo que estorba aunque intentemos ignorarlo. | [4.2](../curriculum/modulos/04-02-atencion/README.md) |
-| **Interferencia** | Dificultad de recuperación debida a la competencia entre materiales semejantes. | Un recuerdo tapa o confunde a otro. | [4.5](../curriculum/modulos/04-05-memoria/README.md) |
+| **Interferencia** | Deterioro del desempeño causado por información o respuestas irrelevantes que compiten con las pertinentes. | Algo que estorba aunque intentemos ignorarlo. | [4.2](../curriculum/modulos/04-02-atencion/README.md) · [4.5](../curriculum/modulos/04-05-memoria/README.md) |
 | **Memoria de trabajo** | Sistema de capacidad limitada que mantiene y manipula información para una tarea en curso. | La mesa de trabajo mental. | [4.5](../curriculum/modulos/04-05-memoria/README.md) |
 | **Memoria episódica** | Memoria de acontecimientos situados en un tiempo y lugar, con sensación de haberlos vivido. | Recordar lo que me pasó. | [4.5](../curriculum/modulos/04-05-memoria/README.md) |
 | **Memoria semántica** | Conocimiento general de hechos y significados no ligado a un episodio de adquisición. | Saber cosas del mundo. | [4.5](../curriculum/modulos/04-05-memoria/README.md) |
@@ -68,6 +70,7 @@
 | **Morfema** | Unidad mínima con significado léxico o gramatical. | Cada trozo de palabra que aporta sentido. | [4.6](../curriculum/modulos/04-06-cognicion-y-lenguaje/README.md) |
 | **Motivación intrínseca** | Realizar una actividad por el interés o satisfacción que ella misma produce. | Hacer algo porque gusta hacerlo. | [4.11](../curriculum/modulos/04-11-emocion-y-motivacion/README.md) |
 | **Nocicepción** | Procesamiento neural de estímulos dañinos o potencialmente dañinos. | La detección de posible daño, distinta del dolor sentido. | [4.1](../curriculum/modulos/04-01-sensacion-y-percepcion/README.md) |
+| **operación motivadora** | Condición que altera la eficacia de un reforzador y la frecuencia de la conducta relacionada | Lo que hace más o menos valiosa una consecuencia | [4.4](../curriculum/modulos/04-04-analisis-de-la-conducta/README.md) |
 | **Orientación endógena** | Desplazamiento voluntario del foco atencional guiado por metas o claves simbólicas. | Mirar hacia donde uno decide que conviene. | [4.2](../curriculum/modulos/04-02-atencion/README.md) |
 | **Orientación exógena** | Captura rápida y refleja de la atención por un evento periférico saliente. | Algo brusco que nos llama la atención sin pedir permiso. | [4.2](../curriculum/modulos/04-02-atencion/README.md) |
 | **Pensamiento divergente** | Producción de múltiples respuestas variadas ante un problema abierto. | Que se ocurran muchas ideas distintas. | [4.9](../curriculum/modulos/04-09-inteligencia-y-creatividad/README.md) |

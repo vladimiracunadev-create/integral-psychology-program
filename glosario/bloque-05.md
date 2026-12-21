@@ -16,13 +16,17 @@
 
 ![Bloque 5](../assets/bloques/05.svg)
 
+[📚 Todos los glosarios](README.md)
+
 | Término | Definición técnica | En palabras simples | Módulo |
 |---|---|---|---|
 | **Adultez emergente** | Período propuesto por Arnett entre la adolescencia y los roles adultos estables en ciertas sociedades. | Los años de exploración después de los dieciocho. | [5.5](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) |
+| **ajuste razonable** | Adaptación pertinente que garantiza el ejercicio de derechos en igualdad | Cambio necesario para participar | [5.7](../curriculum/modulos/05-07-neurodiversidad-y-discapacidad/README.md) |
 | **Andamiaje** | Apoyo ajustado y temporal que se retira conforme aumenta la competencia del aprendiz. | Ayuda justa que luego se quita. | [5.2](../curriculum/modulos/05-02-desarrollo-infantil/README.md) |
 | **Ansiedad de apego** | Dimensión de preocupación por el rechazo, el abandono y la disponibilidad del otro. | Miedo a que no me quieran o me dejen. | [5.3](../curriculum/modulos/05-03-apego-y-relaciones/README.md) |
 | **Apego** | Vínculo afectivo duradero con una figura a la que se busca ante amenaza y que sirve de protección. | El lazo con quien da seguridad. | [5.3](../curriculum/modulos/05-03-apego-y-relaciones/README.md) |
 | **Atención conjunta** | Coordinación de la atención entre dos personas respecto de un tercer objeto o suceso, con conciencia mutua. | Mirar juntos algo sabiendo que ambos lo miran. | [5.2](../curriculum/modulos/05-02-desarrollo-infantil/README.md) |
+| **autonomía adolescente** | Desarrollo de autogobierno emocional, conductual y de valores sin romper los vínculos | Aprender a decidir por sí mismo | [5.4](../curriculum/modulos/05-04-psicologia-de-la-adolescencia/README.md) |
 | **Base segura** | Uso de la figura de apego como punto desde el que explorar y al que regresar. | Alguien que permite atreverse y volver. | [5.3](../curriculum/modulos/05-03-apego-y-relaciones/README.md) |
 | **Capitalización** | Compartir buenas noticias y recibir respuestas que amplían su beneficio. | Celebrar juntos lo bueno. | [5.3](../curriculum/modulos/05-03-apego-y-relaciones/README.md) |
 | **Cohorte** | Personas nacidas en un mismo período que comparten exposiciones históricas. | Una generación con experiencias comunes. | [5.5](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) |
@@ -34,10 +38,14 @@
 | **Edadismo** | Estereotipos, prejuicio y discriminación basados en la edad. | Tratar mal o distinto a alguien por sus años. | [5.5](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) |
 | **Evitación de apego** | Dimensión de incomodidad con la cercanía y la dependencia. | Preferir no necesitar a nadie. | [5.3](../curriculum/modulos/05-03-apego-y-relaciones/README.md) |
 | **Funciones ejecutivas** | Procesos de control como inhibición, actualización de la memoria de trabajo y flexibilidad. | Lo que permite frenar, recordar instrucciones y cambiar de plan. | [5.2](../curriculum/modulos/05-02-desarrollo-infantil/README.md) |
-| **Habituación** | Disminución de la respuesta ante un estímulo repetido, usada para inferir discriminación al presentar uno nuevo. | El bebé se aburre de lo repetido y mira más lo distinto. | [5.2](../curriculum/modulos/05-02-desarrollo-infantil/README.md) |
+| **Habituación** | Disminución de la respuesta ante la presentación repetida de un estímulo, no atribuible a fatiga sensorial o motora. | Dejar de sobresaltarse con algo que se repite. | [5.2](../curriculum/modulos/05-02-desarrollo-infantil/README.md) |
 | **Identidad** | Organización relativamente coherente de compromisos, valores y sentido de continuidad personal. | La respuesta propia a quién soy. | [5.5](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) |
 | **Interdependencia** | Grado en que los resultados de cada persona dependen de las acciones de la otra. | Lo que uno hace afecta al otro. | [5.3](../curriculum/modulos/05-03-apego-y-relaciones/README.md) |
+| **matrescencia** | Término para los cambios identitarios, corporales y sociales de convertirse en madre | La transición a ser madre | [5.1](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md) |
 | **Modelo operativo interno** | Representaciones y expectativas sobre uno mismo, los otros y las relaciones, propuestas por Bowlby. | La idea aprendida de qué esperar de los demás. | [5.3](../curriculum/modulos/05-03-apego-y-relaciones/README.md) |
+| **neurodiversidad** | Enfoque que considera las diferencias neurológicas parte de la variación humana, sin negar necesidades de apoyo | La variedad de formas de funcionar | [5.7](../curriculum/modulos/05-07-neurodiversidad-y-discapacidad/README.md) |
+| **optimización selectiva con compensación** | Modelo de adaptación a las pérdidas mediante selección, optimización y compensación | Elegir, mejorar y suplir al envejecer | [5.6](../curriculum/modulos/05-06-psicogerontologia/README.md) |
+| **periodo perinatal** | Embarazo y primer año posterior al parto, según el uso en salud mental | El tiempo alrededor del nacimiento | [5.1](../curriculum/modulos/05-01-psicologia-perinatal-y-reproductiva/README.md) |
 | **Período sensible** | Intervalo en que un sistema es especialmente susceptible a ciertas experiencias, sin excluir cambios posteriores. | Una etapa en que aprender algo resulta más fácil. | [5.2](../curriculum/modulos/05-02-desarrollo-infantil/README.md) |
 | **Permanencia del objeto** | Representación de que los objetos continúan existiendo cuando no se perciben. | Saber que algo sigue ahí aunque no se vea. | [5.2](../curriculum/modulos/05-02-desarrollo-infantil/README.md) |
 | **Pubertad** | Proceso neuroendocrino que conduce a la maduración sexual y al estirón del crecimiento. | Los cambios del cuerpo hacia la adultez. | [5.5](../curriculum/modulos/05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md) |

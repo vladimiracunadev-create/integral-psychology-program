@@ -1,7 +1,7 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Glosario maestro
+# 📚 Glosarios
 
 **Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
@@ -14,38 +14,57 @@
 ---
 <!-- cabecera:fin -->
 
-![Cómo usar el glosario](../assets/docs/glosario.svg)
+![Los glosarios del programa](../assets/docs/glosario.svg)
 
-Cada término trae una definición técnica, una versión accesible y el módulo donde se estudia. Se organiza por bloque porque un mismo término puede cambiar de sentido según el área. Los módulos en preparación todavía no aportan términos.
+Psicología usa varios lenguajes a la vez: el de sus conceptos, el clínico, el estadístico, sus siglas, sus autores y el inglés de la literatura. **Elige según lo que buscas:**
 
-## Glosarios por bloque
+| Glosario | Para quién | Qué contiene | Entradas |
+|---|---|---|---:|
+| 📘 [Glosario sencillo](sencillo.md) | Quien empieza o viene de otra área | Cada concepto en lenguaje cotidiano | 584 |
+| 📕 [Glosario técnico](tecnico.md) | Estudiantes avanzados y profesionales | Definición técnica junto a la versión simple | 584 |
+| 🩺 [Vocabulario clínico](clinico.md) | Quien lee informes o estudia psicopatología | Signos, síntomas y con qué no confundirlos | 51 |
+| 📊 [Glosario de estadística y método](metodo.md) | Quien lee artículos científicos | Diseño, medición y estadística | 44 |
+| 🧑‍🏫 [Autores y autoras](autores.md) | Quien necesita ubicar un nombre | Tradición y aporte principal | 64 |
+| 🔤 [Siglas y abreviaturas](siglas.md) | Cualquier lector | Instituciones, terapias, técnicas y trastornos | 59 |
+| 🌐 [Inglés – español](ingles.md) | Quien lee literatura en inglés | Equivalencias y falsos amigos | 94 |
+| ⚖️ [Conceptos que se confunden](confusiones.md) | Quien repasa para una evaluación | Pares de conceptos y su diferencia | 30 |
 
-| Glosario | Área |
-|---|---|
-| [Bloque 1](bloque-01.md) | Fundamentos, historia y epistemología |
-| [Bloque 2](bloque-02.md) | Método, datos y comunicación científica |
-| [Bloque 3](bloque-03.md) | Bases biológicas y neurociencia |
-| [Bloque 4](bloque-04.md) | Procesos psicológicos |
-| [Bloque 5](bloque-05.md) | Desarrollo y ciclo vital |
-| [Bloque 6](bloque-06.md) | Personalidad, relaciones y psicología social |
-| [Bloque 7](bloque-07.md) | Medición y evaluación |
-| [Bloque 8](bloque-08.md) | Psicopatología |
-| [Bloque 9](bloque-09.md) | Intervención y psicoterapias |
-| [Bloque 10](bloque-10.md) | Salud, neuropsicología y rehabilitación |
-| [Bloque 11](bloque-11.md) | Educación y orientación |
-| [Bloque 12](bloque-12.md) | Trabajo y organizaciones |
-| [Bloque 13](bloque-13.md) | Jurídica, forense y criminológica |
-| [Bloque 14](bloque-14.md) | Comunidad, crisis, cultura y sociedad |
-| [Bloque 15](bloque-15.md) | Economía, consumo, tecnología y diseño |
-| [Bloque 16](bloque-16.md) | Inteligencia artificial y psicología computacional |
-| [Bloque 17](bloque-17.md) | Profesión, ética, ciencia crítica e integración |
+> ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura y aún no las ha revisado una persona experta del área. Para citar, acude a la obra o al manual original.
+
+## Por bloque
+
+El mismo término puede cambiar de sentido según el área.
+
+| Bloque | Términos |
+|---|---:|
+| [1. Fundamentos, historia y epistemología](bloque-01.md) | 14 |
+| [2. Método, datos y comunicación científica](bloque-02.md) | 32 |
+| [3. Bases biológicas y neurociencia](bloque-03.md) | 24 |
+| [4. Procesos psicológicos](bloque-04.md) | 71 |
+| [5. Desarrollo y ciclo vital](bloque-05.md) | 36 |
+| [6. Personalidad, relaciones y psicología social](bloque-06.md) | 62 |
+| [7. Medición y evaluación](bloque-07.md) | 40 |
+| [8. Psicopatología](bloque-08.md) | 52 |
+| [9. Intervención y psicoterapias](bloque-09.md) | 52 |
+| [10. Salud, neuropsicología y rehabilitación](bloque-10.md) | 41 |
+| [11. Educación y orientación](bloque-11.md) | 14 |
+| [12. Trabajo y organizaciones](bloque-12.md) | 23 |
+| [13. Jurídica, forense y criminológica](bloque-13.md) | 22 |
+| [14. Comunidad, crisis, cultura y sociedad](bloque-14.md) | 43 |
+| [15. Economía, consumo, tecnología y diseño](bloque-15.md) | 41 |
+| [16. Inteligencia artificial y psicología computacional](bloque-16.md) | 29 |
+| [17. Profesión, ética, ciencia crítica e integración](bloque-17.md) | 42 |
 
 ## Cómo estudiarlo
 
-1. Tapa la columna técnica y reconstruye el término desde la versión simple.
+1. Tapa la definición técnica y reconstruye el concepto desde la versión simple.
 2. Escribe un ejemplo propio y un contraejemplo.
-3. Anota con qué término vecino se confunde.
+3. Revisa [los conceptos que se confunden](confusiones.md).
 4. Repasa a los 7 y a los 30 días.
+
+## Cómo se mantienen
+
+Las páginas se generan con `python3 scripts/construir.py` desde [`data/partes/`](../data/partes/) y [`data/glosario/`](../data/glosario/); no se editan a mano.
 
 ---
 

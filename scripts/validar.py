@@ -6,9 +6,11 @@ from urllib.parse import unquote
 
 import comun as c
 from validar_datos import validar
+import glosarios
 
 errores = [e for n in range(1, 61) for e in validar(n)]
 bs = c.programa()
+errores += glosarios.validar(bs)
 mods = c.modulos(bs)
 clases = [cl for m in mods for cl in m["clases"]]
 todas = [cl for cl in clases if cl["escrita"]]

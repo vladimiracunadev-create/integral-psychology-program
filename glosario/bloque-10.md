@@ -16,20 +16,22 @@
 
 ![Bloque 10](../assets/bloques/10.svg)
 
+[📚 Todos los glosarios](README.md)
+
 | Término | Definición técnica | En palabras simples | Módulo |
 |---|---|---|---|
-| **Activación** | Grado de movilización fisiológica y psicológica del organismo. | Cuán encendido está alguien. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
+| **Activación** | Dimensión del afecto que varía desde la calma hasta la excitación fisiológica y subjetiva. | Cuán encendido o apagado se está. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
 | **Adaptación hedónica** | Atenuación de la respuesta afectiva ante cambios sostenidos. | Uno se acostumbra a lo bueno y en parte a lo malo. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
 | **Adherencia** | Grado en que la conducta de una persona corresponde a recomendaciones acordadas con profesionales de salud. | Seguir un plan de cuidado que se ha conversado y aceptado. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
 | **Afasia** | Trastorno adquirido del lenguaje por lesión cerebral. | Dificultad para hablar o entender palabras tras un daño. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
 | **Afrontamiento** | Esfuerzos cognitivos y conductuales para manejar demandas evaluadas como exigentes. | Lo que hacemos para lidiar con un problema o su malestar. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
 | **Agnosia** | Incapacidad de reconocer estímulos con sensación relativamente preservada. | Ver algo pero no saber qué es. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
 | **Amnesia anterógrada** | Dificultad para formar nuevos recuerdos declarativos tras el inicio de una lesión. | No poder guardar lo nuevo. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
-| **Anosognosia** | Falta de conciencia de un déficit debida a la alteración neurológica. | No darse cuenta del propio problema. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
+| **Anosognosia** | Falta de conciencia del propio déficit causada por alteración neurológica. | No darse cuenta del problema que se tiene. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
 | **Ansiedad competitiva** | Respuesta de preocupación y activación ante una competición evaluada como amenazante. | Nervios por competir. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
 | **Apraxia** | Alteración de actos motores aprendidos no explicada por debilidad o incomprensión. | Saber qué hacer pero no lograr organizar el gesto. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
 | **Autocompasión** | Trato amable hacia uno mismo ante el sufrimiento, con reconocimiento de la humanidad compartida y atención equilibrada. | Tratarse como a un buen amigo cuando algo sale mal. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
-| **Autoeficacia** | Creencia en la propia capacidad de ejecutar acciones necesarias en situaciones específicas. | Sentir que uno es capaz de hacerlo. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
+| **Autoeficacia** | Creencia en la propia capacidad para ejecutar las acciones requeridas en una situación. | Sentir que puedo con esta tarea. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
 | **Automanejo** | Capacidades para gestionar síntomas, tratamientos y cambios asociados a una condición crónica. | Aprender a llevar la enfermedad en el día a día. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
 | **Bienestar subjetivo** | Evaluación cognitiva y afectiva que una persona hace de su vida: satisfacción y balance de afectos. | Cuán bien siente y juzga alguien que le va. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
 | **Bloqueo bajo presión** | Rendimiento claramente inferior al habitual cuando aumenta la importancia percibida. | Fallar lo que normalmente sale, justo cuando importa. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
@@ -44,18 +46,19 @@
 | **Flow** | Estado de absorción con equilibrio percibido entre desafío y habilidad, metas claras y retroalimentación. | Estar tan metido que todo fluye. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
 | **Fluir** | Estado de absorción intensa en una actividad con metas claras, retroalimentación y equilibrio entre reto y habilidad. | Estar tan metido en algo que se pierde la noción del tiempo. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
 | **Fortaleza de carácter** | Disposición moralmente valorada que se manifiesta en pensamiento, sentimiento y conducta. | Una cualidad buena que alguien suele poner en práctica. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
-| **Funciones ejecutivas** | Procesos de control que permiten planificar, inhibir, actualizar y cambiar conductas dirigidas a metas. | La dirección que organiza lo que hacemos. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
+| **Funciones ejecutivas** | Procesos de control como inhibición, actualización de la memoria de trabajo y flexibilidad. | Lo que permite frenar, recordar instrucciones y cambiar de plan. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
 | **Hedonia** | Bienestar entendido como presencia de placer y ausencia de malestar. | Sentirse bien. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
 | **Heminegligencia** | Fallo en orientar y responder a estímulos de un lado del espacio no explicado por déficit sensorial primario. | Actuar como si un lado no existiera. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
 | **Imaginería** | Recreación o creación mental de experiencias sensoriales y motoras. | Ensayar en la mente. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
 | **Intención de implementación** | Plan condicional que vincula una situación concreta con una respuesta específica. | Un «si pasa esto, haré aquello». | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
-| **Modelo biopsicosocial** | Marco que integra niveles biológicos, psicológicos y sociales para comprender salud y enfermedad. | La salud depende del cuerpo, la persona y su entorno a la vez. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
+| **interconsulta** | Solicitud de evaluación o apoyo entre equipos en un servicio de salud | Pedir opinión a otra especialidad | [10.2](../curriculum/modulos/10-02-psicologia-hospitalaria-e-interconsulta/README.md) |
+| **Modelo biopsicosocial** | Marco propuesto por Engel que integra factores biológicos, psicológicos y sociales en salud y enfermedad. | Mirar cuerpo, mente y entorno a la vez. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
 | **Positividad tóxica** | Expresión divulgativa para la imposición de emociones positivas que invalida el malestar. | Exigir buen ánimo aunque haya motivos para estar mal. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
-| **Práctica deliberada** | Actividad estructurada, exigente y orientada a corregir aspectos específicos con retroalimentación. | Entrenar a propósito lo que todavía cuesta. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
+| **Práctica deliberada** | Ejercicio estructurado de habilidades concretas con metas y retroalimentación. | Entrenar a propósito lo que cuesta. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
 | **Representación de enfermedad** | Creencias sobre identidad, causa, duración, consecuencias y control de una afección. | La historia que cada quien se hace sobre lo que tiene. | [10.1](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) |
-| **Reserva cognitiva** | Hipótesis sobre diferencias en la capacidad de mantener el funcionamiento ante una patología cerebral. | Un margen que ayuda a resistir mejor el daño. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
-| **Resiliencia** | Trayectoria o proceso de adaptación positiva frente a adversidad significativa. | Seguir funcionando o recuperarse tras algo difícil. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
-| **Sesgo de publicación** | Publicación preferente de resultados favorables que distorsiona las síntesis. | Se ven más los estudios que salieron bien. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
+| **Reserva cognitiva** | Capacidad que permite tolerar daño cerebral con menor repercusión funcional, asociada a educación y actividad. | Un colchón que ayuda a la mente a resistir. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
+| **Resiliencia** | Trayectoria de funcionamiento relativamente estable o de recuperación tras la adversidad. | Seguir adelante o reponerse después de algo difícil. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
+| **Sesgo de publicación** | Publicación selectiva según la dirección o significación de los resultados. | Se ven más los estudios que salieron bien. | [10.8](../curriculum/modulos/10-08-psicologia-positiva-y-bienestar/README.md) |
 | **Sobreentrenamiento** | Disminución prolongada del rendimiento por desequilibrio entre carga y recuperación, tras excluir otras causas. | Entrenar tanto sin recuperarse que se rinde peor por mucho tiempo. | [10.7](../curriculum/modulos/10-07-deporte-y-rendimiento/README.md) |
 | **Validez ecológica** | Grado en que los resultados de evaluación informan el funcionamiento en situaciones reales. | Si la prueba dice algo sobre la vida diaria. | [10.5](../curriculum/modulos/10-05-neuropsicologia/README.md) |
 

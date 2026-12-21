@@ -1,0 +1,95 @@
+# english | español | nota
+affect | afecto | Distinto de mood
+affordance | posibilidad de acción | Suele dejarse en inglés
+agreeableness | amabilidad | Rasgo de los cinco grandes
+anxiety | ansiedad | 
+appraisal | valoración | En teoría del estrés y la emoción
+arousal | activación |
+attachment | apego |
+attribution | atribución |
+awareness | conciencia, percatación | Distinto de consciousness según el contexto
+behavior | conducta, comportamiento |
+belief | creencia |
+bias | sesgo |
+bottom-up processing | procesamiento de abajo arriba |
+top-down processing | procesamiento de arriba abajo |
+burnout | desgaste profesional |
+case formulation | formulación de caso |
+caregiver | cuidador o cuidadora |
+chunking | agrupamiento |
+cognitive load | carga cognitiva |
+compliance | cumplimiento, adherencia | En psicología social, acceder a una petición
+confounder | variable de confusión |
+conscientiousness | responsabilidad, escrupulosidad | Rasgo de los cinco grandes
+consciousness | conciencia |
+coping | afrontamiento |
+counseling | consejería, orientación psicológica |
+craving | deseo intenso de consumo |
+cue | señal, clave |
+debriefing | sesión informativa posterior | En crisis designa además una intervención cuestionada
+delusion | delirio | No es delirium
+development | desarrollo |
+distress | malestar |
+drive | pulsión, impulso |
+effect size | tamaño del efecto |
+encoding | codificación |
+engagement | implicación, compromiso |
+evidence-based practice | práctica basada en evidencia |
+executive functions | funciones ejecutivas |
+extinction | extinción |
+feedback | retroalimentación |
+framing | encuadre, efecto marco |
+gaslighting | manipulación que hace dudar de la propia percepción |
+grief | duelo | Mourning alude a su expresión social
+growth mindset | mentalidad de crecimiento |
+grit | perseverancia | Constructo debatido
+harm reduction | reducción de daños |
+heuristic | heurístico |
+implicit | implícito |
+informed consent | consentimiento informado |
+insight | comprensión súbita, conciencia del problema | Según el contexto
+intake interview | entrevista de ingreso |
+job analysis | análisis de puestos |
+learned helplessness | indefensión aprendida |
+length of treatment | duración del tratamiento |
+locus of control | locus de control |
+mindfulness | atención plena |
+mindset | mentalidad |
+mood | estado de ánimo |
+neuroticism | neuroticismo |
+nudge | empujón, acicate |
+openness | apertura a la experiencia |
+outcome | resultado |
+parenting | crianza, parentalidad |
+peer review | revisión por pares |
+priming | primado, preactivación |
+rapport | sintonía, vínculo de trabajo |
+recall | recuerdo libre o con claves | Frente a recognition
+recognition | reconocimiento |
+rehearsal | repaso |
+reinforcement | refuerzo, reforzamiento |
+relapse | recaída |
+reliability | fiabilidad, confiabilidad |
+resilience | resiliencia |
+retrieval | recuperación | De la memoria
+reward | recompensa |
+rumination | rumiación |
+sample size | tamaño de la muestra |
+scaffolding | andamiaje |
+screening | cribado, tamizaje |
+self-efficacy | autoeficacia |
+self-esteem | autoestima |
+self-report | autoinforme |
+shaping | moldeamiento |
+skill | habilidad |
+stimulus | estímulo |
+strain | tensión |
+therapeutic alliance | alianza terapéutica |
+threshold | umbral |
+trait | rasgo |
+turnover | rotación de personal |
+validity | validez |
+well-being | bienestar |
+withdrawal | abstinencia, retraimiento | Según el contexto
+working memory | memoria de trabajo |
+worry | preocupación |

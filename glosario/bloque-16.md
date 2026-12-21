@@ -16,10 +16,11 @@
 
 ![Bloque 16](../assets/bloques/16.svg)
 
+[📚 Todos los glosarios](README.md)
+
 | Término | Definición técnica | En palabras simples | Módulo |
 |---|---|---|---|
-| **Alucinación** | Generación de contenido plausible pero falso o no sustentado; también llamada confabulación. | Inventar con aplomo. | [16.1](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) |
-| **Alucinación** | Salida generada con apariencia plausible que no está respaldada por los datos o los hechos. | Cuando la IA inventa algo y lo dice con seguridad. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
+| **Alucinación** | Experiencia perceptiva sin estímulo externo correspondiente, vivida con cualidad de percepción real. | Percibir algo que los demás no perciben. | [16.1](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) · [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
 | **Antropomorfismo** | Atribución de características, motivaciones o estados mentales humanos a agentes no humanos. | Tratar a una máquina como si fuera una persona. | [16.1](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) |
 | **Aprendizaje por refuerzo** | Marco en el que un agente aprende una política que maximiza recompensas acumuladas mediante interacción. | Aprender probando y viendo qué da mejores resultados. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
 | **Calibración** | Concordancia entre las probabilidades predichas y las frecuencias observadas. | Si dice 30 %, que ocurra cerca de 3 de cada 10 veces. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
@@ -27,7 +28,7 @@
 | **Dependencia apropiada** | Seguir el consejo del sistema cuando es correcto y rechazarlo cuando no lo es. | Hacer caso cuando toca y desconfiar cuando toca. | [16.1](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) |
 | **Deriva** | Cambio en la distribución de los datos o en la relación entre variables que degrada el rendimiento de un modelo. | El mundo cambia y el sistema se queda desactualizado. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
 | **Descarga cognitiva** | Uso de acciones o herramientas externas para reducir las demandas internas de una tarea. | Dejar que algo externo recuerde o calcule por ti. | [16.1](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) |
-| **Error de predicción** | Diferencia entre el resultado obtenido y el esperado, usada para actualizar estimaciones. | La sorpresa que hace aprender. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
+| **Error de predicción** | Diferencia entre el resultado obtenido y el esperado, usada para actualizar asociaciones o valores. | La sorpresa que nos hace aprender. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
 | **Explicabilidad** | Grado en que pueden comunicarse de forma comprensible los factores o razones de una salida del sistema. | Poder entender por qué respondió así. | [16.1](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) |
 | **Fenotipado digital** | Cuantificación momento a momento del fenotipo individual mediante datos de dispositivos personales. | Describir hábitos y estados con datos del teléfono o reloj. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
 | **Fuga de información** | Uso durante el entrenamiento de información que no estaría disponible al predecir. | Hacer trampa sin querer, mirando las respuestas. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
@@ -42,9 +43,9 @@
 | **Recuperación de parámetros** | Simular datos con valores conocidos y verificar que la estimación los reproduce. | Comprobar que la balanza pesa bien un peso conocido. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
 | **Reidentificación** | Vinculación de registros desidentificados con individuos concretos mediante información auxiliar. | Descubrir de quién son unos datos supuestamente anónimos. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
 | **Representación distribuida** | Codificación de un elemento como patrón de valores en muchas unidades o dimensiones. | Un significado repartido en muchos números. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
-| **Sesgo algorítmico** | Error sistemático de un sistema que produce resultados desfavorables diferenciados entre grupos. | El sistema se equivoca o perjudica más a unas personas que a otras. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
+| **Sesgo algorítmico** | Error sistemático que produce resultados desiguales, originado en datos, objetivos, diseño o uso. | Un sistema que perjudica de forma repetida a ciertos grupos. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
 | **Sesgo de automatización** | Tendencia a aceptar recomendaciones automatizadas omitiendo información contraria o propia. | Hacer caso a la máquina sin comprobar. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |
-| **Sobreajuste** | Ajuste al ruido de la muestra que deteriora la generalización. | Memorizar los ejemplos sin aprender la regla. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
+| **Sobreajuste** | Ajuste de ruido particular que reduce el desempeño en datos nuevos. | Aprender de memoria la muestra. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
 | **Supervisión humana** | Capacidad efectiva de personas competentes para vigilar, corregir, rechazar o detener un sistema. | Que alguien pueda de verdad revisar y frenar. | [16.1](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) |
 | **Validación cruzada** | Particiones repetidas en entrenamiento y prueba para estimar rendimiento fuera de muestra. | Probar con datos que el modelo no vio. | [16.3](../curriculum/modulos/16-03-psicologia-computacional/README.md) |
 | **Validación externa** | Evaluación de un modelo en datos independientes de otro lugar, momento o población. | Comprobar que funciona fuera de donde se creó. | [16.2](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) |

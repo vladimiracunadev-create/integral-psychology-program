@@ -16,17 +16,22 @@
 
 ![Bloque 12](../assets/bloques/12.svg)
 
+[📚 Todos los glosarios](README.md)
+
 | Término | Definición técnica | En palabras simples | Módulo |
 |---|---|---|---|
 | **Análisis de puesto** | Procedimiento sistemático para identificar tareas, responsabilidades, condiciones y requisitos de un cargo. | Estudiar qué se hace en un trabajo y qué se necesita. | [12.1](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) |
 | **Burnout** | Síndrome asociado a estrés laboral crónico no gestionado, con agotamiento, distancia o cinismo y menor eficacia. | Quedar agotado y desconectado del trabajo. | [12.2](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) |
 | **Clima organizacional** | Percepciones compartidas sobre las políticas, prácticas y conductas que se esperan y recompensan. | Cómo se vive el ambiente de trabajo. | [12.2](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) |
 | **Compromiso organizacional** | Vínculo psicológico con la organización, con componentes afectivo, de continuidad y normativo. | Razones por las que alguien quiere o necesita quedarse. | [12.1](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) |
+| **consultoría de procesos** | Intervención en la que el consultor facilita el diagnóstico y la mejora por el propio cliente | Ayudar a que el equipo se entienda | [12.4](../curriculum/modulos/12-04-desarrollo-organizacional-y-consultoria/README.md) |
 | **Criterio** | Variable de resultado, como el desempeño, contra la cual se evalúa un predictor. | Aquello que se quiere anticipar. | [12.1](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) |
 | **Cultura organizacional** | Supuestos, valores y prácticas compartidos que un grupo aprende al resolver sus problemas. | La manera en que aquí se hacen y se entienden las cosas. | [12.2](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) |
 | **Demandas y recursos** | Modelo que distingue exigencias costosas de aspectos que ayudan a lograr metas y crecer. | Lo que desgasta frente a lo que ayuda. | [12.2](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) |
 | **Entrevista estructurada** | Entrevista con preguntas derivadas del puesto, iguales para todos y puntuadas con escalas ancladas. | Mismas preguntas y misma vara para cada postulante. | [12.1](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) |
 | **Error de halo** | Tendencia a que una impresión general influya en la valoración de dimensiones distintas. | Por algo bueno o malo, juzgar todo igual. | [12.1](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) |
+| **estrés operacional** | Reacciones asociadas a las demandas de operaciones militares o policiales | Tensión propia de misiones exigentes | [12.5](../curriculum/modulos/12-05-psicologia-militar-policial-y-de-seguridad/README.md) |
+| **factores humanos** | Disciplina que ajusta sistemas y tareas a las características de las personas | Diseñar pensando en las capacidades humanas | [12.3](../curriculum/modulos/12-03-salud-ocupacional-y-ergonomia/README.md) |
 | **Gestión algorítmica** | Uso de sistemas automatizados para asignar, supervisar, evaluar o sancionar el trabajo. | Que un programa haga parte del rol de jefe. | [12.2](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) |
 | **Impacto adverso** | Diferencia sustancial en las tasas de selección entre grupos que puede indicar discriminación indirecta. | Un método que deja fuera mucho más a unos que a otros. | [12.1](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) |
 | **Intercambio líder-miembro** | Calidad diferenciada de la relación diádica entre un líder y cada colaborador. | Cada persona tiene una relación distinta con su jefatura. | [12.2](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) |

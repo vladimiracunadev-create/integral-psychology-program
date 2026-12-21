@@ -16,11 +16,15 @@
 
 ![Bloque 6](../assets/bloques/06.svg)
 
+[📚 Todos los glosarios](README.md)
+
 | Término | Definición técnica | En palabras simples | Módulo |
 |---|---|---|---|
 | **Actitud** | Evaluación favorable o desfavorable de un objeto, con distintos grados de fuerza. | Cuánto nos gusta o rechazamos algo. | [6.3](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) |
+| **afrontamiento religioso** | Uso de creencias y prácticas religiosas para manejar estresores | Apoyarse en la fe ante problemas | [6.7](../curriculum/modulos/06-07-psicologia-de-la-religion-y-la-espiritualidad/README.md) |
 | **Atribución** | Inferencia sobre las causas de una conducta o suceso. | La explicación que damos de por qué pasó algo. | [6.3](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) |
 | **Autoconcepto** | Conjunto organizado de creencias sobre uno mismo. | Lo que creo que soy. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |
+| **autoritarismo** | Orientación que combina sumisión, agresión autoritaria y convencionalismo | Preferencia por obedecer y castigar lo distinto | [6.6](../curriculum/modulos/06-06-psicologia-politica-y-de-la-paz/README.md) |
 | **Autorrealización** | Tendencia propuesta a desplegar las propias potencialidades. | Llegar a ser lo que uno puede ser. | [6.1](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) |
 | **Cambio de nivel medio** | Aumento o disminución del promedio de un rasgo en un grupo a lo largo del tiempo. | Que la mayoría suba o baje algo. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |
 | **Cinco grandes** | Modelo de cinco dimensiones amplias: apertura, responsabilidad, extraversión, amabilidad y neuroticismo. | Cinco grandes ejes para describir cómo somos. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |
@@ -29,8 +33,9 @@
 | **Conformidad** | Cambio de juicio o conducta hacia el de un grupo sin petición directa. | Hacer o decir lo que hace la mayoría. | [6.3](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) |
 | **Consentimiento** | Acuerdo libre, informado, específico y revocable de una persona con capacidad para darlo. | Un sí verdadero, que puede retirarse en cualquier momento. | [6.10](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) |
 | **Constructo personal** | En Kelly, dimensión bipolar con que una persona interpreta y anticipa sucesos. | Las categorías propias para entender a otros. | [6.1](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) |
-| **Control coercitivo** | Patrón de dominación en la pareja mediante aislamiento, vigilancia, intimidación y restricción de la autonomía. | Controlar la vida de la otra persona. | [6.10](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) |
+| **Control coercitivo** | Patrón de intimidación, vigilancia, aislamiento y restricción que limita la libertad de otra persona. | Dominar la vida del otro mediante miedo y control. | [6.10](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) |
 | **Control coercitivo de grupo** | Patrón de regulación intensa de información, relaciones, tiempo y decisiones mediante presión, amenaza o dependencia. | El grupo maneja la vida de sus miembros y castiga salirse. | [6.5](../curriculum/modulos/06-05-conducta-colectiva/README.md) |
+| **coparentalidad** | Coordinación y apoyo entre quienes comparten la crianza | Criar en equipo | [6.8](../curriculum/modulos/06-08-psicologia-de-la-familia/README.md) |
 | **Deseabilidad social** | Tendencia a responder presentándose de manera favorable. | Contestar para quedar bien. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |
 | **Deseo responsivo** | Deseo que aparece como respuesta a la estimulación o intimidad más que de forma espontánea. | Ganas que surgen una vez que hay cercanía. | [6.10](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) |
 | **Desindividuación** | Estado hipotetizado de menor autoconciencia en grupo o anonimato, con conducta más regida por señales situacionales. | Sentirse uno más y actuar según el ambiente. | [6.5](../curriculum/modulos/06-05-conducta-colectiva/README.md) |
@@ -48,14 +53,13 @@
 | **Estereotipo** | Representación generalizada de los atributos asociados a los miembros de una categoría. | Una idea fija sobre cómo son los de un grupo. | [6.4](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) |
 | **Estrés de minoría** | Estrés adicional derivado de prejuicio, discriminación, expectativa de rechazo y ocultamiento. | La carga extra de vivir bajo estigma. | [6.10](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) |
 | **Faceta** | Componente más específico de un dominio amplio de personalidad. | Un matiz dentro de un rasgo grande. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |
-| **Falsabilidad** | Propiedad de una afirmación que especifica observaciones capaces de refutarla. | Que se pueda comprobar si está equivocada. | [6.1](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) |
+| **Falsabilidad** | Propiedad de una hipótesis que prohíbe algún resultado observable y puede, por tanto, ser refutada. | Que se pueda saber si la idea está equivocada. | [6.1](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) |
 | **Grupo** | Dos o más individuos interdependientes que interactúan y se perciben como una unidad social. | Personas que se influyen entre sí y se sienten parte de algo común. | [6.4](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) |
 | **HEXACO** | Modelo de seis dimensiones que incluye honestidad-humildad. | Una alternativa con un sexto eje sobre honestidad. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |
 | **Holgazanería social** | Reducción del esfuerzo individual cuando la contribución se combina y no es identificable. | Esforzarse menos porque otros también empujan. | [6.4](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) |
 | **Identidad de género** | Vivencia interna del propio género, que puede coincidir o no con el sexo asignado al nacer. | Cómo se siente y se reconoce alguien. | [6.10](../curriculum/modulos/06-10-sexualidad-y-relaciones/README.md) |
 | **Identidad narrativa** | Relato interiorizado y cambiante que integra el pasado y el futuro imaginado. | La historia que cada uno se cuenta de su vida. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |
-| **Identidad social** | Parte del autoconcepto derivada de la pertenencia a categorías sociales y de su valor afectivo. | Lo que soy por los grupos a los que pertenezco. | [6.4](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) |
-| **Identidad social** | Parte del autoconcepto derivada de pertenecer a grupos y del significado asociado. | El «nosotros» que forma parte del «yo». | [6.5](../curriculum/modulos/06-05-conducta-colectiva/README.md) |
+| **Identidad social** | Parte del autoconcepto derivada de la pertenencia a categorías sociales y de su valor afectivo. | Lo que soy por los grupos a los que pertenezco. | [6.4](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) · [6.5](../curriculum/modulos/06-05-conducta-colectiva/README.md) |
 | **Inconsciente** | Procesos mentales no accesibles a la conciencia; en Freud incluye contenidos reprimidos. | Lo que influye sin que lo notemos. | [6.1](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) |
 | **Inoculación psicológica** | Exposición anticipada a versiones debilitadas de argumentos o tácticas engañosas, con su refutación, para aumentar la resistencia. | Una vacuna contra el engaño. | [6.5](../curriculum/modulos/06-05-conducta-colectiva/README.md) |
 | **Invarianza de medida** | Equivalencia de la relación entre ítems y constructo entre grupos. | Que la prueba signifique lo mismo para todos. | [6.2](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) |

@@ -16,6 +16,8 @@
 
 ![Bloque 2](../assets/bloques/02.svg)
 
+[📚 Todos los glosarios](README.md)
+
 | Término | Definición técnica | En palabras simples | Módulo |
 |---|---|---|---|
 | **Asignación aleatoria** | Reparto de participantes a condiciones mediante un mecanismo de azar. | Sortear quién va a cada grupo. | [2.2](../curriculum/modulos/02-02-metodo-cientifico/README.md) |
@@ -28,6 +30,7 @@
 | **Distribución posterior** | Distribución de un parámetro tras combinar la previa con la verosimilitud de los datos. | Lo que se cree después de mirar. | [2.6](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) |
 | **Distribución previa** | Distribución de probabilidad que expresa información o supuestos sobre un parámetro antes de los datos analizados. | Lo que se supone antes de mirar. | [2.6](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) |
 | **Efecto aleatorio** | Coeficiente que varía entre unidades según una distribución cuyos parámetros se estiman. | Cada grupo tiene su propio valor, tomado de un conjunto. | [2.6](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) |
+| **ensayo pragmático** | Ensayo diseñado para estimar efectividad en la práctica habitual | Probar algo en condiciones reales | [2.7](../curriculum/modulos/02-07-intervencion-y-evaluacion-de-programas-como-investigacion/README.md) |
 | **Error estándar** | Desviación estándar de la distribución muestral de un estimador. | La imprecisión esperable de una estimación. | [2.3](../curriculum/modulos/02-03-estadistica-psicologica/README.md) |
 | **Estimando** | Cantidad poblacional precisamente definida que un análisis pretende estimar, con su población, contraste y resultado. | Exactamente qué número queremos conocer. | [2.6](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) |
 | **Grafo acíclico dirigido** | Representación de supuestos causales mediante variables y flechas sin ciclos. | Un mapa de qué creemos que causa qué. | [2.6](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) |
@@ -39,6 +42,7 @@
 | **Prerregistro** | Registro fechado de hipótesis, diseño y plan de análisis antes de observar los datos. | Dejar por escrito el plan antes de mirar resultados. | [2.2](../curriculum/modulos/02-02-metodo-cientifico/README.md) |
 | **Regresión** | Modelo de la esperanza de un resultado en función de predictores. | Una fórmula para estimar un resultado a partir de otras variables. | [2.3](../curriculum/modulos/02-03-estadistica-psicologica/README.md) |
 | **Reproducibilidad** | Obtención de los mismos resultados con los mismos datos y procedimientos. | Que otra persona pueda rehacer el análisis y llegar a lo mismo. | [2.3](../curriculum/modulos/02-03-estadistica-psicologica/README.md) |
+| **saturación** | Criterio de muestreo referido a la ausencia de propiedades nuevas en las categorías | Cuando nuevos datos ya no aportan ideas | [2.5](../curriculum/modulos/02-05-investigacion-cualitativa/README.md) |
 | **Sesgo de publicación** | Publicación selectiva según la dirección o significación de los resultados. | Se ven más los estudios que salieron bien. | [2.2](../curriculum/modulos/02-02-metodo-cientifico/README.md) |
 | **Sobreajuste** | Ajuste de ruido particular que reduce el desempeño en datos nuevos. | Aprender de memoria la muestra. | [2.3](../curriculum/modulos/02-03-estadistica-psicologica/README.md) |
 | **Tamaño del efecto** | Medida de la magnitud de una diferencia o asociación. | Cuánto importa la diferencia en tamaño. | [2.3](../curriculum/modulos/02-03-estadistica-psicologica/README.md) |

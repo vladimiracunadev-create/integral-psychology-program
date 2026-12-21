@@ -1,0 +1,60 @@
+# sigla | significado | para qué aparece
+ABA | Análisis conductual aplicado (Applied Behavior Analysis) | Aplicación del análisis de la conducta a problemas de relevancia social
+ACT | Terapia de aceptación y compromiso | Psicoterapia contextual centrada en flexibilidad psicológica
+AERA | American Educational Research Association | Coautora de los estándares de pruebas educativas y psicológicas
+AFC | Análisis factorial confirmatorio | Prueba un modelo de medida definido de antemano
+AFE | Análisis factorial exploratorio | Explora qué factores podrían explicar las respuestas
+ANCOVA | Análisis de covarianza | Compara grupos controlando una variable
+ANOVA | Análisis de varianza | Compara medias de varios grupos o condiciones
+APA | American Psychological Association | Asociación estadounidense; publica normas de estilo y códigos
+APS | Association for Psychological Science | Sociedad científica internacional de psicología
+BPS | British Psychological Society | Sociedad británica de psicología
+CHC | Modelo Cattell-Horn-Carroll | Organización jerárquica de las capacidades cognitivas
+CIE | Clasificación Internacional de Enfermedades | Clasificación de la OMS; su versión 11 incluye trastornos mentales
+CIF | Clasificación Internacional del Funcionamiento, de la Discapacidad y de la Salud | Marco de la OMS para describir funcionamiento
+DBT | Terapia dialéctico-conductual | Psicoterapia para la desregulación emocional grave
+DSM | Manual diagnóstico y estadístico de los trastornos mentales | Clasificación de la American Psychiatric Association
+EBPP | Práctica psicológica basada en evidencia | Integra investigación, pericia clínica y características de la persona
+ECA | Ensayo controlado aleatorizado | Diseño que asigna al azar a las condiciones
+EEG | Electroencefalografía | Registro de la actividad eléctrica cerebral
+EFPA | European Federation of Psychologists' Associations | Federación europea; gestiona el certificado EuroPsy
+EMDR | Desensibilización y reprocesamiento por movimientos oculares | Terapia para trauma con componentes en debate
+EMG | Electromiografía | Registro de la actividad muscular
+ERP | Potenciales relacionados con eventos | Respuestas eléctricas asociadas a un estímulo
+fMRI | Resonancia magnética funcional | Estima actividad cerebral a partir del flujo sanguíneo
+GES | Garantías Explícitas en Salud | Régimen chileno que garantiza atención para ciertos problemas de salud
+IA | Inteligencia artificial | Sistemas que realizan tareas asociadas a capacidades inteligentes
+IC | Intervalo de confianza | Rango de valores compatibles con los datos según un método
+IPT | Terapia interpersonal | Psicoterapia breve centrada en relaciones y cambios vitales
+ITC | International Test Commission | Publica guías sobre uso y adaptación de tests
+MBCT | Terapia cognitiva basada en mindfulness | Programa grupal orientado a prevenir recaídas depresivas
+MBSR | Reducción del estrés basada en mindfulness | Programa de entrenamiento en atención plena
+MEG | Magnetoencefalografía | Mide campos magnéticos producidos por la actividad cerebral
+MINSAL | Ministerio de Salud de Chile | Autoridad sanitaria chilena
+OMS | Organización Mundial de la Salud | Organismo de Naciones Unidas para la salud
+OPS | Organización Panamericana de la Salud | Oficina regional de la OMS para las Américas
+PAP | Primeros auxilios psicológicos | Apoyo práctico y humano tras una crisis
+PIE | Programa de Integración Escolar | Programa chileno de apoyo a estudiantes con necesidades educativas especiales
+QEEG | Electroencefalografía cuantitativa | Análisis numérico del EEG
+RCT | Randomized controlled trial | Nombre inglés del ensayo controlado aleatorizado
+RNR | Riesgo, necesidad y responsividad | Modelo de intervención en justicia penal
+SEM | Modelos de ecuaciones estructurales | Relaciones entre variables observadas y latentes
+SENDA | Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol | Organismo público chileno
+SNC | Sistema nervioso central | Encéfalo y médula espinal
+SNP | Sistema nervioso periférico | Nervios y ganglios fuera del sistema central
+TAG | Trastorno de ansiedad generalizada | Preocupación excesiva y persistente
+TCA | Trastornos de la conducta alimentaria | Grupo de trastornos relacionados con la alimentación
+TCC | Terapia cognitivo-conductual | Familia de tratamientos basados en aprendizaje y cognición
+TDAH | Trastorno por déficit de atención e hiperactividad | Condición del neurodesarrollo
+TEA | Trastorno del espectro autista | Condición del neurodesarrollo
+TEC | Traumatismo encéfalo-craneano | Daño cerebral por un golpe o fuerza externa
+TEPT | Trastorno de estrés postraumático | Reacciones persistentes tras un suceso traumático
+TCT | Teoría clásica de los tests | Descompone la puntuación en valor verdadero y error
+TLP | Trastorno límite de la personalidad | Patrón de inestabilidad afectiva, relacional e identitaria
+TMS | Estimulación magnética transcraneal | Estimula la corteza mediante campos magnéticos
+TOC | Trastorno obsesivo-compulsivo | Obsesiones y compulsiones que consumen tiempo o causan malestar
+TRI | Teoría de respuesta al ítem | Modela la respuesta a cada ítem según el rasgo
+UX | Experiencia de usuario | Cómo vive una persona la interacción con un producto
+WAIS | Escala de inteligencia de Wechsler para adultos | Prueba individual; su material está protegido
+WEIRD | Occidental, educado, industrializado, rico y democrático | Describe el sesgo de muchas muestras de investigación
+WISC | Escala de inteligencia de Wechsler para niños | Prueba infantil; su material está protegido
