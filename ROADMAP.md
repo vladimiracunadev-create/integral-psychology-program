@@ -28,7 +28,7 @@
 
 ## Antes de redactar más
 
-Afinar y aprobar la [pauta del curso](docs/PAUTA.md): cuántas clases necesita cada parte y qué partes nuevas entran.
+Afinar y aprobar la [pauta del curso](docs/PAUTA.md): qué bloques y módulos entran y cuántas clases necesita cada uno.
 
 ## Siguiente en 0.3.0
 

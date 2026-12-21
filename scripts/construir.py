@@ -5,7 +5,6 @@ Uso: python3 scripts/construir.py
 import collections
 import csv
 import io
-import json
 import re
 
 import comun as c
@@ -468,38 +467,64 @@ def estado_contenido(ps):
     pagina(ruta, "Estado del contenido", cuerpo)
 
 
+def leer_propuesta(ps):
+    """data/pauta_propuesta.txt → [(bloque, [módulo])]. Cada módulo: nombre, parte o None y clases nuevas."""
+    bloques_ = []
+    for linea in (c.RAIZ / "data" / "pauta_propuesta.txt").read_text(encoding="utf-8").splitlines():
+        if linea.startswith("## "):
+            bloques_.append((linea[3:].strip(), []))
+        elif "|" in linea and not linea.startswith("#"):
+            clave, titulos = linea.split("|", 1)
+            nuevas = [x.strip() for x in titulos.split(";") if x.strip()]
+            clave = clave.strip()
+            if clave.startswith("+"):
+                nombre = clave[1:].strip()
+                nuevas += [f"Laboratorio: {nombre}", f"Evaluación aplicada: {nombre}", f"Integración: {nombre}"]
+                bloques_[-1][1].append((nombre, None, nuevas))
+            else:
+                parte_ = ps[int(clave) - 1]
+                bloques_[-1][1].append((parte_["nombre"], parte_, nuevas))
+    vistas = [m[1]["parte"] for _, ms in bloques_ for m in ms if m[1]]
+    assert sorted(vistas) == list(range(1, 61)), "la pauta debe incluir cada parte actual una sola vez"
+    return bloques_
+
+
 def pauta(ps):
-    """Pauta del curso (solo títulos) y tabla de clases por bloque del README."""
-    prop = json.loads((c.RAIZ / "data" / "pauta_propuesta.json").read_text(encoding="utf-8"))
-    filas, totales = [], [0, 0, 0, 0]
-    for letra, nombre, rango, *_ in c.BLOQUES:
-        nuevas = [x for x in prop if x["bloque"] == letra]
-        v = [len(rango), sum(len(ps[n - 1]["clases"]) for n in rango), len(nuevas), sum(len(x["clases"]) for x in nuevas)]
-        totales = [a + b for a, b in zip(totales, v)]
-        filas.append(f"| {letra} · {nombre} | {v[0]} | {c.num(v[1])} | {'+' + str(v[2]) if v[2] else '—'} | "
-                     f"{'+' + str(v[3]) if v[3] else '—'} | **{c.num(v[1] + v[3])}** |")
-    tabla = ("| Bloque | Partes hoy | Clases hoy | Partes propuestas | Clases propuestas | Total si se aprueba |\n"
-             "|---|---:|---:|---:|---:|---:|\n" + "\n".join(filas)
-             + f"\n| **Total** | **{totales[0]}** | **{c.num(totales[1])}** | **+{totales[2]}** | **+{totales[3]}** | **{c.num(totales[1] + totales[3])}** |")
+    """Pauta del curso (solo títulos) y resumen por bloque y módulo en el README."""
+    prop = leer_propuesta(ps)
+    hoy = lambda m: len(m[1]["clases"]) if m[1] else 0
+    total = lambda m: hoy(m) + len(m[2])
+    mods = [m for _, ms in prop for m in ms]
+    tam = [total(m) for m in mods]
+    resumen = (f"| | Hoy | Propuesta |\n|---|---:|---:|\n| Bloques | {len(c.BLOQUES)} | {len(prop)} |\n"
+               f"| Módulos | {len(ps)} | {len(mods)} |\n| Clases | {c.num(sum(map(hoy, mods)))} | {c.num(sum(tam))} |\n"
+               f"| Clases por módulo | 20 en todos | de {min(tam)} a {max(tam)} |")
+    tabla = "| Bloque propuesto | Módulos | Clases hoy | Clases propuestas |\n|---|---:|---:|---:|\n" + "\n".join(
+        f"| {i}. {n} | {len(ms)} | {c.num(sum(map(hoy, ms)))} | **{c.num(sum(map(total, ms)))}** |" for i, (n, ms) in enumerate(prop, 1))
+
+    def modulos(i, ms, desde):
+        filas = "\n".join(
+            f"| {i}.{j} | " + (f"[{m[0]}]({c.rel(m[1]['dir'] + '/README.md', desde)})" if m[1] else f"{m[0]} 🆕")
+            + f" | {hoy(m) or '—'} | {total(m)} |" for j, m in enumerate(ms, 1))
+        return "| N.º | Módulo | Hoy | Propuesta |\n|---|---|---:|---:|\n" + filas
+
+    detalle = "\n".join(
+        f"\n<details>\n<summary><b>{i}. {n}</b> — {len(ms)} módulos · {sum(map(total, ms))} clases</summary>\n\n{modulos(i, ms, 'README.md')}\n\n</details>"
+        for i, (n, ms) in enumerate(prop, 1))
 
     ruta = "docs/PAUTA.md"
-    cuerpo = ("![Pauta del curso](../assets/docs/pauta.svg)\n\nSolo la estructura: bloques, partes y títulos de clase, sin desarrollar. "
-              "Sirve para afinar el programa antes de redactar.\n\n> Lo marcado como **propuesta** no existe todavía y espera aprobación. "
-              "Se edita en `data/pauta_propuesta.json`.\n\n## Clases por bloque\n\n" + tabla + "\n\n## Observaciones sobre la pauta actual\n\n"
-              "- Las 60 partes tienen exactamente 20 clases: es una cuota, no responde a la extensión de cada tema.\n"
-              "- En cada parte, las tres últimas clases son laboratorio, evaluación e integración.\n"
-              "- La propuesta usa tamaños distintos según el tema.\n"
-              "- No se ha cotejado contra planes de estudio oficiales.\n")
-    for letra, nombre, rango, *_ in c.BLOQUES:
-        nuevas = [x for x in prop if x["bloque"] == letra]
-        cuerpo += f"\n## Bloque {letra} · {nombre}\n"
-        for n in rango:
-            p = ps[n - 1]
-            cuerpo += (f"\n<details>\n<summary><b>Parte {n:02d} · {p['nombre']}</b> — {len(p['clases'])} clases</summary>\n\n"
-                       + "\n".join(f"{i}. {cl['titulo']}" for i, cl in enumerate(p["clases"], 1)) + "\n\n</details>\n")
-        for x in nuevas:
-            cuerpo += (f"\n<details>\n<summary><b>Propuesta · {x['nombre']}</b> — {len(x['clases'])} clases</summary>\n\n"
-                       f"*Motivo: {x['motivo']}.*\n\n" + "\n".join(f"{i}. {t}" for i, t in enumerate(x["clases"], 1)) + "\n\n</details>\n")
+    cuerpo = ("![Pauta del curso](../assets/docs/pauta.svg)\n\nBloques, módulos y títulos de clase, **sin desarrollar**. "
+              "Es una **propuesta** para afinar antes de redactar: el contenido publicado sigue organizado en 10 bloques y 60 partes. "
+              "Se edita en `data/pauta_propuesta.txt`. 🆕 marca lo que todavía no existe.\n\n"
+              f"{resumen}\n\n## Bloques\n\n{tabla}\n")
+    for i, (n, ms) in enumerate(prop, 1):
+        cuerpo += f"\n## Bloque {i} · {n}\n\n{modulos(i, ms, ruta)}\n"
+        for j, (nombre, parte_, nuevas) in enumerate(ms, 1):
+            actuales = [cl["titulo"] for cl in parte_["clases"]] if parte_ else []
+            lineas = [f"{k}. {x}" for k, x in enumerate(actuales, 1)]
+            lineas += [f"{k}. 🆕 {x}" for k, x in enumerate(nuevas, len(actuales) + 1)]
+            cuerpo += (f"\n<details>\n<summary><b>Módulo {i}.{j} · {nombre}</b> — {len(lineas)} clases</summary>\n\n"
+                       + "\n".join(lineas) + "\n\n</details>\n")
     pagina(ruta, "Pauta del curso", cuerpo)
 
     readme = c.RAIZ / "README.md"
@@ -507,7 +532,7 @@ def pauta(ps):
     ini, fin = "<!-- pauta:inicio -->", "<!-- pauta:fin -->"
     antes, resto = t.split(ini)
     despues = resto.split(fin)[1]
-    readme.write_text(antes + ini + "\n" + tabla + "\n" + fin + despues, encoding="utf-8")
+    readme.write_text(antes + ini + "\n" + resumen + "\n\n" + tabla + "\n\n### Módulos de cada bloque\n" + detalle + "\n" + fin + despues, encoding="utf-8")
 
 
 def estaticos():

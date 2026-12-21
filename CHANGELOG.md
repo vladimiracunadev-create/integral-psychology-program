@@ -27,7 +27,7 @@
 - Páginas generadas de programa académico y estado del contenido.
 
 ### Pauta
-- Pauta del curso con clases por bloque y propuesta de ampliación, sin desarrollar.
+- Pauta del curso con propuesta de bloques y módulos de tamaño variable, sin desarrollar.
 
 ### Documentación
 - Documentación reescrita y ampliada de principio a fin.
