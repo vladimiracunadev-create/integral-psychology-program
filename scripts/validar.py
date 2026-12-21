@@ -8,12 +8,15 @@ import comun as c
 from validar_datos import validar
 
 errores = [e for n in range(1, 61) for e in validar(n)]
-ps = c.partes()
-todas = [cl for p in ps for cl in p["clases"]]
-if len(todas) != 1200:
-    errores.append(f"clases: {len(todas)}")
+bs = c.programa()
+mods = c.modulos(bs)
+clases = [cl for m in mods for cl in m["clases"]]
+todas = [cl for cl in clases if cl["escrita"]]
+usados = sorted(m["datos"]["parte"] for m in mods if m["datos"])
+if usados != list(range(1, 61)):
+    errores.append("programa.txt: cada archivo de data/partes debe usarse una sola vez")
 titulos = {}
-for cl in todas:
+for cl in clases:
     k = c.slug(cl["titulo"])
     if k in titulos:
         errores.append(f"título repetido: {titulos[k]} y {cl['id']}: {cl['titulo']}")
@@ -49,5 +52,5 @@ for p in svgs:
     except ET.ParseError as e:
         errores.append(f"{p.relative_to(c.RAIZ)}: {e}")
 
-print("\n".join(errores[:80]) or f"OK · {len(todas)} clases · {len(mds)} md · {len(svgs)} svg")
+print("\n".join(errores[:80]) or f"OK · {len(bs)} bloques · {len(mods)} módulos · {len(clases)} clases ({len(todas)} redactadas) · {len(mds)} md · {len(svgs)} svg")
 sys.exit(bool(errores))

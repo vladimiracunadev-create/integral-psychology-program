@@ -1,6 +1,12 @@
-# Especificación de datos por parte
+# Especificación de datos
 
-Un archivo `data/partes/NN.json` (NN = 01..60) por cada parte del mapa (`curriculum/mapa_60_partes.md`). JSON UTF-8 válido, en español neutro con ortografía completa.
+## Programa (`data/programa.txt`)
+
+Una línea `## Bloque | descripción` por bloque y una por módulo: `NN | nombre | contenido | clases por redactar` para los módulos redactados y `+ | nombre | contenido | clases por redactar` para los que están en preparación. Los títulos se separan con `;`. El orden de las líneas es el orden de estudio.
+
+## Clases redactadas (`data/partes/NN.json`)
+
+Un archivo por módulo redactado. `NN` identifica el archivo. JSON UTF-8 válido, en español neutro.
 
 ```json
 {
@@ -10,7 +16,7 @@ Un archivo `data/partes/NN.json` (NN = 01..60) por cada parte del mapa (`curricu
  "de_que_trata": ["3 párrafos de 60-90 palabras cada uno"],
  "por_que_aqui": "prerrequisitos y qué prepara (40-80 palabras)",
  "antes_de_empezar": "40-80 palabras",
- "debate_central": "la controversia científica principal de la parte (60-100 palabras)",
+ "debate_central": "la controversia científica principal del módulo (60-100 palabras)",
  "errores_frecuentes": ["5 frases"],
  "glosario": [{"termino": "", "tecnica": "definición técnica", "simple": "definición accesible"}],
  "laboratorio": {"titulo": "", "proposito": "", "pasos": ["5-7 pasos"], "entregable": ""},
@@ -36,7 +42,7 @@ Un archivo `data/partes/NN.json` (NN = 01..60) por cada parte del mapa (`curricu
 }
 ```
 
-Cantidades exactas: 20 clases, 10 términos de glosario, 4-6 fuentes por parte; 4 conceptos y 3 pares de autoevaluación por clase.
+Cantidades exactas: 20 clases, 10 términos de glosario, 4-6 fuentes por archivo; 4 conceptos y 3 pares de autoevaluación por clase.
 Las 20 clases progresan de lo básico a lo avanzado; las tres últimas son: laboratorio aplicado, evaluación aplicada con caso, e integración y síntesis (con título específico de la parte).
 
 ## Marca de verificación (opcional en cada fuente)

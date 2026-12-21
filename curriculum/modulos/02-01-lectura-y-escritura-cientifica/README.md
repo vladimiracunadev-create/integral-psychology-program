@@ -1,0 +1,53 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 2.1 · Lectura y escritura científica
+
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 2.1](../../../assets/modulos/2.1.svg)
+
+**Bloque 2 · Método, datos y comunicación científica** · 15 clases
+
+[← Módulo 1.4](../01-04-psicologia-en-america-latina-y-chile/README.md) · [📘 Bloque 2](../../bloques/02-metodo-datos-y-comunicacion-cientifica.md) · [📋 Índice](../../INDEX.md) · [Módulo 2.2 →](../02-02-metodo-cientifico/README.md)
+
+## 📌 Contenido
+
+Buscar, leer y criticar artículos, gestores, informe, normas de citación, autoría, uso de IA.
+
+## 🔎 Clase por clase
+
+![Recorrido de las clases](../../../assets/modulos/2.1-recorrido.svg)
+
+- 02.01.01 · Buscar en bases de datos — *por redactar*
+- 02.01.02 · Gestores de referencias — *por redactar*
+- 02.01.03 · Leer un artículo por secciones — *por redactar*
+- 02.01.04 · Evaluar una revista — *por redactar*
+- 02.01.05 · Lectura crítica de ensayos — *por redactar*
+- 02.01.06 · Lectura crítica de estudios observacionales — *por redactar*
+- 02.01.07 · Estructura de un informe — *por redactar*
+- 02.01.08 · Normas de citación — *por redactar*
+- 02.01.09 · Argumentar con evidencia — *por redactar*
+- 02.01.10 · Autoría y plagio — *por redactar*
+- 02.01.11 · Uso declarado de IA — *por redactar*
+- 02.01.12 · Presentar resultados — *por redactar*
+- 02.01.13 · Laboratorio: Lectura y escritura científica — *por redactar*
+- 02.01.14 · Evaluación aplicada: Lectura y escritura científica — *por redactar*
+- 02.01.15 · Integración: Lectura y escritura científica — *por redactar*
+
+> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+
+[← Módulo 1.4](../01-04-psicologia-en-america-latina-y-chile/README.md) · [📘 Bloque 2](../../bloques/02-metodo-datos-y-comunicacion-cientifica.md) · [📋 Índice](../../INDEX.md) · [Módulo 2.2 →](../02-02-metodo-cientifico/README.md)
+
+---
+
+<sub>Material educativo. No reemplaza una carrera, habilitación profesional, supervisión ni atención clínica. [Seguridad y ayuda](../../../docs/SEGURIDAD_Y_LIMITES.md) · [Política de fuentes](../../../fuentes/POLITICA_DE_FUENTES.md)</sub>

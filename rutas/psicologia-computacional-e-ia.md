@@ -3,9 +3,9 @@
 
 # Ruta · Psicología computacional e IA
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,22 +20,20 @@
 
 Modelar la mente y evaluar la relación humano-IA.
 
-**Carga:** 10 partes · 200 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [10 · Cognición y lenguaje](../curriculum/partes/10-cognicion-y-lenguaje/README.md) | Analizar cómo las personas categorizan, resuelven problemas, razonan, deciden, usan el lenguaje y supervisan su propio pensamiento, evaluando el alcance de cada modelo. | Informe con ambas versiones, solución razonada, tabla de resultados anónimos, gráfico y discusión de por qué el formato podría influir. |
-| 5 | [46 · UX y HCI](../curriculum/partes/46-ux-y-hci/README.md) | Aplicar la psicología cognitiva, motivacional y social al diseño y la evaluación de sistemas interactivos usables, accesibles y respetuosos con las personas. | Informe con tareas, hallazgos priorizados, evidencias observadas, prototipo corregido y límites de la muestra. |
-| 6 | [47 · Cibersicología](../curriculum/partes/47-cibersicologia/README.md) | Analizar cómo los entornos digitales se relacionan con la identidad, las relaciones, el juego, la conducta y el bienestar, con criterios que distingan evidencia sólida de alarma o entusiasmo sin fundamento. | Ficha crítica con diagrama causal, diseño propuesto, plan ético y comunicado revisado. |
-| 7 | [48 · Psicología e IA I](../curriculum/partes/48-psicologia-e-ia-i/README.md) | Comprender cómo las personas perciben, atribuyen mente, confían y colaboran con sistemas de inteligencia artificial, y evaluar esas interacciones con criterios empíricos y éticos. | Protocolo, materiales, hoja de datos anonimizada e informe de dos páginas sobre dependencia apropiada. |
-| 8 | [49 · Psicología e IA II](../curriculum/partes/49-psicologia-e-ia-ii/README.md) | Evaluar usos de la inteligencia artificial en salud mental y sus riesgos de sesgo, privacidad y gobernanza, distinguiendo la evidencia disponible de las promesas comerciales y protegiendo a las personas afectadas. | Informe de auditoría de cuatro páginas con tabla por subgrupos, mapa de datos, plan de vigilancia y recomendación. |
-| 9 | [50 · Psicología computacional](../curriculum/partes/50-psicologia-computacional/README.md) | Comprender y criticar modelos formales de la conducta, el aprendizaje automático, el refuerzo, el procesamiento del lenguaje y el fenotipado digital, distinguiendo explicación, predicción y ajuste. | Cuaderno reproducible con ecuaciones, código o fórmulas, dos gráficos de recuperación y una página de interpretación. |
-| 10 | [59 · Investigación avanzada](../curriculum/partes/59-investigacion-avanzada/README.md) | Elegir, aplicar e interpretar con criterio métodos avanzados de síntesis de evidencia, inferencia causal, modelos de ecuaciones estructurales, modelos multinivel y análisis bayesiano, declarando supuestos, incertidumbre y límites. | Cuaderno reproducible con grafo, código o pseudocódigo comentado, tabla comparativa de estimaciones y un informe de una página. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [4.5 Cognición y lenguaje](../curriculum/modulos/04-05-cognicion-y-lenguaje/README.md) | Conceptos, imágenes, resolución de problemas, razonamiento, heurísticos, lenguaje |
+| 5 | [15.3 Experiencia de usuario e interacción](../curriculum/modulos/15-03-experiencia-de-usuario-e-interaccion/README.md) | Factores humanos, diseño centrado en personas, usabilidad, accesibilidad, experimentos, privacidad |
+| 6 | [15.4 Cibersicología](../curriculum/modulos/15-04-cibersicologia/README.md) | Comunicación en línea, identidad, redes, videojuegos, ciberacoso, desinformación, privacidad |
+| 7 | [16.1 Personas e inteligencia artificial](../curriculum/modulos/16-01-personas-e-inteligencia-artificial/README.md) | Antropomorfismo, confianza, sesgo de automatización, explicaciones, compañía artificial |
+| 8 | [16.2 IA en salud mental](../curriculum/modulos/16-02-ia-en-salud-mental/README.md) | Agentes conversacionales, seguridad, cribado, sesgos, datos, gobernanza |
+| 9 | [16.3 Psicología computacional](../curriculum/modulos/16-03-psicologia-computacional/README.md) | Modelos cognitivos, aprendizaje por refuerzo, redes, ajuste de modelos, psiquiatría computacional |
+| 10 | [2.6 Métodos avanzados y causalidad](../curriculum/modulos/02-06-metodos-avanzados-y-causalidad/README.md) | Inferencia causal, grafos, cuasiexperimentos, metaanálisis, ecuaciones estructurales, modelos bayesianos |
 
 ## 🏁 Proyecto final de la ruta
 

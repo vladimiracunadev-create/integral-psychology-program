@@ -4,9 +4,9 @@
 
 # Estándar de clase
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -21,22 +21,22 @@
 
 | Estado | Significado | Clases hoy |
 |---|---|---|
-| Planificada | Solo título y alcance | — |
-| Guía desarrollada | Contenido específico, caso, práctica y evaluación | **Las 1.200** |
+| Planificada | Solo título y alcance | Los módulos 📝 y algunas clases añadidas |
+| Guía desarrollada | Contenido específico, caso, práctica y evaluación | El resto |
 | Fuentes verificadas | Cada afirmación central cotejada con el texto de su fuente | Ninguna |
 | Revisión experta | Leída por un especialista del área | Ninguna |
 | Completa | Cumple los 30 puntos de la [plantilla](../clases/PLANTILLA_CLASE.md) | Ninguna |
 
 ## Referencia comprobada no es clase verificada
 
-Las fuentes se registran por parte y cada una tiene su propia marca:
+Las fuentes se registran por módulo y cada una tiene su propia marca:
 
 | Marca | Significado |
 |---|---|
 | ✅ Referencia comprobada | La obra existe y autor, año y título coinciden con un registro consultado (DOI o URL anotados) |
 | ⏳ Por verificar | Sin comprobar. No se cita como respaldo |
 
-La marca es de la referencia, no de la clase. Una clase cuyas fuentes llevan ✅ sigue en estado **Guía desarrollada** hasta que cada afirmación central se coteje con el texto de la fuente. Las partes 26–33 tienen comprobadas sus referencias; el alcance de la revisión del texto está en el [informe](../fuentes/VERIFICACION_E_F.md).
+La marca es de la referencia, no de la clase. Una clase cuyas fuentes llevan ✅ sigue en estado **Guía desarrollada** hasta que cada afirmación central se coteje con el texto de la fuente. El alcance de lo comprobado está en el [informe](../fuentes/VERIFICACION_E_F.md).
 
 ## Criterios de calidad
 

@@ -4,9 +4,9 @@
 
 # Verificación de los bloques E y F
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -21,38 +21,26 @@ Comprobación hecha el 2026-12-21 con búsqueda web, Crossref y páginas de edit
 
 ## Alcance real
 
-| Parte | Referencias marcadas | Texto de las clases | Registro detallado |
-|---:|---|---|---|
-| 24 | 0 de 6 | Sin revisar | No |
-| 25 | 0 de 5 | Sin revisar | No |
-| 26 | 6 de 6 | Revisado | [Anexo](#anexo--parte-26) |
-| 27 | 6 de 6 | Revisado | [Anexo](#anexo--parte-27) |
-| 28 | 6 de 6 | Revisión interrumpida | No |
-| 29 | 6 de 6 | Revisión interrumpida | No |
-| 30 | 6 de 6 | Revisado | [Anexo](#anexo--parte-30) |
-| 31 | 6 de 6 | Revisado | [Anexo](#anexo--parte-31) |
-| 32 | 6 de 6 | Revisado | [Anexo](#anexo--parte-32) |
-| 33 | 6 de 6 | Revisado | [Anexo](#anexo--parte-33) |
+| Módulo | Referencias | Texto de las clases |
+|---|---|---|
+| 8.1 Conceptos de psicopatología | Sin comprobar | Sin revisar |
+| 8.2 Neurodesarrollo, psicosis y ánimo | Sin comprobar | Sin revisar |
+| 8.4 Ansiedad, obsesiones y trauma | Comprobadas | Revisado |
+| 8.5 Alimentación, sueño y consumo | Comprobadas | Revisado |
+| 8.7 Personalidad y trastornos neurocognitivos | Comprobadas | Revisión interrumpida |
+| 9.1 Proceso psicoterapéutico | Comprobadas | Revisión interrumpida |
+| 9.3 Terapias conductuales y cognitivas | Comprobadas | Revisado |
+| 9.4 Terapias de aceptación, mindfulness y DBT | Comprobadas | Revisado |
+| 9.2 Terapias psicodinámicas y humanistas | Comprobadas | Revisado |
+| 9.5 Terapias familiares, de pareja y breves | Comprobadas | Revisado |
 
 ## Pendiente
 
-- Partes 24 y 25 completas.
-- Partes 28 y 29: terminar la revisión del texto. Los cambios ya hechos no tienen registro de la página que respalda cada uno, así que deben volver a comprobarse.
-- En las partes revisadas quedaron afirmaciones generales sin comprobar y sin cambios (se agotó el cupo de búsquedas); están en cada anexo.
+- Módulos 8.1 y 8.2 completos.
+- Módulos 8.7 y 9.1: terminar la revisión del texto; los cambios ya hechos no registran la página que respalda cada uno.
+- En los módulos revisados quedaron afirmaciones generales sin comprobar; están en cada anexo.
 
-## Cambios sin registro en las partes 28 y 29
-
-| Parte · clase | Cambio |
-|---|---|
-| 28 · 4 | El efecto sobre autolesiones se presenta con menor certeza que el efecto sobre gravedad |
-| 28 · 5 | Se precisa el mito sobre el estereotipo del asesino |
-| 28 · 11 | Contexto histórico del delirium: se añade la obra de Lipowski de 1980 |
-| 29 · 1 | Factores que Frank atribuye a las psicoterapias |
-| 29 · 6 y 7 | Contexto histórico sobre Sullivan y sobre las grabaciones de Rogers |
-| 29 · 9 | Reparación de rupturas: asociación correlacional; entrenamiento sin efecto significativo |
-| 29 · 11 y 18 | Se moderan las afirmaciones sobre formulación y entrenamiento |
-
-## Anexo · Parte 26
+## Anexo · Módulo 8.4 Ansiedad, obsesiones y trauma
 
 
 validar_datos.py 26 26: OK. Niveles de confirmación: "resumen/búsqueda" = resultado de búsqueda o resumen (fuentes a menudo secundarias), no texto completo; "Crossref" = solo existencia y datos bibliográficos.
@@ -124,7 +112,7 @@ El cupo de búsquedas web de la sesión (compartido) se agotó al final; despué
 - Relajación aplicada superior a la espera; TCC para pánico con beneficios duraderos; EPR como primera elección; terapias centradas en trauma superiores a apoyo; reversión de hábitos; evaluaciones que predicen persistencia: no se buscaron aparte.
 - Criterios DSM-5-TR/CIE-11 (estrés agudo, duelo prolongado, etc.): no cotejados con el manual.
 
-## Anexo · Parte 27
+## Anexo · Módulo 8.5 Alimentación, sueño y consumo
 
 
 validar_datos.py 27 27: OK. "resumen/búsqueda" = resultado de búsqueda o resumen (a menudo secundario), no texto completo; "Crossref" = solo existencia y datos bibliográficos.
@@ -186,7 +174,7 @@ El cupo de búsquedas web de la sesión (compartido) se agotó al final; despué
 - TCC eficaz en bulimia y atracón, tratamiento familiar en adolescentes, resultados en ARFID, vivienda primero: no buscados aparte.
 - Contexto histórico (medicina del sueño en los setenta, opioides en los noventa, reducción de daños y VIH en los ochenta): no consultado.
 
-## Anexo · Parte 30
+## Anexo · Módulo 9.3 Terapias conductuales y cognitivas
 
 
 ### Fuentes (6/6 confirmadas en sus datos bibliográficos; ninguna eliminada)
@@ -226,12 +214,12 @@ El cupo de búsquedas web de la sesión (compartido) se agotó al final; despué
 - Existencia de la obra (Crossref, sin leer contenido): Foa y Kozak 10.1037/0033-2909.99.1.20; Craske 10.1016/j.brat.2014.04.006; Martell 10.1017/s1352465803272118; Lejuez 10.1177/0145445501252005; Sanders 10.1023/a:1021843613840; Webster-Stratton 10.1300/j007v18n03_04; Eyberg 10.1016/b0-12-343010-0/00162-8; Meichenbaum 10.1007/978-1-4757-9739-8_6; Bennett-Levy 10.1093/med:psych/9780198529163.001.0001; Kanfer y Saslow 10.1001/archpsyc.1965.01720360001001; Salter (reseña) 10.1097/00000441-196112000-00030; Alberti y Emmons https://openlibrary.org/works/OL2922059W
 
 ### No confirmado / pendiente
-El presupuesto de búsquedas web del turno se agotó (durante la parte 31). Se dejaron sin cambios, por ser atribuciones genéricas y de manual, sin comprobación específica en esta sesión: Skinner, Eysenck, Bandura (aprendizaje observacional y autoeficacia), Premack, Lewinsohn (solo aparecen obras suyas en Crossref), Lazarus y Folkman, Kolb, Young y los modos (existe el manual de 2003), Wells, Watkins, Marlatt, IAPT 2008, Cuijpers sobre sesgos, Hayes y Hofmann (terapia basada en procesos).
+El presupuesto de búsquedas web del turno se agotó (durante la módulo 9.4). Se dejaron sin cambios, por ser atribuciones genéricas y de manual, sin comprobación específica en esta sesión: Skinner, Eysenck, Bandura (aprendizaje observacional y autoeficacia), Premack, Lewinsohn (solo aparecen obras suyas en Crossref), Lazarus y Folkman, Kolb, Young y los modos (existe el manual de 2003), Wells, Watkins, Marlatt, IAPT 2008, Cuijpers sobre sesgos, Hayes y Hofmann (terapia basada en procesos).
 Tampoco se comprobaron uno a uno los hallazgos genéricos ("los ensayos muestran...") de exposición, entrenamiento de padres, habilidades sociales, solución de problemas, terapia de esquemas, metacognitiva, ansiedad por la salud, recaídas y programas digitales.
 
 Validador: OK.
 
-## Anexo · Parte 31
+## Anexo · Módulo 9.4 Terapias de aceptación, mindfulness y DBT
 
 
 ### Fuentes (6/6 confirmadas en sus datos bibliográficos; ninguna eliminada)
@@ -284,7 +272,7 @@ Tampoco se verificó el contenido de los libros (solo sus datos bibliográficos)
 
 Validador: OK.
 
-## Anexo · Parte 32
+## Anexo · Módulo 9.2 Terapias psicodinámicas y humanistas
 
 
 Nota de alcance: la comprobación se hizo con resúmenes devueltos por la búsqueda web y metadatos de Crossref. No se leyó ninguna obra entera. Varias confirmaciones se apoyan en fuentes secundarias.
@@ -346,7 +334,7 @@ Nota de alcance: la comprobación se hizo con resúmenes devueltos por la búsqu
 - "Indecisión" con dos sillas: solo se vio el estudio de 1979 sobre escisiones (muy pequeño). Se dejó.
 - Los "metaanálisis recientes" del debate central (eficacia dinámica y experiencial) se apoyan en Shedler, Steinert y Elliott; sin cambios.
 
-## Anexo · Parte 33
+## Anexo · Módulo 9.5 Terapias familiares, de pareja y breves
 
 
 Nota de alcance: comprobación con resúmenes de búsqueda web y Crossref; no se leyeron las obras enteras y varias confirmaciones son de fuentes secundarias.

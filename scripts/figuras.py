@@ -36,31 +36,31 @@ def linea(x1, y1, x2, y2, color="#94a3b8"):
     return f"<path d='M{x1} {y1}L{x2} {y2}' stroke='{color}' stroke-width='2' fill='none'/>"
 
 
-def portada(partes):
-    total = sum(len(p["clases"]) for p in partes)
+def portada(bloques):
+    mods = c.modulos(bloques)
+    total = sum(len(m["clases"]) for m in mods)
     s = texto(480, 62, c.NOMBRE, 36, "#fff", 700) + texto(480, 100, "Psicología: ciencia, evaluación, intervención y aplicación", 21, "#c4b5fd")
     s += texto(480, 134, "Evidencia antes que popularidad · controversias a la vista · límites profesionales explícitos", 15, "#cbd5e1")
-    for i, (v, l) in enumerate([("60", "partes"), (c.num(total), "clases"), ("10", "bloques"), ("16", "rutas")]):
+    for i, (v, l) in enumerate([(str(len(bloques)), "bloques"), (str(len(mods)), "módulos"), (c.num(total), "clases"), ("16", "rutas")]):
         x = 40 + i * 222
         s += f"<rect x='{x}' y='160' width='208' height='96' rx='12' fill='#fff' fill-opacity='.08' stroke='#a78bfa' stroke-opacity='.5'/>"
         s += texto(x + 104, 208, v, 42, "#fff", 700) + texto(x + 104, 237, l, 17, "#cbd5e1")
-    for i, (letra, _, rango, color, _) in enumerate(c.BLOQUES):
-        x = 40 + i * 88
-        s += caja(x + 2, 282, 84, 78, color) + texto(x + 44, 315, letra, 22, "#fff", 700) + texto(x + 44, 340, f"{rango[0]:02d}–{rango[-1]:02d}", 12, "#fff")
-    return svg(960, 390, c.NOMBRE, "Portada con las cifras y los diez bloques del programa.", s, "#1e1b4b")
+    for i, b in enumerate(bloques):
+        x, y = 40 + i % 9 * 99, 280 + i // 9 * 70
+        s += f"<g><title>{c.x(b['nombre'])}</title>" + caja(x, y, 90, 60, b["color"]) + texto(x + 45, y + 38, str(b["num"]), 22, "#fff", 700) + "</g>"
+    return svg(960, 430, c.NOMBRE, "Portada del programa: " + "; ".join(b["nombre"] for b in bloques) + ".", s, "#1e1b4b")
 
 
-def mapa_partes(partes):
-    s = texto(480, 40, "Las 60 partes del programa", 24, peso=700)
-    for p in partes:
-        n = p["parte"]
-        x, y = 20 + (n - 1) % 6 * 154, 62 + (n - 1) // 6 * 66
-        s += f"<g><title>{c.x(p['nombre'])}</title>" + caja(x, y, 148, 60, c.bloque_de(n)[3])
-        s += texto(x + 74, y + 18, f"{n:02d}", 14, "#fff", 700) + parrafo(x + 74, y + 39, p["nombre"], 23, 2, 10.5, "#fff") + "</g>"
-    for i, (letra, nombre, _, color, _) in enumerate(c.BLOQUES):
-        x, y = 20 + i % 3 * 310, 740 + i // 3 * 24
-        s += caja(x, y, 14, 14, color, rx=3) + texto(x + 20, y + 12, f"{letra} · {nombre}", 12, "#334155", ancla="start")
-    return svg(960, 850, "Mapa de las 60 partes", "Partes en filas de seis, coloreadas por bloque.", s)
+def mapa_programa(bloques):
+    s = texto(480, 36, "Bloques y módulos del programa", 24, peso=700)
+    for i, b in enumerate(bloques):
+        y = 58 + i * 46
+        s += caja(10, y, 300, 40, b["color"]) + parrafo(160, y + 20, f"{b['num']}. {b['nombre']}", 42, 2, 12, "#fff", 700)
+        for j, m in enumerate(b["modulos"]):
+            x = 318 + j * 63
+            s += f"<g><title>{c.x(m['code'] + ' ' + m['nombre'])}</title>"
+            s += caja(x, y, 58, 40, "#fff", b["color"], 6) + texto(x + 29, y + 25, m["code"], 13, b["color"], 700) + "</g>"
+    return svg(960, 66 + len(bloques) * 46, "Mapa del programa", "Cada fila es un bloque y cada casilla un módulo.", s)
 
 
 def flujo():
@@ -86,49 +86,47 @@ def escala_evidencia(cuentas, titulo="Nivel de evidencia declarado por clase"):
     return svg(960, 72 + 34 * len(cuentas), titulo, "; ".join(f"{k}: {v}" for k, v in cuentas.items()), s)
 
 
-def bloque(letra, partes):
-    _, nombre, _, color, _ = next(b for b in c.BLOQUES if b[0] == letra)
-    filas = (len(partes) + 2) // 3
-    s = caja(0, 0, 960, 64, color) + texto(480, 40, f"Bloque {letra} · {nombre}", 22, "#fff", 700)
-    for i, p in enumerate(partes):
+def bloque(b):
+    ms = b["modulos"]
+    filas = (len(ms) + 2) // 3
+    s = caja(0, 0, 960, 64, b["color"]) + texto(480, 40, f"Bloque {b['num']} · {b['nombre']}", 22, "#fff", 700)
+    for i, m in enumerate(ms):
         x, y = 30 + i % 3 * 306, 86 + i // 3 * 92
-        s += caja(x, y, 288, 74, "#fff", color) + texto(x + 30, y + 44, f"{p['parte']:02d}", 22, color, 700)
-        s += parrafo(x + 168, y + 30, p["nombre"], 28, 2, 14, peso=700)
-        s += texto(x + 168, y + 63, f"Clases {p['clases'][0]['id']}–{p['clases'][-1]['id']}", 11, "#64748b")
-    return svg(960, 94 + filas * 92, f"Bloque {letra}: {nombre}", "; ".join(p["nombre"] for p in partes), s)
+        s += caja(x, y, 288, 74, "#fff", b["color"]) + texto(x + 32, y + 43, m["code"], 17, b["color"], 700)
+        s += parrafo(x + 170, y + 37, m["nombre"], 28, 3, 13, peso=700)
+    return svg(960, 94 + filas * 92, f"Bloque {b['num']}: {b['nombre']}", "; ".join(m["nombre"] for m in ms), s)
 
 
-def cabecera_parte(p):
-    n = p["parte"]
-    letra, bn, _, color, _ = c.bloque_de(n)
-    s = caja(0, 0, 250, 250, color, rx=14) + texto(125, 135, f"{n:02d}", 84, "#fff", 700) + texto(125, 185, f"Bloque {letra}", 18, "#fff")
-    s += parrafo(605, 52, p["nombre"], 36, 2, 30, peso=700) + parrafo(605, 116, p["objetivo"], 80, 3, 15, "#475569")
-    for i, g in enumerate(p["glosario"][:8]):
+def cabecera_modulo(m):
+    color = m["bloque"]["color"]
+    s = caja(0, 0, 250, 250, color, rx=14) + texto(125, 135, m["code"], 68, "#fff", 700) + texto(125, 185, f"Bloque {m['bloque']['num']}", 18, "#fff")
+    s += parrafo(605, 52, m["nombre"], 40, 2, 28, peso=700)
+    objetivo = m["datos"]["objetivo"] if m["datos"] else m["contenido"]
+    s += parrafo(605, 116, objetivo, 80, 3, 15, "#475569")
+    temas = [g["termino"] for g in m["datos"]["glosario"]] if m["datos"] else [x.strip() for x in m["contenido"].split(",")]
+    for i, t_ in enumerate(temas[:8]):
         x, y = 274 + i % 4 * 168, 158 + i // 4 * 40
-        s += caja(x, y, 160, 32, "#fff", color, 16) + parrafo(x + 80, y + 16, g["termino"], 24, 2, 11, salto=12)
-    return svg(960, 250, f"Parte {n:02d}: {p['nombre']}", p["objetivo"], s)
+        s += caja(x, y, 160, 32, "#fff", color, 16) + parrafo(x + 80, y + 16, t_, 24, 2, 11, salto=12)
+    return svg(960, 250, f"Módulo {m['code']}: {m['nombre']}", objetivo, s)
 
 
-def recorrido(p):
-    color = c.bloque_de(p["parte"])[3]
-    s = texto(480, 36, f"Recorrido de las 20 clases · Parte {p['parte']:02d}", 20, peso=700)
-    for i, cl in enumerate(p["clases"]):
+def recorrido(m):
+    color = m["bloque"]["color"]
+    s = texto(480, 36, f"Recorrido de las clases · Módulo {m['code']}", 20, peso=700)
+    total = len(m["clases"])
+    for i, cl in enumerate(m["clases"]):
         fila, col = i // 4, i % 4
-        if fila % 2:
-            col = 3 - col
         x, y = 30 + col * 232, 58 + fila * 100
-        s += f"<g><title>{c.x(cl['id'] + ' · ' + cl['titulo'])}</title>" + caja(x, y, 204, 76, "#fff", color)
-        s += texto(x + 102, y + 19, cl["id"], 13, color, 700) + parrafo(x + 102, y + 48, cl["titulo"], 30, 3, 11.5, salto=13.5) + "</g>"
-        if i < 19:
-            if i % 4 == 3:
-                s += texto(x + 102, y + 94, "▼", 12, "#94a3b8")
-            else:
-                s += texto(x + (-14 if fila % 2 else 218), y + 43, "‹" if fila % 2 else "›", 22, "#64748b", 700)
-    return svg(960, 570, f"Recorrido de la parte {p['parte']}", "; ".join(cl["titulo"] for cl in p["clases"]), s)
+        borde = color if cl["escrita"] else "#94a3b8"
+        s += f"<g><title>{c.x(cl['id'] + ' · ' + cl['titulo'])}</title>" + caja(x, y, 204, 76, "#fff" if cl["escrita"] else "#f1f5f9", borde)
+        s += texto(x + 102, y + 19, cl["id"], 13, borde, 700) + parrafo(x + 102, y + 48, cl["titulo"], 30, 3, 11.5, salto=13.5) + "</g>"
+        if col < 3 and i < total - 1:
+            s += texto(x + 218, y + 43, "›", 22, "#64748b", 700)
+    return svg(960, 70 + (total + 3) // 4 * 100, f"Recorrido del módulo {m['code']}", "; ".join(cl["titulo"] for cl in m["clases"]), s)
 
 
-def mapa_clase(p, cl):
-    color = c.bloque_de(p["parte"])[3]
+def mapa_clase(m, cl):
+    color = m["bloque"]["color"]
     s = caja(300, 14, 360, 80, color) + parrafo(480, 54, cl["titulo"], 38, 3, 16, "#fff", 700)
     for i, (t, d) in enumerate(cl["conceptos"]):
         px = 16 + i * 236
@@ -143,17 +141,16 @@ def mapa_clase(p, cl):
     return svg(960, 416, f"Mapa conceptual de la clase {cl['id']}", cl["pregunta"], s)
 
 
-def ruta(nombre, partes):
-    filas = (len(partes) + 4) // 5
+def ruta(nombre, mods):
+    filas = (len(mods) + 4) // 5
     s = texto(480, 36, f"Ruta: {nombre}", 20, peso=700)
-    for i, p in enumerate(partes):
+    for i, m in enumerate(mods):
         x, y = 22 + i % 5 * 188, 58 + i // 5 * 92
-        color = c.bloque_de(p["parte"])[3]
-        s += caja(x, y, 164, 72, color) + texto(x + 82, y + 22, f"{i + 1} · parte {p['parte']:02d}", 12, "#fff", 700)
-        s += parrafo(x + 82, y + 48, p["nombre"], 25, 2, 11, "#fff")
-        if i < len(partes) - 1 and i % 5 < 4:
+        s += caja(x, y, 164, 72, m["bloque"]["color"]) + texto(x + 82, y + 18, f"{i + 1} · módulo {m['code']}", 12, "#fff", 700)
+        s += parrafo(x + 82, y + 47, m["nombre"], 25, 3, 11, "#fff", salto=12)
+        if i < len(mods) - 1 and i % 5 < 4:
             s += texto(x + 176, y + 43, "›", 20, "#64748b", 700)
-    return svg(960, 70 + filas * 92, f"Ruta {nombre}", " → ".join(p["nombre"] for p in partes), s)
+    return svg(960, 70 + filas * 92, f"Ruta {nombre}", " → ".join(m["nombre"] for m in mods), s)
 
 
 def banda(titulo, pasos, desc, color="#4c1d95"):

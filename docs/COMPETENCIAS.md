@@ -4,9 +4,9 @@
 
 # Competencias
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -34,20 +34,27 @@ Lo que una persona debería poder hacer si completa el programa y sus entregable
 
 | Bloque | Al terminar podrás |
 |---|---|
-| [A · Fundamentos y método](../curriculum/bloques/A.md) | plantear una pregunta investigable, elegir un diseño y leer un análisis básico |
-| [B · Biología y procesos](../curriculum/bloques/B.md) | relacionar procesos psicológicos con sus bases biológicas sin reducirlos a ellas |
-| [C · Desarrollo y sociedad](../curriculum/bloques/C.md) | explicar el cambio a lo largo de la vida, las diferencias individuales y la conducta social |
-| [D · Medición](../curriculum/bloques/D.md) | juzgar la fiabilidad y validez de una medida y los límites de una evaluación |
-| [E · Psicopatología](../curriculum/bloques/E.md) | describir problemas y clasificaciones con prudencia y contexto |
-| [F · Intervención](../curriculum/bloques/F.md) | comparar modelos de intervención según su evidencia y sus riesgos |
-| [G · Ámbitos aplicados](../curriculum/bloques/G.md) | adaptar ideas a escuela, trabajo, justicia, salud, comunidad y diseño |
-| [H · IA y computación](../curriculum/bloques/H.md) | evaluar modelos computacionales y la relación entre personas y sistemas de IA |
-| [I · Cultura y problemas sociales](../curriculum/bloques/I.md) | analizar fenómenos colectivos considerando cultura y contexto |
-| [J · Ética e integración](../curriculum/bloques/J.md) | revisar críticamente la disciplina e integrar lo aprendido |
+| [1 · Fundamentos, historia y epistemología](../curriculum/bloques/01-fundamentos-historia-y-epistemologia.md) | plantear preguntas sobre la mente y la conducta y situarlas en su historia |
+| [2 · Método, datos y comunicación científica](../curriculum/bloques/02-metodo-datos-y-comunicacion-cientifica.md) | diseñar una investigación, analizar datos y comunicar resultados |
+| [3 · Bases biológicas y neurociencia](../curriculum/bloques/03-bases-biologicas-y-neurociencia.md) | relacionar la conducta con sus bases biológicas sin reducirla a ellas |
+| [4 · Procesos psicológicos](../curriculum/bloques/04-procesos-psicologicos.md) | explicar cómo se percibe, aprende, recuerda, piensa y siente |
+| [5 · Desarrollo y ciclo vital](../curriculum/bloques/05-desarrollo-y-ciclo-vital.md) | describir el cambio a lo largo de la vida y su diversidad |
+| [6 · Personalidad, relaciones y psicología social](../curriculum/bloques/06-personalidad-relaciones-y-psicologia-social.md) | comprender las diferencias individuales y la conducta social |
+| [7 · Medición y evaluación](../curriculum/bloques/07-medicion-y-evaluacion.md) | juzgar una medida y conducir una evaluación con sus límites |
+| [8 · Psicopatología](../curriculum/bloques/08-psicopatologia.md) | describir problemas psicológicos con prudencia y contexto |
+| [9 · Intervención y psicoterapias](../curriculum/bloques/09-intervencion-y-psicoterapias.md) | comparar intervenciones según su evidencia y sus riesgos |
+| [10 · Salud, neuropsicología y rehabilitación](../curriculum/bloques/10-salud-neuropsicologia-y-rehabilitacion.md) | aplicar la psicología a la salud, el daño cerebral y el rendimiento |
+| [11 · Educación y orientación](../curriculum/bloques/11-educacion-y-orientacion.md) | apoyar el aprendizaje y la orientación en contextos educativos |
+| [12 · Trabajo y organizaciones](../curriculum/bloques/12-trabajo-y-organizaciones.md) | intervenir sobre selección, liderazgo y salud en el trabajo |
+| [13 · Jurídica, forense y criminológica](../curriculum/bloques/13-juridica-forense-y-criminologica.md) | aportar a la justicia distinguiendo hechos de inferencias |
+| [14 · Comunidad, crisis, cultura y sociedad](../curriculum/bloques/14-comunidad-crisis-cultura-y-sociedad.md) | trabajar con comunidades considerando cultura y derechos |
+| [15 · Economía, consumo, tecnología y diseño](../curriculum/bloques/15-economia-consumo-tecnologia-y-diseno.md) | diseñar para personas sin manipularlas |
+| [16 · Inteligencia artificial y psicología computacional](../curriculum/bloques/16-inteligencia-artificial-y-psicologia-computacional.md) | evaluar modelos computacionales y sistemas de IA |
+| [17 · Profesión, ética, ciencia crítica e integración](../curriculum/bloques/17-profesion-etica-ciencia-critica-e-integracion.md) | actuar con ética, revisar lo dado por sabido e integrar |
 
 ## Cómo se comprueban
 
-Cada clase tiene autoevaluación y rúbrica; cada parte, un laboratorio y un caso. El detalle está en [evaluaciones](../evaluaciones/README.md). Nada de esto certifica competencia ante terceros.
+Cada clase tiene autoevaluación y rúbrica; cada módulo redactado, un laboratorio y un caso. El detalle está en [evaluaciones](../evaluaciones/README.md). Nada de esto certifica competencia ante terceros.
 
 ---
 

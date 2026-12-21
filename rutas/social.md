@@ -3,9 +3,9 @@
 
 # Ruta · Social
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,21 +20,22 @@
 
 Entender actitudes, influencia, grupos y conflicto.
 
-**Carga:** 9 partes · 180 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [18 · Psicología social I](../curriculum/partes/18-psicologia-social-i/README.md) | Explicar cómo las personas perciben y juzgan su mundo social, forman y cambian actitudes y son influidas por otras, evaluando críticamente los estudios clásicos a la luz de la replicación y de la ética. | Mensaje original anotado, versión revisada y plan de prueba de una página. |
-| 5 | [19 · Psicología social II](../curriculum/partes/19-psicologia-social-ii/README.md) | Explicar cómo los grupos, las categorías sociales y las relaciones de poder moldean la conducta, y evaluar con criterio la evidencia sobre prejuicio, cooperación y conflicto para orientar intervenciones prudentes. | Informe breve con matriz de información compartida y única, conclusiones prudentes y tres mejoras al procedimiento de reunión. |
-| 6 | [53 · Cultura e interculturalidad](../curriculum/partes/53-cultura-e-interculturalidad/README.md) | Analizar cómo cultura, contexto y migración se relacionan con procesos psicológicos, cuestionar la generalización desde muestras WEIRD y practicar una investigación y atención culturalmente competentes sin estereotipar. | Informe de adaptación con tabla de ítems originales y modificados, razones y plan de validación. |
-| 7 | [54 · Conducta colectiva](../curriculum/partes/54-conducta-colectiva/README.md) | Explicar masas, rumores, movimientos, propaganda, polarización, grupos de alta exigencia y coerción con evidencia actual, para comprender, prevenir daños y apoyar, nunca para manipular. | Informe con mapa de difusión, tabla de hechos e incógnitas, mensaje final y plan de seguimiento. |
-| 8 | [55 · Problemas sociales](../curriculum/partes/55-problemas-sociales/README.md) | Analizar pobreza, desempleo, violencia, exclusión y reinserción desde una psicología que integra niveles individuales, relacionales y estructurales, y evaluar intervenciones con criterios de evidencia, equidad y respeto por las personas afectadas. | Un mapa de una página y un informe breve con fuentes, nivel de certeza de cada afirmación, intervención propuesta, riesgos e indicadores. |
-| 9 | [57 · Crisis de la ciencia psicológica](../curriculum/partes/57-crisis-de-la-ciencia-psicologica/README.md) | Comprender las causas y alcances de la crisis de replicación en psicología, detectar prácticas que inflan la evidencia y aplicar reformas de ciencia abierta para leer, diseñar y comunicar investigaciones con confianza calibrada. | Ficha de auditoría de dos páginas con tabla de estudios, juicio de certeza, razones y mensaje público revisado. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [6.3 Cognición social e influencia](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) | Atribución, actitudes, disonancia, persuasión, conformidad, obediencia, ayuda, agresión |
+| 5 | [6.4 Grupos, prejuicio y conflicto](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) | Normas, decisiones en grupo, identidad social, estereotipos, discriminación, conflicto |
+| 6 | [14.1 Cultura e interculturalidad](../curriculum/modulos/14-01-cultura-e-interculturalidad/README.md) | Universalismo, muestras WEIRD, yo y cultura, migración, racismo, humildad cultural |
+| 7 | [6.5 Conducta colectiva](../curriculum/modulos/06-05-conducta-colectiva/README.md) | Masas, rumores, movimientos sociales, propaganda, desinformación, radicalización |
+| 8 | [14.3 Problemas sociales](../curriculum/modulos/14-03-problemas-sociales/README.md) | Pobreza, desempleo, desigualdad, exclusión, violencia, personas sin hogar, reinserción |
+| 9 | [17.2 Crisis de replicación](../curriculum/modulos/17-02-crisis-de-replicacion/README.md) | Replicaciones, p-hacking, potencia, fraude, preinscripción, medición e incentivos |
+| 10 | [6.9 Psicología de género](../curriculum/modulos/06-09-psicologia-de-genero/README.md) | Sexo y género, socialización, sexismo, masculinidades, violencia, interseccionalidad *(en preparación)* |
+| 11 | [6.6 Psicología política y de la paz](../curriculum/modulos/06-06-psicologia-politica-y-de-la-paz/README.md) | Ideología, liderazgo, voto, autoritarismo, protesta, mediación, justicia transicional *(en preparación)* |
+| 12 | [6.8 Psicología de la familia](../curriculum/modulos/06-08-psicologia-de-la-familia/README.md) | Sistema familiar, diversidad, parentalidad, separación, cuidados, violencia, migración *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

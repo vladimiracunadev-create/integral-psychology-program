@@ -3,9 +3,9 @@
 
 # Ruta · Educacional
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,24 +20,25 @@
 
 Aplicar la psicología al aprendizaje, la inclusión y la convivencia.
 
-**Carga:** 12 partes · 240 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [07 · Atención](../curriculum/partes/07-atencion/README.md) | Explicar cómo se selecciona, sostiene y controla el procesamiento de la información, y aplicar esos modelos con prudencia a situaciones de estudio, trabajo, conducción y diseño. | Informe de dos páginas con protocolo, tabla anónima, gráfico, interpretación prudente y tres mejoras de diseño. |
-| 5 | [08 · Aprendizaje](../curriculum/partes/08-aprendizaje/README.md) | Explicar cómo la experiencia produce cambios relativamente duraderos en la conducta y en las expectativas, desde la habituación hasta la observación, y usar esos principios de forma ética y verificable. | Informe breve con definición operacional, tabla de registro, gráfico antes y después, interpretación prudente y decisión sobre continuar o no. |
-| 6 | [09 · Memoria](../curriculum/partes/09-memoria/README.md) | Describir los sistemas y procesos de la memoria, explicar por qué olvidamos y distorsionamos, y aplicar estrategias con respaldo para estudiar y para tratar recuerdos ajenos con prudencia. | Informe con materiales, pauta, tabla anónima, gráfico por condición, comparación con las predicciones y una recomendación de estudio prudente. |
-| 7 | [11 · Inteligencia y creatividad](../curriculum/partes/11-inteligencia-y-creatividad/README.md) | Comparar los modelos de inteligencia y creatividad, comprender qué miden sus pruebas y con qué límites, y discutir sus usos y abusos con rigor y responsabilidad social. | Informe con consigna, rúbrica, tabla anónima de puntuaciones, análisis de acuerdo y reflexión sobre qué no mide el ejercicio. |
-| 8 | [12 · Emoción y motivación](../curriculum/partes/12-emocion-y-motivacion/README.md) | Comprender qué son las emociones y los motivos, cómo se regulan y cómo se relacionan con metas y hábitos, contrastando teorías y evitando recetas sin respaldo. | Bitácora de dos semanas con definición, plan, gráfico, explicaciones alternativas y una reflexión sobre la aceptabilidad del cambio. |
-| 9 | [13 · Desarrollo I](../curriculum/partes/13-desarrollo-i/README.md) | Explicar cómo cambian el cuerpo, la cognición, el lenguaje y la vida socioemocional desde la concepción hasta el final de la niñez, distinguiendo regularidades, variación individual y contexto, y evaluando la calidad de la evidencia que sostiene cada afirmación. | Planilla de codificación y una nota de una página con acuerdos, desacuerdos, inferencias y límites. |
-| 10 | [14 · Desarrollo II](../curriculum/partes/14-desarrollo-ii/README.md) | Analizar los cambios y las continuidades desde la adolescencia hasta el final de la vida, incluidos la muerte y el duelo, integrando biología, cognición, relaciones, historia y cultura con una lectura crítica de estereotipos sobre la edad. | Línea de vida visual y un comentario de dos páginas con clasificación de influencias, comparación teórica y límites. |
-| 11 | [34 · Psicología educacional](../curriculum/partes/34-psicologia-educacional/README.md) | Aplicar la ciencia del aprendizaje, la motivación y el desarrollo a la enseñanza, la inclusión, la convivencia y el uso de tecnología, distinguiendo prácticas respaldadas de modas sin sustento. | Plan de cuatro sesiones con objetivos, apoyos, instrumentos propios de seguimiento y justificación basada en evidencia. |
-| 12 | [58 · Pseudociencia y mitos](../curriculum/partes/58-pseudociencia-y-mitos/README.md) | Distinguir afirmaciones científicas de pseudocientíficas sobre la mente, explicar por qué convencen, evaluar mitos y prácticas populares con evidencia y corregirlos con respeto, protegiendo a las personas de daños. | Informe breve con pregunta, criterio previo, materiales originales, datos agregados anónimos, conclusión proporcionada y texto de aclaración entregado a participantes. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [4.2 Atención](../curriculum/modulos/04-02-atencion/README.md) | Selección, búsqueda visual, ceguera inatencional, automatización, control, multitarea, pantallas |
+| 5 | [4.3 Aprendizaje](../curriculum/modulos/04-03-aprendizaje/README.md) | Habituación, condicionamiento clásico y operante, extinción, hábitos, aprendizaje observacional |
+| 6 | [4.4 Memoria](../curriculum/modulos/04-04-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
+| 7 | [4.8 Inteligencia y creatividad](../curriculum/modulos/04-08-inteligencia-y-creatividad/README.md) | Teorías de la inteligencia, CI, herencia y ambiente, efecto Flynn, sesgo, creatividad |
+| 8 | [4.9 Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
+| 9 | [5.1 Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
+| 10 | [5.4 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
+| 11 | [11.1 Psicología educacional](../curriculum/modulos/11-01-psicologia-educacional/README.md) | Aprendizaje en el aula, motivación, lectura, inclusión, acoso, neuromitos |
+| 12 | [17.3 Pseudociencia y mitos](../curriculum/modulos/17-03-pseudociencia-y-mitos/README.md) | Señales de alerta, grafología, neuromitos, polígrafo, terapias dañinas, corregir mitos |
+| 13 | [11.3 Orientación vocacional y de carrera](../curriculum/modulos/11-03-orientacion-vocacional-y-de-carrera/README.md) | Intereses, valores, autoeficacia, decisión de carrera, transición al trabajo *(en preparación)* |
+| 14 | [11.2 Psicología de la educación superior](../curriculum/modulos/11-02-psicologia-de-la-educacion-superior/README.md) | Adaptación, aprendizaje universitario, procrastinación, salud mental, permanencia *(en preparación)* |
+| 15 | [5.6 Neurodiversidad y discapacidad](../curriculum/modulos/05-06-neurodiversidad-y-discapacidad/README.md) | Modelos de discapacidad, neurodiversidad, apoyos, vida independiente, accesibilidad *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

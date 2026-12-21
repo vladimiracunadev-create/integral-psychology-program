@@ -4,9 +4,9 @@
 
 # Alcance
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -19,7 +19,7 @@
 
 ## Qué es
 
-Un programa de estudio de psicología en español, abierto, organizado en 10 bloques, 60 partes y 1.200 guías de clase. Cubre ciencia básica, medición, psicopatología, intervención, ámbitos aplicados, psicología computacional, cultura y problemas sociales, ética y ciencia crítica.
+Un programa de estudio de psicología en español, abierto, organizado en bloques, módulos y clases. Parte de los módulos ya tiene guías de estudio; el resto tiene definidos sus títulos. Cubre ciencia básica, medición, psicopatología, intervención, ámbitos aplicados, psicología computacional, cultura y problemas sociales, ética y ciencia crítica.
 
 ## Para quién
 

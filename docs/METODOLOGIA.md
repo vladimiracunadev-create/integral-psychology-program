@@ -4,9 +4,9 @@
 
 # Metodología
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -19,10 +19,10 @@
 
 ## Cómo se produjo el contenido
 
-1. Se definió un mapa de 60 partes y un manifiesto de 1.200 clases.
-2. El contenido de cada parte se redactó con asistencia de IA siguiendo la [especificación de datos](../data/ESPECIFICACION.md).
+1. Se define el programa en bloques, módulos y títulos de clase (`data/programa.txt`).
+2. El contenido de cada módulo se redacta con asistencia de IA siguiendo la [especificación de datos](../data/ESPECIFICACION.md).
 3. Un generador convierte esos datos en páginas y figuras, y unos validadores comprueban estructura y enlaces.
-4. La comprobación de referencias se hace por bloques; comenzó por los bloques E y F (hechas las referencias de las partes 26–33).
+4. Las referencias se comprueban módulo por módulo.
 5. La revisión por especialistas está pendiente.
 
 El orden importa: la estructura se valida de forma automática, pero **la exactitud no**. Ver [estado del contenido](ESTADO.md).

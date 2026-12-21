@@ -4,9 +4,9 @@
 
 # Documentación
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -25,8 +25,7 @@ Toda la documentación del programa, ordenada según el momento en que se necesi
 |---|---|---|
 | [Empieza aquí](EMPIEZA-AQUI.md) | Todos | ¿Por dónde parto? |
 | [Alcance](ALCANCE.md) | Todos | ¿Qué es y qué no es este programa? |
-| [Pauta del curso](PAUTA.md) | Todos | ¿Cuántas clases hay por bloque y qué falta? |
-| [Programa académico](PROGRAMA.md) | Todos | ¿Qué se estudia, parte por parte? |
+| [Programa académico](PROGRAMA.md) | Todos | ¿Qué se estudia en cada bloque, módulo y clase? |
 | [Competencias](COMPETENCIAS.md) | Estudiantes y docentes | ¿Qué sabré hacer al terminar? |
 | [Rutas](../rutas/README.md) | Todos | ¿Qué recorrido me conviene? |
 | [Preguntas frecuentes](PREGUNTAS_FRECUENTES.md) | Todos | Dudas habituales |
@@ -35,7 +34,7 @@ Toda la documentación del programa, ordenada según el momento en que se necesi
 
 | Documento | Para quién | Responde |
 |---|---|---|
-| [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) | Estudiantes | ¿Cómo estudio una clase y una parte? |
+| [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) | Estudiantes | ¿Cómo estudio una clase y un módulo? |
 | [Guía del formador](GUIA_DEL_FORMADOR.md) | Docentes | ¿Cómo lo enseño y evalúo? |
 | [Metodología](METODOLOGIA.md) | Docentes y autores | ¿En qué se basa el diseño de las clases? |
 | [Accesibilidad](ACCESIBILIDAD.md) | Todos | ¿Puedo usarlo con lector de pantalla o sin conexión? |
@@ -48,7 +47,7 @@ Toda la documentación del programa, ordenada según el momento en que se necesi
 | [Estándar de clase](ESTANDAR_CLASE.md) | Autores | ¿Cuándo está completa una clase? |
 | [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md) | Todos | ¿Cuánto pesa una afirmación? |
 | [Política de fuentes](../fuentes/POLITICA_DE_FUENTES.md) | Autores | ¿Cómo se registra y comprueba una referencia? |
-| [Verificación de los bloques E y F](../fuentes/VERIFICACION_E_F.md) | Todos | ¿Qué se corrigió? |
+| [Informe de verificación](../fuentes/VERIFICACION_E_F.md) | Todos | ¿Qué se corrigió? |
 | [Ética](ETICA.md) | Todos | ¿Qué no se hace? |
 | [Seguridad y límites](SEGURIDAD_Y_LIMITES.md) | Todos | ¿Qué hago si hay riesgo? |
 
@@ -58,7 +57,7 @@ Toda la documentación del programa, ordenada según el momento en que se necesi
 |---|---|---|
 | [Instalación y uso local](../INSTALL.md) | Colaboradores | ¿Cómo lo descargo y construyo? |
 | [Arquitectura](ARQUITECTURA.md) | Colaboradores | ¿Cómo se genera cada página? |
-| [Especificación de datos](../data/ESPECIFICACION.md) | Autores y agentes | ¿Qué campos tiene una parte? |
+| [Especificación de datos](../data/ESPECIFICACION.md) | Autores y agentes | ¿Cómo se describen el programa y los módulos? |
 | [Plantilla de clase](../clases/PLANTILLA_CLASE.md) | Autores | Los 30 puntos |
 | [Validación](VALIDACION.md) | Colaboradores | ¿Qué se comprueba y qué no? |
 | [Lista de comprobación](../validadores/CHECKLIST.md) | Revisores | Revisión automática y humana |

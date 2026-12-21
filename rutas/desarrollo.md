@@ -3,9 +3,9 @@
 
 # Ruta · Desarrollo
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,22 +20,23 @@
 
 Seguir el cambio psicológico desde lo prenatal hasta la vejez.
 
-**Carga:** 10 partes · 200 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [13 · Desarrollo I](../curriculum/partes/13-desarrollo-i/README.md) | Explicar cómo cambian el cuerpo, la cognición, el lenguaje y la vida socioemocional desde la concepción hasta el final de la niñez, distinguiendo regularidades, variación individual y contexto, y evaluando la calidad de la evidencia que sostiene cada afirmación. | Planilla de codificación y una nota de una página con acuerdos, desacuerdos, inferencias y límites. |
-| 5 | [14 · Desarrollo II](../curriculum/partes/14-desarrollo-ii/README.md) | Analizar los cambios y las continuidades desde la adolescencia hasta el final de la vida, incluidos la muerte y el duelo, integrando biología, cognición, relaciones, historia y cultura con una lectura crítica de estereotipos sobre la edad. | Línea de vida visual y un comentario de dos páginas con clasificación de influencias, comparación teórica y límites. |
-| 6 | [15 · Apego y relaciones](../curriculum/partes/15-apego-y-relaciones/README.md) | Comprender cómo se forman, mantienen, dañan y reparan los vínculos cercanos desde la infancia hasta la vejez, usando la teoría del apego y otros modelos con conciencia de su evidencia, sus límites y sus usos indebidos. | Tabla de turnos codificados, diálogo reescrito y nota breve sobre límites de la observación. |
-| 7 | [16 · Personalidad I](../curriculum/partes/16-personalidad-i/README.md) | Reconstruir la historia de la psicología de la personalidad y comparar sus grandes modelos, distinguiendo lo que cada uno describe, explica y predice, y el respaldo empírico que realmente tiene. | Cuadro comparativo de cuatro columnas y una conclusión de una página sobre qué se sabe y qué no. |
-| 8 | [17 · Personalidad II](../curriculum/partes/17-personalidad-ii/README.md) | Analizar la estructura, medición, origen, estabilidad y cambio de los rasgos, y relacionarlos con temperamento, motivos, identidad y cultura, reconociendo la utilidad y los límites de las puntuaciones de personalidad. | Gráfica con intervalos y devolución de una página con límites explícitos. |
-| 9 | [25 · Psicopatología II](../curriculum/partes/25-psicopatologia-ii/README.md) | Comprender los trastornos del neurodesarrollo, psicóticos y del estado de ánimo, integrando criterios descriptivos, modelos explicativos y evidencia, con atención al desarrollo, la cultura y el funcionamiento cotidiano. | Informe de dos páginas con línea de tiempo, tabla de hipótesis y plan de recogida de información. |
-| 10 | [53 · Cultura e interculturalidad](../curriculum/partes/53-cultura-e-interculturalidad/README.md) | Analizar cómo cultura, contexto y migración se relacionan con procesos psicológicos, cuestionar la generalización desde muestras WEIRD y practicar una investigación y atención culturalmente competentes sin estereotipar. | Informe de adaptación con tabla de ítems originales y modificados, razones y plan de validación. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [5.1 Desarrollo infantil](../curriculum/modulos/05-01-desarrollo-infantil/README.md) | Prenatal, lactancia, cerebro, Piaget, Vygotsky, lenguaje, teoría de la mente, niñez escolar |
+| 5 | [5.4 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
+| 6 | [5.2 Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md) | Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura |
+| 7 | [6.1 Teorías de la personalidad](../curriculum/modulos/06-01-teorias-de-la-personalidad/README.md) | Freud, neofreudianos, conductuales, humanistas, existenciales, Kelly, teorías de rasgos |
+| 8 | [6.2 Rasgos de personalidad](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) | Cinco grandes, HEXACO, medición, herencia, estabilidad, predicción, identidad y cultura |
+| 9 | [8.2 Neurodesarrollo, psicosis y ánimo](../curriculum/modulos/08-02-neurodesarrollo-psicosis-y-animo/README.md) | Discapacidad intelectual, autismo, TDAH, psicosis, depresión, bipolaridad |
+| 10 | [14.1 Cultura e interculturalidad](../curriculum/modulos/14-01-cultura-e-interculturalidad/README.md) | Universalismo, muestras WEIRD, yo y cultura, migración, racismo, humildad cultural |
+| 11 | [5.3 Psicología de la adolescencia](../curriculum/modulos/05-03-psicologia-de-la-adolescencia/README.md) | Teorías, cambios puberales, autonomía, escuela, vida digital, riesgo y protección *(en preparación)* |
+| 12 | [5.5 Psicogerontología](../curriculum/modulos/05-05-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
+| 13 | [8.3 Psicopatología infantil y adolescente](../curriculum/modulos/08-03-psicopatologia-infantil-y-adolescente/README.md) | Ansiedad, depresión, conducta, trauma, alimentación y consumo en niñez y adolescencia *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

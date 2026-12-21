@@ -220,7 +220,7 @@
   {
    "titulo": "Método pericial multifuente y contraste de hipótesis",
    "pregunta": "¿Cómo construir conclusiones que no dependan de una sola impresión?",
-   "explicacion": "Se integra entrevista forense, observación, revisión documental, informantes colaterales e instrumentos con evidencia para la población y el propósito. Cada fuente tiene errores e intereses propios; la convergencia solo vale si no comparten origen. El evaluador formula hipótesis rivales, busca activamente datos que las refuten y distingue hechos referidos, observaciones e inferencias. Se discuten sesgo de confirmación, lealtad hacia la parte que contrata, visión retrospectiva y estrategias como listas de desconfirmación y revisión por pares.",
+   "explicacion": "Se integra entrevista forense, observación, revisión documental, informantes colaterales e instrumentos con evidencia para la población y el propósito. Cada fuente tiene errores e intereses propios; la convergencia solo vale si no comparten origen. El evaluador formula hipótesis rivales, busca activamente datos que las refuten y distingue hechos referidos, observaciones e inferencias. Se discuten sesgo de confirmación, lealtad hacia el módulo que contrata, visión retrospectiva y estrategias como listas de desconfirmación y revisión por pares.",
    "contexto": "La investigación sobre sesgo en ciencias forenses mostró que la información contextual irrelevante puede influir incluso en expertos, lo que motivó métodos de protección. Desde entonces se recomienda documentar qué información se conocía al concluir.",
    "conceptos": [
     [
@@ -237,7 +237,7 @@
     ],
     [
      "Lealtad adversarial",
-     "Tendencia a favorecer a la parte que contrata."
+     "Tendencia a favorecer al módulo que contrata."
     ]
    ],
    "evidencia_favor": "Estudios de Murrie y colaboradores observaron que evaluadores asignados a distintas partes puntuaban diferente los mismos casos, lo que respalda la necesidad de controles contra sesgo.",
@@ -613,7 +613,7 @@
     ],
     [
      "¿Qué problema genera el contexto adversarial?",
-     "Puede haber puntuaciones distintas según la parte que contrata al evaluador."
+     "Puede haber puntuaciones distintas según el módulo que contrata al evaluador."
     ],
     [
      "¿Por qué extremar cautela en adolescentes?",

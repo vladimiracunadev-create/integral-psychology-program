@@ -3,9 +3,9 @@
 
 # Laboratorios
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,20 +20,27 @@ Se trabaja con datos inventados, públicos o simulados. No se recogen datos de p
 
 ## Cómo se organiza
 
-Un documento por bloque, con una sección por cada parte.
+Un documento por bloque, con una sección por cada módulo redactado.
 
-| Documento | Área | Partes |
-|---|---|---:|
-| [Bloque A](bloque-A.md) | Fundamentos y método | 3 |
-| [Bloque B](bloque-B.md) | Biología y procesos psicológicos | 9 |
-| [Bloque C](bloque-C.md) | Desarrollo, personalidad y sociedad | 7 |
-| [Bloque D](bloque-D.md) | Medición y evaluación | 4 |
-| [Bloque E](bloque-E.md) | Psicopatología | 5 |
-| [Bloque F](bloque-F.md) | Intervención | 5 |
-| [Bloque G](bloque-G.md) | Ámbitos aplicados | 14 |
-| [Bloque H](bloque-H.md) | IA y psicología computacional | 3 |
-| [Bloque I](bloque-I.md) | Bienestar, cultura y problemas sociales | 5 |
-| [Bloque J](bloque-J.md) | Ética, ciencia crítica e integración | 5 |
+| Documento | Área |
+|---|---|
+| [Bloque 1](bloque-01.md) | Fundamentos, historia y epistemología |
+| [Bloque 2](bloque-02.md) | Método, datos y comunicación científica |
+| [Bloque 3](bloque-03.md) | Bases biológicas y neurociencia |
+| [Bloque 4](bloque-04.md) | Procesos psicológicos |
+| [Bloque 5](bloque-05.md) | Desarrollo y ciclo vital |
+| [Bloque 6](bloque-06.md) | Personalidad, relaciones y psicología social |
+| [Bloque 7](bloque-07.md) | Medición y evaluación |
+| [Bloque 8](bloque-08.md) | Psicopatología |
+| [Bloque 9](bloque-09.md) | Intervención y psicoterapias |
+| [Bloque 10](bloque-10.md) | Salud, neuropsicología y rehabilitación |
+| [Bloque 11](bloque-11.md) | Educación y orientación |
+| [Bloque 12](bloque-12.md) | Trabajo y organizaciones |
+| [Bloque 13](bloque-13.md) | Jurídica, forense y criminológica |
+| [Bloque 14](bloque-14.md) | Comunidad, crisis, cultura y sociedad |
+| [Bloque 15](bloque-15.md) | Economía, consumo, tecnología y diseño |
+| [Bloque 16](bloque-16.md) | Inteligencia artificial y psicología computacional |
+| [Bloque 17](bloque-17.md) | Profesión, ética, ciencia crítica e integración |
 
 ## Rúbrica común
 

@@ -3,9 +3,9 @@
 
 # Ruta · Gerontología
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,22 +20,21 @@
 
 Comprender envejecimiento, cognición y bienestar en la vejez.
 
-**Carga:** 10 partes · 200 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [09 · Memoria](../curriculum/partes/09-memoria/README.md) | Describir los sistemas y procesos de la memoria, explicar por qué olvidamos y distorsionamos, y aplicar estrategias con respaldo para estudiar y para tratar recuerdos ajenos con prudencia. | Informe con materiales, pauta, tabla anónima, gráfico por condición, comparación con las predicciones y una recomendación de estudio prudente. |
-| 5 | [14 · Desarrollo II](../curriculum/partes/14-desarrollo-ii/README.md) | Analizar los cambios y las continuidades desde la adolescencia hasta el final de la vida, incluidos la muerte y el duelo, integrando biología, cognición, relaciones, historia y cultura con una lectura crítica de estereotipos sobre la edad. | Línea de vida visual y un comentario de dos páginas con clasificación de influencias, comparación teórica y límites. |
-| 6 | [15 · Apego y relaciones](../curriculum/partes/15-apego-y-relaciones/README.md) | Comprender cómo se forman, mantienen, dañan y reparan los vínculos cercanos desde la infancia hasta la vejez, usando la teoría del apego y otros modelos con conciencia de su evidencia, sus límites y sus usos indebidos. | Tabla de turnos codificados, diálogo reescrito y nota breve sobre límites de la observación. |
-| 7 | [28 · Psicopatología V](../curriculum/partes/28-psicopatologia-v/README.md) | Comprender los trastornos de personalidad y neurocognitivos y dominar un procedimiento de diagnóstico diferencial prudente, que considere causas médicas, sustancias, cultura, comorbilidad y las consecuencias de etiquetar. | Matriz de hipótesis, plan de derivación y carta comprensible de una página. |
-| 8 | [39 · Psicología de la salud](../curriculum/partes/39-psicologia-de-la-salud/README.md) | Explicar cómo procesos conductuales, psicológicos y sociales se relacionan con la salud y la enfermedad, y diseñar apoyos evaluables para conducta, dolor y adherencia. | Plan de dos páginas con análisis COM-B, técnicas justificadas, registro, indicadores y consideraciones de equidad. |
-| 9 | [40 · Neuropsicología](../curriculum/partes/40-neuropsicologia/README.md) | Relacionar funciones cognitivas y conducta con sistemas cerebrales, y comprender la evaluación y rehabilitación tras daño o enfermedad con sus alcances y límites. | Informe formativo de tres páginas con perfil cognitivo, hipótesis, metas, plan de apoyo y límites. |
-| 10 | [51 · Psicología positiva](../curriculum/partes/51-psicologia-positiva/README.md) | Examinar el bienestar, las fortalezas y la resiliencia con sus teorías, medidas e intervenciones, valorando la magnitud real de la evidencia y las críticas conceptuales, culturales y éticas. | Gráfico de tres semanas, registro de contexto y un texto de una página sobre lo que puede y no puede concluirse. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [4.4 Memoria](../curriculum/modulos/04-04-memoria/README.md) | Sistemas de memoria, olvido, consolidación, falsos recuerdos, testigos |
+| 5 | [5.4 Desarrollo de la adolescencia a la vejez](../curriculum/modulos/05-04-desarrollo-de-la-adolescencia-a-la-vejez/README.md) | Pubertad, identidad, adultez, trabajo, envejecimiento, muerte y duelo |
+| 6 | [5.2 Apego y relaciones](../curriculum/modulos/05-02-apego-y-relaciones/README.md) | Bowlby y Ainsworth, apego adulto, atracción, amor, conflicto, violencia, ruptura |
+| 7 | [8.7 Personalidad y trastornos neurocognitivos](../curriculum/modulos/08-07-personalidad-y-trastornos-neurocognitivos/README.md) | Trastornos de personalidad, delirium, Alzheimer y otras demencias, síntomas somáticos |
+| 8 | [10.1 Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica |
+| 9 | [10.4 Neuropsicología](../curriculum/modulos/10-04-neuropsicologia/README.md) | Lesiones, amnesias, afasias, agnosias, funciones ejecutivas, evaluación, rehabilitación |
+| 10 | [10.7 Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
+| 11 | [5.5 Psicogerontología](../curriculum/modulos/05-05-psicogerontologia/README.md) | Evaluación e intervención en la vejez, cuidadores, soledad, maltrato, capacidad, derechos *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

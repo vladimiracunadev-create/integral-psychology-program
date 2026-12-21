@@ -3,9 +3,9 @@
 
 # Ruta · Comunitaria
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,22 +20,22 @@
 
 Intervenir con participación, prevención y redes.
 
-**Carga:** 10 partes · 200 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [18 · Psicología social I](../curriculum/partes/18-psicologia-social-i/README.md) | Explicar cómo las personas perciben y juzgan su mundo social, forman y cambian actitudes y son influidas por otras, evaluando críticamente los estudios clásicos a la luz de la replicación y de la ética. | Mensaje original anotado, versión revisada y plan de prueba de una página. |
-| 5 | [19 · Psicología social II](../curriculum/partes/19-psicologia-social-ii/README.md) | Explicar cómo los grupos, las categorías sociales y las relaciones de poder moldean la conducta, y evaluar con criterio la evidencia sobre prejuicio, cooperación y conflicto para orientar intervenciones prudentes. | Informe breve con matriz de información compartida y única, conclusiones prudentes y tres mejoras al procedimiento de reunión. |
-| 6 | [42 · Psicología comunitaria](../curriculum/partes/42-psicologia-comunitaria/README.md) | Comprender el bienestar en su contexto social y diseñar, junto a comunidades, acciones de participación, prevención y apoyo con evaluación y cuidado ético. | Informe de tres páginas con mapa de actores, activos, problema priorizado, teoría de cambio y plan de evaluación participativa. |
-| 7 | [43 · Crisis y emergencias](../curriculum/partes/43-crisis-y-emergencias/README.md) | Comprender las respuestas humanas ante crisis, desastres y pérdidas, y aplicar apoyo psicosocial proporcionado y respetuoso, distinguiendo el malestar esperable de las situaciones que requieren atención especializada. | Plan de cinco páginas con mapa de recursos, matriz por niveles, mensaje público, circuito de derivación y cuidado del equipo. |
-| 8 | [53 · Cultura e interculturalidad](../curriculum/partes/53-cultura-e-interculturalidad/README.md) | Analizar cómo cultura, contexto y migración se relacionan con procesos psicológicos, cuestionar la generalización desde muestras WEIRD y practicar una investigación y atención culturalmente competentes sin estereotipar. | Informe de adaptación con tabla de ítems originales y modificados, razones y plan de validación. |
-| 9 | [55 · Problemas sociales](../curriculum/partes/55-problemas-sociales/README.md) | Analizar pobreza, desempleo, violencia, exclusión y reinserción desde una psicología que integra niveles individuales, relacionales y estructurales, y evaluar intervenciones con criterios de evidencia, equidad y respeto por las personas afectadas. | Un mapa de una página y un informe breve con fuentes, nivel de certeza de cada afirmación, intervención propuesta, riesgos e indicadores. |
-| 10 | [56 · Ética profesional](../curriculum/partes/56-etica-profesional/README.md) | Razonar y actuar éticamente en la práctica e investigación psicológica, aplicando principios, códigos y marcos legales a dilemas sobre competencia, consentimiento, confidencialidad, límites y daño, con decisiones deliberadas y documentadas. | Acta de deliberación de dos páginas con hechos, normas consultadas, alternativas, decisión razonada, plan de seguimiento e incertidumbres. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [6.3 Cognición social e influencia](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) | Atribución, actitudes, disonancia, persuasión, conformidad, obediencia, ayuda, agresión |
+| 5 | [6.4 Grupos, prejuicio y conflicto](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) | Normas, decisiones en grupo, identidad social, estereotipos, discriminación, conflicto |
+| 6 | [14.4 Psicología comunitaria](../curriculum/modulos/14-04-psicologia-comunitaria/README.md) | Modelo ecológico, redes, participación, prevención, evaluación de programas |
+| 7 | [14.6 Crisis y emergencias](../curriculum/modulos/14-06-crisis-y-emergencias/README.md) | Reacciones, resiliencia, primeros auxilios psicológicos, duelo, niñez, equipos de respuesta |
+| 8 | [14.1 Cultura e interculturalidad](../curriculum/modulos/14-01-cultura-e-interculturalidad/README.md) | Universalismo, muestras WEIRD, yo y cultura, migración, racismo, humildad cultural |
+| 9 | [14.3 Problemas sociales](../curriculum/modulos/14-03-problemas-sociales/README.md) | Pobreza, desempleo, desigualdad, exclusión, violencia, personas sin hogar, reinserción |
+| 10 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
+| 11 | [14.5 Salud mental y políticas públicas](../curriculum/modulos/14-05-salud-mental-y-politicas-publicas/README.md) | Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción *(en preparación)* |
+| 12 | [14.2 Pueblos indígenas e interculturalidad en salud](../curriculum/modulos/14-02-pueblos-indigenas-e-interculturalidad-en-salud/README.md) | Pueblos originarios en Chile, concepciones de salud, trauma colectivo, consulta, lengua *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

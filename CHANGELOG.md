@@ -4,9 +4,9 @@
 
 # Cambios
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📖 Docs](docs/README.md) · [📚 Glosario](glosario/README.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -19,19 +19,15 @@
 
 ## Sin publicar
 
+### Programa
+- Nueva organización en bloques y módulos, con módulos ordenados en secuencia de aprendizaje y sin cuota fija de clases.
+- Módulos nuevos definidos por sus títulos, en preparación.
+
 ### Contenido
-- Comprobación de referencias y atribuciones de las partes 26–33 (28 y 29 sin terminar el texto), con [informe](fuentes/VERIFICACION_E_F.md).
-
-### Datos y herramientas
-- Campos `verificada`, `doi` y `url` en las fuentes, validados y mostrados en las páginas.
-- Páginas generadas de programa académico y estado del contenido.
-
-### Pauta
-- Pauta del curso con propuesta de bloques y módulos de tamaño variable, sin desarrollar.
+- Comprobación parcial de referencias, con [informe](fuentes/VERIFICACION_E_F.md).
 
 ### Documentación
-- Documentación reescrita y ampliada de principio a fin.
-- Nuevos documentos: alcance, competencias, metodología, instalación, validación, accesibilidad y gobernanza.
+- Documentación reescrita y README nuevo.
 
 ## 0.2.0 — 2026-12-21
 

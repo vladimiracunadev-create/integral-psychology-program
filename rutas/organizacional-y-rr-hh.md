@@ -3,9 +3,9 @@
 
 # Ruta · Organizacional y RR. HH.
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,23 +20,23 @@
 
 Trabajar selección, desempeño, liderazgo y salud laboral con rigor.
 
-**Carga:** 11 partes · 220 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [12 · Emoción y motivación](../curriculum/partes/12-emocion-y-motivacion/README.md) | Comprender qué son las emociones y los motivos, cómo se regulan y cómo se relacionan con metas y hábitos, contrastando teorías y evitando recetas sin respaldo. | Bitácora de dos semanas con definición, plan, gráfico, explicaciones alternativas y una reflexión sobre la aceptabilidad del cambio. |
-| 5 | [17 · Personalidad II](../curriculum/partes/17-personalidad-ii/README.md) | Analizar la estructura, medición, origen, estabilidad y cambio de los rasgos, y relacionarlos con temperamento, motivos, identidad y cultura, reconociendo la utilidad y los límites de las puntuaciones de personalidad. | Gráfica con intervalos y devolución de una página con límites explícitos. |
-| 6 | [18 · Psicología social I](../curriculum/partes/18-psicologia-social-i/README.md) | Explicar cómo las personas perciben y juzgan su mundo social, forman y cambian actitudes y son influidas por otras, evaluando críticamente los estudios clásicos a la luz de la replicación y de la ética. | Mensaje original anotado, versión revisada y plan de prueba de una página. |
-| 7 | [19 · Psicología social II](../curriculum/partes/19-psicologia-social-ii/README.md) | Explicar cómo los grupos, las categorías sociales y las relaciones de poder moldean la conducta, y evaluar con criterio la evidencia sobre prejuicio, cooperación y conflicto para orientar intervenciones prudentes. | Informe breve con matriz de información compartida y única, conclusiones prudentes y tres mejoras al procedimiento de reunión. |
-| 8 | [20 · Psicometría I](../curriculum/partes/20-psicometria-i/README.md) | Comprender cómo se construyen e interpretan las puntuaciones psicológicas, y juzgar su confiabilidad y la validez de sus usos con argumentos y evidencia explícitos. | Manual preliminar de cuatro páginas con definición, reactivos, decisiones de revisión, análisis y advertencia de que no sirve para decidir sobre personas. |
-| 9 | [35 · Organizacional I](../curriculum/partes/35-organizacional-i/README.md) | Aplicar la psicología del trabajo al análisis de cargos, la selección, la formación, el desempeño, la motivación y los equipos, con criterios de validez, equidad y respeto por las personas. | Manual breve del proceso con perfil, matriz requisito-método, pauta de entrevista, regla de decisión y plan de seguimiento. |
-| 10 | [36 · Organizacional II](../curriculum/partes/36-organizacional-ii/README.md) | Analizar el liderazgo, la cultura, el estrés y el desgaste profesional, el cambio organizacional y la inteligencia artificial en el trabajo, evaluando evidencia, riesgos éticos y responsabilidades. | Informe de tres páginas con matriz de riesgos, plan de acción, indicadores y límites del diagnóstico. |
-| 11 | [56 · Ética profesional](../curriculum/partes/56-etica-profesional/README.md) | Razonar y actuar éticamente en la práctica e investigación psicológica, aplicando principios, códigos y marcos legales a dilemas sobre competencia, consentimiento, confidencialidad, límites y daño, con decisiones deliberadas y documentadas. | Acta de deliberación de dos páginas con hechos, normas consultadas, alternativas, decisión razonada, plan de seguimiento e incertidumbres. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [4.9 Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
+| 5 | [6.2 Rasgos de personalidad](../curriculum/modulos/06-02-rasgos-de-personalidad/README.md) | Cinco grandes, HEXACO, medición, herencia, estabilidad, predicción, identidad y cultura |
+| 6 | [6.3 Cognición social e influencia](../curriculum/modulos/06-03-cognicion-social-e-influencia/README.md) | Atribución, actitudes, disonancia, persuasión, conformidad, obediencia, ayuda, agresión |
+| 7 | [6.4 Grupos, prejuicio y conflicto](../curriculum/modulos/06-04-grupos-prejuicio-y-conflicto/README.md) | Normas, decisiones en grupo, identidad social, estereotipos, discriminación, conflicto |
+| 8 | [7.1 Fundamentos de psicometría](../curriculum/modulos/07-01-fundamentos-de-psicometria/README.md) | Constructos, ítems, teoría clásica, fiabilidad, validez, normas, puntos de corte |
+| 9 | [12.1 Selección y desempeño](../curriculum/modulos/12-01-seleccion-y-desempeno/README.md) | Análisis de puestos, selección, capacitación, desempeño, motivación, equipos |
+| 10 | [12.2 Liderazgo, clima y salud en el trabajo](../curriculum/modulos/12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) | Liderazgo, cultura, estrés y desgaste, acoso, cambio, trabajo remoto, algoritmos |
+| 11 | [17.1 Ética profesional](../curriculum/modulos/17-01-etica-profesional/README.md) | Principios, consentimiento, confidencialidad, límites, registros, investigación |
+| 12 | [12.3 Salud ocupacional y ergonomía](../curriculum/modulos/12-03-salud-ocupacional-y-ergonomia/README.md) | Factores humanos, carga, turnos, riesgos psicosociales, accidentes, retorno laboral *(en preparación)* |
+| 13 | [12.4 Desarrollo organizacional y consultoría](../curriculum/modulos/12-04-desarrollo-organizacional-y-consultoria/README.md) | Diagnóstico, clima, diseño de intervenciones, facilitación, coaching, ética *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

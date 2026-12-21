@@ -10,7 +10,7 @@ import re
 import comun as c
 import figuras as f
 from docs_figuras import FIGURAS
-from rutas_def import RUTAS
+from rutas_def import EXTRA, RUTAS
 
 NIVEL_ICONO = {"ROBUSTA": "🟢", "CONSISTENTE": "🔵", "EMERGENTE": "🟡", "EN-DEBATE": "🟠", "HISTÓRICA": "🟤",
                "PSEUDOCIENCIA": "🔴", "PRÁCTICA-PROFESIONAL": "🟣", "MARCO-NORMATIVO": "⚫"}
@@ -18,14 +18,23 @@ FUERA = {"data/ESPECIFICACION.md"}
 MARCA_I, MARCA_F = "<!-- cabecera:inicio -->", "<!-- cabecera:fin -->"
 
 
+def cifras():
+    bs = c.programa()
+    ms = c.modulos(bs)
+    return str(len(bs)), str(len(ms)), c.num(sum(len(m["clases"]) for m in ms))
+
+
+B, M, N = cifras()
+
+
 def cabecera(ruta, titulo):
     r = lambda d: c.rel(d, ruta)
     chip = lambda a, b, col, d: f"[![{a}](https://img.shields.io/badge/{a}-{b}-{col}?style=flat-square)]({r(d)})"
     return "\n".join([
         MARCA_I, '<div align="center">', "", f"# {titulo}", "",
-        f"**{c.NOMBRE} · 60 partes · 1.200 clases**", "",
-        " ".join([chip("versión", c.VERSION, "e67e22", "CHANGELOG.md"), chip("clases", "1.200", "1d4ed8", "curriculum/INDEX.md"),
-                  chip("partes", "60", "7c3aed", "curriculum/INDEX.md"), chip("contenido", "CC%20BY--NC--SA%204.0", "3fb950", "LICENSE-CONTENT.md")]), "",
+        f"**{c.NOMBRE} · {B} bloques · {M} módulos · {N} clases**", "",
+        " ".join([chip("versión", c.VERSION, "e67e22", "CHANGELOG.md"), chip("clases", N, "1d4ed8", "curriculum/INDEX.md"),
+                  chip("módulos", M, "7c3aed", "curriculum/INDEX.md"), chip("contenido", "CC%20BY--NC--SA%204.0", "3fb950", "LICENSE-CONTENT.md")]), "",
         " · ".join(f"[{t}]({r(d)})" for t, d in [("🏠 Inicio", "README.md"), ("📋 Clases", "curriculum/INDEX.md"), ("🧭 Rutas", "rutas/README.md"),
                                                ("📖 Docs", "docs/README.md"), ("📚 Glosario", "glosario/README.md"), ("❓ FAQ", "docs/PREGUNTAS_FRECUENTES.md")]),
         "", "</div>", "", "---", MARCA_F, ""])
@@ -65,27 +74,26 @@ def referencia(x, marcar):
 
 
 def revisada(p):
-    """La parte ya pasó por la comprobación de referencias (al menos una está marcada)."""
+    """El módulo ya pasó por la comprobación de referencias (al menos una está marcada)."""
     return any(x.get("verificada") for x in p["fuentes"])
 
 
-def clase(p, cl, todas):
-    ruta, n = cl["ruta"], cl["num"]
+def clase(m, cl, ant, sig):
+    p, ruta = m["datos"], cl["ruta"]
     r = lambda d: c.rel(d, ruta)
-    ant = todas[n - 2] if n > 1 else None
-    sig = todas[n] if n < len(todas) else None
-    letra, bn, *_ = c.bloque_de(p["parte"])
+    b = m["bloque"]
     nav = " · ".join(x for x in [
         f"[← {ant['id']}]({r(ant['ruta'])})" if ant else "",
-        f"[⬆ Parte {p['parte']:02d}]({r(p['dir'] + '/README.md')})", f"[📘 Bloque {letra}]({r(f'curriculum/bloques/{letra}.md')})",
+        f"[⬆ Módulo {m['code']}]({r(m['dir'] + '/README.md')})", f"[📘 Bloque {b['num']}]({r(b['pagina'])})",
         f"[{sig['id']} →]({r(sig['ruta'])})" if sig else ""] if x)
+    previo = ant if ant and ant["ruta"].startswith(m["dir"] + "/") else None
     k = [t for t, _ in cl["conceptos"]]
     ficha = f"assets/clases/{cl['id']}.svg"
-    c.escribir(ficha, f.mapa_clase(p, cl))
+    c.escribir(ficha, f.mapa_clase(m, cl))
     preg = "\n\n".join(f"**{i}. {q}**" for i, (q, _) in enumerate(cl["autoevaluacion"], 1))
     resp = "\n".join(f"{i}. {a}" for i, (_, a) in enumerate(cl["autoevaluacion"], 1))
     fuentes = lambda tipos: lista(referencia(x, revisada(p)) for x in p["fuentes"] if x["tipo"].split()[0] in tipos)
-    prim = fuentes({"primaria"}) or "- Sin fuente primaria asignada a esta parte: pendiente de verificación."
+    prim = fuentes({"primaria"}) or "- Sin fuente primaria asignada a este módulo: pendiente de verificación."
     otras = fuentes({"revisión", "metaanálisis", "manual", "guía"}) or "- Pendiente de verificación."
     politica = f"[política de fuentes]({r('fuentes/POLITICA_DE_FUENTES.md')})"
     if revisada(p):
@@ -96,7 +104,7 @@ def clase(p, cl, todas):
         aviso = (f"Referencias de partida **por verificar** según la {politica}. Estado de la clase: guía de estudio desarrollada; "
                  "faltan el análisis de estudio clásico e investigación contemporánea con cita verificada y la revisión experta.")
     cuerpo = f"""
-**Parte {p['parte']:02d} · {p['nombre']}** · clase {(n - 1) % 20 + 1}/20 · {NIVEL_ICONO[cl['nivel']]} `{cl['nivel']}`
+**Módulo {m['code']} · {m['nombre']}** · clase {cl['pos']}/{len(m['clases'])} · {NIVEL_ICONO[cl['nivel']]} `{cl['nivel']}`
 
 {nav}
 
@@ -115,7 +123,7 @@ Al terminar la clase podrás:
 3. Valorar qué apoya y qué limita lo que se afirma sobre este tema.
 4. Aplicarlo en el ejercicio de la clase y justificar tu decisión.
 
-**Prerrequisitos:** {f"[clase {ant['id']} · {ant['titulo']}]({r(ant['ruta'])})" if ant else "ninguno: es el punto de partida del programa."}
+**Prerrequisitos:** {f"[clase {previo['id']} · {previo['titulo']}]({r(previo['ruta'])})" if previo else "ninguno dentro del módulo."}
 
 ## 📖 Desarrollo
 
@@ -137,7 +145,7 @@ Al terminar la clase podrás:
 |---|---|
 | {c.celda(cl['evidencia_favor'])} | {c.celda(cl['limites'])} |
 
-**Debate de fondo de la parte:** {p['debate_central']}
+**Debate de fondo del módulo:** {p['debate_central']}
 
 ## 🗂️ Caso desarrollado
 
@@ -177,7 +185,7 @@ Al terminar la clase podrás:
 | Aplicación | 30% | el ejercicio produce el entregable pedido |
 | Límites | 20% | indicas qué no puede concluirse y qué requiere un profesional |
 
-## 📚 Fuentes de la parte
+## 📚 Fuentes del módulo
 
 **Primarias**
 
@@ -193,7 +201,7 @@ Al terminar la clase podrás:
 
 - **Anterior:** {f"[{ant['id']} · {ant['titulo']}]({r(ant['ruta'])})" if ant else "—"}
 - **Siguiente:** {f"[{sig['id']} · {sig['titulo']}]({r(sig['ruta'])})" if sig else "—"}
-- **Parte:** [{p['nombre']}]({r(p['dir'] + '/README.md')})
+- **Módulo:** [{m['nombre']}]({r(m['dir'] + '/README.md')})
 
 ## 🛡️ Límites profesionales y seguridad
 
@@ -204,152 +212,99 @@ Este contenido sirve para estudiar. No permite diagnosticar, tratar ni evaluar a
     pagina(ruta, f"Clase {cl['id']} — {cl['titulo']}", cuerpo)
 
 
-def parte(p, ps):
-    n, ruta = p["parte"], p["dir"] + "/README.md"
+def modulo(m, todos):
+    ruta = m["dir"] + "/README.md"
     r = lambda d: c.rel(d, ruta)
-    letra, bn, *_ = c.bloque_de(n)
-    c.escribir(f"assets/partes/{n:02d}.svg", f.cabecera_parte(p))
-    c.escribir(f"assets/partes/{n:02d}-recorrido.svg", f.recorrido(p))
+    b, p = m["bloque"], m["datos"]
+    i = todos.index(m)
+    c.escribir(f"assets/modulos/{m['code']}.svg", f.cabecera_modulo(m))
+    c.escribir(f"assets/modulos/{m['code']}-recorrido.svg", f.recorrido(m))
     nav = " · ".join(x for x in [
-        f"[← Parte {n - 1:02d}]({r(ps[n - 2]['dir'] + '/README.md')})" if n > 1 else "",
-        f"[📘 Bloque {letra}]({r(f'curriculum/bloques/{letra}.md')})", f"[📋 Índice]({r('curriculum/INDEX.md')})",
-        f"[Parte {n + 1:02d} →]({r(ps[n]['dir'] + '/README.md')})" if n < 60 else ""] if x)
-    lab, caso = p["laboratorio"], p["caso"]
+        f"[← Módulo {todos[i - 1]['code']}]({r(todos[i - 1]['dir'] + '/README.md')})" if i else "",
+        f"[📘 Bloque {b['num']}]({r(b['pagina'])})", f"[📋 Índice]({r('curriculum/INDEX.md')})",
+        f"[Módulo {todos[i + 1]['code']} →]({r(todos[i + 1]['dir'] + '/README.md')})" if i + 1 < len(todos) else ""] if x)
     clases = "\n".join(
-        f"- **[{cl['id']} · {cl['titulo']}]({cl['id']}.md)** {NIVEL_ICONO[cl['nivel']]} — {cl['pregunta']}" for cl in p["clases"])
-    glos = "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} |" for g in p["glosario"])
-    marcar = revisada(p)
-    tabla = "| Autor | Año | Obra | Tipo |" + (" Referencia |" if marcar else "") + "\n|---|---:|---|---|" + ("---|" if marcar else "") + "\n"
-    tabla += "\n".join(f"| {c.celda(x['autor'])} | {x['anio']} | *{c.celda(x['titulo'])}* | {x['tipo']} |"
-                       + (f" {estado(x)} |" if marcar else "") for x in p["fuentes"])
-    titulo_fuentes = "Fuentes de partida" + ("" if marcar else " (por verificar)")
-    pagina(ruta, f"Parte {n:02d} · {p['nombre']}", f"""
-![Parte {n:02d}]({r(f'assets/partes/{n:02d}.svg')})
-
-**Bloque {letra} · {bn}** · 20 clases · {p['clases'][0]['id']}–{p['clases'][-1]['id']}
-
-{nav}
-
-## 🎯 Objetivo
-
-{p['objetivo']}
-
-## 📖 De qué trata
-
-""" + "\n\n".join(p["de_que_trata"]) + f"""
-
-![Recorrido de las clases]({r(f'assets/partes/{n:02d}-recorrido.svg')})
-
-## 🧭 Por qué está en ese lugar
-
-{p['por_que_aqui']}
-
-## 🧰 Antes de empezar
-
-{p['antes_de_empezar']}
-
-## 🔎 Clase por clase
-
-{clases}
-
-## ⚖️ Debate central
-
-{p['debate_central']}
-
-## ⚠️ Errores frecuentes
-
-{lista(p['errores_frecuentes'])}
-
-## 🧪 Laboratorio: {lab['titulo']}
-
-{lab['proposito']}
-
-""" + "\n".join(f"{i}. {s}" for i, s in enumerate(lab["pasos"], 1)) + f"""
-
-**Entregable:** {lab['entregable']}
-
-## 🗂️ Caso de la parte: {caso['titulo']}
-
-> **FICTICIO.** {caso['situacion']}
-
-**Análisis.** {caso['analisis']}
-
-**Contracaso.** {caso['contracaso']}
-
-## 📚 Glosario de la parte
-
-| Término | Definición técnica | En palabras simples |
-|---|---|---|
-{glos}
-
-## 🏛️ {titulo_fuentes}
-
-{tabla}
-
-{nav}
-""")
+        f"- **[{cl['id']} · {cl['titulo']}]({cl['pos']:02d}.md)** {NIVEL_ICONO[cl['nivel']]} — {cl['pregunta']}" if cl["escrita"]
+        else f"- {cl['id']} · {cl['titulo']} — *por redactar*" for cl in m["clases"])
+    cuerpo = (f"![Módulo {m['code']}]({r(f'assets/modulos/{m['code']}.svg')})\n\n**Bloque {b['num']} · {b['nombre']}** · {len(m['clases'])} clases\n\n{nav}\n\n"
+              f"## 📌 Contenido\n\n{m['contenido']}.\n\n")
+    if p:
+        cuerpo += (f"## 🎯 Objetivo\n\n{p['objetivo']}\n\n## 📖 De qué trata\n\n" + "\n\n".join(p["de_que_trata"])
+                   + f"\n\n## 🧭 Por qué está en ese lugar\n\n{p['por_que_aqui']}\n\n## 🧰 Antes de empezar\n\n{p['antes_de_empezar']}\n\n")
+    cuerpo += f"## 🔎 Clase por clase\n\n![Recorrido de las clases]({r(f'assets/modulos/{m['code']}-recorrido.svg')})\n\n{clases}\n"
+    if p:
+        lab, caso, marcar = p["laboratorio"], p["caso"], revisada(p)
+        glos = "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} |" for g in p["glosario"])
+        tabla = "| Autor | Año | Obra | Tipo |" + (" Referencia |" if marcar else "") + "\n|---|---:|---|---|" + ("---|" if marcar else "") + "\n"
+        tabla += "\n".join(f"| {c.celda(x['autor'])} | {x['anio']} | *{c.celda(x['titulo'])}* | {x['tipo']} |"
+                           + (f" {estado(x)} |" if marcar else "") for x in p["fuentes"])
+        cuerpo += (f"\n## ⚖️ Debate central\n\n{p['debate_central']}\n\n## ⚠️ Errores frecuentes\n\n{lista(p['errores_frecuentes'])}\n\n"
+                   f"## 🧪 Laboratorio: {lab['titulo']}\n\n{lab['proposito']}\n\n" + "\n".join(f"{k}. {s}" for k, s in enumerate(lab["pasos"], 1))
+                   + f"\n\n**Entregable:** {lab['entregable']}\n\n## 🗂️ Caso del módulo: {caso['titulo']}\n\n> **FICTICIO.** {caso['situacion']}\n\n"
+                   f"**Análisis.** {caso['analisis']}\n\n**Contracaso.** {caso['contracaso']}\n\n## 📚 Glosario del módulo\n\n"
+                   f"| Término | Definición técnica | En palabras simples |\n|---|---|---|\n{glos}\n\n"
+                   f"## 🏛️ Fuentes de partida{'' if marcar else ' (por verificar)'}\n\n{tabla}\n")
+    else:
+        cuerpo += "\n> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.\n"
+    pagina(ruta, f"Módulo {m['code']} · {m['nombre']}", cuerpo + f"\n{nav}\n")
 
 
-def bloques(ps):
-    filas = []
-    for letra, nombre, rango, _, desc in c.BLOQUES:
-        ruta = f"curriculum/bloques/{letra}.md"
-        sub = [ps[n - 1] for n in rango]
-        c.escribir(f"assets/bloques/{letra}.svg", f.bloque(letra, sub))
-        cuerpo = f"![Bloque {letra}]({c.rel(f'assets/bloques/{letra}.svg', ruta)})\n\n## 📖 De qué trata\n\n{desc}\n\n## 🧱 Partes del bloque\n\n"
-        for p in sub:
-            cuerpo += (f"### [{p['parte']:02d} · {p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n{p['objetivo']}\n\n"
-                       f"**Debate central:** {p['debate_central']}\n\n")
-        cuerpo += "## ✅ Cierre del bloque\n\n" + lista(
-            f"Parte {p['parte']:02d}: {p['laboratorio']['entregable']}" for p in sub)
-        pagina(ruta, f"Bloque {letra} · {nombre}", cuerpo)
-        filas.append(f"| [{letra}](bloques/{letra}.md) | {nombre} | {rango[0]:02d}–{rango[-1]:02d} | {len(rango) * 20} |")
-    return filas
+def tabla_modulos(b, desde):
+    return "| Módulo | Contenido | Clases |\n|---|---|---:|\n" + "\n".join(
+        f"| [{m['code']} {m['nombre']}]({c.rel(m['dir'] + '/README.md', desde)}) | {m['contenido']}{'' if m['datos'] else ' *(en preparación)*'} | {len(m['clases'])} |"
+        for m in b["modulos"])
 
 
-def indice(ps, filas):
+def bloques(bs):
+    for b in bs:
+        ruta = b["pagina"]
+        c.escribir(f"assets/bloques/{b['num']:02d}.svg", f.bloque(b))
+        cuerpo = (f"![Bloque {b['num']}]({c.rel(f'assets/bloques/{b['num']:02d}.svg', ruta)})\n\n## 📖 De qué trata\n\n{b['desc']}\n\n"
+                  f"## 🧱 Módulos del bloque\n\n{tabla_modulos(b, ruta)}\n")
+        pagina(ruta, f"Bloque {b['num']} · {b['nombre']}", cuerpo)
+
+
+def indice(bs):
     ruta = "curriculum/INDEX.md"
-    cuerpo = f"![Mapa de partes](../assets/mapa-partes.svg)\n\n## Bloques\n\n| Bloque | Nombre | Partes | Clases |\n|---|---|---|---:|\n" + "\n".join(filas)
-    cuerpo += "\n\n## Todas las clases\n"
-    for p in ps:
-        cuerpo += (f"\n<details>\n<summary><b>Parte {p['parte']:02d} · {p['nombre']}</b> ({p['clases'][0]['id']}–{p['clases'][-1]['id']})</summary>\n\n"
-                   f"[Abrir guía de la parte]({c.rel(p['dir'] + '/README.md', ruta)})\n\n"
-                   + "\n".join(f"- [{cl['id']} · {cl['titulo']}]({c.rel(cl['ruta'], ruta)})" for cl in p["clases"]) + "\n\n</details>\n")
-    pagina(ruta, "Índice de las 1.200 clases", cuerpo)
-
-    mapa = "![Mapa de partes](../assets/mapa-partes.svg)\n"
-    for p in ps:
-        mapa += (f"\n## Parte {p['parte']:02d} — {p['nombre']}\n\nClases {p['clases'][0]['id']}–{p['clases'][-1]['id']}. {p['objetivo']} "
-                 f"[Guía de la parte]({c.rel(p['dir'] + '/README.md', 'curriculum/mapa_60_partes.md')})\n")
-    pagina("curriculum/mapa_60_partes.md", "Mapa de 60 partes", mapa)
-
+    cuerpo = "![Mapa del programa](../assets/mapa-programa.svg)\n"
     out = io.StringIO()
     w = csv.writer(out, lineterminator="\n")
-    w.writerow(["clase", "parte", "dominio", "titulo", "pregunta", "estado", "evidencia", "archivo"])
-    for p in ps:
-        for cl in p["clases"]:
-            w.writerow([cl["id"], f"{p['parte']:02d}", p["nombre"], cl["titulo"], cl["pregunta"], "GUIA_DESARROLLADA", cl["nivel"], cl["ruta"]])
-    c.escribir("curriculum/manifest_1200.csv", out.getvalue())
+    w.writerow(["clase", "bloque", "modulo", "titulo", "pregunta", "estado", "evidencia", "archivo"])
+    for b in bs:
+        cuerpo += f"\n## [Bloque {b['num']} · {b['nombre']}]({c.rel(b['pagina'], ruta)})\n"
+        for m in b["modulos"]:
+            cuerpo += (f"\n<details>\n<summary><b>{m['code']} {m['nombre']}</b> — {len(m['clases'])} clases</summary>\n\n"
+                       f"[Abrir el módulo]({c.rel(m['dir'] + '/README.md', ruta)})\n\n"
+                       + "\n".join(f"- [{cl['id']} · {cl['titulo']}]({c.rel(cl['ruta'], ruta)})" if cl["escrita"]
+                                    else f"- {cl['id']} · {cl['titulo']} *(por redactar)*" for cl in m["clases"]) + "\n\n</details>\n")
+            for cl in m["clases"]:
+                w.writerow([cl["id"], b["nombre"], m["nombre"], cl["titulo"], cl.get("pregunta", ""),
+                            "GUIA_DESARROLLADA" if cl["escrita"] else "PLANIFICADA", cl.get("nivel", ""), cl["ruta"] or ""])
+    pagina(ruta, "Índice de clases", cuerpo)
+    c.escribir("curriculum/manifest.csv", out.getvalue())
 
 
-def glosario(ps):
+def glosario(bs):
     filas = []
-    for letra, nombre, rango, *_ in c.BLOQUES:
-        ruta = f"glosario/bloque-{letra}.md"
-        terminos = sorted(((g, ps[n - 1]) for n in rango for g in ps[n - 1]["glosario"]), key=lambda t: c.slug(t[0]["termino"]))
-        cuerpo = f"![Bloque {letra}](../assets/bloques/{letra}.svg)\n\n| Término | Definición técnica | En palabras simples | Parte |\n|---|---|---|---|\n"
-        cuerpo += "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} | [{p['parte']:02d}]({c.rel(p['dir'] + '/README.md', ruta)}) |" for g, p in terminos)
-        pagina(ruta, f"Glosario · Bloque {letra} — {nombre}", cuerpo)
-        filas.append(f"| [Bloque {letra}](bloque-{letra}.md) | {nombre} | {len(terminos)} |")
+    for b in bs:
+        nombre = f"bloque-{b['num']:02d}.md"
+        ruta = f"glosario/{nombre}"
+        terminos = sorted(((g, m) for m in b["modulos"] if m["datos"] for g in m["datos"]["glosario"]), key=lambda x: c.slug(x[0]["termino"]))
+        if not terminos:
+            continue
+        cuerpo = f"![Bloque {b['num']}](../assets/bloques/{b['num']:02d}.svg)\n\n| Término | Definición técnica | En palabras simples | Módulo |\n|---|---|---|---|\n"
+        cuerpo += "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} | [{m['code']}]({c.rel(m['dir'] + '/README.md', ruta)}) |" for g, m in terminos)
+        pagina(ruta, f"Glosario · Bloque {b['num']} — {b['nombre']}", cuerpo)
+        filas.append(f"| [Bloque {b['num']}]({nombre}) | {b['nombre']} |")
     pagina("glosario/README.md", "Glosario maestro", """
 ![Cómo usar el glosario](../assets/docs/glosario.svg)
 
-Cada término trae una definición técnica, una versión accesible y la parte donde se estudia. Se organiza por bloque porque un mismo término puede cambiar de sentido según el área.
+Cada término trae una definición técnica, una versión accesible y el módulo donde se estudia. Se organiza por bloque porque un mismo término puede cambiar de sentido según el área. Los módulos en preparación todavía no aportan términos.
 
 ## Glosarios por bloque
 
-| Glosario | Área | Términos |
-|---|---|---:|
+| Glosario | Área |
+|---|---|
 """ + "\n".join(filas) + """
 
 ## Cómo estudiarlo
@@ -362,7 +317,7 @@ Cada término trae una definición técnica, una versión accesible y la parte d
     c.escribir("assets/docs/glosario.svg", f.banda("Cómo usar el glosario", ["Lee la versión simple", "Pasa a la técnica", "Crea un ejemplo", "Crea un contraejemplo", "Repasa"], "Cinco pasos de estudio."))
 
 
-def colecciones(ps):
+def colecciones(bs):
     """Casos, laboratorios y evaluaciones: un documento por bloque y un índice."""
     conf = {
         "casos": ("Casos y contracasos", "Del relato a la conclusión prudente", ["Lee la situación", "Formula hipótesis", "Busca alternativas", "Contrasta con el contracaso", "Declara límites"],
@@ -375,12 +330,17 @@ def colecciones(ps):
     for carpeta, (titulo, diag, pasos, intro) in conf.items():
         c.escribir(f"assets/docs/{carpeta}.svg", f.banda(diag, pasos, diag))
         indice_ = []
-        for letra, nombre, rango, *_ in c.BLOQUES:
-            ruta = f"{carpeta}/bloque-{letra}.md"
+        for b in bs:
+            escritos = [m for m in b["modulos"] if m["datos"]]
+            if not escritos:
+                continue
+            nombre = f"bloque-{b['num']:02d}.md"
+            ruta = f"{carpeta}/{nombre}"
             cuerpo = f"![{diag}](../assets/docs/{carpeta}.svg)\n\n{intro}\n"
-            for n in rango:
-                p = ps[n - 1]
-                cuerpo += f"\n## Parte {n:02d} · [{p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n"
+            for m in escritos:
+                p = m["datos"]
+                escritas = [cl for cl in m["clases"] if cl["escrita"]]
+                cuerpo += f"\n## Módulo {m['code']} · [{m['nombre']}]({c.rel(m['dir'] + '/README.md', ruta)})\n\n"
                 if carpeta == "casos":
                     k = p["caso"]
                     cuerpo += f"### {k['titulo']}\n\n> **FICTICIO.** {k['situacion']}\n\n**Análisis.** {k['analisis']}\n\n**Contracaso.** {k['contracaso']}\n"
@@ -388,162 +348,107 @@ def colecciones(ps):
                     k = p["laboratorio"]
                     cuerpo += f"### {k['titulo']}\n\n{k['proposito']}\n\n" + "\n".join(f"{i}. {s}" for i, s in enumerate(k["pasos"], 1)) + f"\n\n**Entregable:** {k['entregable']}\n"
                 else:
-                    pre = p["clases"][0]["autoevaluacion"][0][0]
-                    cuerpo += (f"| Momento | Actividad |\n|---|---|\n| Diagnóstica | {c.celda(pre)} |\n"
-                               f"| Formativa | Autoevaluaciones de las clases {p['clases'][0]['id']}–{p['clases'][-1]['id']} |\n"
-                               f"| Aplicada | [{c.celda(p['clases'][18]['titulo'])}]({c.rel(p['clases'][18]['ruta'], ruta)}) |\n"
-                               f"| Integradora | [{c.celda(p['clases'][19]['titulo'])}]({c.rel(p['clases'][19]['ruta'], ruta)}) |\n"
+                    cuerpo += (f"| Momento | Actividad |\n|---|---|\n| Diagnóstica | {c.celda(escritas[0]['autoevaluacion'][0][0])} |\n"
+                               f"| Formativa | Autoevaluaciones de las clases del módulo |\n"
+                               f"| Aplicada | [{c.celda(escritas[-2]['titulo'])}]({c.rel(escritas[-2]['ruta'], ruta)}) |\n"
+                               f"| Integradora | [{c.celda(escritas[-1]['titulo'])}]({c.rel(escritas[-1]['ruta'], ruta)}) |\n"
                                f"| Entregable | {c.celda(p['laboratorio']['entregable'])} |\n")
-            pagina(ruta, f"{titulo} · Bloque {letra} — {nombre}", cuerpo)
-            indice_.append(f"| [Bloque {letra}](bloque-{letra}.md) | {nombre} | {len(rango)} |")
-        pagina(f"{carpeta}/README.md", titulo, f"![{diag}](../assets/docs/{carpeta}.svg)\n\n{intro}\n\n## Cómo se organiza\n\nUn documento por bloque, con una sección por cada parte.\n\n| Documento | Área | Partes |\n|---|---|---:|\n" + "\n".join(indice_)
+            pagina(ruta, f"{titulo} · Bloque {b['num']} — {b['nombre']}", cuerpo)
+            indice_.append(f"| [Bloque {b['num']}]({nombre}) | {b['nombre']} |")
+        pagina(f"{carpeta}/README.md", titulo, f"![{diag}](../assets/docs/{carpeta}.svg)\n\n{intro}\n\n## Cómo se organiza\n\nUn documento por bloque, con una sección por cada módulo redactado.\n\n| Documento | Área |\n|---|---|\n" + "\n".join(indice_)
                + "\n\n## Rúbrica común\n\n| Criterio | Peso |\n|---|---:|\n| Comprensión | 25% |\n| Uso de evidencia | 25% |\n| Aplicación | 30% |\n| Límites y ética | 20% |")
 
 
-def rutas(ps):
+def rutas(bs):
+    todos = c.modulos(bs)
+    por_parte = {m["datos"]["parte"]: m for m in todos if m["datos"]}
+    por_nombre = {m["nombre"]: m for m in todos}
     filas = []
     for nombre, para_que, nums, producto in RUTAS:
         s = c.slug(nombre)
-        sub = [ps[n - 1] for n in nums]
+        sub = [por_parte[n] for n in nums] + [por_nombre[x] for x in EXTRA.get(nombre, [])]
         ruta = f"rutas/{s}.md"
         c.escribir(f"assets/rutas/{s}.svg", f.ruta(nombre, sub))
-        cuerpo = (f"![Ruta {nombre}](../assets/rutas/{s}.svg)\n\n## 🎯 Para qué sirve\n\n{para_que}\n\n"
-                  f"**Carga:** {len(nums)} partes · {len(nums) * 20} clases del tronco común (no se duplican).\n\n## 🧭 Recorrido\n\n"
-                  "| Paso | Parte | Qué aporta | Entregable |\n|---:|---|---|---|\n")
-        cuerpo += "\n".join(f"| {i} | [{p['parte']:02d} · {p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)}) | {c.celda(p['objetivo'])} | {c.celda(p['laboratorio']['entregable'])} |" for i, p in enumerate(sub, 1))
+        cuerpo = (f"![Ruta {nombre}](../assets/rutas/{s}.svg)\n\n## 🎯 Para qué sirve\n\n{para_que}\n\n## 🧭 Recorrido\n\n"
+                  "| Paso | Módulo | Contenido |\n|---:|---|---|\n")
+        cuerpo += "\n".join(f"| {i} | [{m['code']} {m['nombre']}]({c.rel(m['dir'] + '/README.md', ruta)}) | {m['contenido']}{'' if m['datos'] else ' *(en preparación)*'} |" for i, m in enumerate(sub, 1))
         cuerpo += (f"\n\n## 🏁 Proyecto final de la ruta\n\n{producto}\n\n## ⚠️ Límite profesional\n\n"
                    "Completar la ruta no habilita para ejercer. Las funciones profesionales exigen título, registro cuando corresponda y supervisión.")
         pagina(ruta, f"Ruta · {nombre}", cuerpo)
-        filas.append(f"| [{nombre}]({s}.md) | {len(nums)} | {len(nums) * 20} |")
-    c.escribir("assets/docs/rutas.svg", f.banda("Cómo elegir una ruta", ["Tronco común: partes 01–03", "Elige tu interés", "Sigue el orden", "Entrega cada laboratorio", "Proyecto final"], "Cinco pasos."))
-    pagina("rutas/README.md", "Rutas de aprendizaje", "![Cómo elegir una ruta](../assets/docs/rutas.svg)\n\nCada ruta referencia partes del tronco común, sin duplicar clases. Todas comienzan por fundamentos, método y estadística.\n\n| Ruta | Partes | Clases |\n|---|---:|---:|\n" + "\n".join(filas)
-           + "\n\n## Ritmo sugerido\n\n| Dedicación | Clases por semana | Una parte |\n|---|---:|---|\n| Ligera | 3 | 7 semanas |\n| Media | 5 | 4 semanas |\n| Intensiva | 10 | 2 semanas |")
+        filas.append(f"| [{nombre}]({s}.md) | {para_que} |")
+    c.escribir("assets/docs/rutas.svg", f.banda("Cómo elegir una ruta", ["Tronco común: método y estadística", "Elige tu interés", "Sigue el orden", "Entrega cada laboratorio", "Proyecto final"], "Cinco pasos."))
+    pagina("rutas/README.md", "Rutas de aprendizaje", "![Cómo elegir una ruta](../assets/docs/rutas.svg)\n\nCada ruta referencia módulos del programa, sin duplicar clases. Todas comienzan por fundamentos, método y estadística.\n\n| Ruta | Para qué sirve |\n|---|---|\n" + "\n".join(filas))
 
 
-def fuentes(ps):
+def fuentes(bs):
     ruta = "fuentes/BIBLIOGRAFIA.md"
     c.escribir("assets/docs/bibliografia.svg", f.banda("Jerarquía de fuentes", ["Fuentes primarias", "Revisiones y metaanálisis", "Guías y organismos", "Manuales académicos"], "Orden de prioridad."))
-    todas = [x for p in ps for x in p["fuentes"]]
-    hechas = sum(bool(x.get("verificada")) for x in todas)
-    cuerpo = ("![Jerarquía](../assets/docs/bibliografia.svg)\n\nObras de partida por parte. "
-              f"**{hechas} de {len(todas)}** referencias están comprobadas (✅, con DOI o URL); las demás siguen **por verificar**. "
+    cuerpo = ("![Jerarquía](../assets/docs/bibliografia.svg)\n\nObras de partida por módulo. ✅ indica una referencia comprobada (con DOI o URL); las demás siguen **por verificar**. "
               "Una referencia comprobada no implica que cada afirmación de las clases esté cotejada con ella.\n")
-    for p in ps:
-        cuerpo += f"\n## Parte {p['parte']:02d} · [{p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n" + lista(
-            f"{referencia(x, False)} — {x['tipo']} — {estado(x)}" for x in p["fuentes"]) + "\n"
+    for m in c.modulos(bs):
+        if m["datos"]:
+            cuerpo += f"\n## {m['code']} · [{m['nombre']}]({c.rel(m['dir'] + '/README.md', ruta)})\n\n" + lista(
+                f"{referencia(x, False)} — {x['tipo']} — {estado(x)}" for x in m["datos"]["fuentes"]) + "\n"
     pagina(ruta, "Bibliografía de partida", cuerpo)
 
 
-def programa(ps):
+def programa(bs):
     ruta = "docs/PROGRAMA.md"
-    cuerpo = ("![Recorrido del programa](../assets/docs/programa.svg)\n\n10 bloques, 60 partes y 1.200 clases. "
-              "Cada parte tiene guía, 20 clases, laboratorio, caso, glosario y fuentes.\n")
-    for letra, nombre, rango, _, desc in c.BLOQUES:
-        cuerpo += f"\n## Bloque {letra} · {nombre}\n\n{desc}\n"
-        for n in rango:
-            p = ps[n - 1]
-            cuerpo += (f"\n### [Parte {n:02d} · {p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n"
-                       f"Clases {p['clases'][0]['id']}–{p['clases'][-1]['id']}. {p['objetivo']}\n\n"
-                       f"- **Por qué aquí:** {p['por_que_aqui']}\n- **Debate central:** {p['debate_central']}\n"
-                       f"- **Entregable:** {p['laboratorio']['entregable']}\n")
+    cuerpo = ("![Recorrido del programa](../assets/docs/programa.svg)\n\nBloques, módulos y títulos de todas las clases. "
+              "Los módulos y clases *por redactar* tienen definido su título y todavía no tienen guía de estudio.\n")
+    for b in bs:
+        cuerpo += f"\n## Bloque {b['num']} · {b['nombre']}\n\n{b['desc']}\n"
+        for m in b["modulos"]:
+            cuerpo += f"\n### [{m['code']} {m['nombre']}]({c.rel(m['dir'] + '/README.md', ruta)})\n\n{m['contenido']}.\n\n"
+            if m["datos"]:
+                cuerpo += f"**Debate central:** {m['datos']['debate_central']}\n\n"
+            cuerpo += "\n".join(f"{cl['pos']}. {cl['titulo']}" + ("" if cl["escrita"] else " *(por redactar)*") for cl in m["clases"]) + "\n"
     pagina(ruta, "Programa académico", cuerpo)
 
 
-def estado_contenido(ps):
+def estado_contenido(bs):
     ruta = "docs/ESTADO.md"
-    todas = [x for p in ps for x in p["fuentes"]]
-    hechas = sum(bool(x.get("verificada")) for x in todas)
-    niveles = collections.Counter(cl["nivel"] for p in ps for cl in p["clases"])
+    ms = c.modulos(bs)
     cuerpo = ("![Del borrador a la clase completa](../assets/docs/estado.svg)\n\nEsta página se calcula desde los datos al construir.\n\n"
-              "## Resumen\n\n| Aspecto | Avance |\n|---|---|\n| Guías de clase desarrolladas | 1.200 de 1.200 |\n"
-              f"| Referencias comprobadas | {hechas} de {len(todas)} |\n| Clases con afirmaciones cotejadas | 0 de 1.200 |\n"
-              "| Clases con revisión experta | 0 de 1.200 |\n| Clases completas (30 puntos) | 0 de 1.200 |\n\n"
-              "## Etiquetas de evidencia (provisionales)\n\n| Etiqueta | Clases |\n|---|---:|\n"
-              + "\n".join(f"| {NIVEL_ICONO[k]} {k} | {niveles[k]} |" for k in NIVEL_ICONO)
-              + "\n\n## Referencias por parte\n\n| Parte | Nombre | Comprobadas |\n|---:|---|---:|\n"
-              + "\n".join(f"| {p['parte']:02d} | [{p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)}) | "
-                          f"{sum(bool(x.get('verificada')) for x in p['fuentes'])} de {len(p['fuentes'])} |" for p in ps)
-              + "\n\nUna referencia comprobada no implica que las clases estén cotejadas: ver el [estándar de clase](ESTANDAR_CLASE.md).")
+              "## Qué significa hoy cada cosa\n\n- Los módulos **redactados** tienen guías de clase escritas con asistencia de IA, sin revisión experta.\n"
+              "- Las clases **por redactar** solo tienen título.\n- Ninguna clase tiene sus afirmaciones cotejadas una por una.\n"
+              "- Las etiquetas de evidencia son provisionales.\n\n## Estado por módulo\n\n| Módulo | Nombre | Clases redactadas | Referencias comprobadas |\n|---|---|---|---|\n")
+    for m in ms:
+        if m["datos"]:
+            pendientes = any(not cl["escrita"] for cl in m["clases"])
+            refs = sum(bool(x.get("verificada")) for x in m["datos"]["fuentes"])
+            clases_ = "En parte" if pendientes else "Sí"
+            refs_ = "Sí" if refs == len(m["datos"]["fuentes"]) else ("En parte" if refs else "No")
+        else:
+            clases_, refs_ = "No", "—"
+        cuerpo += f"| {m['code']} | [{m['nombre']}]({c.rel(m['dir'] + '/README.md', ruta)}) | {clases_} | {refs_} |\n"
     pagina(ruta, "Estado del contenido", cuerpo)
 
 
-def leer_propuesta(ps):
-    """data/pauta_propuesta.txt → [(bloque, [módulo])]. Cada módulo: nombre, parte o None y clases nuevas."""
-    bloques_ = []
-    for linea in (c.RAIZ / "data" / "pauta_propuesta.txt").read_text(encoding="utf-8").splitlines():
-        if linea.startswith("## "):
-            bloques_.append((linea[3:].strip(), []))
-        elif "|" in linea and not linea.startswith("#"):
-            clave, titulos = linea.split("|", 1)
-            nuevas = [x.strip() for x in titulos.split(";") if x.strip()]
-            clave = clave.strip()
-            if clave.startswith("+"):
-                nombre = clave[1:].strip()
-                nuevas += [f"Laboratorio: {nombre}", f"Evaluación aplicada: {nombre}", f"Integración: {nombre}"]
-                bloques_[-1][1].append((nombre, None, nuevas))
-            else:
-                parte_ = ps[int(clave) - 1]
-                bloques_[-1][1].append((parte_["nombre"], parte_, nuevas))
-    vistas = [m[1]["parte"] for _, ms in bloques_ for m in ms if m[1]]
-    assert sorted(vistas) == list(range(1, 61)), "la pauta debe incluir cada parte actual una sola vez"
-    return bloques_
+ETAPAS = [("I · Fundamentos", "Qué es la psicología y cómo produce conocimiento.", (1, 2)),
+          ("II · Bases y procesos", "De qué está hecha la conducta y cómo funciona la mente.", (3, 4)),
+          ("III · La persona y los otros", "Cómo cambia, en qué se diferencia y cómo convive.", (5, 6)),
+          ("IV · Evaluación y clínica", "Medir, comprender el malestar e intervenir.", (7, 8, 9)),
+          ("V · Ámbitos de aplicación", "La disciplina puesta a trabajar.", (10, 11, 12, 13, 14, 15, 16)),
+          ("VI · Profesión e integración", "Ejercer con ética y unir lo aprendido.", (17,))]
 
 
-def pauta(ps):
-    """Pauta del curso (solo títulos) y resumen por bloque y módulo en el README."""
-    prop = leer_propuesta(ps)
-    hoy = lambda m: len(m[1]["clases"]) if m[1] else 0
-    total = lambda m: hoy(m) + len(m[2])
-    mods = [m for _, ms in prop for m in ms]
-    tam = [total(m) for m in mods]
-    resumen = (f"| | Hoy | Propuesta |\n|---|---:|---:|\n| Bloques | {len(c.BLOQUES)} | {len(prop)} |\n"
-               f"| Módulos | {len(ps)} | {len(mods)} |\n| Clases | {c.num(sum(map(hoy, mods)))} | {c.num(sum(tam))} |\n"
-               f"| Clases por módulo | 20 en todos | de {min(tam)} a {max(tam)} |")
-    tabla = "| Bloque propuesto | Módulos | Clases hoy | Clases propuestas |\n|---|---:|---:|---:|\n" + "\n".join(
-        f"| {i}. {n} | {len(ms)} | {c.num(sum(map(hoy, ms)))} | **{c.num(sum(map(total, ms)))}** |" for i, (n, ms) in enumerate(prop, 1))
-
-    def modulos(i, ms, desde):
-        filas = "\n".join(
-            f"| {i}.{j} | " + (f"[{m[0]}]({c.rel(m[1]['dir'] + '/README.md', desde)})" if m[1] else f"{m[0]} 🆕")
-            + f" | {hoy(m) or '—'} | {total(m)} |" for j, m in enumerate(ms, 1))
-        return "| N.º | Módulo | Hoy | Propuesta |\n|---|---|---:|---:|\n" + filas
-
-    contenido = {}
-    for linea in (c.RAIZ / "data" / "pauta_contenidos.txt").read_text(encoding="utf-8").splitlines():
-        if linea and not linea.startswith("#"):
-            clave, visible, texto_ = linea.split("|")
-            contenido[clave] = (visible, texto_)
-
-    def ficha(m):
-        visible, texto_ = contenido[f"{m[1]['parte']:02d}" if m[1] else m[0]]
-        return (visible or m[0]) + ("" if m[1] else " 🆕"), texto_
-
-    detalle = ""
-    for i, (n, ms) in enumerate(prop, 1):
-        detalle += f"\n### Bloque {i} · {n} ({sum(map(total, ms))} clases)\n\n| Módulo | Contenido | Clases |\n|---|---|---:|\n"
-        detalle += "".join(f"| **{i}.{j} {ficha(m)[0]}** | {ficha(m)[1]} | {total(m)} |\n" for j, m in enumerate(ms, 1))
-
-    ruta = "docs/PAUTA.md"
-    cuerpo = ("![Pauta del curso](../assets/docs/pauta.svg)\n\nBloques, módulos y títulos de clase, **sin desarrollar**. "
-              "Es una **propuesta** para afinar antes de redactar: el contenido publicado sigue organizado en 10 bloques y 60 partes. "
-              "Se edita en `data/pauta_propuesta.txt`. 🆕 marca lo que todavía no existe.\n\n"
-              f"{resumen}\n\n## Bloques\n\n{tabla}\n")
-    for i, (n, ms) in enumerate(prop, 1):
-        cuerpo += f"\n## Bloque {i} · {n}\n\n{modulos(i, ms, ruta)}\n"
-        for j, (nombre, parte_, nuevas) in enumerate(ms, 1):
-            actuales = [cl["titulo"] for cl in parte_["clases"]] if parte_ else []
-            lineas = [f"{k}. {x}" for k, x in enumerate(actuales, 1)]
-            lineas += [f"{k}. 🆕 {x}" for k, x in enumerate(nuevas, len(actuales) + 1)]
-            cuerpo += (f"\n<details>\n<summary><b>Módulo {i}.{j} · {nombre}</b> — {len(lineas)} clases</summary>\n\n"
-                       + "\n".join(lineas) + "\n\n</details>\n")
-    pagina(ruta, "Pauta del curso", cuerpo)
-
-    readme = c.RAIZ / "README.md"
-    t = readme.read_text(encoding="utf-8")
-    ini, fin = "<!-- pauta:inicio -->", "<!-- pauta:fin -->"
+def readme(bs):
+    """Escribe en el README el programa: etapas, bloques y módulos."""
+    ruta = c.RAIZ / "README.md"
+    t = ruta.read_text(encoding="utf-8")
+    ini, fin = "<!-- programa:inicio -->", "<!-- programa:fin -->"
     antes, resto = t.split(ini)
     despues = resto.split(fin)[1]
-    readme.write_text(antes + ini + "\n" + resumen + "\n" + detalle + "\n" + fin + despues, encoding="utf-8")
+    cuerpo = ""
+    for etapa, para, nums in ETAPAS:
+        cuerpo += f"\n### Etapa {etapa}\n\n{para}\n"
+        for n in nums:
+            b = bs[n - 1]
+            filas = "\n".join(f"| {m['code']} | [{m['nombre']}]({m['dir']}/README.md){'' if m['datos'] else ' 📝'} | {m['contenido']} | {len(m['clases'])} |"
+                              for m in b["modulos"])
+            cuerpo += f"\n#### Bloque {n} · [{b['nombre']}]({b['pagina']})\n\n| | Módulo | Qué se estudia | Clases |\n|---|---|---|---:|\n{filas}\n"
+    ruta.write_text(antes + ini + "\n" + cuerpo + "\n" + fin + despues, encoding="utf-8")
 
 
 def estaticos():
@@ -565,28 +470,33 @@ def estaticos():
 
 
 def main():
-    ps = c.partes()
-    todas = [cl for p in ps for cl in p["clases"]]
-    c.escribir("assets/portada.svg", f.portada(ps))
-    c.escribir("assets/mapa-partes.svg", f.mapa_partes(ps))
+    bs = c.programa()
+    mods = c.modulos(bs)
+    escritas = [(m, cl) for m in mods for cl in m["clases"] if cl["escrita"]]
+    for carpeta in ["curriculum", "assets/clases", "assets/modulos", "assets/bloques", "glosario", "casos", "laboratorios", "evaluaciones"]:
+        for viejo in (c.RAIZ / carpeta).rglob("*"):
+            if viejo.is_file():
+                viejo.unlink()
+    c.escribir("assets/portada.svg", f.portada(bs))
+    c.escribir("assets/mapa-programa.svg", f.mapa_programa(bs))
     c.escribir("assets/flujo-clase.svg", f.flujo())
-    c.escribir("assets/evidencia.svg", f.escala_evidencia(collections.Counter(cl["nivel"] for cl in todas)))
-    for p in ps:
-        parte(p, ps)
-        for cl in p["clases"]:
-            clase(p, cl, todas)
-    filas = bloques(ps)
-    indice(ps, filas)
-    glosario(ps)
-    colecciones(ps)
-    rutas(ps)
-    fuentes(ps)
-    programa(ps)
-    estado_contenido(ps)
-    pauta(ps)
+    c.escribir("assets/evidencia.svg", f.escala_evidencia(collections.Counter(cl["nivel"] for _, cl in escritas)))
+    for m in mods:
+        modulo(m, mods)
+    for i, (m, cl) in enumerate(escritas):
+        clase(m, cl, escritas[i - 1][1] if i else None, escritas[i + 1][1] if i + 1 < len(escritas) else None)
+    bloques(bs)
+    indice(bs)
+    glosario(bs)
+    colecciones(bs)
+    rutas(bs)
+    fuentes(bs)
+    programa(bs)
+    estado_contenido(bs)
+    readme(bs)
     for nombre, (titulo, pasos) in FIGURAS.items():
         c.escribir(f"assets/docs/{nombre}.svg", f.banda(titulo, pasos, f"{titulo}: " + ", ".join(pasos)))
-    print(f"{len(ps)} partes, {len(todas)} clases, {estaticos()} documentos estáticos")
+    print(f"{len(bs)} bloques, {len(mods)} módulos, {sum(len(m['clases']) for m in mods)} clases ({len(escritas)} redactadas), {estaticos()} documentos estáticos")
 
 
 if __name__ == "__main__":

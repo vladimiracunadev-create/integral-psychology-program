@@ -4,9 +4,9 @@
 
 # Guía de contribución
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📖 Docs](docs/README.md) · [📚 Glosario](glosario/README.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -19,11 +19,12 @@
 
 ## Qué se necesita más
 
-1. Comprobar referencias de las partes 01–25 y 34–60.
-2. Cotejar afirmaciones de las clases con el texto de sus fuentes.
-3. Revisión especializada por área.
-4. Estudios clásicos e investigación contemporánea con cita.
-5. Ejemplos con contexto latinoamericano.
+1. Comprobar las referencias de los módulos pendientes (ver [estado](docs/ESTADO.md)).
+2. Redactar los módulos en preparación.
+3. Cotejar afirmaciones de las clases con el texto de sus fuentes.
+4. Revisión especializada por área.
+5. Estudios clásicos e investigación contemporánea con cita.
+6. Ejemplos con contexto latinoamericano.
 
 ## Flujo
 

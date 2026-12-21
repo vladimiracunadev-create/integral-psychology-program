@@ -1,0 +1,51 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 6.8 · Psicología de la familia
+
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../../INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../../INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../../README.md) · [📋 Clases](../../INDEX.md) · [🧭 Rutas](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [📚 Glosario](../../../glosario/README.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 6.8](../../../assets/modulos/6.8.svg)
+
+**Bloque 6 · Personalidad, relaciones y psicología social** · 13 clases
+
+[← Módulo 6.7](../06-07-psicologia-de-la-religion-y-la-espiritualidad/README.md) · [📘 Bloque 6](../../bloques/06-personalidad-relaciones-y-psicologia-social.md) · [📋 Índice](../../INDEX.md) · [Módulo 6.9 →](../06-09-psicologia-de-genero/README.md)
+
+## 📌 Contenido
+
+Sistema familiar, diversidad, parentalidad, separación, cuidados, violencia, migración.
+
+## 🔎 Clase por clase
+
+![Recorrido de las clases](../../../assets/modulos/6.8-recorrido.svg)
+
+- 06.08.01 · La familia como sistema y como institución — *por redactar*
+- 06.08.02 · Diversidad de familias — *por redactar*
+- 06.08.03 · Ciclo familiar — *por redactar*
+- 06.08.04 · Parentalidad y estilos — *por redactar*
+- 06.08.05 · Coparentalidad — *por redactar*
+- 06.08.06 · Separación y familias ensambladas — *por redactar*
+- 06.08.07 · Cuidados y género — *por redactar*
+- 06.08.08 · Violencia intrafamiliar — *por redactar*
+- 06.08.09 · Familia y migración — *por redactar*
+- 06.08.10 · Políticas de apoyo — *por redactar*
+- 06.08.11 · Laboratorio: Psicología de la familia — *por redactar*
+- 06.08.12 · Evaluación aplicada: Psicología de la familia — *por redactar*
+- 06.08.13 · Integración: Psicología de la familia — *por redactar*
+
+> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+
+[← Módulo 6.7](../06-07-psicologia-de-la-religion-y-la-espiritualidad/README.md) · [📘 Bloque 6](../../bloques/06-personalidad-relaciones-y-psicologia-social.md) · [📋 Índice](../../INDEX.md) · [Módulo 6.9 →](../06-09-psicologia-de-genero/README.md)
+
+---
+
+<sub>Material educativo. No reemplaza una carrera, habilitación profesional, supervisión ni atención clínica. [Seguridad y ayuda](../../../docs/SEGURIDAD_Y_LIMITES.md) · [Política de fuentes](../../../fuentes/POLITICA_DE_FUENTES.md)</sub>

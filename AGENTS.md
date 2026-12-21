@@ -4,9 +4,9 @@
 
 # Instrucciones para agentes
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](rutas/README.md) · [📖 Docs](docs/README.md) · [📚 Glosario](glosario/README.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,7 +20,7 @@
 ## Reglas
 
 - Sigue el [prompt maestro](docs/PROMPT_MAESTRO.md).
-- El contenido se edita en `data/partes/`, nunca en los archivos generados.
+- El programa se define en `data/programa.txt` y las clases en `data/partes/`; nunca se editan los archivos generados.
 - No inventes referencias ni marques nada como verificado sin haberlo leído.
 - No añadas métodos de autolesión, dosis, ítems de tests ni técnicas de coerción.
 - La documentación se actualiza completa, de principio a fin, cuando un cambio la afecta.

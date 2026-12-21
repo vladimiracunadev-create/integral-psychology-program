@@ -4,9 +4,9 @@
 
 # Preguntas frecuentes
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -25,8 +25,8 @@ No. No otorga título, registro ni habilitación.
 ### ¿Cuesta algo?
 No. Es un repositorio abierto.
 
-### ¿Las 1.200 clases están terminadas?
-Están desarrolladas como **guías de estudio**. Falta cotejar cada afirmación, añadir estudio clásico e investigación contemporánea con cita y la revisión experta. Ver el [estado](ESTADO.md).
+### ¿Están todas las clases escritas?
+No. Parte de los módulos tiene guías de estudio y el resto solo títulos. Las guías escritas no tienen revisión experta. Ver el [estado](ESTADO.md).
 
 ### ¿Quién escribió el contenido?
 Se redactó con asistencia de IA a partir del mapa curricular. Por eso se declara como no verificado mientras no se revise.
@@ -40,10 +40,10 @@ No como fuente de un hecho. Úsalo para orientarte y cita la fuente original que
 ## Sobre el estudio
 
 ### ¿En qué orden estudio?
-Partes 01–03 primero; después una [ruta](../rutas/README.md).
+Bloques 1 y 2 primero; después sigue el orden o una [ruta](../rutas/README.md).
 
-### ¿Tengo que hacer las 1.200 clases?
-No. Cada ruta selecciona las partes pertinentes.
+### ¿Tengo que hacer todas las clases?
+No. Cada ruta selecciona los módulos pertinentes.
 
 ### ¿Hay certificados?
 No. Las evaluaciones son para tu propio control o para un docente.

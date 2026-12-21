@@ -3,9 +3,9 @@
 
 # Ruta · Salud
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](README.md) · [📖 Docs](../docs/README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,23 +20,23 @@
 
 Relacionar conducta, enfermedad, dolor y adherencia.
 
-**Carga:** 11 partes · 220 clases del tronco común (no se duplican).
-
 ## 🧭 Recorrido
 
-| Paso | Parte | Qué aporta | Entregable |
-|---:|---|---|---|
-| 1 | [01 · Fundamentos de la Psicología](../curriculum/partes/01-fundamentos-de-la-psicologia/README.md) | Comprender qué estudia la psicología, cómo se constituyó como disciplina, qué supuestos separan a sus escuelas y qué distingue el ejercicio profesional responsable de la opinión sobre la conducta. | Ficha de una página con la afirmación reformulada, su supuesto teórico, el criterio de refutación, la evidencia consultada y un veredicto argumentado. |
-| 2 | [02 · Método científico](../curriculum/partes/02-metodo-cientifico/README.md) | Diseñar y leer críticamente estudios psicológicos, distinguir descripción, asociación y causalidad, ponderar la solidez de la evidencia y aplicar prácticas de ciencia abierta. | Protocolo de dos o tres páginas con hipótesis, diseño, materiales, asignación, análisis previsto, amenazas a la validez y consentimiento. |
-| 3 | [03 · Estadística psicológica](../curriculum/partes/03-estadistica-psicologica/README.md) | Describir, modelar e interpretar datos psicológicos con honestidad sobre la incertidumbre, comprendiendo qué responde y qué no responde cada análisis, y documentándolo de forma reproducible. | Carpeta con datos ficticios, diccionario, guion de análisis, dos gráficos y un informe de una página. |
-| 4 | [04 · Bases biológicas I](../curriculum/partes/04-bases-biologicas-i/README.md) | Explicar cómo las neuronas, la glía, los sistemas nerviosos y el sistema endocrino participan en la conducta y la experiencia, sin caer en reduccionismos ni neuromitos. | Diagrama rotulado de una página con leyenda, grado de certeza por conexión y un párrafo sobre lo que el modelo deja fuera. |
-| 5 | [12 · Emoción y motivación](../curriculum/partes/12-emocion-y-motivacion/README.md) | Comprender qué son las emociones y los motivos, cómo se regulan y cómo se relacionan con metas y hábitos, contrastando teorías y evitando recetas sin respaldo. | Bitácora de dos semanas con definición, plan, gráfico, explicaciones alternativas y una reflexión sobre la aceptabilidad del cambio. |
-| 6 | [22 · Evaluación psicológica I](../curriculum/partes/22-evaluacion-psicologica-i/README.md) | Planificar evaluaciones éticas basadas en preguntas claras, y usar entrevista, observación y evaluación conductual integrando fuentes con conciencia de sus sesgos y límites. | Carpeta con plan, guion, registros, matriz de convergencias y discrepancias e informe breve de máximo dos páginas. |
-| 7 | [27 · Psicopatología IV](../curriculum/partes/27-psicopatologia-iv/README.md) | Comprender los problemas de alimentación, sueño, consumo de sustancias y adicciones conductuales, integrando mecanismos biológicos, psicológicos y sociales, con criterios de seguridad, derivación médica y trato sin estigma. | Informe de dos páginas con registro, gráfico de horarios, análisis funcional y criterios de derivación. |
-| 8 | [29 · Intervención I](../curriculum/partes/29-intervencion-i/README.md) | Aprender los fundamentos comunes de la intervención psicológica: alianza terapéutica, formulación colaborativa, acuerdo de objetivos, práctica basada en evidencia, seguimiento de resultados, ética y cierre del proceso. | Guion anotado, objetivos acordados y autoevaluación con dos habilidades a mejorar. |
-| 9 | [30 · Intervención II](../curriculum/partes/30-intervencion-ii/README.md) | Dominar los principios y procedimientos de las intervenciones conductuales y cognitivo-conductuales, desde el análisis funcional hasta la prevención de recaídas, evaluando críticamente su evidencia y aplicándolos con consentimiento y respeto. | Informe con gráfico de línea base e intervención, análisis funcional y reflexión crítica. |
-| 10 | [39 · Psicología de la salud](../curriculum/partes/39-psicologia-de-la-salud/README.md) | Explicar cómo procesos conductuales, psicológicos y sociales se relacionan con la salud y la enfermedad, y diseñar apoyos evaluables para conducta, dolor y adherencia. | Plan de dos páginas con análisis COM-B, técnicas justificadas, registro, indicadores y consideraciones de equidad. |
-| 11 | [51 · Psicología positiva](../curriculum/partes/51-psicologia-positiva/README.md) | Examinar el bienestar, las fortalezas y la resiliencia con sus teorías, medidas e intervenciones, valorando la magnitud real de la evidencia y las críticas conceptuales, culturales y éticas. | Gráfico de tres semanas, registro de contexto y un texto de una página sobre lo que puede y no puede concluirse. |
+| Paso | Módulo | Contenido |
+|---:|---|---|
+| 1 | [1.1 Fundamentos de la psicología](../curriculum/modulos/01-01-fundamentos-de-la-psicologia/README.md) | Objeto de estudio, corrientes (psicoanálisis, conductismo, Gestalt, humanismo, cognitiva, biológica), ciencia y pseudociencia, profesión |
+| 2 | [2.2 Método científico](../curriculum/modulos/02-02-metodo-cientifico/README.md) | Preguntas e hipótesis, muestreo, observación, encuestas, experimentos, cuasiexperimentos, replicación |
+| 3 | [2.3 Estadística psicológica](../curriculum/modulos/02-03-estadistica-psicologica/README.md) | Descriptivos, probabilidad, intervalos, pruebas de hipótesis, efectos, ANOVA, regresión, multinivel, bayesiana |
+| 4 | [3.1 Neurona y sistema nervioso](../curriculum/modulos/03-01-neurona-y-sistema-nervioso/README.md) | Neurona, sinapsis, neurotransmisores, anatomía, corteza, sistema endocrino, plasticidad |
+| 5 | [4.9 Emoción y motivación](../curriculum/modulos/04-09-emocion-y-motivacion/README.md) | Teorías de la emoción, regulación, pulsiones, necesidades, metas, hábitos |
+| 6 | [7.3 Entrevista y observación](../curriculum/modulos/07-03-entrevista-y-observacion/README.md) | Encargo, consentimiento, entrevistas, estado mental, riesgo, observación, juicio clínico |
+| 7 | [8.5 Alimentación, sueño y consumo](../curriculum/modulos/08-05-alimentacion-sueno-y-consumo/README.md) | Trastornos alimentarios, insomnio y otros del sueño, sustancias, juego |
+| 8 | [9.1 Proceso psicoterapéutico](../curriculum/modulos/09-01-proceso-psicoterapeutico/README.md) | Evidencia, encuadre, primera entrevista, alianza, objetivos, resultados, riesgo y cierre |
+| 9 | [9.3 Terapias conductuales y cognitivas](../curriculum/modulos/09-03-terapias-conductuales-y-cognitivas/README.md) | Análisis funcional, activación, exposición, habilidades, modelo cognitivo, esquemas, recaídas |
+| 10 | [10.1 Psicología de la salud](../curriculum/modulos/10-01-psicologia-de-la-salud/README.md) | Modelo biopsicosocial, estrés, conductas de salud, adherencia, dolor, enfermedad crónica |
+| 11 | [10.7 Psicología positiva y bienestar](../curriculum/modulos/10-07-psicologia-positiva-y-bienestar/README.md) | Bienestar, emociones positivas, sentido, fortalezas, resiliencia, críticas |
+| 12 | [10.3 Psicooncología y cuidados paliativos](../curriculum/modulos/10-03-psicooncologia-y-cuidados-paliativos/README.md) | Diagnóstico, malas noticias, malestar, dolor, familias, final de la vida, equipos *(en preparación)* |
+| 13 | [10.2 Psicología hospitalaria e interconsulta](../curriculum/modulos/10-02-psicologia-hospitalaria-e-interconsulta/README.md) | Rol en el hospital, procedimientos, cardiovascular, diabetes, trasplante, cuidados intensivos *(en preparación)* |
 
 ## 🏁 Proyecto final de la ruta
 

@@ -4,9 +4,9 @@
 
 # Guía del estudiante
 
-**Integral Psychology Program · 60 partes · 1.200 clases**
+**Integral Psychology Program · 17 bloques · 101 módulos · 1.895 clases**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![partes](https://img.shields.io/badge/partes-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.895-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-101-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../rutas/README.md) · [📖 Docs](README.md) · [📚 Glosario](../glosario/README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
@@ -34,12 +34,12 @@
 - Revisa la marca de cada fuente: ✅ referencia comprobada, ⏳ pendiente.
 - Anota una duda que la clase no resuelva.
 
-## Cómo estudiar una parte
+## Cómo estudiar un módulo
 
-1. Lee la guía de la parte: objetivo, prerrequisitos y debate central.
-2. Recorre las 20 clases en orden; las tres últimas integran lo anterior.
+1. Lee la guía del módulo: contenido, objetivo y debate central.
+2. Recorre las clases en orden.
 3. Haz el laboratorio y discute el caso y su contracaso.
-4. Repasa el glosario de la parte.
+4. Repasa el glosario del módulo.
 
 ## Portafolio
 
@@ -52,7 +52,7 @@ Guarda en una carpeta tus respuestas iniciales, entregables y notas de repaso. C
 | Mismo día | Resumen de cinco líneas |
 | 7 días | Autoevaluación sin mirar |
 | 30 días | Explicar la idea a otra persona |
-| Fin de parte | Laboratorio y caso |
+| Fin de módulo | Laboratorio y caso |
 
 ## Errores comunes
 

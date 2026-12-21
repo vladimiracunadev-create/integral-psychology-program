@@ -19,3 +19,20 @@ RUTAS = [
     ("Gerontología", "Comprender envejecimiento, cognición y bienestar en la vejez.", B + [9, 14, 15, 28, 39, 40, 51], "Plan de acompañamiento para una persona mayor ficticia y su entorno."),
     ("Psicología computacional e IA", "Modelar la mente y evaluar la relación humano-IA.", B + [10, 46, 47, 48, 49, 50, 59], "Evaluación de riesgos de un asistente conversacional ficticio."),
 ]
+
+# Módulos sin redactar que se suman a cada ruta, por nombre.
+EXTRA = {
+    "Clínica": ["Conducta suicida y prevención", "Adicciones", "Psicoterapia de grupo", "Psicodiagnóstico y formulación", "Práctica profesional y supervisión"],
+    "Neuropsicología": ["Rehabilitación neuropsicológica", "Psicofarmacología para psicólogos", "Psicofisiología"],
+    "Cognitiva y experimental": ["Juicio y toma de decisiones", "Psicolingüística", "Análisis de datos con R y Python"],
+    "Desarrollo": ["Psicología de la adolescencia", "Psicogerontología", "Psicopatología infantil y adolescente"],
+    "Educacional": ["Orientación vocacional y de carrera", "Psicología de la educación superior", "Neurodiversidad y discapacidad"],
+    "Organizacional y RR. HH.": ["Salud ocupacional y ergonomía", "Desarrollo organizacional y consultoría"],
+    "Social": ["Psicología de género", "Psicología política y de la paz", "Psicología de la familia"],
+    "Forense y jurídica": ["Psicología criminológica", "Protección de la niñez y justicia"],
+    "Salud": ["Psicooncología y cuidados paliativos", "Psicología hospitalaria e interconsulta"],
+    "Comunitaria": ["Salud mental y políticas públicas", "Pueblos indígenas e interculturalidad en salud"],
+    "Investigación y psicometría": ["Investigación cualitativa", "Lectura y escritura científica", "Análisis de datos con R y Python"],
+    "Crisis y emergencias": ["Conducta suicida y prevención"],
+    "Gerontología": ["Psicogerontología"],
+}
