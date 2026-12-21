@@ -1,0 +1,1025 @@
+{
+"parte": 13,
+"nombre": "Desarrollo I",
+"objetivo": "Explicar cómo cambian el cuerpo, la cognición, el lenguaje y la vida socioemocional desde la concepción hasta el final de la niñez, distinguiendo regularidades, variación individual y contexto, y evaluando la calidad de la evidencia que sostiene cada afirmación.",
+"de_que_trata": [
+"Esta parte recorre el primer tramo del ciclo vital: desarrollo prenatal, nacimiento, primera infancia, edad preescolar y escolar. Se estudian los cambios físicos y cerebrales junto con la percepción, el movimiento, el pensamiento, el lenguaje y las relaciones. La idea que organiza el recorrido es que el desarrollo surge de transacciones continuas entre un organismo que madura y un ambiente que responde, sin que ninguna de las dos partes actúe sola ni determine por completo el resultado.",
+"Se presentan las grandes teorías, como las de Piaget, Vygotsky y Bronfenbrenner, y los enfoques actuales de sistemas dinámicos, núcleos de conocimiento y aprendizaje estadístico. También se examina cómo se investiga a quienes todavía no hablan: habituación, preferencia visual y registro de la mirada. Cada método permite ciertas inferencias y bloquea otras, por lo que interpretar bien un hallazgo infantil exige preguntar qué conducta se midió realmente y qué se supuso a partir de ella.",
+"La parte insiste en tres cautelas. Los hitos describen rangos amplios y no calendarios exactos. Las asociaciones entre experiencias tempranas y resultados posteriores son probabilísticas y están mezcladas con factores genéticos y socioeconómicos. Y buena parte de la investigación proviene de poblaciones estrechas. Con esas cautelas, se practica la observación respetuosa, la lectura crítica de consejos de crianza y la decisión prudente sobre cuándo una preocupación merece una evaluación profesional."
+],
+"por_que_aqui": "Requiere método científico, bases biológicas, percepción, aprendizaje, memoria, lenguaje y emoción. Integra esos procesos en el tiempo y prepara el estudio de la adolescencia y la adultez, el apego, la personalidad, la psicopatología del neurodesarrollo y la psicología educacional. Aporta además el marco temporal que esas materias suelen dar por supuesto.",
+"antes_de_empezar": "Repasa correlación y causalidad, diseños longitudinales, plasticidad neuronal y los tipos de aprendizaje. Conviene tener presente que observar a niñas y niños reales exige consentimiento de sus cuidadores, asentimiento y resguardo de datos; los ejercicios usan casos ficticios. Anota tus creencias previas sobre crianza para revisarlas al final.",
+"debate_central": "La discusión principal es cómo se combinan preparación biológica y experiencia. Las posturas nativistas atribuyen a los bebés conocimientos básicos sobre objetos, números o agentes, apoyándose en tiempos de mirada. Las constructivistas y de sistemas dinámicos sostienen que esas respuestas pueden explicarse por percepción, atención y aprendizaje temprano. Además, se discute cuánto pesan los primeros años frente a la plasticidad posterior. No se resuelve eligiendo un bando, sino precisando qué capacidad, a qué edad y con qué medida.",
+"errores_frecuentes": [
+"Tratar la edad media de un hito como un plazo obligatorio y alarmarse ante variaciones normales.",
+"Atribuir a la crianza toda diferencia entre niños sin considerar herencia compartida y efectos del niño sobre los adultos.",
+"Suponer que los primeros tres años fijan de manera irreversible el destino de una persona.",
+"Interpretar una mirada más larga de un bebé como prueba directa de razonamiento o comprensión.",
+"Usar una lista de señales de internet como si fuera un diagnóstico del desarrollo."
+],
+"glosario": [
+{
+"termino": "Teratógeno",
+"tecnica": "Agente que puede causar alteraciones del desarrollo embrionario o fetal según momento, exposición y susceptibilidad.",
+"simple": "Algo que puede dañar al bebé durante el embarazo."
+},
+{
+"termino": "Período sensible",
+"tecnica": "Intervalo en que un sistema es especialmente susceptible a ciertas experiencias, sin excluir cambios posteriores.",
+"simple": "Una etapa en que aprender algo resulta más fácil."
+},
+{
+"termino": "Habituación",
+"tecnica": "Disminución de la respuesta ante un estímulo repetido, usada para inferir discriminación al presentar uno nuevo.",
+"simple": "El bebé se aburre de lo repetido y mira más lo distinto."
+},
+{
+"termino": "Permanencia del objeto",
+"tecnica": "Representación de que los objetos continúan existiendo cuando no se perciben.",
+"simple": "Saber que algo sigue ahí aunque no se vea."
+},
+{
+"termino": "Zona de desarrollo próximo",
+"tecnica": "Distancia entre el desempeño autónomo y el que se logra con ayuda de alguien más experto.",
+"simple": "Lo que casi se puede hacer solo."
+},
+{
+"termino": "Andamiaje",
+"tecnica": "Apoyo ajustado y temporal que se retira conforme aumenta la competencia del aprendiz.",
+"simple": "Ayuda justa que luego se quita."
+},
+{
+"termino": "Atención conjunta",
+"tecnica": "Coordinación de la atención entre dos personas respecto de un tercer objeto o suceso, con conciencia mutua.",
+"simple": "Mirar juntos algo sabiendo que ambos lo miran."
+},
+{
+"termino": "Teoría de la mente",
+"tecnica": "Capacidad de atribuir estados mentales propios y ajenos para explicar y predecir la conducta.",
+"simple": "Entender que otros piensan cosas distintas."
+},
+{
+"termino": "Funciones ejecutivas",
+"tecnica": "Procesos de control como inhibición, actualización de la memoria de trabajo y flexibilidad.",
+"simple": "Lo que permite frenar, recordar instrucciones y cambiar de plan."
+},
+{
+"termino": "Trayectoria del desarrollo",
+"tecnica": "Patrón de cambio de una característica a lo largo del tiempo en una persona o grupo.",
+"simple": "El camino que sigue un cambio con los años."
+}
+],
+"laboratorio": {
+"titulo": "Mapa de observación de una escena de juego ficticia",
+"proposito": "Practicar la separación entre conducta observable, inferencia y explicación alternativa.",
+"pasos": [
+"Lee un guion ficticio de diez minutos de juego entre una niña de cuatro años y un adulto.",
+"Define cinco categorías de conducta observables, como turnos, señalamientos, peticiones de ayuda, habla privada y cambios de actividad.",
+"Codifica el guion por intervalos de un minuto sin interpretar intenciones.",
+"Pide a otra persona, o repite tú tras un día, que codifique de nuevo y compara desacuerdos.",
+"Redacta dos inferencias posibles y una explicación alternativa para cada una.",
+"Señala qué información de contexto, cultura y salud faltaría antes de concluir algo."
+],
+"entregable": "Planilla de codificación y una nota de una página con acuerdos, desacuerdos, inferencias y límites."
+},
+"caso": {
+"titulo": "Las primeras palabras de Tomás",
+"situacion": "Caso ficticio. Tomás tiene veinte meses y usa unas pocas palabras, mientras su prima de la misma edad forma combinaciones. Su familia habla dos idiomas en casa. La abuela asegura que los niños bilingües siempre hablan tarde y aconseja dejar uno de los idiomas. La madre, preocupada, busca listas en internet y observa que Tomás señala para mostrar, sigue órdenes sencillas, juega a alimentar un muñeco y responde cuando lo llaman, aunque se frustra cuando no logra hacerse entender. El padre propone esperar unos meses.",
+"analisis": "El vocabulario debe contarse en ambos idiomas y compararse con rangos, no con una prima. El bilingüismo no causa por sí mismo un trastorno del lenguaje, por lo que abandonar un idioma no está justificado. La comprensión, el señalamiento comunicativo y el juego simbólico son señales favorables, pero no descartan dificultades. Lo prudente es consultar para revisar audición y lenguaje, y sostener interacciones ricas en la lengua que cada adulto domina mejor. Conviene además explicar a la abuela por qué su consejo no se sostiene, sin desautorizarla.",
+"contracaso": "Si Tomás hubiera dejado de usar palabras que ya decía, no respondiera a sonidos y no mostrara objetos a otros, la conducta esperar y ver sería inadecuada: la pérdida de habilidades justifica una evaluación pronta. En ese escenario habría que acudir al pediatra sin aguardar al siguiente control, explicar cuándo comenzó el cambio y pedir revisión auditiva y del desarrollo."
+},
+"fuentes": [
+{
+"autor": "Piaget, J.",
+"anio": 1936,
+"titulo": "La naissance de l'intelligence chez l'enfant",
+"tipo": "primaria"
+},
+{
+"autor": "Vygotsky, L. S.",
+"anio": 1978,
+"titulo": "Mind in Society",
+"tipo": "primaria"
+},
+{
+"autor": "Bronfenbrenner, U.",
+"anio": 1979,
+"titulo": "The Ecology of Human Development",
+"tipo": "primaria"
+},
+{
+"autor": "Shonkoff, J. P. y Phillips, D. A. (eds.)",
+"anio": 2000,
+"titulo": "From Neurons to Neighborhoods",
+"tipo": "revisión"
+},
+{
+"autor": "Thelen, E. y Smith, L. B.",
+"anio": 1994,
+"titulo": "A Dynamic Systems Approach to the Development of Cognition and Action",
+"tipo": "primaria"
+}
+],
+"clases": [
+{
+"titulo": "Qué significa desarrollarse a lo largo del tiempo",
+"pregunta": "¿Cómo se distingue un cambio del desarrollo de una simple fluctuación?",
+"explicacion": "La psicología del desarrollo estudia cambios relativamente sistemáticos y la estabilidad a lo largo de la vida. Se comparan visiones de cambio continuo y por etapas, maduración y aprendizaje, y trayectorias comunes frente a diferencias individuales. El modelo transaccional de Sameroff describe influencias recíprocas entre niño y entorno, y la teoría bioecológica de Bronfenbrenner sitúa esas influencias en sistemas anidados: familia, escuela, comunidad, instituciones y momento histórico. Baltes añadió que el desarrollo implica ganancias y pérdidas en todas las edades.",
+"contexto": "Durante el siglo veinte se pasó de describir normas por edad, como hizo Gesell, a explicar procesos de cambio en contextos concretos y a lo largo de toda la vida.",
+"conceptos": [
+[
+"Continuidad",
+"Cambio gradual en la cantidad o eficiencia de una capacidad."
+],
+[
+"Discontinuidad",
+"Reorganización cualitativa que distingue formas de funcionar."
+],
+[
+"Transacción",
+"Influencia mutua y repetida entre persona y ambiente."
+],
+[
+"Multicausalidad",
+"Varios factores que contribuyen conjuntamente a un resultado."
+]
+],
+"evidencia_favor": "Los estudios longitudinales muestran que riesgos acumulados predicen mejor las dificultades que un factor aislado, y que un mismo antecedente conduce a resultados diversos según apoyos y contexto.",
+"limites": "Los modelos amplios son difíciles de falsar porque casi todo influye en todo. Para ser útiles deben concretarse en hipótesis sobre procesos, momentos y medidas específicas que puedan fallar.",
+"caso": "Ficticio: Elena, de seis años, lee menos que sus compañeros. El equipo revisa visión, asistencia, idioma del hogar, método de enseñanza y apoyo familiar antes de atribuirlo a una sola causa.",
+"practica": "Dibuja un mapa bioecológico de un niño ficticio con al menos dos factores por sistema y marca con flechas tres influencias que sean claramente recíprocas.",
+"mito": "El desarrollo es un reloj interno que avanza igual en cualquier ambiente.",
+"correccion": "La maduración abre posibilidades, pero el ritmo y la forma de muchas capacidades dependen de oportunidades, salud y relaciones.",
+"autoevaluacion": [
+[
+"¿Qué aporta el modelo transaccional?",
+"Muestra que el niño modifica al ambiente y el ambiente al niño, de modo repetido."
+],
+[
+"¿Por qué una sola medición no describe una trayectoria?",
+"Una trayectoria requiere al menos varias observaciones ordenadas en el tiempo."
+],
+[
+"¿Qué significa que haya ganancias y pérdidas?",
+"Que en cada edad algunas capacidades mejoran mientras otras se especializan o declinan."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Cómo investigar el cambio sin confundirlo con la generación",
+"pregunta": "¿Qué diseño permite atribuir una diferencia a la edad?",
+"explicacion": "Los diseños transversales comparan grupos de distinta edad en un mismo momento; los longitudinales siguen a las mismas personas; los secuenciales, propuestos por Schaie, combinan varias cohortes medidas repetidamente. Edad, cohorte y período están enredados: una diferencia puede deberse a madurar, haber nacido en otra época o medir durante un suceso particular. También importan la deserción selectiva, los efectos de práctica y la equivalencia de medida, es decir, que una prueba evalúe lo mismo a distintas edades.",
+"contexto": "Los grandes seguimientos iniciados en la primera mitad del siglo veinte revelaron el valor de observar a las mismas personas y también cuán costoso y frágil resulta hacerlo.",
+"conceptos": [
+[
+"Cohorte",
+"Grupo que comparte un período de nacimiento o una experiencia histórica."
+],
+[
+"Deserción selectiva",
+"Abandono no aleatorio que altera quiénes quedan en el estudio."
+],
+[
+"Invarianza",
+"Equivalencia de lo que mide un instrumento entre grupos o momentos."
+],
+[
+"Diseño secuencial",
+"Combinación de comparaciones entre cohortes y seguimientos en el tiempo."
+]
+],
+"evidencia_favor": "Cohortes de nacimiento como la de Dunedin, en Nueva Zelanda, han permitido ordenar temporalmente antecedentes y resultados y estudiar trayectorias que un corte transversal no puede ver.",
+"limites": "Seguir en el tiempo no convierte una asociación en causal. Persisten confusores, el muestreo de un solo lugar limita la generalización y los instrumentos envejecen durante el propio estudio.",
+"caso": "Ficticio: un informe afirma que la paciencia aumenta con los años porque compara hoy a niños de cinco y diez. Darío pregunta si ambos grupos tuvieron las mismas experiencias preescolares.",
+"practica": "Diseña en una tabla un estudio secuencial con tres cohortes y tres mediciones, e indica qué comparación informa sobre edad, cuál sobre cohorte y qué sigue confundido.",
+"mito": "Un estudio longitudinal demuestra causas porque respeta el orden temporal.",
+"correccion": "El orden temporal es necesario pero no suficiente; terceras variables pueden explicar tanto el antecedente como el resultado.",
+"autoevaluacion": [
+[
+"¿Qué confunde un diseño transversal?",
+"Las diferencias de edad con diferencias de cohorte."
+],
+[
+"¿Por qué importa la deserción?",
+"Si quienes abandonan difieren de quienes siguen, las trayectorias observadas se sesgan."
+],
+[
+"¿Qué es la invarianza de medida?",
+"Que una puntuación signifique lo mismo en las edades comparadas."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Del cigoto al feto: el desarrollo antes de nacer",
+"pregunta": "¿Qué cambia en cada período prenatal y por qué importa el momento?",
+"explicacion": "Se distinguen el período germinal, hasta la implantación; el embrionario, en el que se forman los principales órganos y el tubo neural; y el fetal, de crecimiento y maduración funcional. En el sistema nervioso se suceden neurogénesis, migración, diferenciación y el inicio de la sinaptogénesis. Hacia el final de la gestación el feto responde a sonidos y muestra ciclos de actividad. El momento de una alteración influye en qué sistemas resultan más vulnerables.",
+"contexto": "La embriología descriptiva y, más tarde, la ecografía obstétrica, difundida desde los años sesenta y setenta, permitieron observar el comportamiento fetal y abandonar la imagen de un organismo pasivo antes del nacimiento.",
+"conceptos": [
+[
+"Período embrionario",
+"Fase de formación de las principales estructuras, aproximadamente de la tercera a la octava semana."
+],
+[
+"Tubo neural",
+"Estructura embrionaria que origina el encéfalo y la médula espinal."
+],
+[
+"Migración neuronal",
+"Desplazamiento de neuronas jóvenes hasta su posición final."
+],
+[
+"Viabilidad",
+"Posibilidad de sobrevivir fuera del útero, dependiente de madurez y cuidados."
+]
+],
+"evidencia_favor": "La observación ecográfica documenta movimientos y respuestas fetales organizadas, y los estudios con recién nacidos sugieren cierta familiaridad con sonidos oídos durante el final de la gestación.",
+"limites": "Que un feto responda a un sonido no implica que aprenda contenidos. No hay base para afirmar que estimularlo con música o lecciones aumente la inteligencia posterior.",
+"caso": "Ficticio: una pareja compra un dispositivo que promete bebés más inteligentes si escuchan música en el útero. Leonor, psicóloga, les explica qué muestran realmente los estudios y qué no. Les ofrece disfrutar la música por gusto, sin expectativas sobre el futuro del niño.",
+"practica": "Construye una línea de tiempo prenatal con los tres períodos, dos procesos neurales y una precaución general de salud para cada tramo, sin incluir dosis.",
+"mito": "Ponerle música clásica al feto lo vuelve más inteligente.",
+"correccion": "No existe evidencia sólida de ese beneficio; responder a sonidos no equivale a mejorar capacidades cognitivas.",
+"autoevaluacion": [
+[
+"¿Cuándo se forman principalmente los órganos?",
+"Durante el período embrionario."
+],
+[
+"¿Qué es la migración neuronal?",
+"El traslado de las neuronas desde donde nacen hasta su destino."
+],
+[
+"¿Por qué importa el momento de una exposición?",
+"Porque cada sistema es más vulnerable mientras se está formando."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Riesgos y protecciones del embarazo sin culpabilizar",
+"pregunta": "¿Cómo se comunica un riesgo prenatal de forma rigurosa y respetuosa?",
+"explicacion": "Se revisan teratógenos como alcohol, tabaco, ciertos fármacos, infecciones y contaminantes, además de la nutrición, el control prenatal y el estrés. El efecto depende de cantidad, momento, duración, susceptibilidad y combinación de exposiciones. La exposición prenatal al alcohol puede producir un espectro de dificultades, y no se conoce una cantidad segura. El ácido fólico reduce el riesgo de defectos del tubo neural. La comunicación debe evitar culpa individual y reconocer barreras sociales.",
+"contexto": "La tragedia de la talidomida, a comienzos de los años sesenta, mostró que la placenta no protege de todo y transformó la regulación de medicamentos.",
+"conceptos": [
+[
+"Ventana de vulnerabilidad",
+"Momento en que un sistema en formación es más susceptible."
+],
+[
+"Relación dosis-respuesta",
+"Variación del riesgo según la cantidad de exposición."
+],
+[
+"Espectro alcohólico fetal",
+"Conjunto de alteraciones asociadas a la exposición prenatal al alcohol."
+],
+[
+"Factor protector",
+"Condición que reduce la probabilidad de un resultado adverso."
+]
+],
+"evidencia_favor": "La relación causal de la talidomida y del alcohol con alteraciones del desarrollo, y el beneficio preventivo del ácido fólico, cuentan con evidencia epidemiológica y experimental amplia.",
+"limites": "Los efectos del estrés materno son más difíciles de aislar, porque se mezclan con pobreza, genética y crianza posterior. Asociaciones pequeñas suelen presentarse como destinos inevitables.",
+"caso": "Ficticio: Pilar, embarazada, llora porque leyó que su ansiedad dañará a su hijo. El profesional matiza la evidencia, valora su malestar y la conecta con apoyo y control prenatal. Acuerdan revisar juntas, en el siguiente control, cómo ha dormido y cómo se siente.",
+"practica": "Redacta un folleto breve sobre un riesgo prenatal en lenguaje claro, con lo que se sabe, lo incierto, dónde pedir ayuda y ninguna frase culpabilizadora.",
+"mito": "Cualquier momento de estrés en el embarazo daña irreversiblemente al bebé.",
+"correccion": "El estrés cotidiano es común; la evidencia sobre estrés intenso o crónico es asociativa y el desarrollo posterior también importa.",
+"autoevaluacion": [
+[
+"¿De qué depende el efecto de un teratógeno?",
+"De cantidad, momento, duración y susceptibilidad, entre otros factores."
+],
+[
+"¿Qué mostró la talidomida?",
+"Que un fármaco tomado en el embarazo puede causar malformaciones graves."
+],
+[
+"¿Por qué evitar mensajes de culpa?",
+"Porque dificultan pedir ayuda e ignoran condiciones que la persona no controla."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Nacimiento, prematuridad y el repertorio del recién nacido",
+"pregunta": "¿Con qué capacidades llega un bebé y cómo afecta nacer antes de tiempo?",
+"explicacion": "El recién nacido presenta reflejos como succión, prensión y Moro, estados de alerta cambiantes, preferencia por configuraciones semejantes a rostros y sensibilidad a la voz. La puntuación de Apgar resume el estado físico inmediato, no predice inteligencia. La prematuridad y el bajo peso aumentan riesgos en grado variable, mayores cuanto más temprano el nacimiento. El contacto piel con piel o método canguro, la lactancia cuando es posible y el apoyo familiar forman parte del cuidado.",
+"contexto": "Virginia Apgar propuso su escala en los años cincuenta. Después, Brazelton mostró que la conducta neonatal es organizada y distinta entre bebés desde el inicio.",
+"conceptos": [
+[
+"Reflejo neonatal",
+"Respuesta automática presente al nacer, que cambia al madurar el sistema nervioso."
+],
+[
+"Edad corregida",
+"Edad calculada desde la fecha probable de parto en niños prematuros."
+],
+[
+"Estado de alerta",
+"Nivel de activación que condiciona la respuesta del recién nacido."
+],
+[
+"Método canguro",
+"Contacto piel con piel sostenido como parte del cuidado neonatal."
+]
+],
+"evidencia_favor": "Ensayos y revisiones sistemáticas sobre método canguro en recién nacidos de bajo peso muestran menor mortalidad e infecciones, sobre todo donde los recursos hospitalarios son limitados.",
+"limites": "La prematuridad no determina un resultado: muchos niños se desarrollan sin dificultades importantes. El vínculo no depende de un instante único tras el parto, pese a afirmaciones populares.",
+"caso": "Ficticio: Mateo nació dos meses antes. A los seis meses de edad cronológica su madre se preocupa; la pediatra valora sus hitos usando la edad corregida. Explica a la familia que seguirá observando el progreso en los próximos controles.",
+"practica": "Calcula en tres ejemplos ficticios la edad corregida y explica en una frase por qué cambia la interpretación de un hito motor. Añade una advertencia sobre cuándo conviene consultar de todos modos al pediatra.",
+"mito": "Si no hay contacto en la primera hora, el vínculo queda dañado para siempre.",
+"correccion": "El vínculo se construye en interacciones repetidas durante meses; el contacto temprano es valioso pero no una oportunidad única.",
+"autoevaluacion": [
+[
+"¿Para qué sirve el Apgar?",
+"Para valorar rápidamente el estado físico al nacer y decidir apoyo inmediato."
+],
+[
+"¿Qué es la edad corregida?",
+"La edad contada desde la fecha esperada de parto."
+],
+[
+"¿La prematuridad condena a dificultades?",
+"No; aumenta probabilidades en distinto grado, con resultados muy variables."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Un cerebro que crece, se conecta y se poda",
+"pregunta": "¿Qué significa realmente la plasticidad en la infancia?",
+"explicacion": "Tras el nacimiento continúan la sinaptogénesis, la poda y la mielinización, con calendarios distintos según la región. Greenough distinguió procesos expectantes de experiencia, que requieren estímulos típicos de la especie, como la luz, y dependientes de experiencia, propios de cada historia, como aprender a tocar un instrumento. El trabajo de Hubel y Wiesel con privación visual ilustra períodos sensibles. El Proyecto de Intervención Temprana de Bucarest estudió los efectos de la institucionalización frente al acogimiento.",
+"contexto": "La neurociencia del desarrollo pasó de contar neuronas a examinar cómo la experiencia esculpe circuitos, con modelos animales, seguimientos de niños con privación sensorial o social y, más tarde, neuroimagen infantil.",
+"conceptos": [
+[
+"Poda sináptica",
+"Eliminación selectiva de conexiones durante la maduración."
+],
+[
+"Mielinización",
+"Recubrimiento de axones que acelera la transmisión."
+],
+[
+"Expectante de experiencia",
+"Desarrollo que requiere estímulos normalmente disponibles."
+],
+[
+"Dependiente de experiencia",
+"Cambio ligado a aprendizajes particulares de cada persona."
+]
+],
+"evidencia_favor": "El estudio aleatorizado de Bucarest halló mejores resultados en varios dominios para niños trasladados a familias de acogida, especialmente cuando el traslado fue temprano. La restauración visual temprana en cataratas congénitas apoya también la existencia de períodos sensibles.",
+"limites": "La privación extrema no equivale a no comprar juguetes especiales. No hay base para programas de enriquecimiento intensivo que prometen aprovechar una ventana que se cierra a los tres años.",
+"caso": "Ficticio: un centro anuncia tarjetas para bebés porque más sinapsis significa más talento. Nicolás analiza la publicidad y explica que la poda forma parte del desarrollo normal. Recomienda conversar, jugar y dormir bien antes que comprar materiales costosos.",
+"practica": "Revisa un anuncio ficticio de estimulación temprana y separa en tres columnas afirmaciones respaldadas, extrapoladas y sin sustento, con una razón para cada una y el dato que haría falta para comprobar las extrapoladas.",
+"mito": "Todo lo importante del cerebro se decide antes de los tres años.",
+"correccion": "Hay períodos sensibles tempranos para algunas funciones, pero la plasticidad y el aprendizaje continúan durante toda la vida.",
+"autoevaluacion": [
+[
+"¿La poda es una pérdida dañina?",
+"No; es un refinamiento normal de los circuitos."
+],
+[
+"Da un ejemplo de proceso expectante.",
+"La maduración visual, que necesita exposición a luz y patrones."
+],
+[
+"¿Qué permite concluir el estudio de Bucarest?",
+"Que la privación institucional daña y que el cuidado familiar temprano ayuda."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Moverse para explorar: postura, alcance y marcha",
+"pregunta": "¿Las habilidades motoras solo maduran o también se aprenden?",
+"explicacion": "El desarrollo motor avanza en control postural, alcance, prensión, gateo y marcha, con amplias diferencias de orden y momento. Gesell lo atribuyó principalmente a la maduración. Thelen, desde los sistemas dinámicos, mostró que el cambio emerge de la interacción entre fuerza, peso, equilibrio, motivación y tarea. Adolph documentó que los bebés aprenden a percibir pendientes y obstáculos con la práctica en cada postura. Cada nueva movilidad transforma las oportunidades sociales y cognitivas.",
+"contexto": "El paso de las tablas normativas a experimentos con pequeñas modificaciones, como sumergir las piernas en agua, cambió la explicación de la desaparición del reflejo de marcha.",
+"conceptos": [
+[
+"Sistema dinámico",
+"Conjunto de componentes cuya interacción produce patrones nuevos."
+],
+[
+"Motricidad fina",
+"Control de movimientos precisos, sobre todo de manos y dedos."
+],
+[
+"Affordance",
+"Posibilidad de acción que el ambiente ofrece a un cuerpo concreto."
+],
+[
+"Variabilidad motora",
+"Diversidad de intentos que permite descubrir soluciones eficaces."
+]
+],
+"evidencia_favor": "Experimentos de Thelen mostraron que la respuesta de marcha cambia al alterar el peso de las piernas, lo que no encaja con una explicación puramente madurativa cortical.",
+"limites": "Los sistemas dinámicos describen bien tareas motoras, pero es más difícil derivar predicciones precisas para dominios complejos. Las normas motoras también varían con prácticas culturales de cuidado.",
+"caso": "Ficticio: Sofía no gateó y empezó a ponerse de pie a los once meses. Su pediatra observa simetría, fuerza y progreso antes de considerar motivo de alarma. Sugieren dejarle explorar en un espacio seguro, sin forzar posturas ni usar andadores.",
+"practica": "Describe una secuencia ficticia de intentos de alcanzar un juguete y anota qué cambia en cuerpo, tarea y ambiente entre un intento y otro. Propón después un cambio del entorno que facilite el logro y justifícalo.",
+"mito": "Saltarse el gateo provoca después problemas de lectura.",
+"correccion": "No hay evidencia sólida de esa relación; el gateo es una de varias formas de desplazarse y algunos niños sanos no lo hacen.",
+"autoevaluacion": [
+[
+"¿Qué añadió Thelen?",
+"Que la conducta motora emerge de múltiples factores, no solo de la maduración neural."
+],
+[
+"¿Qué es una affordance?",
+"Lo que el entorno permite hacer a un cuerpo determinado."
+],
+[
+"¿Por qué importa la movilidad para la cognición?",
+"Porque amplía la exploración y las interacciones disponibles."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Qué perciben los bebés y cómo lo sabemos",
+"pregunta": "¿Cómo se investiga la percepción de quien no puede informar?",
+"explicacion": "Se usan preferencia visual, habituación, succión de alta amplitud, seguimiento ocular y respuestas cerebrales. Fantz mostró que los bebés miran unos patrones más que otros. El precipicio visual de Gibson y Walk exploró la percepción de profundidad. La percepción del habla muestra un estrechamiento: Werker observó que la sensibilidad a contrastes ajenos a la lengua materna disminuye hacia el final del primer año. Ocurre algo comparable con rostros poco familiares.",
+"contexto": "Desde los años sesenta, técnicas basadas en la mirada, la succión y la habituación permitieron refutar la idea de que el recién nacido vive en una confusión sin estructura.",
+"conceptos": [
+[
+"Preferencia visual",
+"Mayor tiempo de mirada a un estímulo que a otro."
+],
+[
+"Estrechamiento perceptivo",
+"Especialización hacia las distinciones frecuentes en el ambiente."
+],
+[
+"Intermodalidad",
+"Integración de información de distintos sentidos."
+],
+[
+"Validez de la inferencia",
+"Grado en que la medida justifica la capacidad atribuida."
+]
+],
+"evidencia_favor": "La discriminación visual y auditiva temprana y el ajuste a la lengua del entorno se han observado con métodos distintos y en muchos laboratorios. El registro de la mirada ofrece además una medida más precisa que la observación a ojo.",
+"limites": "Las muestras infantiles son pequeñas y hay mucha deserción. El proyecto colaborativo ManyBabies confirmó la preferencia por el habla dirigida a bebés, con un efecto más modesto y variable de lo habitual.",
+"caso": "Ficticio: en un estudio, el bebé Bruno mira más un estímulo nuevo. La investigadora Sara informa discriminación, sin afirmar que Bruno comprende la categoría. Planea repetir la prueba con otros estímulos antes de generalizar el resultado.",
+"practica": "Diseña un experimento de habituación ficticio para saber si un bebé distingue dos patrones e indica criterio de habituación, control y conclusión permitida. Añade qué harías si el bebé llora o se duerme durante la sesión.",
+"mito": "Los recién nacidos no ven ni oyen con ningún orden.",
+"correccion": "Su agudeza es limitada, pero discriminan patrones, voces y movimientos desde muy temprano.",
+"autoevaluacion": [
+[
+"¿Qué permite inferir la deshabituación?",
+"Que el bebé detectó alguna diferencia entre los estímulos."
+],
+[
+"¿Qué es el estrechamiento perceptivo?",
+"La pérdida relativa de sensibilidad a contrastes poco experimentados y el afinamiento de los frecuentes."
+],
+[
+"¿Por qué son útiles las replicaciones multicéntricas?",
+"Porque estiman mejor la magnitud y variabilidad de los efectos infantiles."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Piaget y la inteligencia que nace de la acción",
+"pregunta": "¿Qué explica la teoría sensoriomotora y qué se ha revisado?",
+"explicacion": "Piaget propuso que el niño construye conocimiento actuando, mediante asimilación a esquemas existentes, acomodación de esos esquemas y equilibración. En la etapa sensoriomotora describió la coordinación progresiva de acciones, la búsqueda de objetos ocultos y el error A-no-B. Estudios posteriores de Baillargeon, con violación de expectativas, sugirieron sensibilidad temprana a la continuidad de los objetos. La discrepancia obliga a distinguir conocimiento implícito, capacidad de planear una búsqueda y control inhibitorio.",
+"contexto": "Piaget observó minuciosamente a sus propios hijos y formuló una epistemología genética: cómo surge el conocimiento. Su método clínico priorizaba el razonamiento sobre el acierto.",
+"conceptos": [
+[
+"Esquema",
+"Patrón organizado de acción o pensamiento."
+],
+[
+"Asimilación",
+"Incorporar una experiencia a un esquema disponible."
+],
+[
+"Acomodación",
+"Modificar el esquema para ajustarse a lo nuevo."
+],
+[
+"Error A-no-B",
+"Buscar un objeto donde apareció antes, aunque se ocultó en otro sitio."
+]
+],
+"evidencia_favor": "Las secuencias de búsqueda descritas por Piaget se reproducen bien, y su idea de un aprendiz activo orienta buena parte de la investigación actual. Muchos cambios se observan en niños de contextos diversos, aunque a ritmos algo distintos.",
+"limites": "La mirada sugiere expectativas antes de que exista búsqueda manual, aunque se discute si refleja conocimiento o novedad perceptiva. Las etapas son menos uniformes de lo que Piaget propuso.",
+"caso": "Ficticio: Clara, de nueve meses, busca la pelota bajo el primer paño aunque vio moverla. Su padre entiende que es un patrón esperable. Juega con ella a esconder objetos, sin convertirlo en una prueba de inteligencia.",
+"practica": "Explica el error A-no-B de dos maneras teóricas distintas y propone una modificación ficticia de la tarea que ayude a decidir entre ellas, indicando qué resultado apoyaría cada una.",
+"mito": "Antes de un año, lo que no se ve deja de existir para el bebé.",
+"correccion": "Hay indicios de expectativas sobre objetos ocultos antes de la búsqueda eficaz, aunque su interpretación sigue debatiéndose.",
+"autoevaluacion": [
+[
+"¿Qué diferencia asimilación de acomodación?",
+"La primera usa un esquema existente; la segunda lo cambia."
+],
+[
+"¿Qué método usó Baillargeon?",
+"Comparar la mirada ante sucesos posibles e imposibles."
+],
+[
+"¿Por qué pueden diferir mirada y búsqueda?",
+"Porque exigen distintas capacidades de control y acción."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Temperamento y primeras formas de regular la emoción",
+"pregunta": "¿Cómo se ajustan las diferencias tempranas del niño y la respuesta adulta?",
+"explicacion": "El temperamento designa diferencias tempranas en reactividad y autorregulación. Thomas y Chess describieron perfiles y la bondad de ajuste; Rothbart propuso dimensiones como afectividad negativa, surgencia y control voluntario; Kagan estudió la inhibición ante lo desconocido. La regulación comienza siendo mayormente externa, con adultos que calman, y se internaliza de forma gradual. La sonrisa social, la referencia social y las emociones autoconscientes amplían el repertorio durante los dos primeros años.",
+"contexto": "El Estudio Longitudinal de Nueva York, iniciado en los años cincuenta, siguió a los niños con entrevistas repetidas a sus familias y cuestionó la costumbre de culpar a las madres de todo el carácter infantil.",
+"conceptos": [
+[
+"Temperamento",
+"Diferencias tempranas en reactividad y regulación, con base biológica y cambio posible."
+],
+[
+"Bondad de ajuste",
+"Compatibilidad entre características del niño y demandas del ambiente."
+],
+[
+"Corregulación",
+"Regulación lograda conjuntamente entre niño y adulto."
+],
+[
+"Referencia social",
+"Usar la expresión de otro para decidir cómo responder."
+]
+],
+"evidencia_favor": "Las dimensiones temperamentales muestran estabilidad moderada y se asocian con conducta posterior, especialmente cuando se combinan informes de cuidadores con observación. Los estudios de Kagan siguieron además a niños inhibidos durante varios años.",
+"limites": "La estabilidad es parcial. Los informes parentales reflejan también expectativas del adulto, y las categorías fáciles o difíciles dependen de cultura y circunstancias familiares, mientras muchas muestras estudiadas son poco diversas.",
+"caso": "Ficticio: Lucas protesta ante cada lugar nuevo. Sus cuidadores anticipan cambios, le dan tiempo para observar y celebran sus pequeños acercamientos sin forzarlo ni evitar todo. En pocas semanas Lucas entra al jardín acompañado y se queda jugando más tiempo.",
+"practica": "Escribe un plan de ajuste para un niño ficticio muy reactivo ante el primer día de jardín, con tres apoyos y un indicador observable de progreso.",
+"mito": "Un bebé que llora mucho está manipulando a sus padres.",
+"correccion": "El llanto temprano es una señal de necesidad o activación; no requiere una intención calculada de controlar a otros.",
+"autoevaluacion": [
+[
+"¿Qué es la bondad de ajuste?",
+"La compatibilidad entre el temperamento y lo que el entorno exige y ofrece."
+],
+[
+"¿El temperamento es fijo?",
+"No; muestra continuidad parcial y cambia con maduración y experiencias."
+],
+[
+"¿Qué es corregular?",
+"Ayudar a modular la activación hasta que el niño pueda hacerlo con más autonomía."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Del balbuceo a las frases",
+"pregunta": "¿Cómo aprende un niño una lengua en tan poco tiempo?",
+"explicacion": "La adquisición recorre percepción del habla, balbuceo, gestos, primeras palabras, combinaciones y gramática, con ritmos muy variables. Chomsky defendió restricciones innatas; los enfoques basados en el uso, como el de Tomasello, subrayan la lectura de intenciones y la detección de patrones. Saffran mostró que los bebés extraen regularidades estadísticas de secuencias sonoras. La atención conjunta, la respuesta contingente y la cantidad y calidad de conversación se asocian con el vocabulario.",
+"contexto": "La crítica de Chomsky a Skinner a fines de los cincuenta impulsó la psicolingüística. Décadas después, el aprendizaje estadístico reabrió el peso de la experiencia.",
+"conceptos": [
+[
+"Balbuceo",
+"Producción repetida de sílabas previa a las primeras palabras."
+],
+[
+"Sobrerregularización",
+"Aplicar una regla a formas irregulares, como decir rompido."
+],
+[
+"Aprendizaje estadístico",
+"Extracción de regularidades a partir de la exposición."
+],
+[
+"Habla dirigida al niño",
+"Registro con entonación marcada y estructuras ajustadas."
+]
+],
+"evidencia_favor": "La aparición de errores como sabo o rompido indica que el niño generaliza reglas y no solo imita. La interacción recíproca predice mejor que la mera exposición a pantallas.",
+"limites": "La conocida brecha de treinta millones de palabras procede de una muestra pequeña y ha sido discutida. La relación entre conversación y lenguaje incluye también influencias genéticas y sociales.",
+"caso": "Ficticio: Amaya, que crece con dos lenguas, dice yo sabo. Su padre no la corrige con burla; responde claro que sabes y continúa la conversación con la forma convencional. Su maestra, informada, confirma que en ambas lenguas avanza y propone leer cuentos juntos.",
+"practica": "Analiza un diálogo ficticio de diez turnos y marca expansiones, preguntas abiertas y correcciones; reescribe dos turnos para favorecer la participación del niño. Explica qué cambio esperas en la conversación.",
+"mito": "Aprender dos idiomas desde pequeño confunde y atrasa siempre el lenguaje.",
+"correccion": "El bilingüismo no causa trastornos del lenguaje; el vocabulario debe valorarse sumando ambas lenguas.",
+"autoevaluacion": [
+[
+"¿Qué muestran los errores de sobrerregularización?",
+"Que el niño extrae y aplica regularidades gramaticales."
+],
+[
+"¿Qué es la atención conjunta?",
+"Compartir el foco en algo, lo que facilita asociar palabras y referentes."
+],
+[
+"¿Por qué no basta una pantalla encendida?",
+"Porque el aprendizaje temprano se beneficia de respuestas contingentes entre personas."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "El pensamiento preescolar entre símbolos y apariencias",
+"pregunta": "¿Son los preescolares tan egocéntricos como se creyó?",
+"explicacion": "Entre los dos y los siete años crecen la representación simbólica, el dibujo y el juego de ficción. Piaget llamó preoperacional a este período y señaló egocentrismo, centración y dificultades de conservación. Donaldson y otros mostraron que al hacer las tareas comprensibles y con sentido humano los niños rinden mejor. Siegler propuso las ondas superpuestas: conviven varias estrategias y cambia la frecuencia de cada una, en lugar de saltar limpiamente de etapa.",
+"contexto": "La tarea de las tres montañas de Piaget e Inhelder fue un punto de partida; sus reformulaciones enseñaron cuánto influyen las instrucciones en el desempeño.",
+"conceptos": [
+[
+"Función simbólica",
+"Usar algo para representar otra cosa."
+],
+[
+"Centración",
+"Atender a un aspecto saliente dejando otros relevantes."
+],
+[
+"Conservación",
+"Comprender que una cantidad se mantiene pese a cambios de apariencia."
+],
+[
+"Ondas superpuestas",
+"Coexistencia y cambio gradual de estrategias de pensamiento."
+]
+],
+"evidencia_favor": "Las dificultades de conservación se reproducen en tareas clásicas, y el juego simbólico aumenta de forma clara en complejidad durante estos años. Las tareas con instrucciones claras revelan además avances en la toma de perspectiva perceptiva.",
+"limites": "Preguntas repetidas, lenguaje poco familiar y expectativas sociales pueden producir respuestas erróneas. El fracaso en una sola tarea no prueba la ausencia general de una capacidad.",
+"caso": "Ficticio: Gael cree que hay más jugo en el vaso alto. La educadora le deja trasvasar y comparar, y escucha su explicación antes de dar la suya. Días después repiten la experiencia con bloques y plastilina para comparar sus respuestas.",
+"practica": "Rediseña una tarea de toma de perspectiva para que tenga sentido para un niño de cuatro años y explica qué demanda irrelevante eliminaste. Anota también cómo comprobarías que entendió la pregunta antes de evaluar su respuesta.",
+"mito": "Un niño pequeño es incapaz de ponerse en el lugar de otro.",
+"correccion": "En situaciones familiares y sencillas muestra formas tempranas de toma de perspectiva, aunque todavía limitadas.",
+"autoevaluacion": [
+[
+"¿Qué es la conservación?",
+"Entender que la cantidad no cambia si nada se añade ni se quita."
+],
+[
+"¿Qué mostró Donaldson?",
+"Que el contexto y el sentido de la tarea modifican el rendimiento."
+],
+[
+"¿Qué propone Siegler?",
+"Que varias estrategias conviven y su uso relativo cambia con la experiencia."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Aprender con otros: la herencia de Vygotsky",
+"pregunta": "¿Cómo se convierte la ayuda social en capacidad propia?",
+"explicacion": "Vygotsky sostuvo que las funciones superiores aparecen primero entre personas, por ejemplo cuando un adulto guía una acción, y luego se internalizan, mediadas por herramientas culturales, especialmente el lenguaje. La zona de desarrollo próximo describe lo alcanzable con apoyo. Wood, Bruner y Ross introdujeron la noción de andamiaje. Rogoff describió la participación guiada y el aprendizaje observando actividades de la comunidad. El habla privada, que Piaget consideró egocéntrica, fue interpretada como instrumento de planificación y autorregulación.",
+"contexto": "Las obras de Vygotsky, escritas en la Unión Soviética antes de su muerte en 1934, circularon en Occidente décadas después, en especial con la antología Mind in Society de 1978, y se reinterpretaron en educación.",
+"conceptos": [
+[
+"Mediación",
+"Uso de signos y herramientas culturales para organizar la actividad."
+],
+[
+"Internalización",
+"Transformación de un proceso compartido en uno propio."
+],
+[
+"Habla privada",
+"Hablarse en voz alta para guiar la propia acción."
+],
+[
+"Participación guiada",
+"Aprender colaborando en actividades con personas expertas."
+]
+],
+"evidencia_favor": "Observaciones de tareas infantiles muestran que el habla privada aumenta ante dificultades moderadas y que la ayuda ajustada al error favorece el desempeño independiente. La observación transcultural de Rogoff documenta aprendizaje sin instrucción verbal explícita.",
+"limites": "La zona de desarrollo próximo es difícil de medir con precisión, y andamiaje se usa a menudo para nombrar cualquier ayuda, incluso la que sustituye el esfuerzo del niño.",
+"caso": "Ficticio: Renata arma un puzle. Su tío sugiere empezar por los bordes y, cuando ella avanza, deja de señalar piezas y solo pregunta qué busca. Al final, Renata explica a su hermano menor cómo empezó el puzle.",
+"practica": "Escribe una escalera de cuatro niveles de ayuda para atarse los zapatos, desde la más leve a la más intensa, y el criterio para retirar cada una.",
+"mito": "Hablar solo mientras se juega indica un problema.",
+"correccion": "El habla privada es frecuente y suele ayudar a planificar; más tarde tiende a volverse habla interior.",
+"autoevaluacion": [
+[
+"¿Qué distingue al andamiaje de hacer la tarea por el niño?",
+"Se ajusta a su nivel y se retira conforme gana autonomía."
+],
+[
+"¿Qué es internalizar?",
+"Hacer propio un proceso que antes se realizaba con otros."
+],
+[
+"¿Qué aporta Rogoff?",
+"Que la cultura organiza distintas formas de participar y aprender."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Comprender que otros creen cosas distintas",
+"pregunta": "¿Cuándo y cómo entienden los niños las creencias falsas?",
+"explicacion": "La tarea de creencia falsa de Wimmer y Perner pregunta dónde buscará alguien un objeto que fue movido sin que lo viera. Wellman y colaboradores hallaron en un metaanálisis un cambio claro durante los años preescolares en tareas verbales explícitas. Estudios con medidas de mirada propusieron comprensión implícita en bebés, pero varios intentos de replicación han sido inconsistentes. El lenguaje, las funciones ejecutivas y las conversaciones sobre estados mentales se relacionan con el progreso.",
+"contexto": "El término teoría de la mente surgió de la primatología en 1978 y pronto se convirtió en un campo central del desarrollo sociocognitivo. Los filósofos propusieron la tarea de creencia falsa como criterio exigente.",
+"conceptos": [
+[
+"Creencia falsa",
+"Representación que no coincide con la realidad y guía la conducta."
+],
+[
+"Medida explícita",
+"Respuesta deliberada a una pregunta."
+],
+[
+"Medida implícita",
+"Indicador como la mirada, sin pedir una respuesta deliberada."
+],
+[
+"Perspectiva epistémica",
+"Lo que alguien sabe o cree según su acceso a la información."
+]
+],
+"evidencia_favor": "El cambio preescolar en tareas explícitas de creencia falsa aparece en numerosas muestras, aunque la edad y la secuencia de logros varían entre culturas. Los niños sordos con acceso tardío a una lengua ofrecen indicios del papel de la conversación.",
+"limites": "Las tareas implícitas con bebés tienen replicaciones dispares. Fallar una tarea no permite afirmar que alguien carezca de empatía ni de comprensión social, tampoco en el autismo.",
+"caso": "Ficticio: Vicente, de tres años, dice que su madre buscará las galletas donde están ahora. Un año después predice que irá donde las dejó. Sus padres siguen conversando sobre lo que cada personaje de un cuento sabe.",
+"practica": "Escribe una historia de creencia falsa con pregunta de control de memoria y de realidad, explica qué error descartaría cada control y justifica en qué orden harías las preguntas.",
+"mito": "Superar una tarea de creencia falsa significa entender ya por completo la mente ajena.",
+"correccion": "Es un hito acotado; la comprensión de intenciones, ironías y emociones mixtas sigue desarrollándose durante años.",
+"autoevaluacion": [
+[
+"¿Para qué sirven las preguntas de control?",
+"Para descartar que el niño olvidó el suceso o no entendió la pregunta."
+],
+[
+"¿Qué es lo discutido sobre bebés?",
+"Si la mirada revela comprensión de creencias o respuestas más simples."
+],
+[
+"¿Qué factores acompañan el progreso?",
+"Lenguaje, funciones ejecutivas y conversación sobre pensamientos y deseos."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Autocontrol y funciones ejecutivas en crecimiento",
+"pregunta": "¿Qué predice realmente la capacidad de esperar y controlarse?",
+"explicacion": "La inhibición, la memoria de trabajo y la flexibilidad mejoran marcadamente desde preescolar, ligadas a redes prefrontales y parietales. Miyake propuso que inhibición, actualización de la memoria y cambio de tarea son procesos relacionados pero distinguibles en adultos. Las tareas de demora de Mischel se hicieron célebres por predecir resultados posteriores. Una replicación conceptual de Watts y colaboradores, en 2018, con muestra mayor halló asociaciones mucho menores, que se reducían al controlar el contexto familiar y habilidades previas.",
+"contexto": "Los experimentos de Stanford con dulces pasaron de estudiar estrategias de atención a presentarse como prueba popular de éxito futuro. Hoy se interpretan con más prudencia que en su primera difusión.",
+"conceptos": [
+[
+"Inhibición",
+"Frenar una respuesta dominante cuando conviene."
+],
+[
+"Flexibilidad",
+"Cambiar de regla o perspectiva."
+],
+[
+"Demora de gratificación",
+"Renunciar a una recompensa inmediata por otra posterior."
+],
+[
+"Transferencia lejana",
+"Mejora en capacidades distintas de la entrenada."
+]
+],
+"evidencia_favor": "Las funciones ejecutivas aumentan de manera consistente con la edad y se asocian con aprendizaje escolar y ajuste, incluso si las tareas capturan aspectos parciales.",
+"limites": "Esperar depende también de confiar en que la recompensa llegará. Los programas de entrenamiento suelen mejorar la tarea practicada más que capacidades alejadas. Comparar estudios es difícil porque usan tareas distintas.",
+"caso": "Ficticio: Julieta come enseguida la galleta. En su casa las promesas se cumplen poco, así que esperar no parece una apuesta segura; la psicóloga lo considera. Propone repetir la tarea tras cumplir varias promesas, para ver si cambia su elección.",
+"practica": "Propón un juego escolar que ejercite inhibición y describe cómo medirías mejora en la tarea y en una conducta distinta del aula. Añade qué resultado te haría descartarlo.",
+"mito": "La prueba del dulce a los cuatro años revela quién tendrá éxito en la vida.",
+"correccion": "La predicción es modesta y depende del contexto; una conducta aislada no determina trayectorias.",
+"autoevaluacion": [
+[
+"¿Qué halló la replicación de 2018?",
+"Asociaciones menores y muy atenuadas al considerar el contexto."
+],
+[
+"Nombra tres funciones ejecutivas.",
+"Inhibición, actualización de memoria de trabajo y flexibilidad."
+],
+[
+"¿Qué es transferencia lejana?",
+"Que el entrenamiento mejore habilidades distintas de la practicada."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "La niñez escolar: razonar, leer y compararse",
+"pregunta": "¿Qué cambia cuando la escuela entra en el centro de la vida?",
+"explicacion": "Entre los seis y los once años se consolidan operaciones lógicas sobre situaciones concretas, aumentan la velocidad de procesamiento, el conocimiento y las estrategias de memoria. Aprender a leer exige conciencia fonológica, correspondencia entre letras y sonidos, fluidez y comprensión. La comparación social hace más diferenciado el autoconcepto; Erikson describió la tensión entre laboriosidad e inferioridad. Los pares, la amistad, el rechazo y el acoso adquieren peso propio en el bienestar.",
+"contexto": "La escolarización obligatoria convirtió esta etapa en un espacio de comparación constante y permitió estudiar cómo la propia escuela modifica capacidades cognitivas. Para ello se compararon niños de edades cercanas situados en cursos distintos.",
+"conceptos": [
+[
+"Conciencia fonológica",
+"Capacidad de reconocer y manipular los sonidos del habla."
+],
+[
+"Metamemoria",
+"Conocimiento sobre la propia memoria y cómo usarla."
+],
+[
+"Autoconcepto",
+"Ideas sobre uno mismo en distintos ámbitos."
+],
+[
+"Acoso escolar",
+"Agresión repetida con desequilibrio de poder."
+]
+],
+"evidencia_favor": "La instrucción sistemática en correspondencias letra-sonido y conciencia fonológica cuenta con amplio respaldo para el inicio de la lectura. También mejoran de forma consistente las estrategias de memoria, como repasar y organizar.",
+"limites": "La lectura depende además de lenguaje oral y conocimiento. Las lenguas difieren en regularidad ortográfica, por lo que resultados en inglés no se trasladan sin ajustes al español.",
+"caso": "Ficticio: Benjamín dice que es tonto porque lee más lento. Su maestra trabaja la fluidez, reconoce sus avances concretos y evita ordenar públicamente a los alumnos. Al cabo de un mes, Benjamín lee un párrafo completo y pide intentar otro.",
+"practica": "Diseña un registro de avances individuales para una habilidad escolar que compare al niño consigo mismo y no con el grupo. Incluye una frase de retroalimentación que describa el esfuerzo y la estrategia usada.",
+"mito": "Cada niño tiene un estilo de aprendizaje visual, auditivo o kinestésico y hay que enseñarle solo por él.",
+"correccion": "Las preferencias existen, pero ajustar la enseñanza a supuestos estilos no ha mostrado mejorar el aprendizaje.",
+"autoevaluacion": [
+[
+"¿Qué es la conciencia fonológica?",
+"Percibir y manipular sonidos de las palabras."
+],
+[
+"¿Qué describió Erikson en esta etapa?",
+"La tensión entre sentirse competente e inferior."
+],
+[
+"¿Qué distingue al acoso de una pelea?",
+"La repetición y el desequilibrio de poder."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Familias, pares y adversidad en la infancia",
+"pregunta": "¿Qué protege el desarrollo cuando las condiciones son difíciles?",
+"explicacion": "Baumrind y después Maccoby y Martin describieron estilos parentales según exigencia y sensibilidad. La relación es bidireccional y su significado varía culturalmente. Pobreza, violencia y negligencia aumentan riesgos, sobre todo al acumularse. Las experiencias adversas estudiadas por Felitti y colaboradores describen asociaciones poblacionales, no un puntaje individual de destino. Masten llamó magia ordinaria a la resiliencia: surge de sistemas comunes como cuidado, escuela, comunidad y capacidad de autorregulación, no de cualidades extraordinarias.",
+"contexto": "El seguimiento de Werner en la isla de Kauai mostró que una parte considerable de niños expuestos a múltiples riesgos llegaba a la adultez con buen funcionamiento.",
+"conceptos": [
+[
+"Estilo parental",
+"Patrón general de sensibilidad y exigencia en la crianza."
+],
+[
+"Riesgo acumulado",
+"Suma de adversidades que elevan la probabilidad de dificultades."
+],
+[
+"Resiliencia",
+"Adaptación favorable en contextos de adversidad significativa."
+],
+[
+"Castigo físico",
+"Uso de fuerza para causar dolor con fin disciplinario."
+]
+],
+"evidencia_favor": "Los metaanálisis asocian el castigo físico con más problemas de conducta, y los programas de parentalidad positiva muestran mejoras en la conducta infantil. Algunos programas de apoyo familiar temprano sostienen beneficios en seguimientos de varios años.",
+"limites": "La investigación sobre estilos es sobre todo correlacional. La resiliencia no es una virtud que exima a instituciones y adultos de prevenir o detener el daño.",
+"caso": "Ficticio: Maite vive mudanzas y apuros económicos. Una vecina estable, asistencia escolar y apoyo a su madre ofrecen rutinas y vínculos que amortiguan parte de la tensión. El centro escolar coordina además una beca de materiales y un espacio de estudio.",
+"practica": "Para una familia ficticia, lista tres riesgos y tres recursos, y formula una acción comunitaria que no dependa solo del esfuerzo del niño. Explica a qué riesgo responde.",
+"mito": "Los niños resilientes salen adelante solos.",
+"correccion": "La resiliencia suele depender de relaciones y apoyos; también puede variar según el ámbito y el momento.",
+"autoevaluacion": [
+[
+"¿Un puntaje de adversidades predice a una persona concreta?",
+"No; describe riesgo poblacional con gran variabilidad individual."
+],
+[
+"¿Qué quiere decir magia ordinaria?",
+"Que la resiliencia surge sobre todo de sistemas de apoyo comunes."
+],
+[
+"¿Por qué los estilos no se leen causalmente sin cautela?",
+"Porque el niño también influye y hay factores compartidos."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Laboratorio de observación del juego infantil",
+"pregunta": "¿Cómo registrar una conducta sin adivinar intenciones?",
+"explicacion": "Se practica la observación sistemática de un guion ficticio de juego. Se definen categorías observables y excluyentes, se elige entre muestreo por tiempo o por sucesos, se codifica y se calcula el acuerdo entre observadores. Parten describió formas de participación social en el juego, que hoy no se entienden como una escalera obligatoria. El ejercicio incluye consentimiento, asentimiento, reactividad ante el observador, sesgo de expectativas y protección de registros de menores.",
+"contexto": "Los diarios de bebés del siglo diecinueve dieron paso a códigos explícitos para que distintos observadores pudieran comprobar lo que cada uno decía ver. Hoy el video permite revisar una misma escena varias veces.",
+"conceptos": [
+[
+"Categoría operacional",
+"Definición de conducta que permite reconocerla con criterios."
+],
+[
+"Acuerdo entre observadores",
+"Coincidencia de codificaciones independientes."
+],
+[
+"Reactividad",
+"Cambio de conducta por sentirse observado."
+],
+[
+"Asentimiento",
+"Acuerdo del niño, adecuado a su edad, además del permiso adulto."
+]
+],
+"evidencia_favor": "La codificación con categorías definidas y observadores entrenados mejora la fiabilidad frente a las impresiones globales recordadas después. Permite además registrar la frecuencia y la duración, que la memoria suele distorsionar.",
+"limites": "Un buen acuerdo no garantiza validez. Una sesión breve puede no representar el juego habitual, y las categorías reflejan supuestos culturales sobre qué cuenta como jugar.",
+"caso": "Ficticio: dos observadoras discrepan sobre si Iván juega solo o en paralelo. Precisan distancia, materiales compartidos y miradas, y vuelven a codificar. La segunda codificación coincide más y ambas anotan qué duda sigue abierta.",
+"practica": "Codifica un guion ficticio en intervalos de treinta segundos con cuatro categorías, compara dos pasadas y reescribe la definición que generó más desacuerdo. Señala además qué no pudiste codificar.",
+"mito": "Un buen profesional sabe lo que siente un niño con solo mirarlo jugar.",
+"correccion": "La observación aporta indicios que requieren contexto y otras fuentes; no da acceso directo a la experiencia.",
+"autoevaluacion": [
+[
+"¿Qué hace operacional a una categoría?",
+"Criterios claros de inclusión y exclusión observables."
+],
+[
+"¿Acuerdo alto implica validez?",
+"No; dos personas pueden coincidir en medir algo irrelevante."
+],
+[
+"¿Qué resguardos requiere observar menores?",
+"Consentimiento de cuidadores, asentimiento y protección de datos."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Evaluar una preocupación del desarrollo con un caso",
+"pregunta": "¿Cuándo tranquilizar, observar o derivar?",
+"explicacion": "La vigilancia del desarrollo combina preocupaciones familiares, observación e historia; el tamizaje usa instrumentos breves validados para señalar quién requiere evaluación; el diagnóstico exige una valoración completa por profesionales competentes; cada nivel responde una pregunta distinta. Sensibilidad, especificidad y prevalencia condicionan los falsos resultados. Se revisan señales que ameritan consulta pronta, como pérdida de habilidades, o dudas sobre audición y visión. La comunicación con la familia evita etiquetas prematuras y propone pasos y plazos concretos.",
+"contexto": "Las consultas periódicas de salud infantil incorporaron progresivamente el seguimiento del desarrollo para acercar apoyos antes de la etapa escolar. Hoy incorpora cada vez más la voz de las familias.",
+"conceptos": [
+[
+"Tamizaje",
+"Cribado breve que indica necesidad de evaluar, sin diagnosticar."
+],
+[
+"Sensibilidad",
+"Proporción de casos con la condición que se detectan."
+],
+[
+"Especificidad",
+"Proporción de casos sin la condición correctamente descartados."
+],
+[
+"Derivación",
+"Envío a otro servicio con motivo y objetivo claros."
+]
+],
+"evidencia_favor": "Los instrumentos estandarizados suelen identificar mejor dificultades que el juicio informal aislado, especialmente cuando se repiten y se integran con la familia. La revisión periódica permite detectar cambios que una sola consulta pasaría por alto.",
+"limites": "Un tamizaje puede fallar en ambos sentidos y no sirve igual en otro idioma o cultura. Sin servicios posteriores accesibles, que se reparten de forma desigual, detectar aporta poco.",
+"caso": "Ficticio: a los dos años, Noa no combina palabras y a veces no responde. Se deriva a revisión auditiva y de lenguaje, explicando que aún no hay diagnóstico. Acuerdan revisar los resultados en seis semanas y apoyar la comunicación mientras tanto.",
+"practica": "Redacta una derivación ficticia de ciento cincuenta palabras con observaciones, fortalezas, preocupaciones, pregunta concreta y plazo, sin etiquetas diagnósticas. Cierra indicando quién informará a la familia y cómo podrá hacer preguntas.",
+"mito": "Siempre es mejor esperar porque cada niño tiene su ritmo.",
+"correccion": "La variación es amplia, pero ciertas señales justifican evaluar pronto y el apoyo temprano puede ser útil.",
+"autoevaluacion": [
+[
+"¿Tamizaje positivo equivale a diagnóstico?",
+"No; indica que conviene una evaluación más completa."
+],
+[
+"¿Qué señal requiere consulta pronta?",
+"La pérdida de habilidades ya adquiridas."
+],
+[
+"¿Por qué incluir fortalezas?",
+"Orientan apoyos y ofrecen una descripción justa del niño."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Una infancia en contexto: síntesis de la primera etapa vital",
+"pregunta": "¿Cómo integrar maduración, experiencia y cultura en una sola formulación?",
+"explicacion": "La síntesis reúne prenatalidad, cerebro, movimiento, percepción, cognición, lenguaje y relaciones en un caso único. Se distinguen descripción de hitos, hipótesis sobre procesos y decisiones de apoyo. Se comparan las teorías de Piaget, Vygotsky, sistemas dinámicos y bioecología por lo que explican y predicen. También se revisan derechos de la infancia, recogidos en la Convención de 1989, y la diversidad funcional, que pide adaptar ambientes además de apoyar capacidades individuales.",
+"contexto": "El campo evolucionó desde grandes teorías generales hacia modelos específicos por dominio, conectados por la idea de sistemas que se influyen mutuamente. Hoy incluye también la voz de niñas y niños.",
+"conceptos": [
+[
+"Formulación evolutiva",
+"Hipótesis integrada sobre cómo se ha llegado a un funcionamiento."
+],
+[
+"Cascada del desarrollo",
+"Cambios en un dominio que repercuten después en otros."
+],
+[
+"Interés superior",
+"Principio que prioriza el bienestar y derechos del niño."
+],
+[
+"Ajuste ambiental",
+"Modificación del entorno para facilitar la participación."
+]
+],
+"evidencia_favor": "Los seguimientos longitudinales muestran conexiones temporales entre audición, lenguaje, aprendizaje y relaciones que justifican mirar el conjunto y actuar sobre varios apoyos, en vez de atender cada dificultad por separado.",
+"limites": "Las cascadas propuestas suelen basarse en correlaciones. Una formulación es provisional y debe cambiar cuando aparecen datos que no encajan. Además, los factores culturales suelen quedar poco medidos en los estudios disponibles.",
+"caso": "Ficticio: Agustín, de siete años, evita leer y pelea en recreo. La formulación explora audición, lenguaje, lectura, sueño, relaciones y cambios familiares antes de intervenir. A las ocho semanas se revisa qué cambió y qué hipótesis pierde apoyo.",
+"practica": "Elabora una formulación de una página con fortalezas, dos hipótesis alternativas, datos que las distinguirían y apoyos de bajo riesgo para empezar. Fija una fecha de revisión y un criterio para cambiar de plan.",
+"mito": "Una buena teoría del desarrollo basta para explicar a cualquier niño.",
+"correccion": "Las teorías guían preguntas; comprender a un niño concreto exige datos, contexto y revisión.",
+"autoevaluacion": [
+[
+"¿Qué es una cascada del desarrollo?",
+"Que un cambio en un área influya con el tiempo en otras."
+],
+[
+"¿Para qué plantear hipótesis alternativas?",
+"Para evitar confirmar solo la primera impresión."
+],
+[
+"¿Qué cambia al pensar en ajuste ambiental?",
+"Se modifica también el contexto, no solo al niño."
+]
+],
+"nivel": "CONSISTENTE"
+}
+]
+}

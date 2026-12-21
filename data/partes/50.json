@@ -1,0 +1,1032 @@
+{
+ "parte": 50,
+ "nombre": "Psicología computacional",
+ "objetivo": "Comprender y criticar modelos formales de la conducta, el aprendizaje automático, el refuerzo, el procesamiento del lenguaje y el fenotipado digital, distinguiendo explicación, predicción y ajuste.",
+ "de_que_trata": [
+  "La psicología computacional expresa hipótesis sobre la mente y la conducta como procedimientos o ecuaciones que pueden simularse. Frente a una teoría verbal, un modelo formal obliga a declarar entradas, parámetros y reglas, y permite comprobar si de ellas se siguen los datos. Aquí se estudian modelos clásicos de aprendizaje, decisión, memoria y percepción, junto con los niveles de análisis que propuso David Marr, sin exigir formación avanzada en matemáticas ni en programación.",
+  "Un segundo bloque trata el ajuste y la comparación de modelos: estimar parámetros, recuperar valores conocidos en datos simulados, penalizar la complejidad y validar fuera de la muestra. Después se introducen el aprendizaje automático, el aprendizaje por refuerzo, las redes neuronales y el procesamiento del lenguaje natural como herramientas y también como posibles modelos cognitivos. Que una máquina reproduzca una conducta no demuestra que lo haga como una persona.",
+  "El último bloque aborda el fenotipado digital y la psiquiatría computacional: usar datos de sensores, teléfonos o tareas para caracterizar estados y diferencias individuales. Sus promesas conviven con problemas de fiabilidad, validez, deriva y privacidad. El curso cierra con un laboratorio de simulación reproducible, una evaluación aplicada de un modelo ficticio y una síntesis sobre qué aporta formalizar una idea y qué preguntas quedan fuera del alcance de cualquier ecuación."
+ ],
+ "por_que_aqui": "Se apoya en estadística, aprendizaje, memoria, cognición, psicometría y en las partes 48 y 49 sobre IA. Prepara la investigación avanzada de la parte 59 y la integración final. También entrega herramientas para leer críticamente estudios que anuncian predicciones de conducta o salud.",
+ "antes_de_empezar": "Repase probabilidad, regresión, correlación y sobreajuste, además del condicionamiento clásico y operante. Una hoja de cálculo basta para los ejercicios; saber algo de Python o R es útil pero no obligatorio. Tenga presente qué es una distribución y cómo se interpreta una probabilidad.",
+ "debate_central": "¿Los modelos que mejor predicen son los que mejor explican? El aprendizaje automático puede superar a modelos teóricos en predicción usando miles de parámetros difíciles de interpretar. Algunos sostienen que la psicología debe priorizar la predicción fuera de muestra; otros, que sin mecanismos identificables no hay comprensión ni intervención. Muchos proponen integrar ambos fines y declarar cuál persigue cada estudio antes de evaluarlo.",
+ "errores_frecuentes": [
+  "Creer que un buen ajuste a los datos demuestra que el modelo es verdadero.",
+  "Interpretar un parámetro sin comprobar antes que puede recuperarse de forma fiable.",
+  "Evaluar un modelo predictivo con los mismos datos que se usaron para entrenarlo o ajustarlo.",
+  "Suponer que una red neuronal artificial funciona como el cerebro porque comparte el nombre.",
+  "Tratar las señales de un teléfono como medidas directas de estados psicológicos."
+ ],
+ "glosario": [
+  {
+   "termino": "Modelo computacional",
+   "tecnica": "Especificación formal y ejecutable de procesos que transforman entradas en salidas observables.",
+   "simple": "Una teoría escrita como receta que se puede simular."
+  },
+  {
+   "termino": "Parámetro libre",
+   "tecnica": "Cantidad del modelo cuyo valor se estima a partir de los datos.",
+   "simple": "Una perilla que se ajusta a cada caso."
+  },
+  {
+   "termino": "Error de predicción",
+   "tecnica": "Diferencia entre el resultado obtenido y el esperado, usada para actualizar estimaciones.",
+   "simple": "La sorpresa que hace aprender."
+  },
+  {
+   "termino": "Sobreajuste",
+   "tecnica": "Ajuste al ruido de la muestra que deteriora la generalización.",
+   "simple": "Memorizar los ejemplos sin aprender la regla."
+  },
+  {
+   "termino": "Validación cruzada",
+   "tecnica": "Particiones repetidas en entrenamiento y prueba para estimar rendimiento fuera de muestra.",
+   "simple": "Probar con datos que el modelo no vio."
+  },
+  {
+   "termino": "Recuperación de parámetros",
+   "tecnica": "Simular datos con valores conocidos y verificar que la estimación los reproduce.",
+   "simple": "Comprobar que la balanza pesa bien un peso conocido."
+  },
+  {
+   "termino": "Aprendizaje por refuerzo",
+   "tecnica": "Marco en el que un agente aprende una política que maximiza recompensas acumuladas mediante interacción.",
+   "simple": "Aprender probando y viendo qué da mejores resultados."
+  },
+  {
+   "termino": "Representación distribuida",
+   "tecnica": "Codificación de un elemento como patrón de valores en muchas unidades o dimensiones.",
+   "simple": "Un significado repartido en muchos números."
+  },
+  {
+   "termino": "Fenotipado digital",
+   "tecnica": "Cuantificación momento a momento del fenotipo individual mediante datos de dispositivos personales.",
+   "simple": "Describir hábitos y estados con datos del teléfono o reloj."
+  },
+  {
+   "termino": "Fuga de información",
+   "tecnica": "Uso durante el entrenamiento de información que no estaría disponible al predecir.",
+   "simple": "Hacer trampa sin querer, mirando las respuestas."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Simular y recuperar un modelo de aprendizaje",
+  "proposito": "Construir un modelo de Rescorla-Wagner con elección entre dos opciones, simular agentes y comprobar si sus parámetros se pueden recuperar.",
+  "pasos": [
+   "Escribir las ecuaciones de actualización de valor y de elección, explicando cada símbolo.",
+   "Implementarlas en una hoja de cálculo o script con semilla aleatoria registrada.",
+   "Simular 20 agentes con tasas de aprendizaje y sensibilidad conocidas.",
+   "Estimar los parámetros con una búsqueda en rejilla por máxima verosimilitud.",
+   "Graficar valores verdaderos frente a recuperados y describir dónde falla la recuperación.",
+   "Comparar con un modelo nulo de respuesta aleatoria usando un criterio que penalice parámetros.",
+   "Redactar conclusiones y límites de interpretación."
+  ],
+  "entregable": "Cuaderno reproducible con ecuaciones, código o fórmulas, dos gráficos de recuperación y una página de interpretación."
+ },
+ "caso": {
+  "titulo": "El modelo que predecía la semana, no a la persona",
+  "situacion": "FICTICIO. Un equipo desarrolla un modelo que anticipa el estado de ánimo diario de estudiantes a partir de sus teléfonos. El informe anuncia gran exactitud. Al revisar el código, la investigadora Valeria Ruiz advierte que días de la misma persona aparecen tanto en entrenamiento como en prueba, y que el calendario de exámenes explica buena parte del resultado. Cuando se evalúa con estudiantes nuevos y otro semestre, el rendimiento cae cerca del nivel de una regla trivial. El equipo quiere publicar pronto.",
+  "analisis": "Hubo fuga de identidad: el modelo reconocía a cada estudiante y su promedio habitual. La partición debe respetar la pregunta: si se quiere generalizar a personas nuevas, se separan por persona; si a fechas futuras, por tiempo. Además, se debe comparar siempre con líneas base simples, como el promedio individual previo o el calendario, antes de atribuir valor a los sensores. Además, conviene revisar si el calendario se conocerá al momento de predecir y declarar con claridad para qué población y plazo vale el resultado obtenido en el estudio.",
+  "contracaso": "Si el objetivo declarado fuera seguir a las mismas personas y el modelo superara con claridad su propio promedio histórico en semanas posteriores, habría utilidad individual demostrable, aunque no generalización a desconocidos. Aun en ese caso habría que vigilar cambios de rutina o de teléfono y contar con consentimiento para cada uso de los datos registrados."
+ },
+ "fuentes": [
+  {
+   "autor": "Rescorla, R. A. y Wagner, A. R.",
+   "anio": 1972,
+   "titulo": "A theory of Pavlovian conditioning: Variations in the effectiveness of reinforcement and nonreinforcement",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Ratcliff, R.",
+   "anio": 1978,
+   "titulo": "A theory of memory retrieval",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Marr, D.",
+   "anio": 1982,
+   "titulo": "Vision",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Yarkoni, T. y Westfall, J.",
+   "anio": 2017,
+   "titulo": "Choosing prediction over explanation in psychology: Lessons from machine learning",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Sutton, R. S. y Barto, A. G.",
+   "anio": 2018,
+   "titulo": "Reinforcement Learning: An Introduction",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Wilson, R. C. y Collins, A. G. E.",
+   "anio": 2019,
+   "titulo": "Ten simple rules for the computational modeling of behavioral data",
+   "tipo": "guía"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Formalizar una teoría psicológica",
+   "pregunta": "¿Qué ganamos al convertir una idea verbal en un modelo?",
+   "explicacion": "Una teoría verbal como «la práctica fortalece la memoria» admite muchas versiones. Formalizarla exige decidir qué se fortalece, con qué función, a qué ritmo y cómo se traduce en respuestas. Se presentan los componentes de un modelo: entradas, estados, parámetros, reglas y ruido. La simulación revela consecuencias no evidentes y contradicciones internas. También muestra cuántas decisiones arbitrarias se ocultaban en las palabras, que deben declararse y someterse a prueba. Al programarla se descubren decisiones que la frase ocultaba.",
+   "contexto": "La formalización matemática en psicología tiene raíces en la psicofísica de Fechner y floreció con los modelos de aprendizaje estadístico de Estes en los años cincuenta.",
+   "conceptos": [
+    [
+     "Teoría verbal",
+     "Explicación expresada en lenguaje natural con márgenes de ambigüedad."
+    ],
+    [
+     "Modelo formal",
+     "Teoría con reglas matemáticas o algorítmicas explícitas."
+    ],
+    [
+     "Simulación",
+     "Generación de datos a partir de un modelo."
+    ],
+    [
+     "Supuesto auxiliar",
+     "Decisión necesaria para que el modelo funcione, distinta de la idea central."
+    ]
+   ],
+   "evidencia_favor": "La formalización ha permitido derivar predicciones cuantitativas precisas y contrastables en psicofísica, memoria y aprendizaje. La disciplina obliga además a distinguir la tesis central de las decisiones accesorias tomadas al programar.",
+   "limites": "Escribir ecuaciones no vuelve correcta una teoría. Los supuestos auxiliares pueden determinar el resultado y la precisión puede ser solo aparente. También pueden existir formalizaciones muy distintas que ajusten igual de bien.",
+   "caso": "Andrés afirma que el estrés «empeora» la memoria. Al modelarlo debe decidir si afecta codificación o recuperación, y descubre que cada versión predice resultados distintos. Entonces diseña una prueba que separa ambos momentos del recuerdo.",
+   "practica": "Elija una afirmación verbal y escriba dos versiones formales con entradas, regla y predicción. Señale un experimento que las distinga. Explique qué resultado obligaría a abandonar cada una de las versiones.",
+   "mito": "Un modelo matemático es automáticamente más científico.",
+   "correccion": "Su valor depende de supuestos explícitos, contraste empírico y capacidad de equivocarse.",
+   "autoevaluacion": [
+    [
+     "¿Qué obliga a declarar un modelo?",
+     "Entradas, estados, parámetros, reglas y cómo se generan las respuestas."
+    ],
+    [
+     "¿Para qué sirve simular antes de recoger datos?",
+     "Para ver qué predice el modelo y si el diseño puede ponerlo a prueba."
+    ],
+    [
+     "¿Qué es un supuesto auxiliar?",
+     "Una decisión complementaria que no es la tesis central pero influye en las predicciones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Los niveles de análisis de Marr",
+   "pregunta": "¿En qué nivel explica un modelo?",
+   "explicacion": "David Marr distinguió tres niveles complementarios: el computacional, qué problema resuelve el sistema y por qué; el algorítmico, con qué representaciones y procedimientos; y el de implementación, en qué soporte físico. Un modelo bayesiano suele describir el primero, mientras un modelo de redes puede proponer algoritmos. Se analiza que distintos algoritmos pueden resolver el mismo problema y que la neurociencia restringe, pero no sustituye, la descripción funcional. Así cada teoría declara qué pretende explicar.",
+   "contexto": "Marr presentó el esquema en Vision, obra publicada póstumamente en 1982 y muy influyente en ciencia cognitiva. Sigue siendo una guía habitual para ordenar preguntas en ciencias de la mente.",
+   "conceptos": [
+    [
+     "Nivel computacional",
+     "Problema que se resuelve y su lógica."
+    ],
+    [
+     "Nivel algorítmico",
+     "Representaciones y pasos que lo realizan."
+    ],
+    [
+     "Implementación",
+     "Soporte físico o neural del proceso."
+    ],
+    [
+     "Realizabilidad múltiple",
+     "Un mismo proceso puede implementarse de distintas maneras."
+    ]
+   ],
+   "evidencia_favor": "Separar niveles ayuda a comparar teorías que parecían rivales pero respondían preguntas distintas. Permite además reconocer qué tipo de dato puede poner a prueba cada propuesta y evita pedir a un nivel respuestas que pertenecen a otro distinto.",
+   "limites": "Los niveles no son totalmente independientes; datos neurales y de tiempo de respuesta condicionan qué algoritmos son plausibles. Además, asignar una explicación a un solo nivel puede ser discutible en casos concretos.",
+   "caso": "Dos estudiantes discuten si la visión del color es «cálculo» o «neuronas». Al ubicar cada argumento en un nivel, comprueban que no se contradicen. Luego formulan juntos qué experimento relacionaría ambas descripciones.",
+   "practica": "Analice el reconocimiento de rostros en los tres niveles, con una pregunta empírica propia de cada uno. Indique además cómo un hallazgo en un nivel podría restringir las hipótesis de los otros dos.",
+   "mito": "Explicar qué neuronas se activan agota la explicación de una conducta.",
+   "correccion": "Falta saber qué problema se resuelve y mediante qué procedimiento.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los tres niveles?",
+     "Computacional, algorítmico y de implementación."
+    ],
+    [
+     "¿Puede un mismo objetivo tener varios algoritmos?",
+     "Sí, por eso se necesitan datos que los diferencien."
+    ],
+    [
+     "¿Qué aporta la implementación?",
+     "Restricciones físicas y biológicas sobre lo que es plausible."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Error de predicción: el modelo de Rescorla-Wagner",
+   "pregunta": "¿Cómo explica una sola regla fenómenos del condicionamiento?",
+   "explicacion": "El modelo actualiza la fuerza asociativa en proporción a la diferencia entre el resultado y la suma de lo esperado por todos los estímulos presentes. Con ello explica la adquisición, la extinción como pérdida de valor y el bloqueo descrito por Kamin: un estímulo nuevo aprende poco cuando otro ya predice el resultado. También hizo predicciones novedosas como la sobreexpectativa. Se examinan sus parámetros de saliencia y tasa de aprendizaje y los fenómenos que no capta.",
+   "contexto": "Rescorla y Wagner publicaron el modelo en 1972, tras experimentos que mostraban que la contigüidad no basta para aprender. Desde entonces es uno de los modelos más citados y puestos a prueba en psicología.",
+   "conceptos": [
+    [
+     "Fuerza asociativa",
+     "Valor predictivo aprendido de un estímulo."
+    ],
+    [
+     "Tasa de aprendizaje",
+     "Proporción del error que se incorpora en cada ensayo."
+    ],
+    [
+     "Bloqueo",
+     "Un predictor previo impide aprender sobre uno añadido."
+    ],
+    [
+     "Sobreexpectativa",
+     "Combinar predictores fuertes reduce el valor de cada uno si el resultado no aumenta."
+    ]
+   ],
+   "evidencia_favor": "Explica con pocos supuestos el bloqueo y la competencia entre claves, y predijo la sobreexpectativa, observada experimentalmente. Sus ecuaciones permiten además calcular de antemano cuánto aprenderá cada estímulo en un diseño nuevo.",
+   "limites": "No explica bien la inhibición latente ni la recuperación espontánea; trata la extinción como borrado, cuando la evidencia indica nuevo aprendizaje. Tampoco aborda cómo se organiza el aprendizaje en el tiempo dentro de cada ensayo.",
+   "caso": "Elisa entrena a su perro con un silbato que ya anuncia comida y añade una luz. El perro apenas responde a la luz sola: no aportaba información nueva. El episodio ilustra el bloqueo en una situación cotidiana.",
+   "practica": "Calcule en una hoja diez ensayos de adquisición y diez de extinción con tasa 0,3; grafique la curva y explique su forma. Añada qué ocurriría si la tasa fuera mucho mayor.",
+   "mito": "Aprender es simplemente que dos cosas ocurran juntas.",
+   "correccion": "El bloqueo muestra que importa cuánta información nueva aporta un estímulo sobre el resultado.",
+   "autoevaluacion": [
+    [
+     "¿Qué produce cambio según el modelo?",
+     "La discrepancia entre lo obtenido y lo esperado."
+    ],
+    [
+     "¿Por qué hay bloqueo?",
+     "Porque el primer estímulo ya deja un error casi nulo."
+    ],
+    [
+     "Cite una limitación.",
+     "No reproduce la recuperación espontánea tras la extinción."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Aprendizaje por refuerzo y dopamina",
+   "pregunta": "¿Cómo aprende un agente a elegir y qué relación tiene con el cerebro?",
+   "explicacion": "El aprendizaje por refuerzo define estados, acciones, recompensas y una política. La diferencia temporal extiende el error de predicción a secuencias. Schultz, Dayan y Montague relacionaron en 1997 la actividad fásica de ciertas neuronas dopaminérgicas con una señal semejante a ese error. Se explican los modelos sin modelo, que guardan valores de acciones, y basados en modelo, que planifican con un mapa del entorno, así como el dilema entre explorar y explotar.",
+   "contexto": "El campo une la psicología del aprendizaje animal, la teoría de control y la informática; Sutton y Barto son autores centrales. Su encuentro con la neurociencia a finales del siglo XX renovó el interés por el área.",
+   "conceptos": [
+    [
+     "Política",
+     "Regla que asigna acciones a estados."
+    ],
+    [
+     "Diferencia temporal",
+     "Actualización usando estimaciones sucesivas."
+    ],
+    [
+     "Explorar y explotar",
+     "Equilibrio entre probar opciones y aprovechar la mejor conocida."
+    ],
+    [
+     "Control basado en modelo",
+     "Decidir simulando consecuencias con una representación del entorno."
+    ]
+   ],
+   "evidencia_favor": "Numerosos registros y estudios en animales y humanos muestran señales compatibles con errores de predicción de recompensa. Además, el marco permite formular predicciones cuantitativas sobre elecciones ensayo por ensayo en tareas controladas.",
+   "limites": "La dopamina cumple varias funciones y no toda su actividad se reduce a ese error. La separación entre sistemas sin y con modelo es una simplificación.",
+   "caso": "Gonzalo siempre pide el mismo plato porque le fue bien. Al modelarlo, baja exploración explica por qué nunca descubre que otro le gustaría más. Un modelo con más exploración predeciría que alguna vez probaría otra opción.",
+   "practica": "Simule con dados un problema de dos opciones con distinta probabilidad de premio y compare elegir siempre la mejor conocida con explorar uno de cada diez turnos.",
+   "mito": "La dopamina es la molécula del placer.",
+   "correccion": "Está implicada en motivación, aprendizaje y movimiento; equipararla al placer es un error.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade la diferencia temporal?",
+     "Permite aprender de predicciones intermedias sin esperar el resultado final."
+    ],
+    [
+     "¿Qué riesgo tiene explotar siempre?",
+     "Quedar atrapado en una opción inferior."
+    ],
+    [
+     "¿Qué observaron Schultz y colaboradores?",
+     "Respuestas dopaminérgicas compatibles con un error de predicción de recompensa."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Acumulación de evidencia en decisiones rápidas",
+   "pregunta": "¿Qué revelan conjuntamente los aciertos y los tiempos de respuesta?",
+   "explicacion": "El modelo de difusión de Ratcliff describe una decisión binaria como acumulación ruidosa de evidencia hasta alcanzar uno de dos límites. Sus parámetros principales son la tasa de acumulación, la separación de límites, el punto de partida y el tiempo ajeno a la decisión. Permite distinguir entre procesar peor la información, ser más cauteloso o tardar más en ejecutar la respuesta, diferencias que el tiempo medio confunde, por ejemplo al comparar grupos de edad.",
+   "contexto": "Los modelos de muestreo secuencial se desarrollaron desde los años sesenta; Ratcliff formuló su versión de difusión en 1978. Hoy existen varias familias de modelos emparentados que comparten la idea de acumular evidencia.",
+   "conceptos": [
+    [
+     "Tasa de deriva",
+     "Calidad y velocidad de la evidencia acumulada."
+    ],
+    [
+     "Separación de límites",
+     "Cantidad de evidencia exigida antes de responder."
+    ],
+    [
+     "Sesgo de inicio",
+     "Ventaja previa hacia una alternativa."
+    ],
+    [
+     "Tiempo no decisional",
+     "Codificación y ejecución motora."
+    ]
+   ],
+   "evidencia_favor": "Ajusta distribuciones de tiempos y errores en muchas tareas, y las manipulaciones de instrucciones de velocidad afectan sobre todo la separación de límites, como se espera.",
+   "limites": "Se diseñó para decisiones rápidas y simples; requiere muchos ensayos y no todas las manipulaciones afectan de modo selectivo a un parámetro. Además, distintas arquitecturas de acumulación pueden ajustar de forma parecida.",
+   "caso": "Hugo, de setenta años, responde más lento que su nieta. El ajuste de datos ficticios sugiere mayor cautela y ejecución más lenta, no peor calidad de evidencia. Ninguna de las dos conclusiones sale del promedio de sus tiempos.",
+   "practica": "Dibuje trayectorias de acumulación para una persona cautelosa y otra impulsiva con igual deriva; prediga diferencias en rapidez y errores. Explique qué parámetro cambiaría en cada uno de los dos casos.",
+   "mito": "Responder más lento significa siempre pensar peor.",
+   "correccion": "La lentitud puede reflejar cautela o factores motores; hay que descomponer el proceso.",
+   "autoevaluacion": [
+    [
+     "¿Qué parámetro cambia al pedir rapidez?",
+     "Principalmente la separación de límites, que se reduce."
+    ],
+    [
+     "¿Qué pierde el análisis del tiempo medio?",
+     "No distingue entre calidad de evidencia, cautela y ejecución."
+    ],
+    [
+     "¿Para qué tareas es apropiado?",
+     "Para elecciones rápidas entre dos opciones con muchos ensayos."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Mente bayesiana: inferir bajo incertidumbre",
+   "pregunta": "¿Se comportan las personas como estimadores bayesianos?",
+   "explicacion": "Los modelos bayesianos combinan expectativas previas con la verosimilitud de los datos para obtener una creencia posterior, ponderando según la precisión de cada fuente. Han descrito integración multisensorial, percepción e inducción a partir de pocos ejemplos. Se discute su estatus: como análisis de lo óptimo, como descripción aproximada o como proceso real. Los críticos advierten que eligiendo previas y funciones de costo pueden acomodarse resultados muy diversos. Permiten describir cómo se ajustan las creencias.",
+   "contexto": "La regla se atribuye a Thomas Bayes, publicada en 1763; Helmholtz anticipó la idea de la percepción como inferencia. Su uso en psicología se expandió mucho desde la década de 1990 en percepción y cognición.",
+   "conceptos": [
+    [
+     "Distribución previa",
+     "Creencia antes de observar los datos."
+    ],
+    [
+     "Verosimilitud",
+     "Probabilidad de los datos bajo cada hipótesis."
+    ],
+    [
+     "Posterior",
+     "Creencia actualizada."
+    ],
+    [
+     "Ponderación por precisión",
+     "Dar más peso a la fuente menos ruidosa."
+    ]
+   ],
+   "evidencia_favor": "Ernst y Banks mostraron en 2002 que la integración visual y táctil se aproxima a ponderar cada señal por su fiabilidad. El marco ofrece además un punto de comparación con el desempeño ideal.",
+   "limites": "Las personas también cometen errores sistemáticos en razonamiento probabilístico. Sin restringir previas de forma independiente, el modelo pierde poder refutador. También resulta costoso de calcular en situaciones con muchas hipótesis posibles.",
+   "caso": "En la niebla, Irene confía más en su memoria del camino que en lo que ve. La menor precisión visual justifica dar más peso a la expectativa. Si despejara, pesaría más la información visual.",
+   "practica": "Con una previa de 1 % y un indicador de sensibilidad 80 % y falsos positivos 10 %, calcule la posterior y explíquela en frecuencias naturales.",
+   "mito": "Ser bayesiano significa que las personas calculan fórmulas conscientemente.",
+   "correccion": "El modelo describe relaciones entre entradas y respuestas; no afirma cálculo consciente.",
+   "autoevaluacion": [
+    [
+     "¿Qué pesa más al integrar señales?",
+     "La más precisa o fiable."
+    ],
+    [
+     "¿Qué crítica se hace a estos modelos?",
+     "Que previas elegidas a posteriori pueden ajustar casi cualquier patrón."
+    ],
+    [
+     "En el ejercicio, ¿por qué la posterior es baja?",
+     "Porque la previa es muy pequeña frente a los falsos positivos; queda cerca de 7 %."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Redes neuronales como modelos cognitivos",
+   "pregunta": "¿Qué pueden enseñar las redes artificiales sobre la mente?",
+   "explicacion": "El conexionismo modela la cognición como activación y ajuste de pesos entre unidades. El grupo PDP de Rumelhart y McClelland mostró en 1986 que redes podían captar regularidades del lenguaje sin reglas explícitas, lo que abrió un largo debate con Pinker y otros sobre los tiempos verbales. Las redes profundas actuales predicen parte de la actividad visual, pero difieren en datos, arquitectura y aprendizaje respecto de un niño o un cerebro.",
+   "contexto": "Desde la neurona formal de McCulloch y Pitts y el perceptrón de Rosenblatt hasta las redes profundas de la década de 2010. El interés ha crecido y caído varias veces según la potencia de cálculo y los datos disponibles.",
+   "conceptos": [
+    [
+     "Conexionismo",
+     "Enfoque basado en redes de unidades interconectadas."
+    ],
+    [
+     "Retropropagación",
+     "Método para ajustar pesos según el error."
+    ],
+    [
+     "Representación distribuida",
+     "Información repartida en patrones de activación."
+    ],
+    [
+     "Interferencia catastrófica",
+     "Olvido brusco de lo previo al aprender en secuencia."
+    ]
+   ],
+   "evidencia_favor": "Las redes reproducen generalización gradual, efectos de frecuencia y algunas correspondencias con respuestas del sistema visual. Además, permiten ensayar hipótesis sobre aprendizaje que serían difíciles de probar directamente en personas, retirando o añadiendo componentes.",
+   "limites": "Similitud de salida no implica mismo mecanismo. Requieren muchos datos, pueden fallar de maneras no humanas y son difíciles de interpretar. Tampoco suelen respetar restricciones biológicas conocidas del aprendizaje.",
+   "caso": "Una red clasifica vacas por el pasto del fondo. Falla con una vaca en la playa; un niño pequeño no habría cometido ese error del mismo modo. El ejemplo muestra un atajo aprendido a partir de datos sesgados.",
+   "practica": "Diseñe tres estímulos de prueba que permitan distinguir si un clasificador ficticio usa la forma o el fondo, y prediga cada resultado. Explique qué conclusión sacaría si fallara en las tres pruebas.",
+   "mito": "Las redes artificiales son copias del cerebro.",
+   "correccion": "Se inspiran de forma muy abstracta en neuronas y difieren en estructura, aprendizaje y energía.",
+   "autoevaluacion": [
+    [
+     "¿Qué mostró el enfoque PDP?",
+     "Que patrones regulares e irregulares pueden surgir de ajustar pesos sin reglas explícitas."
+    ],
+    [
+     "¿Qué es la interferencia catastrófica?",
+     "La pérdida de lo aprendido al entrenar luego otra cosa."
+    ],
+    [
+     "¿Cómo probar si dos sistemas usan el mismo mecanismo?",
+     "Con condiciones diseñadas para que hipótesis distintas predigan errores distintos."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Ajustar un modelo a datos de conducta",
+   "pregunta": "¿Cómo se estiman parámetros y cuándo son interpretables?",
+   "explicacion": "La verosimilitud indica cuán probables son los datos observados dado un conjunto de parámetros; estimarlos consiste en buscar los que la maximizan o combinarlos con previas en un enfoque bayesiano. Se explican rejillas, optimización, mínimos locales y modelos jerárquicos, que comparten información entre participantes. Wilson y Collins recomiendan simular antes, recuperar parámetros y comprobar que el modelo ajustado genera la conducta observada, no solo una buena cifra. Todo ajuste presupone además un modelo de cómo se generan los datos.",
+   "contexto": "La máxima verosimilitud se asocia a Ronald Fisher; la potencia de cálculo actual hizo viables los ajustes jerárquicos. Hoy se combina con métodos bayesianos que muestrean la distribución de los parámetros.",
+   "conceptos": [
+    [
+     "Verosimilitud",
+     "Apoyo que los datos dan a unos valores de parámetros."
+    ],
+    [
+     "Mínimo local",
+     "Solución que parece óptima solo en su vecindad."
+    ],
+    [
+     "Modelo jerárquico",
+     "Estima individuos y grupo conjuntamente."
+    ],
+    [
+     "Chequeo predictivo",
+     "Comparar datos simulados desde el ajuste con los observados."
+    ]
+   ],
+   "evidencia_favor": "Los flujos con simulación, recuperación y chequeos predictivos detectan modelos mal identificados antes de interpretar diferencias individuales. Además, obligan a reportar la incertidumbre de cada estimación y no solo un valor puntual.",
+   "limites": "Con pocos ensayos o parámetros correlacionados las estimaciones son inestables. La contracción jerárquica puede ocultar subgrupos. Tampoco un buen ajuste garantiza que los parámetros signifiquen lo que su nombre sugiere.",
+   "caso": "Fabiola obtiene tasas de aprendizaje extremas en varios participantes. Descubre que hicieron pocos ensayos y que el diseño no permitía estimarlas. Decide no interpretar esas diferencias y propone alargar la tarea antes de repetir el estudio.",
+   "practica": "Para 20 elecciones ficticias, calcule la verosimilitud de tres valores de probabilidad y elija el máximo. Explique por qué se usan logaritmos. Muestre los tres cálculos paso a paso.",
+   "mito": "Si el programa devuelve un número, ese parámetro está medido.",
+   "correccion": "Sin identificabilidad y recuperación comprobadas, el número puede ser arbitrario.",
+   "autoevaluacion": [
+    [
+     "¿Para qué sirve el logaritmo?",
+     "Convierte productos de probabilidades en sumas y evita números diminutos."
+    ],
+    [
+     "¿Qué es la recuperación de parámetros?",
+     "Verificar que se reencuentran valores usados para simular."
+    ],
+    [
+     "¿Qué comprueba un chequeo predictivo?",
+     "Que el modelo ajustado produce patrones semejantes a los observados."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Comparar modelos sin premiar la complejidad",
+   "pregunta": "¿Cómo elegir entre explicaciones rivales?",
+   "explicacion": "Un modelo con más parámetros suele ajustar mejor la muestra aunque generalice peor. Se presentan el equilibrio entre sesgo y varianza, los criterios AIC y BIC, los factores de Bayes y la validación cruzada. También la recuperación de modelos: simular desde cada candidato y comprobar que el procedimiento identifica el correcto. Ganar una comparación solo significa ser el mejor entre los propuestos, por lo que hay que examinar el ajuste absoluto.",
+   "contexto": "Akaike publicó su criterio en los años setenta y Schwarz el suyo en 1978; Myung y Pitt difundieron la selección de modelos en psicología. La comparación formal de modelos es hoy una exigencia habitual en el área y en sus revistas.",
+   "conceptos": [
+    [
+     "Parsimonia",
+     "Preferir lo simple a igual capacidad explicativa."
+    ],
+    [
+     "AIC y BIC",
+     "Índices que combinan ajuste y penalización por parámetros."
+    ],
+    [
+     "Recuperación de modelos",
+     "Verificar que la comparación identifica el generador."
+    ],
+    [
+     "Ajuste absoluto",
+     "Cuánto reproduce el modelo los datos, sin comparar."
+    ]
+   ],
+   "evidencia_favor": "Penalizar complejidad y validar fuera de muestra reduce la selección de modelos que solo memorizan ruido. Además, permiten cuantificar cuánta evidencia relativa favorece a cada propuesta frente a las demás.",
+   "limites": "Los criterios pueden discrepar y no miden plausibilidad psicológica. La complejidad depende también de la forma funcional, no solo del número de parámetros. Además, con pocos datos pueden favorecer en exceso a los modelos demasiado simples.",
+   "caso": "Un modelo de siete parámetros gana en la muestra de Saúl, pero pierde ante uno de dos al predecir una segunda sesión. Concluye que parte del ajuste inicial era simple adaptación al ruido de esa muestra.",
+   "practica": "Calcule AIC y BIC de dos modelos ficticios con sus log-verosimilitudes y tamaño de muestra, e interprete si discrepan. Redacte la decisión final y la incertidumbre que permanece.",
+   "mito": "El modelo que mejor ajusta es el correcto.",
+   "correccion": "Puede ajustar ruido, y el ganador solo supera a los competidores incluidos.",
+   "autoevaluacion": [
+    [
+     "¿Qué penaliza BIC más que AIC en muestras grandes?",
+     "El número de parámetros."
+    ],
+    [
+     "¿Para qué recuperar modelos?",
+     "Para saber si los datos y el criterio pueden distinguirlos."
+    ],
+    [
+     "¿Qué revisar además del ganador?",
+     "Si reproduce los patrones clave de la conducta."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Aprendizaje automático: predecir fuera de la muestra",
+   "pregunta": "¿Cómo se evalúa honestamente un modelo predictivo?",
+   "explicacion": "Se distinguen tareas supervisadas y no supervisadas, regularización, árboles y ensambles. La regla central es separar datos para entrenar, ajustar hiperparámetros y evaluar. La validación cruzada anidada evita optimismo. Hay que respetar la estructura: personas, escuelas o tiempo. La fuga de información produce resultados espectaculares e irreales. Siempre se compara con líneas base sencillas y se informa incertidumbre, calibración y rendimiento por subgrupos. La evaluación debe imitar el uso que se hará del modelo.",
+   "contexto": "Yarkoni y Westfall argumentaron en 2017 que la psicología podía beneficiarse de la cultura de evaluación predictiva del aprendizaje automático. Ese argumento animó a incorporar evaluaciones fuera de muestra en estudios psicológicos.",
+   "conceptos": [
+    [
+     "Hiperparámetro",
+     "Ajuste que controla el aprendizaje y se elige sin usar la prueba final."
+    ],
+    [
+     "Regularización",
+     "Penalización que limita la complejidad."
+    ],
+    [
+     "Línea base",
+     "Predicción simple que todo modelo debe superar."
+    ],
+    [
+     "Validación anidada",
+     "Selección y evaluación en bucles separados."
+    ]
+   ],
+   "evidencia_favor": "Regularizar y validar cuidadosamente mejora la generalización y muestra cuánto puede predecirse realmente. Además, ofrecen procedimientos explícitos para comparar modelos con datos que no participaron en el ajuste y detectar así optimismos injustificados.",
+   "limites": "Con muestras pequeñas la validación cruzada es muy variable. Las ganancias sobre regresión simple suelen ser modestas en muchos problemas psicológicos. También un cambio de contexto puede degradar un modelo bien validado internamente.",
+   "caso": "Rocío selecciona variables usando toda la base y luego valida. Obtiene gran rendimiento; al repetir la selección dentro de cada partición, casi desaparece. Informa entonces el resultado corregido, aunque sea mucho menos llamativo que el inicial.",
+   "practica": "Dibuje el esquema de una validación anidada para predecir abandono de un curso, indicando en qué paso se podría filtrar información. Explique además con qué línea base compararía el modelo final.",
+   "mito": "Un algoritmo complejo siempre predice mejor que una regresión.",
+   "correccion": "Con pocos datos y relaciones débiles, modelos simples pueden igualarlo o superarlo.",
+   "autoevaluacion": [
+    [
+     "¿Qué es fuga de información?",
+     "Usar al entrenar datos que no estarían disponibles o que pertenecen a la prueba."
+    ],
+    [
+     "¿Cuándo separar por persona?",
+     "Cuando se quiere generalizar a individuos nuevos."
+    ],
+    [
+     "¿Por qué una línea base?",
+     "Para saber si el modelo aporta algo sobre una regla trivial."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Explicar frente a predecir",
+   "pregunta": "¿Puede un modelo opaco contribuir a la comprensión?",
+   "explicacion": "Explicar busca mecanismos o causas; predecir, anticipar datos nuevos. Las medidas de importancia de variables describen cómo usa el modelo la información, no qué causa el fenómeno. Se revisa la multiplicidad de modelos casi igual de buenos con explicaciones distintas, que Breiman llamó efecto Rashomon. Una intervención requiere supuestos causales. Los modelos predictivos pueden fijar un techo de predictibilidad que oriente a las teorías sin reemplazarlas. Ambos fines requieren criterios de evaluación distintos.",
+   "contexto": "Leo Breiman contrastó en 2001 dos culturas del modelado estadístico: la de modelos de datos y la algorítmica. La distinción reaparece hoy con fuerza ante modelos de enorme número de parámetros.",
+   "conceptos": [
+    [
+     "Interpretabilidad",
+     "Grado en que se entiende cómo produce sus salidas."
+    ],
+    [
+     "Importancia de variables",
+     "Contribución de cada entrada a la predicción del modelo."
+    ],
+    [
+     "Efecto Rashomon",
+     "Muchos modelos distintos con rendimiento similar."
+    ],
+    [
+     "Explicación causal",
+     "Relación que se sostiene al intervenir."
+    ]
+   ],
+   "evidencia_favor": "La predicción fuera de muestra ofrece una prueba exigente y puede revelar que una teoría deja sin captar mucha regularidad. Además, un resultado pobre advierte que faltan variables o que el fenómeno es muy variable.",
+   "limites": "La importancia de variables cambia entre modelos y correlaciones; interpretarla causalmente conduce a intervenciones ineficaces. Tampoco las herramientas de explicación posterior aseguran reflejar lo que el modelo hace realmente en cada caso concreto.",
+   "caso": "Un modelo indica que usar mucho la biblioteca virtual predice aprobar. Obligar a Tomás a abrirla no mejora su nota: era señal de interés previo. Una intervención sobre el interés requeriría un estudio diseñado para evaluarla.",
+   "practica": "Para tres predictores ficticios, formule una interpretación predictiva y una causal, y diseñe cómo se contrastaría la causal. Indique también qué terceras variables podrían explicar cada asociación observada.",
+   "mito": "La variable más importante del modelo es la causa principal.",
+   "correccion": "La importancia refleja asociación útil para predecir, no efecto de intervenir.",
+   "autoevaluacion": [
+    [
+     "¿Qué necesita una afirmación causal?",
+     "Diseño o supuestos que permitan descartar confusión e inferir qué pasa al intervenir."
+    ],
+    [
+     "¿Qué implica el efecto Rashomon?",
+     "Que la explicación extraída de un solo modelo puede ser poco estable."
+    ],
+    [
+     "¿Es inútil predecir sin explicar?",
+     "No; puede servir para decidir o para acotar cuánto queda por explicar."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Procesar lenguaje: de contar palabras a representaciones",
+   "pregunta": "¿Qué información psicológica puede extraerse de textos?",
+   "explicacion": "Los diccionarios como LIWC, desarrollado por Pennebaker y colaboradores, cuentan categorías de palabras. Los modelos de temas agrupan coocurrencias. El análisis semántico latente y las representaciones vectoriales sitúan palabras en espacios según su contexto, y los transformadores producen representaciones sensibles a la frase completa. Cada método equilibra transparencia y capacidad. La asociación entre lenguaje y rasgos existe a nivel agregado, pero suele ser débil para juzgar a un individuo. Ninguno accede directamente a lo que la persona quiso decir.",
+   "contexto": "La hipótesis distribucional, ligada a Firth y Harris en los años cincuenta, sostiene que el contexto informa sobre el significado. El procesamiento automático de textos se aceleró con los grandes corpus digitales recientes.",
+   "conceptos": [
+    [
+     "Diccionario",
+     "Lista de categorías y términos para contar."
+    ],
+    [
+     "Representación vectorial",
+     "Palabra o texto codificado como números según su uso."
+    ],
+    [
+     "Transformador",
+     "Arquitectura que usa atención para relacionar partes de la secuencia."
+    ],
+    [
+     "Validez del texto",
+     "Grado en que la medida refleja el constructo buscado."
+    ]
+   ],
+   "evidencia_favor": "Medidas automáticas del lenguaje muestran asociaciones replicables con ciertos estados y rasgos en muestras grandes. Además, permiten analizar volúmenes de texto imposibles de codificar a mano, con criterios aplicados de manera constante en todos los casos.",
+   "limites": "Ironía, negación, registro y plataforma alteran el significado. Las asociaciones pequeñas no permiten diagnosticar y los modelos heredan estereotipos del corpus. También la privacidad de quienes escribieron los textos debe protegerse en todo momento.",
+   "caso": "Un contador marca como positivo el mensaje de Alba: «genial, otra vez me quedé sin dormir». Las palabras sueltas pierden la ironía. Un lector humano, con el contexto de la conversación, lo interpretaría como queja clara.",
+   "practica": "Cuente a mano palabras positivas y negativas en diez frases inventadas, compare con su juicio y clasifique cada discrepancia. Proponga además qué información de contexto habría resuelto cada uno de los desacuerdos.",
+   "mito": "El uso de ciertas palabras delata con certeza la personalidad o el ánimo.",
+   "correccion": "Son señales probabilísticas débiles y dependientes del contexto.",
+   "autoevaluacion": [
+    [
+     "¿Qué ventaja tiene un diccionario?",
+     "Es transparente y fácil de auditar."
+    ],
+    [
+     "¿Qué añade una representación contextual?",
+     "Distingue sentidos de una palabra según la frase."
+    ],
+    [
+     "¿Por qué no diagnosticar desde texto?",
+     "Porque la señal individual es débil, ambigua y no validada para ese fin."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Grandes modelos de lenguaje como sujetos y herramientas",
+   "pregunta": "¿Puede estudiarse la mente mediante modelos de lenguaje?",
+   "explicacion": "Los grandes modelos se usan para codificar textos, generar estímulos y también se someten a tareas psicológicas. Sus respuestas pueden parecerse a las humanas, pero las tareas clásicas quizá estén en el entrenamiento, pequeños cambios de redacción alteran resultados y las versiones cambian o desaparecen. Sustituir participantes por simulaciones arriesga reducir la diversidad y reflejar sobre todo textos de ciertas poblaciones. Se proponen protocolos con versión, instrucciones, parámetros y variantes preregistradas.",
+   "contexto": "Desde 2022 surgió una oleada de estudios que aplican pruebas de razonamiento o teoría de la mente a modelos conversacionales. El ritmo de cambio de los sistemas complica acumular resultados comparables entre estudios.",
+   "conceptos": [
+    [
+     "Contaminación de datos",
+     "Presencia de los materiales de prueba en el entrenamiento."
+    ],
+    [
+     "Sensibilidad a la instrucción",
+     "Cambios de salida por variaciones de redacción."
+    ],
+    [
+     "Muestra sintética",
+     "Respuestas generadas en lugar de personas."
+    ],
+    [
+     "Reproducibilidad de versión",
+     "Poder volver a usar el mismo sistema."
+    ]
+   ],
+   "evidencia_favor": "Pueden acelerar la codificación de textos con concordancia aceptable en algunas tareas, siempre que se compare con codificadores humanos. Además, facilitan generar borradores de estímulos que luego los investigadores revisan y filtran.",
+   "limites": "Superar una prueba no demuestra la capacidad subyacente. Las muestras sintéticas no son evidencia sobre personas. Tampoco suele conocerse con detalle qué datos se usaron para su entrenamiento, lo que dificulta interpretar aciertos.",
+   "caso": "Un modelo resuelve la versión famosa de un problema de Fernando, pero falla cuando cambian nombres y relaciones: probablemente reconocía el texto. Sin variantes nuevas habría concluido que el sistema razona como una persona.",
+   "practica": "Diseñe cuatro variantes nuevas de una tarea de razonamiento y un plan para registrar versión, instrucción y repeticiones. Fije de antemano qué patrón de resultados contaría como fallo de la capacidad evaluada.",
+   "mito": "Si el modelo responde como una persona, puede reemplazar a los participantes.",
+   "correccion": "La semejanza en algunos promedios no garantiza igual proceso ni representa la variabilidad humana.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la contaminación?",
+     "Que la prueba ya apareciera en los datos de entrenamiento."
+    ],
+    [
+     "¿Cómo validar una codificación automática?",
+     "Comparándola con jueces humanos en una muestra y analizando errores."
+    ],
+    [
+     "¿Qué registrar?",
+     "Modelo, versión, fecha, instrucciones y parámetros de generación."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Fenotipado digital con sensores y teléfonos",
+   "pregunta": "¿Qué miden realmente los datos pasivos?",
+   "explicacion": "El fenotipado digital usa movilidad, actividad, registros de uso, sonido ambiental o fisiología portátil, a menudo combinados con muestreo de experiencias. Se sigue la cadena desde la señal bruta hasta el rasgo derivado y de ahí al constructo, donde en cada paso hay supuestos. Influyen marca del teléfono, batería, datos faltantes no aleatorios y hábitos. La comparación dentro de la persona suele ser más informativa que entre personas, pero exige series largas.",
+   "contexto": "El término fue popularizado hacia 2015 por Jukka-Pekka Onnela, Thomas Insel y otros autores de salud digital. La disponibilidad de sensores baratos amplió rápidamente este campo de estudio y sus promesas.",
+   "conceptos": [
+    [
+     "Dato pasivo",
+     "Registrado sin acción deliberada de la persona."
+    ],
+    [
+     "Muestreo de experiencias",
+     "Preguntas breves repetidas en la vida diaria."
+    ],
+    [
+     "Dato faltante no aleatorio",
+     "La ausencia se relaciona con lo que se quiere medir."
+    ],
+    [
+     "Efecto intraindividual",
+     "Relación observada en los cambios de una misma persona."
+    ]
+   ],
+   "evidencia_favor": "Se han observado asociaciones entre patrones de sueño, movimiento y estados de ánimo, y el registro frecuente reduce el sesgo de recuerdo. Además, permite observar cambios a lo largo de semanas sin exigir esfuerzo constante.",
+   "limites": "Muchos resultados provienen de muestras pequeñas y no replican entre dispositivos. Menos desplazamiento no equivale a aislamiento ni a depresión. También plantea riesgos serios de vigilancia y uso secundario de los datos recogidos.",
+   "caso": "El teléfono de Néstor muestra que no sale de casa. El algoritmo sugiere retraimiento; en realidad teletrabaja por una lesión y recibe visitas. Solo preguntarle habría evitado una interpretación equivocada de una conducta perfectamente esperable.",
+   "practica": "Lleve durante una semana ficticia o propia un registro de pasos y ánimo, sin compartirlo, y liste tres explicaciones alternativas para cada cambio. Anote además qué días faltaron datos y por qué.",
+   "mito": "El teléfono sabe cómo estás mejor que tú.",
+   "correccion": "Registra señales indirectas; su significado depende del contexto y requiere validación y la voz de la persona.",
+   "autoevaluacion": [
+    [
+     "¿Por qué son problemáticos los faltantes?",
+     "Porque apagar o no cargar el teléfono puede relacionarse con el estado estudiado."
+    ],
+    [
+     "¿Qué es un rasgo derivado?",
+     "Una variable calculada desde la señal, como tiempo en casa."
+    ],
+    [
+     "¿Qué ventaja da analizar dentro de la persona?",
+     "Cada individuo sirve de referencia para sus propios cambios."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Psiquiatría computacional",
+   "pregunta": "¿Pueden los modelos aclarar mecanismos de los problemas de salud mental?",
+   "explicacion": "Se distinguen dos vías: la guiada por teoría, que usa parámetros de aprendizaje o decisión para proponer mecanismos, como alteraciones en la actualización de creencias, y la guiada por datos, que busca subgrupos o predice respuesta a tratamientos. Se revisa la paradoja de la fiabilidad descrita por Hedge y colaboradores: tareas con efectos experimentales robustos pueden discriminar mal entre individuos. Sin fiabilidad no hay biomarcador útil ni decisión clínica. Toda propuesta debe demostrar medidas fiables.",
+   "contexto": "El campo se consolidó en la década de 2010, con trabajos como los de Montague y Huys, en paralelo a críticas a las categorías diagnósticas.",
+   "conceptos": [
+    [
+     "Enfoque transdiagnóstico",
+     "Estudiar procesos que atraviesan categorías."
+    ],
+    [
+     "Paradoja de la fiabilidad",
+     "Efectos grupales estables con medidas individuales poco fiables."
+    ],
+    [
+     "Biomarcador",
+     "Indicador objetivo con utilidad demostrada."
+    ],
+    [
+     "Heterogeneidad",
+     "Diferencias dentro de una misma categoría."
+    ]
+   ],
+   "evidencia_favor": "Algunas medidas de control basado en modelo se han asociado de forma dimensional con rasgos compulsivos en muestras grandes. Además, ofrece hipótesis precisas que pueden contrastarse en estudios longitudinales con grandes muestras.",
+   "limites": "Los efectos son pequeños, los subgrupos de datos a menudo no replican y ningún parámetro computacional está establecido como prueba diagnóstica. Tampoco está claro que las tareas capten lo que ocurre en la vida diaria.",
+   "caso": "Un paciente ficticio, Óscar, obtiene distinta tasa de aprendizaje en dos semanas sin cambios clínicos. La medida aún no sirve para seguirlo individualmente. El equipo evita comunicarle ese número como si describiera un cambio real en él.",
+   "practica": "Analice una tarea ficticia: informe efecto grupal y correlación test-retest, y decida para qué uso es adecuada. Proponga además cómo se podría mejorar la fiabilidad antes de cualquier uso clínico individual.",
+   "mito": "Pronto una tarea de computador diagnosticará trastornos con un número.",
+   "correccion": "La fiabilidad, validez y utilidad necesarias no están demostradas; el diagnóstico integra información clínica amplia.",
+   "autoevaluacion": [
+    [
+     "¿Qué plantea la paradoja de la fiabilidad?",
+     "Que baja variabilidad entre personas favorece experimentos pero perjudica medir diferencias individuales."
+    ],
+    [
+     "¿Qué diferencia las dos vías?",
+     "Una parte de mecanismos hipotetizados; la otra de patrones en los datos."
+    ],
+    [
+     "¿Qué exige un biomarcador?",
+     "Fiabilidad, validez, replicación y mejora de decisiones."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Modelos basados en agentes y sistemas dinámicos",
+   "pregunta": "¿Cómo emergen patrones de interacciones o retroalimentaciones?",
+   "explicacion": "Los modelos basados en agentes simulan individuos con reglas locales y observan resultados colectivos, como la segregación que Schelling mostró con preferencias moderadas. Los sistemas dinámicos describen variables que se influyen en el tiempo, con retroalimentación, estabilidad y transiciones. El enfoque de redes de síntomas de Borsboom propone que los síntomas se refuerzan entre sí. Se discute que las redes estimadas desde datos transversales no prueban relaciones causales individuales. Son herramientas exploratorias.",
+   "contexto": "Schelling publicó sus modelos de segregación en 1971; el enfoque de redes en psicopatología creció desde la década de 2010. Hoy se aplican a epidemias, opinión pública, ecología y psicopatología con fines exploratorios.",
+   "conceptos": [
+    [
+     "Emergencia",
+     "Patrón global no programado directamente."
+    ],
+    [
+     "Retroalimentación",
+     "Un efecto vuelve a influir en su causa."
+    ],
+    [
+     "Atractor",
+     "Estado hacia el que tiende el sistema."
+    ],
+    [
+     "Red de síntomas",
+     "Modelo de relaciones entre síntomas como nodos."
+    ]
+   ],
+   "evidencia_favor": "Las simulaciones muestran que consecuencias macroscópicas pueden surgir sin que nadie las busque y permiten ensayar escenarios. Además, obligan a especificar las reglas de interacción que una descripción verbal dejaría implícitas.",
+   "limites": "Calibrar y validar es difícil. Las redes transversales son inestables en ocasiones y no informan por sí solas qué síntoma intervenir. Además, muchas combinaciones de reglas pueden producir el mismo patrón global observado.",
+   "caso": "En una simulación escolar de Pía, una leve preferencia por sentarse con conocidos termina separando grupos casi por completo. Nadie quería esa separación; surgió de muchas decisiones pequeñas que se fueron reforzando entre sí con el tiempo.",
+   "practica": "Simule en una cuadrícula de 8 por 8 con monedas de dos colores la regla de Schelling y registre qué ocurre al variar el umbral.",
+   "mito": "Un patrón colectivo extremo implica individuos con preferencias extremas.",
+   "correccion": "Reglas locales moderadas pueden amplificarse hasta producir separación marcada.",
+   "autoevaluacion": [
+    [
+     "¿Qué es emergencia?",
+     "Un patrón que resulta de interacciones y no está en ninguna regla individual."
+    ],
+    [
+     "¿Qué mostró Schelling?",
+     "Que preferencias moderadas pueden generar gran segregación."
+    ],
+    [
+     "¿Qué límite tiene una red transversal?",
+     "No establece dirección causal ni dinámica en una persona."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Robustez, deriva y generalización a contextos nuevos",
+   "pregunta": "¿Cómo saber si un modelo seguirá funcionando donde y cuando no fue probado?",
+   "explicacion": "La validación interna estima el rendimiento en datos parecidos a los originales. Otros lugares, periodos, dispositivos o poblaciones pueden cambiar la distribución de las entradas, la frecuencia del desenlace o la relación entre ambos. Se distinguen estos tipos de deriva y los atajos, señales que predicen en la muestra por razones accidentales. Se proponen pruebas externas, evaluación por escenarios, vigilancia de calibración y declaración de alcance. En teoría cognitiva, generalizar a tareas nuevas pone a prueba si los parámetros capturan algo estable.",
+   "contexto": "La literatura de aprendizaje automático sobre cambio de distribución retomó un viejo problema psicológico: la validez externa de los resultados obtenidos en condiciones particulares. Sigue plenamente vigente.",
+   "conceptos": [
+    [
+     "Cambio de distribución",
+     "Diferencia entre los datos de desarrollo y los de uso."
+    ],
+    [
+     "Deriva de concepto",
+     "Cambia la relación entre predictores y desenlace."
+    ],
+    [
+     "Aprendizaje por atajos",
+     "Usar señales accidentales que no sirven fuera."
+    ],
+    [
+     "Generalización entre tareas",
+     "Que un parámetro prediga conducta en otra situación."
+    ]
+   ],
+   "evidencia_favor": "Las pruebas externas y la vigilancia de calibración permiten detectar pérdidas de rendimiento antes de que pasen inadvertidas y obligan a precisar dónde se sostiene un modelo.",
+   "limites": "No se pueden probar todos los contextos futuros, los desenlaces tardan en conocerse y corregir un modelo sin entender la causa puede introducir errores nuevos.",
+   "caso": "Un modelo ficticio de fatiga, desarrollado con conductores diurnos, falla en turnos de noche. Cristóbal lo detecta porque la calibración empeora y suspende su uso en ese horario. Propone validarlo antes.",
+   "practica": "Para un modelo ficticio, liste cuatro cambios de contexto plausibles, el indicador que revelaría cada uno, su frecuencia de revisión y la acción prevista. Justifique cada elección.",
+   "mito": "Un modelo validado una vez queda validado para siempre.",
+   "correccion": "La validez depende del uso, la población y el momento, y puede perderse cuando cambian.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la deriva de concepto?",
+     "Un cambio en la relación entre lo que se observa y lo que se quiere predecir."
+    ],
+    [
+     "¿Por qué los atajos son engañosos?",
+     "Dan buen rendimiento interno usando señales que desaparecen en otros contextos."
+    ],
+    [
+     "¿Qué hacer si la calibración empeora?",
+     "Investigar la causa, limitar el uso y revalidar antes de actualizar."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Laboratorio de simulación reproducible",
+   "pregunta": "¿Cómo construir un modelo que otra persona pueda verificar?",
+   "explicacion": "Se implementa un aprendizaje con dos opciones: valores actualizados por error de predicción y elección mediante una función logística con sensibilidad. El trabajo incluye documentar ecuaciones, fijar semillas, versionar código, simular agentes, recuperar parámetros y comparar con respuesta al azar. Se registra cada decisión analítica antes de mirar resultados. La reproducibilidad computacional, obtener lo mismo con los mismos datos y código, es distinta de replicar el hallazgo con datos nuevos.",
+   "contexto": "La ciencia abierta y la guía de Wilson y Collins de 2019 ofrecen un flujo práctico para modelar conducta. Estas prácticas responden a las dificultades de replicación detectadas en la ciencia en general.",
+   "conceptos": [
+    [
+     "Función softmax",
+     "Convierte valores en probabilidades de elección."
+    ],
+    [
+     "Semilla",
+     "Número que permite repetir una secuencia aleatoria."
+    ],
+    [
+     "Control de versiones",
+     "Historial trazable de cambios."
+    ],
+    [
+     "Reproducibilidad computacional",
+     "Mismos datos y código producen mismos resultados."
+    ]
+   ],
+   "evidencia_favor": "Compartir código y semillas permite detectar errores y reutilizar análisis, además de obligar a explicitar decisiones. Además, el ejercicio de recuperación muestra con datos propios cuántos ensayos se necesitan para estimar bien.",
+   "limites": "Código reproducible puede ser conceptualmente erróneo. Las versiones de bibliotecas también cambian resultados si no se documentan. Tampoco un ejercicio simulado informa sobre cómo aprenden realmente las personas en situaciones complejas y abiertas.",
+   "caso": "La compañera de Ignacio ejecuta su cuaderno y obtiene otras cifras. Faltaban la semilla y la versión de una biblioteca. Tras fijarlas, ambas obtienen las mismas cifras y documentan el procedimiento para otros compañeros.",
+   "practica": "Complete el laboratorio de la parte y pida a otra persona que lo ejecute desde cero; registre cada obstáculo y corríjalo. Anote también las versiones utilizadas de cada herramienta.",
+   "mito": "Si el código corre sin errores, el modelo está bien implementado.",
+   "correccion": "Puede ejecutar fórmulas equivocadas; se necesitan pruebas con casos de respuesta conocida.",
+   "autoevaluacion": [
+    [
+     "¿Qué probar para verificar la actualización?",
+     "Un ensayo calculado a mano que coincida con la salida."
+    ],
+    [
+     "¿Reproducir equivale a replicar?",
+     "No; replicar requiere datos nuevos."
+    ],
+    [
+     "¿Qué pasa si la sensibilidad es cero?",
+     "Las dos opciones se eligen con igual probabilidad."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada: auditar un predictor de abandono",
+   "pregunta": "¿Es fiable y justo usar un modelo para señalar estudiantes?",
+   "explicacion": "Se entrega un modelo ficticio de abandono universitario. Hay que revisar definición del desenlace, momento de predicción, variables disponibles, fuga, partición temporal, línea base, calibración, errores por subgrupo e interpretaciones causales. Además se evalúa qué acción sigue a una alerta: apoyo voluntario o restricción. La respuesta debe proponer un reanálisis concreto y comunicar en lenguaje claro la incertidumbre, sin presentar a ninguna persona como destinada a abandonar. El análisis incluye siempre sus consecuencias.",
+   "contexto": "Los sistemas de alerta temprana se extendieron en instituciones educativas con la analítica del aprendizaje. Su adopción ha precedido muchas veces a una evaluación independiente de sus efectos reales.",
+   "conceptos": [
+    [
+     "Ventana de predicción",
+     "Intervalo entre el dato y el desenlace anticipado."
+    ],
+    [
+     "Calibración",
+     "Ajuste entre probabilidad estimada y frecuencia real."
+    ],
+    [
+     "Profecía autocumplida",
+     "La etiqueta provoca el resultado anunciado."
+    ],
+    [
+     "Utilidad neta",
+     "Balance de beneficios y daños al actuar con un umbral."
+    ]
+   ],
+   "evidencia_favor": "Una alerta validada y ligada a apoyo útil puede ayudar a contactar antes a quien necesita recursos. Además, permite revisar periódicamente si el apoyo ofrecido cambia la permanencia de quienes lo aceptan voluntariamente.",
+   "limites": "Predecir abandono no dice cómo evitarlo. Las etiquetas pueden reducir expectativas y reproducir desigualdades socioeconómicas. Además, el rendimiento puede caer cuando cambian las carreras, las normas de inscripción o la población estudiantil atendida.",
+   "caso": "El modelo usa «no inscribió el semestre siguiente» entre las variables. Josefina detecta que esa información es casi el resultado mismo. Pide retirarla, repetir toda la evaluación y comunicar el nuevo rendimiento sin adornos.",
+   "practica": "Redacte un informe de auditoría de una página con dos fallos, su corrección, métricas a recalcular y condiciones de uso ético. Explique además cómo informaría a los estudiantes sobre el uso de sus datos.",
+   "mito": "Una probabilidad alta significa que el estudiante abandonará.",
+   "correccion": "Es una estimación incierta en condiciones pasadas, que la intervención y las circunstancias pueden cambiar.",
+   "autoevaluacion": [
+    [
+     "¿Qué partición conviene?",
+     "Temporal: entrenar con cohortes anteriores y probar en posteriores."
+    ],
+    [
+     "¿Qué fuga hay en el caso?",
+     "Una variable posterior que revela el desenlace."
+    ],
+    [
+     "¿Cómo evitar la profecía autocumplida?",
+     "Ofrecer apoyo sin etiquetar ni restringir, y vigilar efectos."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: modelos como argumentos puestos a prueba",
+   "pregunta": "¿Cómo elegir y comunicar un enfoque computacional?",
+   "explicacion": "La síntesis propone partir de la pregunta: describir, explicar, predecir o intervenir. Según el fin se eligen modelos, datos y criterios. Se integra un flujo de teoría, simulación, diseño, ajuste, comparación, validación externa y comunicación de límites. Un modelo es un argumento explícito y parcial; su utilidad consiste en dejar ver supuestos y errores. Se recalca que las decisiones sobre personas requieren además medición válida, ética y juicio contextual. Ese carácter parcial debe comunicarse siempre.",
+   "contexto": "George Box resumió una actitud influyente en estadística: los modelos son aproximaciones que pueden ser útiles sin ser verdaderas. La misma idea recuerda que ningún modelo libera de juzgar su adecuación al caso.",
+   "conceptos": [
+    [
+     "Objetivo del modelo",
+     "Uso declarado que determina cómo evaluarlo."
+    ],
+    [
+     "Validación externa",
+     "Prueba en contexto independiente."
+    ],
+    [
+     "Identificabilidad",
+     "Posibilidad de determinar parámetros desde datos."
+    ],
+    [
+     "Alcance",
+     "Condiciones donde se sostienen las conclusiones."
+    ]
+   ],
+   "evidencia_favor": "Combinar teoría formal, datos experimentales y evaluación predictiva ha producido avances acumulativos en aprendizaje, percepción y decisión. Además, el enfoque hace acumulable el desacuerdo, porque cada versión deja claro qué afirma.",
+   "limites": "Gran parte de la experiencia y el contexto social es difícil de formalizar, y muchos modelos se probaron solo en tareas de laboratorio estrechas. También los incentivos de publicación pueden premiar modelos llamativos sobre modelos cuidadosamente validados.",
+   "caso": "Para comprender la evitación de Amanda, un equipo combina un modelo de aprendizaje con entrevista; la ecuación orienta preguntas, no reemplaza su relato. El plan se discute con ella y se revisa cuando sus observaciones contradicen lo previsto.",
+   "practica": "Elabore una ficha de modelo de dos páginas: pregunta, supuestos, datos, validación, límites, usos prohibidos y siguiente experimento. Incluya además quién sería responsable de revisar la ficha cuando cambien los datos.",
+   "mito": "Modelar computacionalmente elimina la subjetividad.",
+   "correccion": "Persisten elecciones sobre problema, datos, supuestos y criterios que deben hacerse visibles.",
+   "autoevaluacion": [
+    [
+     "¿Qué decide el criterio de evaluación?",
+     "El objetivo declarado del modelo."
+    ],
+    [
+     "¿Qué significa que sea útil pero no verdadero?",
+     "Que aproxima aspectos relevantes aunque omita otros."
+    ],
+    [
+     "¿Qué acompaña siempre a una conclusión?",
+     "Su alcance y su incertidumbre."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

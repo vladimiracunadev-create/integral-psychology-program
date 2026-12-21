@@ -1,0 +1,1031 @@
+{
+"parte": 16,
+"nombre": "Personalidad I",
+"objetivo": "Reconstruir la historia de la psicología de la personalidad y comparar sus grandes modelos, distinguiendo lo que cada uno describe, explica y predice, y el respaldo empírico que realmente tiene.",
+"de_que_trata": [
+"Esta parte presenta las grandes respuestas a una pregunta antigua: por qué las personas difieren y, a la vez, son reconocibles a lo largo del tiempo. Recorre las tipologías antiguas, la frenología, el psicoanálisis de Freud y sus herederos, el conductismo, los enfoques humanistas, las teorías cognitivas y sociales y el nacimiento del estudio de los rasgos. Cada propuesta se sitúa en su época, con sus métodos y sus problemas.",
+"No se trata de un desfile de autores ni de elegir una escuela favorita. Cada modelo se examina con criterios comunes: claridad de sus conceptos, posibilidad de refutarlo, calidad de sus observaciones, capacidad de predicción, utilidad y sesgos culturales o de género. Así se entiende por qué algunas ideas sobreviven transformadas, otras tienen sobre todo valor histórico y algunas prácticas populares carecen de fundamento pese a parecer convincentes.",
+"El recorrido termina con la llegada de los modelos factoriales y la llamada crisis de la consistencia, que prepara la segunda parte, dedicada a rasgos, identidad, temperamento y cultura. Se practica el análisis de un mismo caso ficticio desde varias perspectivas, se revisa la ilusión de validez que producen las descripciones vagas y se insiste en que ninguna teoría autoriza a diagnosticar o encasillar a una persona."
+],
+"por_que_aqui": "Requiere historia de la psicología, método, estadística básica, aprendizaje, cognición y desarrollo. Prepara Personalidad II, psicometría, evaluación psicológica, psicopatología y las intervenciones psicodinámicas, humanistas y cognitivo-conductuales. Ofrece además un vocabulario histórico que todavía aparece en la práctica y en la cultura popular.",
+"antes_de_empezar": "Repasa correlación, fiabilidad, validez y falsabilidad, además del condicionamiento y el aprendizaje social. Conviene leer los modelos históricos preguntando qué problema intentaban resolver antes de juzgarlos con conocimientos actuales. Anota qué teorías crees conocer y qué evidencia recuerdas de cada una.",
+"debate_central": "La controversia principal es qué debe explicar una teoría de la personalidad y con qué evidencia. Las tradiciones psicodinámicas y humanistas buscan comprender a la persona entera, con conceptos difíciles de medir. Las de rasgos describen diferencias con instrumentos replicables, pero dicen poco sobre procesos. Las sociocognitivas subrayan que la conducta varía con la situación. No son simplemente rivales: responden preguntas distintas, aunque no todas sus afirmaciones tienen el mismo apoyo.",
+"errores_frecuentes": [
+"Creer que las ideas de Freud representan la psicología actual de la personalidad.",
+"Aceptar una descripción como exacta porque resulta halagadora y suficientemente vaga.",
+"Tratar las personas como tipos cerrados en lugar de posiciones en dimensiones continuas.",
+"Juzgar una teoría por un solo caso que parece confirmarla.",
+"Suponer que un rasgo describe cómo alguien actuará en todas las situaciones."
+],
+"glosario": [
+{
+"termino": "Personalidad",
+"tecnica": "Organización de patrones relativamente estables de pensamiento, emoción, motivación y conducta que distinguen a las personas.",
+"simple": "La manera habitual de ser de alguien."
+},
+{
+"termino": "Inconsciente",
+"tecnica": "Procesos mentales no accesibles a la conciencia; en Freud incluye contenidos reprimidos.",
+"simple": "Lo que influye sin que lo notemos."
+},
+{
+"termino": "Mecanismo de defensa",
+"tecnica": "Operación mental que reduce conflicto o ansiedad modificando la percepción de una amenaza.",
+"simple": "Una forma de protegerse de algo que duele."
+},
+{
+"termino": "Falsabilidad",
+"tecnica": "Propiedad de una afirmación que especifica observaciones capaces de refutarla.",
+"simple": "Que se pueda comprobar si está equivocada."
+},
+{
+"termino": "Autorrealización",
+"tecnica": "Tendencia propuesta a desplegar las propias potencialidades.",
+"simple": "Llegar a ser lo que uno puede ser."
+},
+{
+"termino": "Constructo personal",
+"tecnica": "En Kelly, dimensión bipolar con que una persona interpreta y anticipa sucesos.",
+"simple": "Las categorías propias para entender a otros."
+},
+{
+"termino": "Determinismo recíproco",
+"tecnica": "En Bandura, influencia mutua entre persona, conducta y ambiente.",
+"simple": "Cada cosa cambia a las otras."
+},
+{
+"termino": "Rasgo",
+"tecnica": "Disposición relativamente estable a pensar, sentir o actuar de cierta manera en diversas situaciones.",
+"simple": "Una tendencia habitual."
+},
+{
+"termino": "Efecto Barnum",
+"tecnica": "Aceptación de descripciones generales como si fueran específicas y precisas sobre uno.",
+"simple": "Creer que un texto vago habla justo de mí."
+},
+{
+"termino": "Enfoque idiográfico",
+"tecnica": "Estudio de la organización particular de una persona, frente al nomotético que busca leyes comunes.",
+"simple": "Entender a alguien en su singularidad."
+}
+],
+"laboratorio": {
+"titulo": "Un personaje, cuatro lentes teóricas",
+"proposito": "Comparar explicaciones de una misma conducta y formular qué datos podrían apoyarlas o refutarlas.",
+"pasos": [
+"Lee la biografía ficticia de una persona que posterga entregas importantes.",
+"Redacta una interpretación psicodinámica, una humanista, una sociocognitiva y una de rasgos.",
+"Separa en cada una las observaciones de las inferencias.",
+"Formula para cada interpretación una predicción que pueda fallar.",
+"Indica qué dato nuevo te haría abandonar cada hipótesis.",
+"Valora utilidad, riesgos de encasillar y sesgos culturales de cada lectura."
+],
+"entregable": "Cuadro comparativo de cuatro columnas y una conclusión de una página sobre qué se sabe y qué no."
+},
+"caso": {
+"titulo": "El informe que describe a todos",
+"situacion": "Caso ficticio. En una empresa, Fernanda recibe un informe basado en su firma y en la elección de colores. Afirma que es sociable aunque a veces necesita estar sola, que es exigente consigo misma y que tiene capacidades aún sin aprovechar. Ella lo encuentra sorprendentemente exacto. Su jefatura quiere usar ese informe para decidir quién liderará un equipo y descartar a quienes resulten, según el texto, poco estables emocionalmente. Algunos compañeros ya temen quedar fuera por un resultado que nadie sabe explicar.",
+"analisis": "Las frases son aplicables a casi cualquiera y admiten ambas direcciones, un patrón propio del efecto Barnum. Sentirse identificada no demuestra validez. La grafología y la elección de colores no tienen respaldo para predecir desempeño. Usarlas en decisiones laborales es injusto y puede ser ilegal. Corresponde definir las competencias del puesto y evaluarlas con métodos válidos, como muestras de trabajo y entrevistas estructuradas. También conviene informar a las personas evaluadas qué se mide, para qué se usará y cómo pueden pedir una revisión.",
+"contracaso": "Si la empresa usara un inventario validado para el propósito, junto con entrevista estructurada, consentimiento, devolución y sin descartar automáticamente por un puntaje, la práctica sería defendible, aunque siempre limitada. La devolución explicaría márgenes de error y permitiría aportar ejemplos, de modo que el resultado complemente la información sin reemplazar el desempeño observado."
+},
+"fuentes": [
+{
+"autor": "Freud, S.",
+"anio": 1923,
+"titulo": "Das Ich und das Es",
+"tipo": "primaria"
+},
+{
+"autor": "Allport, G. W.",
+"anio": 1937,
+"titulo": "Personality: A Psychological Interpretation",
+"tipo": "primaria"
+},
+{
+"autor": "Kelly, G. A.",
+"anio": 1955,
+"titulo": "The Psychology of Personal Constructs",
+"tipo": "primaria"
+},
+{
+"autor": "Rogers, C. R.",
+"anio": 1961,
+"titulo": "On Becoming a Person",
+"tipo": "primaria"
+},
+{
+"autor": "Mischel, W.",
+"anio": 1968,
+"titulo": "Personality and Assessment",
+"tipo": "primaria"
+},
+{
+"autor": "John, O. P., Robins, R. W. y Pervin, L. A. (eds.)",
+"anio": 2008,
+"titulo": "Handbook of Personality: Theory and Research, 3.ª edición",
+"tipo": "manual"
+}
+],
+"clases": [
+{
+"titulo": "Qué intenta explicar una teoría de la personalidad",
+"pregunta": "¿Qué queremos decir cuando afirmamos que alguien es de cierta manera?",
+"explicacion": "La personalidad abarca consistencias y diferencias en pensar, sentir, desear y actuar. McAdams y Pals proponen niveles complementarios: rasgos disposicionales, adaptaciones características como metas y estrategias, e historias de vida, sobre un fondo evolutivo y cultural. Kluckhohn y Murray resumieron que cada persona es en algo como todas, como algunas y como ninguna. Una teoría puede describir estructura, explicar procesos, narrar desarrollo u orientar cambios, y conviene saber cuál pretende.",
+"contexto": "La psicología de la personalidad se constituyó como área académica en los años treinta, intentando unir la medición de diferencias con la comprensión clínica. Desde entonces discute cuál de esos fines debe ser prioritario.",
+"conceptos": [
+[
+"Consistencia",
+"Regularidad de un patrón a través de situaciones o tiempo."
+],
+[
+"Diferencia individual",
+"Variación entre personas en una característica."
+],
+[
+"Adaptación característica",
+"Meta, creencia o estrategia propia en un contexto."
+],
+[
+"Persona entera",
+"Integración de disposiciones, motivos e historia."
+]
+],
+"evidencia_favor": "Observadores distintos coinciden por encima del azar al describir a una persona, y esas descripciones predicen algunos resultados de vida. Las puntuaciones de rasgos muestran además continuidad considerable a lo largo de varios años.",
+"limites": "La coherencia percibida puede exagerar la real. Un solo nivel de análisis no capta a la persona y las definiciones varían entre escuelas. Tampoco hay acuerdo sobre qué incluir bajo el término.",
+"caso": "Ficticio: Álvaro es callado en reuniones y animado en su equipo de fútbol. Describirlo como tímido exige precisar situaciones y comparar con otros. Preguntar por el aula y las fiestas permite precisar cuánto se generaliza.",
+"practica": "Describe a un personaje ficticio en tres niveles: tendencias, metas actuales e historia, y marca qué datos respaldan cada afirmación. Añade qué pregunta quedaría sin responder con la información disponible.",
+"mito": "La personalidad es una esencia oculta que se descubre con un solo test.",
+"correccion": "Es un patrón complejo inferido de múltiples fuentes, con margen de error y cambio.",
+"autoevaluacion": [
+[
+"¿Qué tres niveles distingue McAdams?",
+"Rasgos, adaptaciones características e historias de vida."
+],
+[
+"¿Qué significa ser como algunos?",
+"Compartir características con ciertos grupos sin ser idéntico a todos."
+],
+[
+"¿Describir es explicar?",
+"No; una etiqueta no indica por sí sola los procesos."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Criterios para juzgar modelos de la persona",
+"pregunta": "¿Cómo se decide si una teoría es buena?",
+"explicacion": "Se valoran claridad conceptual, coherencia, falsabilidad, apoyo empírico, amplitud, parsimonia, fecundidad y utilidad. Popper propuso la falsabilidad como demarcación; Kuhn y Lakatos mostraron que las teorías se abandonan de forma más compleja. Los estudios de caso generan hipótesis pero son vulnerables a la confirmación. Los métodos de autoinforme, informantes, conducta observada y registros de vida, que Funder resume como fuentes distintas y ninguna suficiente por sí sola, permiten contrastar convergencias y discrepancias.",
+"contexto": "El debate sobre qué es ciencia marcó la psicología del siglo veinte, con el psicoanálisis como ejemplo frecuente en las discusiones de Popper. Hoy la replicación añade una exigencia práctica a ese debate.",
+"conceptos": [
+[
+"Parsimonia",
+"Preferir la explicación que requiere menos supuestos a igual poder."
+],
+[
+"Fecundidad",
+"Capacidad de generar investigación y preguntas nuevas."
+],
+[
+"Sesgo de confirmación",
+"Buscar e interpretar datos que apoyen lo ya creído."
+],
+[
+"Triangulación",
+"Contrastar varias fuentes o métodos."
+]
+],
+"evidencia_favor": "Las predicciones preespecificadas y el uso de múltiples fuentes reducen errores y permiten distinguir teorías mejor que las interpretaciones posteriores a los hechos. El prerregistro ayuda además a separar las predicciones de las explicaciones posteriores.",
+"limites": "Ningún criterio decide solo. Una teoría útil puede contener partes no contrastables, y una muy precisa puede abarcar poco. Los criterios además pueden entrar en conflicto entre sí en casos concretos.",
+"caso": "Ficticio: un orientador afirma que todo silencio es resistencia y todo desacuerdo también. Nada podría contradecirlo, así que la idea no informa. La supervisora le pide definir qué conducta contaría en contra de su idea.",
+"practica": "Toma una afirmación ficticia sobre el carácter, reescríbela como predicción refutable y describe el dato que la contradiría. Explica además qué fuente usarías para observar ese dato sin sesgo.",
+"mito": "Si una teoría puede explicar cualquier conducta, es muy poderosa.",
+"correccion": "Si es compatible con todo resultado, no prohíbe nada y no puede ponerse a prueba.",
+"autoevaluacion": [
+[
+"¿Qué es falsabilidad?",
+"Indicar qué observación mostraría el error."
+],
+[
+"¿Para qué sirve el estudio de caso?",
+"Para describir y generar hipótesis, no probar leyes generales."
+],
+[
+"¿Por qué varias fuentes?",
+"Porque cada método tiene sesgos propios."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Humores, temperamentos y cráneos",
+"pregunta": "¿Qué nos enseñan las primeras tipologías?",
+"explicacion": "La tradición hipocrática y galénica relacionó humores corporales con temperamentos sanguíneo, colérico, melancólico y flemático. Teofrasto escribió retratos de caracteres. En el siglo diecinueve, Gall propuso la frenología, que localizaba facultades en protuberancias craneales. Kretschmer y Sheldon vincularon constitución física y temperamento con datos débiles y sesgados. Estas ideas anticiparon preguntas sobre biología y diferencias, pero sus mecanismos eran erróneos y algunas sirvieron para justificar discriminación, por lo que hoy interesan sobre todo como antecedentes.",
+"contexto": "Antes de la medición moderna, médicos y filósofos buscaban en el cuerpo una clave visible del carácter, con las nociones fisiológicas de su época. Sus términos sobreviven todavía en el habla cotidiana.",
+"conceptos": [
+[
+"Humor",
+"Fluido corporal al que la medicina antigua atribuía salud y temperamento."
+],
+[
+"Frenología",
+"Doctrina que infería facultades por la forma del cráneo."
+],
+[
+"Somatotipo",
+"Clasificación de constitución corporal propuesta por Sheldon."
+],
+[
+"Determinismo biológico",
+"Reducir la conducta a causas corporales fijas."
+]
+],
+"evidencia_favor": "Su valor es histórico: instalaron la idea de diferencias temperamentales y de localización cerebral, reformuladas después con métodos muy distintos. Algunas lesiones cerebrales estudiadas después confirmaron que ciertas funciones se relacionan con regiones particulares.",
+"limites": "Ni humores, ni bultos craneales ni somatotipos explican la personalidad. Las asociaciones de Sheldon estaban contaminadas por sus propios juicios. Además, sus defensores solían reinterpretar los casos que las contradecían.",
+"caso": "Ficticio: en una feria, un lector de cráneos asegura que Rita es ambiciosa. Ella nota que habría aceptado cualquier elogio dicho con seguridad. Al pedir ejemplos concretos, el lector responde con nuevas generalidades.",
+"practica": "Compara una tipología antigua con un modelo dimensional actual en mecanismo, forma de medir y posibilidad de refutación. Indica además qué consecuencias sociales podría tener creer en esa tipología.",
+"mito": "La forma del cuerpo o del rostro revela el carácter.",
+"correccion": "No existe base fiable para inferir la personalidad de una persona por su morfología.",
+"autoevaluacion": [
+[
+"¿Cuáles eran los cuatro temperamentos?",
+"Sanguíneo, colérico, melancólico y flemático."
+],
+[
+"¿Qué acertó parcialmente Gall?",
+"Que el cerebro no funciona de forma totalmente indiferenciada, aunque su método era falso."
+],
+[
+"¿Qué falló en Sheldon?",
+"Mediciones subjetivas y sesgadas."
+]
+],
+"nivel": "HISTÓRICA"
+},
+{
+"titulo": "Freud y el conflicto inconsciente",
+"pregunta": "¿Cómo explicó Freud conductas que la persona no comprende?",
+"explicacion": "Freud propuso que deseos, recuerdos y prohibiciones en conflicto influyen fuera de la conciencia. Su primer modelo distinguió consciente, preconsciente e inconsciente; el segundo, ello, yo y superyó. Los síntomas, sueños y actos fallidos serían soluciones de compromiso. Utilizó la asociación libre y la interpretación intensiva de casos clínicos, como el de Dora. La psicología actual reconoce extensamente el procesamiento no consciente, pero este no equivale al inconsciente dinámico reprimido que Freud postulaba.",
+"contexto": "Desde la neurología vienesa de fines del siglo diecinueve, Freud desarrolló a la vez un método de tratamiento y una teoría general de la mente.",
+"conceptos": [
+[
+"Ello",
+"Instancia de impulsos y deseos."
+],
+[
+"Yo",
+"Instancia que media con la realidad."
+],
+[
+"Superyó",
+"Instancia de normas e ideales interiorizados."
+],
+[
+"Represión",
+"Mantener fuera de la conciencia contenidos conflictivos."
+]
+],
+"evidencia_favor": "Hay amplio apoyo a que mucha actividad mental ocurre sin conciencia y a que los conflictos y relaciones pasadas pueden influir en el presente. Los experimentos sobre memoria implícita muestran influencias de experiencias que no se recuerdan.",
+"limites": "Muchas hipótesis son difíciles de refutar y se basaron en casos seleccionados e interpretados por el propio autor. La recuperación de recuerdos reprimidos es especialmente problemática.",
+"caso": "Ficticio: Marta olvida repetidamente llamar a su padre. Un analista plantea ambivalencia como hipótesis y la contrasta con ella, sin darla por hecha. Marta propone que quizá solo estaba cansada y ambas hipótesis se revisan.",
+"practica": "Interpreta un olvido ficticio con conflicto inconsciente y con sobrecarga de memoria, e indica qué observaciones las diferenciarían. Añade qué dirías a la persona para no imponerle tu interpretación.",
+"mito": "Todo error al hablar revela un deseo oculto.",
+"correccion": "Muchos lapsus se explican por similitud de sonidos, atención y producción del lenguaje.",
+"autoevaluacion": [
+[
+"¿Qué instancias tiene el segundo modelo?",
+"Ello, yo y superyó."
+],
+[
+"¿El inconsciente cognitivo es el freudiano?",
+"No; no requiere represión ni conflicto."
+],
+[
+"¿Qué método usó Freud?",
+"Asociación libre e interpretación clínica."
+]
+],
+"nivel": "HISTÓRICA"
+},
+{
+"titulo": "Etapas psicosexuales y legado crítico",
+"pregunta": "¿Qué queda de la teoría freudiana del desarrollo?",
+"explicacion": "Freud describió etapas oral, anal, fálica, latencia y genital, y propuso que conflictos sin resolver dejaban fijaciones reflejadas en el carácter adulto. El complejo de Edipo ocupaba un lugar central. La investigación no respalda esas correspondencias específicas, y sus ideas sobre la feminidad fueron criticadas, entre otros, por Karen Horney. Permanece, transformada, la atención a la infancia, a la sexualidad como tema legítimo y a patrones relacionales que se repiten.",
+"contexto": "La propuesta de una sexualidad infantil escandalizó a su época y reflejó a la vez las normas familiares y de género de la burguesía europea.",
+"conceptos": [
+[
+"Libido",
+"En Freud, energía de las pulsiones sexuales."
+],
+[
+"Fijación",
+"Permanencia de conflictos propios de una etapa."
+],
+[
+"Latencia",
+"Período de relativa calma de los intereses sexuales."
+],
+[
+"Androcentrismo",
+"Tomar la experiencia masculina como norma."
+]
+],
+"evidencia_favor": "Las experiencias infantiles se asocian con el desarrollo posterior, una intuición general compartida hoy por marcos muy distintos. Los vínculos tempranos se asocian además con la forma de relacionarse más adelante.",
+"limites": "No hay evidencia de que el destete o el control de esfínteres determinen tipos de carácter. El relato retrospectivo favorece explicaciones que parecen encajar. Las observaciones procedían además de adultos en tratamiento que recordaban su infancia.",
+"caso": "Ficticio: un libro dice que el orden de Saúl se debe al control de esfínteres. Él recuerda que su trabajo de contador premia la precisión. Observa también que en casa es mucho menos ordenado que en la oficina.",
+"practica": "Analiza una explicación ficticia por fijación, señala su circularidad y propone una alternativa con antecedentes observables. Indica qué estudio longitudinal permitiría poner a prueba la afirmación original.",
+"mito": "Una persona muy ordenada tuvo un problema en la etapa anal.",
+"correccion": "No existe respaldo para esa relación causal; el orden tiene múltiples influencias.",
+"autoevaluacion": [
+[
+"¿Qué es una fijación según Freud?",
+"Un anclaje en conflictos de una etapa."
+],
+[
+"¿Quién criticó su visión de la mujer?",
+"Karen Horney, entre otros."
+],
+[
+"¿Qué problema tiene la explicación retrospectiva?",
+"Puede acomodarse a cualquier resultado."
+]
+],
+"nivel": "HISTÓRICA"
+},
+{
+"titulo": "Defensas ante lo que amenaza",
+"pregunta": "¿Qué hacen las personas para protegerse del malestar?",
+"explicacion": "Anna Freud sistematizó defensas como represión, proyección, desplazamiento, formación reactiva, racionalización y sublimación. Vaillant las ordenó según su grado de adaptación y las estudió longitudinalmente. La investigación social revisada por Baumeister y colaboradores halló apoyo para algunas, como la negación o la formación reactiva, y poco para otras tal como se describieron. Se relacionan con el concepto posterior de afrontamiento, que enfatiza esfuerzos en buena parte conscientes, según Lazarus y Folkman.",
+"contexto": "La psicología del yo desplazó el foco desde las pulsiones hacia las capacidades de adaptación y las maniobras de autoprotección. Sus nombres pasaron después al lenguaje corriente con sentidos más amplios.",
+"conceptos": [
+[
+"Proyección",
+"Atribuir a otro lo que no se admite en uno."
+],
+[
+"Racionalización",
+"Justificar con razones aceptables lo movido por otros motivos."
+],
+[
+"Sublimación",
+"Canalizar impulsos hacia actividades valoradas."
+],
+[
+"Afrontamiento",
+"Esfuerzos para manejar demandas estresantes."
+]
+],
+"evidencia_favor": "Existen sesgos autoprotectores bien documentados, y las defensas calificadas como maduras se han asociado con mejor ajuste en seguimientos. La supresión y el humor han sido estudiados también como estrategias con distintos costos.",
+"limites": "Identificar defensas requiere inferencias con acuerdo variable. Decir que alguien se defiende porque niega la interpretación puede volverla irrefutable. Además, las listas de defensas varían mucho entre autores.",
+"caso": "Ficticio: tras suspender, Damián asegura que la carrera no le interesaba. Más tarde reconoce que le dolió y busca apoyo para preparar el examen. Nadie necesita nombrar una defensa para ayudarlo a planificar el estudio.",
+"practica": "Da ejemplos ficticios de cuatro defensas y ofrece para cada conducta una explicación que no requiera defensa alguna. Señala cuándo una de ellas podría resultar útil para la persona.",
+"mito": "Usar defensas es señal de enfermedad.",
+"correccion": "Son maneras corrientes de regular amenazas; el problema aparece cuando son rígidas o distorsionan gravemente.",
+"autoevaluacion": [
+[
+"¿Qué es desplazamiento?",
+"Dirigir una reacción hacia un blanco menos amenazante."
+],
+[
+"¿En qué difiere del afrontamiento?",
+"Las defensas se describen como automáticas; el afrontamiento incluye acciones deliberadas."
+],
+[
+"¿Qué riesgo tiene interpretar?",
+"Tomar el desacuerdo como prueba de la propia hipótesis."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Jung, Adler y Horney: caminos que se separan",
+"pregunta": "¿Qué cambiaron los primeros disidentes del psicoanálisis?",
+"explicacion": "Jung propuso un inconsciente colectivo con arquetipos, la individuación y las actitudes de introversión y extraversión. Adler destacó el sentimiento de inferioridad, la búsqueda de superación, las metas y el interés social. Horney atribuyó la ansiedad básica a relaciones inseguras y describió movimientos hacia, contra y lejos de los otros, además de cuestionar supuestos sobre las mujeres. Las tres propuestas dan más peso al propósito, la cultura o las relaciones que la versión pulsional.",
+"contexto": "Entre 1911 y la década de 1930 las rupturas con Freud originaron escuelas con vocabularios, instituciones y públicos diferentes. Cada uno conservó algunas ideas freudianas y rechazó otras.",
+"conceptos": [
+[
+"Arquetipo",
+"Patrón universal hipotetizado por Jung."
+],
+[
+"Sentimiento de inferioridad",
+"Vivencia que impulsa a compensar, según Adler."
+],
+[
+"Interés social",
+"Orientación a cooperar y contribuir."
+],
+[
+"Ansiedad básica",
+"Sensación infantil de desamparo en un mundo percibido hostil."
+]
+],
+"evidencia_favor": "La introversión y extraversión sobreviven como dimensión medible, y la importancia de la inseguridad relacional conecta con investigaciones posteriores sobre apego. La búsqueda de metas y pertenencia que subrayó Adler se investiga hoy con otros nombres.",
+"limites": "El inconsciente colectivo no es contrastable en su forma original. Las ideas de Adler sobre orden de nacimiento reciben escaso apoyo en grandes muestras. Las tres propuestas se apoyaron además sobre todo en material clínico.",
+"caso": "Ficticio: Ulises compite en todo. Una lectura adleriana explora de qué se siente menos, mientras él aporta datos sobre su familia y trabajo. Juntos revisan cuándo competir le ayuda y cuándo daña sus amistades.",
+"practica": "Explica una conducta ficticia de retraimiento con Jung, Adler y Horney, y señala qué parte de cada lectura sería comprobable. Concluye eligiendo la predicción más fácil de poner a prueba y justifica.",
+"mito": "El orden de nacimiento determina la personalidad.",
+"correccion": "Los estudios grandes hallan diferencias nulas o muy pequeñas en rasgos de personalidad.",
+"autoevaluacion": [
+[
+"¿Qué término difundió Jung?",
+"Introversión y extraversión."
+],
+[
+"¿Qué movimientos describió Horney?",
+"Hacia, contra y alejándose de los demás."
+],
+[
+"¿Qué enfatizó Adler?",
+"Metas, superación e interés social."
+]
+],
+"nivel": "HISTÓRICA"
+},
+{
+"titulo": "Relaciones de objeto y psicología del yo",
+"pregunta": "¿Cómo se interiorizan las relaciones en la teoría psicodinámica posterior?",
+"explicacion": "Klein, Winnicott y Fairbairn desplazaron la atención hacia representaciones de relaciones tempranas. Winnicott habló de la madre suficientemente buena y del objeto transicional. Kohut propuso la psicología del self, centrada en necesidades de reflejo e idealización. Erikson amplió el desarrollo a todo el ciclo. Westen argumentó que varias tesis psicodinámicas amplias, como procesos inconscientes y representaciones de sí y de otros, han recibido apoyo, distinguiéndolas de las ideas freudianas descartadas.",
+"contexto": "La observación de niños, la clínica de posguerra y las críticas internas transformaron el psicoanálisis en una familia de enfoques relacionales. La escuela británica tuvo especial influencia en la clínica infantil.",
+"conceptos": [
+[
+"Objeto interno",
+"Representación afectiva de una persona significativa."
+],
+[
+"Objeto transicional",
+"Posesión que consuela y media entre yo y mundo."
+],
+[
+"Self",
+"Sentido organizado de uno mismo."
+],
+[
+"Transferencia",
+"Repetir expectativas relacionales en un vínculo nuevo."
+]
+],
+"evidencia_favor": "La investigación muestra que las representaciones de personas significativas influyen en cómo se percibe a desconocidos parecidos, un análogo de la transferencia. Los estudios sobre esquemas relacionales muestran además que se activan con señales sutiles.",
+"limites": "Conceptos sobre la vida mental del lactante son difíciles de verificar. El apoyo a ideas generales no valida cada construcción teórica particular. Las distintas escuelas usan además vocabularios difíciles de comparar.",
+"caso": "Ficticio: Lía espera críticas de toda jefa. Observar en qué se parece a experiencias previas le permite comprobar si la actual realmente critica. Tras varias reuniones nota que recibe comentarios más equilibrados de lo esperado.",
+"practica": "Describe una expectativa relacional ficticia, tres situaciones que la activan y una experiencia que podría desmentirla. Añade cómo distinguirías una expectativa exagerada de una preocupación justificada.",
+"mito": "Toda la teoría psicodinámica quedó refutada con Freud.",
+"correccion": "Algunas tesis amplias se investigan y tienen apoyo; muchas formulaciones específicas no.",
+"autoevaluacion": [
+[
+"¿Qué es la madre suficientemente buena?",
+"Un cuidado adecuado sin exigencia de perfección."
+],
+[
+"¿Qué es transferencia?",
+"Trasladar expectativas de relaciones pasadas a otra persona."
+],
+[
+"¿Qué distinguió Westen?",
+"Ideas psicodinámicas respaldadas de doctrinas freudianas superadas."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Las pruebas proyectivas y la ilusión de ver más hondo",
+"pregunta": "¿Puede una respuesta ambigua revelar la personalidad?",
+"explicacion": "Las técnicas proyectivas presentan estímulos ambiguos o tareas abiertas, como manchas, láminas narrativas o dibujos, suponiendo que la persona proyecta aspectos propios. Lilienfeld, Wood y Garb revisaron su evidencia: algunos índices específicos tienen validez limitada, muchos otros no. Chapman y Chapman describieron la correlación ilusoria, en la que clínicos y novatos ven signos que coinciden con sus expectativas. No deben reproducirse láminas protegidas ni usar estas técnicas como lectura oculta.",
+"contexto": "Rorschach publicó sus manchas en 1921 y el TAT apareció en los años treinta, con gran difusión clínica antes de evaluar rigurosamente sus puntuaciones. Las revisiones críticas se acumularon sobre todo desde los años sesenta.",
+"conceptos": [
+[
+"Técnica proyectiva",
+"Evaluación basada en respuestas a material ambiguo."
+],
+[
+"Correlación ilusoria",
+"Percibir una relación inexistente por expectativas."
+],
+[
+"Validez incremental",
+"Información útil añadida a la ya disponible."
+],
+[
+"Norma",
+"Referencia poblacional para interpretar puntuaciones."
+]
+],
+"evidencia_favor": "Ciertos sistemas de puntuación estandarizados muestran validez para aspectos acotados, como algunas medidas narrativas de motivos. Las respuestas verbales pueden además informar sobre alteraciones del pensamiento en sistemas validados.",
+"limites": "Muchas interpretaciones carecen de fiabilidad, normas adecuadas o validez incremental. Su uso en decisiones legales o laborales puede causar daños. Las normas disponibles pueden además estar muy desactualizadas.",
+"caso": "Ficticio: un evaluador concluye agresividad por un dibujo con dientes. Una colega exige evidencia de ese signo y fuentes independientes antes de informar. El informe final retira la conclusión y describe solo lo observado.",
+"practica": "Evalúa un informe ficticio basado en dibujos y marca cada inferencia sin respaldo, proponiendo una fuente de información mejor. Incluye una frase que explique la incertidumbre a la persona evaluada.",
+"mito": "Un dibujo de una persona muestra sus traumas ocultos.",
+"correccion": "Los signos aislados de dibujos no permiten inferir de forma válida experiencias ni rasgos.",
+"autoevaluacion": [
+[
+"¿Qué es correlación ilusoria?",
+"Ver asociaciones que se esperan aunque los datos no las muestren."
+],
+[
+"¿Todas las proyectivas carecen de validez?",
+"No; algunos índices tienen apoyo limitado y específico."
+],
+[
+"¿Qué exige una decisión importante?",
+"Instrumentos validados para ese fin y varias fuentes."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "La personalidad como historia de aprendizaje",
+"pregunta": "¿Se puede explicar la consistencia sin recurrir a rasgos internos?",
+"explicacion": "Skinner consideró la personalidad como repertorios moldeados por consecuencias, y rechazó explicar la conducta con entidades internas inferidas. Dollard y Miller intentaron traducir ideas psicodinámicas a impulsos, señales, respuestas y refuerzo. Las consistencias aparecerían cuando las contingencias son semejantes; la generalización y la discriminación explican variaciones. El análisis funcional examina antecedentes, conducta y consecuencias, para averiguar qué función cumple una respuesta. Este enfoque impulsó intervenciones eficaces, aunque trata de forma limitada cognición, biología e identidad.",
+"contexto": "El conductismo dominó la psicología estadounidense de mediados de siglo y exigió que las explicaciones se anclaran en conducta observable. De allí surgieron las terapias de conducta.",
+"conceptos": [
+[
+"Refuerzo",
+"Consecuencia que aumenta la frecuencia de una conducta."
+],
+[
+"Generalización",
+"Responder igual ante situaciones semejantes."
+],
+[
+"Discriminación",
+"Responder distinto según señales."
+],
+[
+"Análisis funcional",
+"Estudiar qué antecedentes y consecuencias sostienen una conducta."
+]
+],
+"evidencia_favor": "Los principios de aprendizaje permiten modificar conductas de forma controlada y explican por qué una misma persona actúa distinto según el contexto. Las intervenciones por contingencias cuentan con apoyo en aula y en salud.",
+"limites": "No toda diferencia individual se reduce a la historia de refuerzo. La herencia y el aprendizaje observacional contradicen versiones extremas del ambientalismo. Además, la predicción fuera del entorno controlado resulta mucho más difícil.",
+"caso": "Ficticio: Noelia interrumpe en clase y calla en casa. Sus intervenciones reciben risas en un lugar y reproches en otro. El docente reconoce turnos pedidos y en casa abren un espacio para escucharla.",
+"practica": "Registra un análisis de antecedente, conducta y consecuencia en tres episodios ficticios y propone un cambio ambiental ético. Define además cómo medirás si la conducta cambió tras la modificación.",
+"mito": "El conductismo niega que las personas piensen o sientan.",
+"correccion": "Skinner trató los sucesos privados como conducta a explicar; rechazaba usarlos como causas autónomas.",
+"autoevaluacion": [
+[
+"¿Qué explica la consistencia aquí?",
+"Historias y contingencias semejantes."
+],
+[
+"¿Qué es discriminación de estímulos?",
+"Aprender cuándo una respuesta tiene consecuencias."
+],
+[
+"¿Qué queda poco atendido?",
+"Identidad, biología e interpretación."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Maslow y la jerarquía de necesidades",
+"pregunta": "¿Qué mueve a las personas cuando lo básico está cubierto?",
+"explicacion": "Maslow propuso necesidades fisiológicas, de seguridad, pertenencia, estima y autorrealización, con cierta prioridad relativa. Describió a personas que consideraba autorrealizadas y experiencias cumbre. La figura de la pirámide se popularizó en manuales posteriores y sugiere una rigidez que él mismo matizó. Estudios internacionales, como el de Tay y Diener, hallan que distintas necesidades se asocian con bienestar de modo bastante independiente, sin exigir completar una para buscar otra. Expuso la propuesta en 1943 y la desarrolló en Motivación y personalidad, de 1954.",
+"contexto": "La psicología humanista surgió como tercera fuerza, frente al psicoanálisis y el conductismo, para estudiar crecimiento y potencial. Su impacto se extendió a la educación y la empresa.",
+"conceptos": [
+[
+"Necesidad de déficit",
+"La que impulsa al faltar algo."
+],
+[
+"Necesidad de crecimiento",
+"Motivación a desarrollarse."
+],
+[
+"Experiencia cumbre",
+"Momento intenso de plenitud o asombro."
+],
+[
+"Jerarquía",
+"Ordenamiento de prioridades relativas."
+]
+],
+"evidencia_favor": "Las necesidades básicas, sociales y de competencia se relacionan con bienestar en muestras de muchos países. La privación de seguridad o pertenencia se relaciona además con peor ánimo.",
+"limites": "El orden estricto no se sostiene y los ejemplos de autorrealización fueron elegidos según valores del autor. El concepto de autorrealización es, además, difícil de definir y medir.",
+"caso": "Ficticio: en una crisis económica, Gerardo sigue componiendo canciones y cuidando a sus vecinos. Sus necesidades coexisten, no esperan turno. Para él, crear y cuidar son también formas de sostenerse en la crisis.",
+"practica": "Critica una pirámide de capacitación ficticia y rediseñala como necesidades simultáneas, con evidencia requerida para cada afirmación. Añade un caso ficticio que el orden rígido de niveles no podría explicar.",
+"mito": "Hay que satisfacer cada escalón por completo antes de pasar al siguiente.",
+"correccion": "Las necesidades se solapan y su prioridad varía según personas, culturas y circunstancias.",
+"autoevaluacion": [
+[
+"¿Qué es autorrealización?",
+"Desplegar las propias capacidades."
+],
+[
+"¿Qué hallan datos internacionales?",
+"Que varias necesidades aportan de forma relativamente independiente."
+],
+[
+"¿Dibujó Maslow una pirámide obligatoria?",
+"La representación rígida se difundió por otros autores."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Rogers y el yo que busca congruencia",
+"pregunta": "¿Qué ocurre cuando lo que se vive contradice la imagen de sí?",
+"explicacion": "Rogers postuló una tendencia actualizante y un autoconcepto que puede ser más o menos congruente con la experiencia. La aceptación condicionada lleva a asumir condiciones de valía. Propuso empatía, autenticidad y consideración positiva incondicional como condiciones de cambio terapéutico, y fue pionero en grabar y estudiar sesiones. La investigación posterior respalda la relevancia de la empatía y la alianza, sin demostrar que esas condiciones sean por sí solas suficientes para todos.",
+"contexto": "Desde los años cuarenta Rogers desplazó el centro de la interpretación experta a la experiencia de la persona, a quien llamó cliente. Su enfoque influyó después en la educación y en la mediación.",
+"conceptos": [
+[
+"Congruencia",
+"Acuerdo entre experiencia, conciencia y expresión."
+],
+[
+"Condiciones de valía",
+"Requisitos aprendidos para sentirse aceptable."
+],
+[
+"Consideración positiva",
+"Aprecio y respeto por la persona."
+],
+[
+"Tendencia actualizante",
+"Impulso propuesto hacia el desarrollo."
+]
+],
+"evidencia_favor": "Metaanálisis en psicoterapia muestran asociaciones consistentes entre empatía o alianza y mejores resultados. Los ambientes que apoyan la autonomía se asocian además con bienestar en distintos contextos.",
+"limites": "La tendencia actualizante es amplia y difícil de refutar. La correlación entre alianza y resultado no prueba que las tres condiciones basten. Buena parte de los datos proviene además de personas que buscaron ayuda voluntariamente.",
+"caso": "Ficticio: Celeste cree que solo vale si rinde. En un espacio sin juicio explora el cansancio que se prohibía reconocer. Con el tiempo pide ayuda a una compañera sin sentirse menos valiosa.",
+"practica": "Escribe tres condiciones de valía ficticias y una respuesta que acepte a la persona sin aprobar necesariamente cada conducta. Añade cómo comunicarías el límite sin retirar el respeto a la persona.",
+"mito": "La aceptación incondicional significa consentir cualquier conducta.",
+"correccion": "Se refiere al respeto por la persona, compatible con límites claros ante conductas dañinas.",
+"autoevaluacion": [
+[
+"¿Cuáles son las tres condiciones más citadas?",
+"Empatía, congruencia y consideración positiva incondicional."
+],
+[
+"¿Qué son condiciones de valía?",
+"Criterios para creerse digno de afecto."
+],
+[
+"¿Qué aportó metodológicamente?",
+"El estudio de sesiones grabadas."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Sentido, libertad y existencia",
+"pregunta": "¿Cómo abordar la responsabilidad y la finitud en una teoría de la persona?",
+"explicacion": "Los enfoques existenciales, con raíces en Kierkegaard, Heidegger y Sartre, se expresaron en psicología con May, Frankl y Yalom. Destacan elección, responsabilidad, angustia, aislamiento, muerte y búsqueda de sentido. Frankl propuso la voluntad de sentido y la logoterapia. La investigación contemporánea mide sentido vital y lo asocia con bienestar. La libertad siempre opera con límites materiales, sociales y biológicos, por lo que responsabilizar no debe convertirse en culpar. Subrayan además el encuentro auténtico entre terapeuta y persona.",
+"contexto": "Las guerras europeas dieron urgencia a preguntas filosóficas sobre libertad, sufrimiento y sentido que la psicología experimental dejaba fuera. Sus preguntas siguen presentes en la psicoterapia actual.",
+"conceptos": [
+[
+"Autenticidad",
+"Vivir reconociendo las propias elecciones y valores."
+],
+[
+"Angustia existencial",
+"Inquietud ante la libertad, la finitud o la incertidumbre."
+],
+[
+"Sentido vital",
+"Percepción de coherencia, propósito y relevancia."
+],
+[
+"Facticidad",
+"Condiciones dadas que no se eligieron."
+]
+],
+"evidencia_favor": "Tener sentido y propósito se asocia con bienestar y, en seguimientos, con algunos indicadores de salud. Las intervenciones centradas en el sentido muestran beneficios en algunos ensayos con enfermos graves.",
+"limites": "Varios conceptos son filosóficos y no se prueban directamente. Las asociaciones con salud pueden reflejar condiciones previas favorables. La medición de estos constructos varía además considerablemente entre los estudios.",
+"caso": "Ficticio: tras un accidente, Néstor no puede volver a su oficio. Explora qué valores de aquel trabajo puede expresar de otra manera. Decide enseñar a aprendices y encuentra allí parte de lo que valoraba.",
+"practica": "Para una decisión ficticia, separa lo elegible de lo dado y formula dos acciones coherentes con los valores del personaje. Indica además qué apoyo externo haría más viables esas dos acciones.",
+"mito": "Todo sufrimiento se supera si uno elige verle sentido.",
+"correccion": "El sentido puede ayudar, pero no elimina el dolor ni sustituye cambiar condiciones injustas o recibir tratamiento.",
+"autoevaluacion": [
+[
+"¿Qué propuso Frankl?",
+"Que la búsqueda de sentido es una motivación central."
+],
+[
+"¿Qué limita la libertad?",
+"Las circunstancias corporales, sociales e históricas."
+],
+[
+"¿Qué riesgo tiene enfatizar solo elección?",
+"Culpar a quien sufre por condiciones ajenas."
+]
+],
+"nivel": "EMERGENTE"
+},
+{
+"titulo": "Kelly y la persona como científica",
+"pregunta": "¿Cómo influyen nuestras categorías en lo que anticipamos?",
+"explicacion": "Kelly propuso que las personas construyen dimensiones bipolares, como confiable o interesado, para anticipar sucesos, y las ajustan según resultados. Su postulado sostiene que los procesos se canalizan por la forma de anticipar. La técnica de la rejilla explora constructos propios y sus relaciones, combinando interés idiográfico y análisis cuantitativo. El alternativismo constructivo afirma que siempre son posibles otras interpretaciones. Anticipó ideas cognitivas, aunque dio menos espacio a emoción, origen y biología.",
+"contexto": "En 1955 Kelly ofreció una teoría cognitiva de la personalidad cuando predominaban el psicoanálisis y el aprendizaje por refuerzo. Su obra circuló más en Europa que en otros lugares.",
+"conceptos": [
+[
+"Constructo",
+"Contraste personal usado para interpretar."
+],
+[
+"Rejilla",
+"Técnica que relaciona personas o elementos con constructos."
+],
+[
+"Alternativismo",
+"Posibilidad de reconstruir los sucesos de otro modo."
+],
+[
+"Complejidad cognitiva",
+"Uso diferenciado de varias dimensiones."
+]
+],
+"evidencia_favor": "La rejilla permite describir significados individuales y se ha usado en clínica, educación y organizaciones para observar cambios en constructos. Las diferencias en cómo se categoriza a otros se asocian con distintas reacciones sociales.",
+"limites": "Sus resultados dependen de cómo se eligen elementos y constructos. La teoría tiene menos investigación acumulada que otros modelos. Además, completar la técnica exige tiempo y colaboración de la persona.",
+"caso": "Ficticio: Aurora divide a sus colegas en leales y traidores. Al añadir matices descubre que alguien puede discrepar y seguir siendo confiable. Ensaya esa nueva lectura con un colega y observa qué ocurre después.",
+"practica": "Construye una minirrejilla ficticia con cinco personas y cuatro constructos, e interpreta una asociación con cautela. Valida tu interpretación preguntando al personaje si reconoce esa relación.",
+"mito": "Todos usamos las mismas categorías para juzgar a los demás.",
+"correccion": "Las dimensiones relevantes y su significado difieren según historia, cultura y contexto.",
+"autoevaluacion": [
+[
+"¿Qué es un constructo bipolar?",
+"Una distinción entre dos polos con significado personal."
+],
+[
+"¿Qué quiere decir persona como científica?",
+"Que anticipa y revisa sus hipótesis cotidianas."
+],
+[
+"¿Qué aporta la rejilla?",
+"Explorar la estructura de los significados propios."
+]
+],
+"nivel": "HISTÓRICA"
+},
+{
+"titulo": "Aprendizaje social, expectativas y autoeficacia",
+"pregunta": "¿Cómo dirige una persona su propia conducta?",
+"explicacion": "Rotter propuso que la conducta depende de expectativas y del valor del refuerzo, y describió el locus de control. Bandura mostró el aprendizaje por observación, formuló el determinismo recíproco y destacó la agencia. La autoeficacia, creencia en poder realizar una conducta específica, se nutre de logros propios, modelos, persuasión y estados corporales. A diferencia de un rasgo global, varía según tarea y contexto, y se asocia con el esfuerzo y la persistencia ante las dificultades.",
+"contexto": "Los experimentos con modelos agresivos de los años sesenta ayudaron a mostrar que se puede aprender sin refuerzo directo. Bandura llamó después sociocognitiva a su teoría.",
+"conceptos": [
+[
+"Locus de control",
+"Expectativa de que los resultados dependen de uno o de factores externos."
+],
+[
+"Modelado",
+"Aprendizaje observando a otros."
+],
+[
+"Autoeficacia",
+"Confianza en ejecutar acciones concretas."
+],
+[
+"Agencia",
+"Capacidad de actuar intencionalmente."
+]
+],
+"evidencia_favor": "Metaanálisis muestran que la autoeficacia se relaciona con el desempeño académico y laboral, y puede aumentar con experiencias de logro. El aprendizaje por modelos se ha mostrado además en niños y adultos.",
+"limites": "Parte de la asociación refleja desempeño previo. Creerse capaz no reemplaza recursos ni habilidades, y la confianza excesiva puede perjudicar. La medición también varía mucho entre estudios.",
+"caso": "Ficticio: Eloísa teme exponer. Ensaya partes pequeñas, observa a una compañera semejante y registra logros antes de hablar ante el curso. Tras tres intentos su temor baja y se ofrece para el siguiente.",
+"practica": "Diseña un plan ficticio con las cuatro fuentes de autoeficacia y una medida específica antes y después. Incluye qué harás si el primer intento resulta peor de lo previsto.",
+"mito": "Basta repetirse que uno puede para lograrlo.",
+"correccion": "La fuente más potente suele ser la experiencia de dominio, apoyada en habilidades y recursos reales.",
+"autoevaluacion": [
+[
+"¿Cuáles son las fuentes de autoeficacia?",
+"Logros, observación, persuasión y estados fisiológicos y afectivos."
+],
+[
+"¿Es un rasgo global?",
+"No en Bandura; se refiere a tareas específicas."
+],
+[
+"¿Qué es determinismo recíproco?",
+"Persona, conducta y ambiente se influyen."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Allport, Cattell y Eysenck ante el diccionario y los factores",
+"pregunta": "¿Cómo se pasó de teorías generales a medir rasgos?",
+"explicacion": "Allport defendió rasgos cardinales, centrales y secundarios, y el estudio idiográfico. La hipótesis léxica sostiene que las diferencias importantes quedan en el lenguaje; Allport y Odbert catalogaron miles de términos. Cattell redujo listas y aplicó análisis factorial, proponiendo dieciséis factores. Eysenck defendió dimensiones de extraversión y neuroticismo, luego psicoticismo, con hipótesis biológicas. Los factores resumen covariaciones y dependen de qué variables se incluyen y cómo se rotan. Allport desconfiaba de reducir la persona a factores, mientras Cattell y Eysenck los convirtieron en herramienta principal.",
+"contexto": "El análisis factorial, nacido del estudio de la inteligencia, ofreció desde los años treinta una vía matemática para ordenar cientos de descriptores. Cada autor tomó decisiones distintas sobre qué términos incluir.",
+"conceptos": [
+[
+"Hipótesis léxica",
+"Las diferencias relevantes se codifican en el lenguaje."
+],
+[
+"Análisis factorial",
+"Técnica que resume correlaciones en dimensiones latentes."
+],
+[
+"Rasgo central",
+"Característica que organiza buena parte de la conducta."
+],
+[
+"Jerarquía de rasgos",
+"Dimensiones amplias compuestas por facetas."
+]
+],
+"evidencia_favor": "La extraversión y el neuroticismo reaparecen en muchos inventarios y muestras, y muestran estabilidad y relación con conductas relevantes. Las jerarquías de rasgos permiten además relacionar modelos con distinto número de factores.",
+"limites": "Los dieciséis factores no se han replicado consistentemente y varias hipótesis biológicas de Eysenck fallaron. Además, parte de sus publicaciones ha sido gravemente cuestionada o retractada.",
+"caso": "Ficticio: dos equipos factorizan listas distintas y obtienen diferentes dimensiones. Comparan variables y muestras antes de declarar a uno correcto. Ambos acuerdan analizar un conjunto común de términos en una muestra nueva.",
+"practica": "Agrupa veinte adjetivos ficticios por similitud, explica tu criterio y señala por qué un análisis factorial requiere respuestas de muchas personas. Propón además un nombre para cada grupo y discute qué se pierde al nombrarlo.",
+"mito": "El análisis factorial descubre automáticamente las partes reales de la mente.",
+"correccion": "Identifica patrones de covariación que dependen de datos y decisiones; su interpretación requiere otras pruebas.",
+"autoevaluacion": [
+[
+"¿Qué dice la hipótesis léxica?",
+"Que el lenguaje recoge diferencias socialmente importantes."
+],
+[
+"¿Qué dimensiones destacó Eysenck?",
+"Extraversión, neuroticismo y psicoticismo."
+],
+[
+"¿Un factor es una causa?",
+"No necesariamente; es un resumen estadístico."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "La crisis de la consistencia",
+"pregunta": "¿Importan más los rasgos o las situaciones?",
+"explicacion": "Mischel argumentó en 1968 que las correlaciones entre rasgos y conductas aisladas eran modestas. Siguió el debate persona-situación. Epstein mostró que agregar muchas observaciones mejora la predicción. Funder y Ozer señalaron que los efectos situacionales no eran claramente mayores. Mischel y Shoda propusieron el sistema cognitivo-afectivo, con perfiles estables de tipo si ocurre esto, entonces hago aquello. Hoy se estudian a la vez disposiciones, situaciones y su interacción. La pregunta pasó de si existen los rasgos a cuándo y cómo se expresan.",
+"contexto": "La crítica obligó a la psicología de la personalidad a justificar sus instrumentos y contribuyó a reorientar su investigación durante dos décadas. El libro se volvió una referencia obligada del debate.",
+"conceptos": [
+[
+"Agregación",
+"Promediar observaciones para estimar tendencias."
+],
+[
+"Consistencia transituacional",
+"Similitud del comportamiento entre contextos."
+],
+[
+"Perfil si-entonces",
+"Patrón estable de respuestas dependientes de la situación."
+],
+[
+"Interacción",
+"El efecto de la persona varía según el contexto."
+]
+],
+"evidencia_favor": "Los rasgos predicen mejor promedios de conducta que actos únicos, y las observaciones repetidas revelan perfiles contextuales estables. Las situaciones fuertes reducen además la expresión de diferencias, mientras las ambiguas la permiten.",
+"limites": "La predicción de un acto concreto sigue siendo limitada. Clasificar situaciones es más difícil que medir rasgos y falta una taxonomía consensuada, de modo que cada estudio mide el contexto a su manera.",
+"caso": "Ficticio: Víctor es paciente con niños y se irrita ante cambios de último minuto. Ese patrón se repite durante meses y orienta apoyos. Saberlo permite avisarle de los cambios con antelación y negociar alternativas.",
+"practica": "Escribe cinco reglas si-entonces para un personaje ficticio y cómo las verificarías con un registro de dos semanas. Indica qué regla abandonarías si el registro mostrara respuestas sin patrón alguno.",
+"mito": "La situación lo explica todo y los rasgos no existen.",
+"correccion": "Las situaciones influyen mucho, y también hay diferencias estables visibles al observar patrones repetidos.",
+"autoevaluacion": [
+[
+"¿Qué criticó Mischel?",
+"La baja predicción de conductas específicas desde rasgos."
+],
+[
+"¿Por qué agregar?",
+"Reduce el azar de cada observación."
+],
+[
+"¿Qué propone el perfil si-entonces?",
+"Estabilidad en cómo se responde a cada tipo de situación."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Laboratorio del efecto Barnum",
+"pregunta": "¿Por qué nos convencen las descripciones vagas?",
+"explicacion": "Forer entregó en 1949 a sus estudiantes un mismo perfil genérico y la mayoría lo valoró como muy preciso. Meehl popularizó la expresión efecto Barnum. La aceptación aumenta si el texto es halagador, ambivalente, se presenta como personalizado y proviene de una autoridad. El laboratorio diseña un ejercicio ético con consentimiento, revelación posterior y comparación con descripciones específicas, para distinguir la satisfacción del usuario de la validez de una medida.",
+"contexto": "El experimento de aula de Forer se ha repetido muchas veces y explica parte del atractivo de horóscopos y tipologías comerciales. Meehl describió el fenómeno como un problema de la práctica clínica.",
+"conceptos": [
+[
+"Validación subjetiva",
+"Juzgar verdadero algo por sentirlo personal."
+],
+[
+"Frase de doble cara",
+"Afirmación que cubre un rasgo y su opuesto."
+],
+[
+"Revelación posterior",
+"Explicar el propósito real tras el ejercicio."
+],
+[
+"Discriminabilidad",
+"Capacidad de distinguir el propio perfil del de otros."
+]
+],
+"evidencia_favor": "La alta valoración de perfiles genéricos se ha replicado en numerosos contextos y varía con las condiciones de presentación. El halago aumenta además el acuerdo, mientras las frases desfavorables generan más dudas.",
+"limites": "Las valoraciones dependen de la escala y la muestra. Un perfil válido también puede resultar familiar; hace falta comprobar si discrimina. Muchas réplicas usan además muestras de estudiantes.",
+"caso": "Ficticio: en un taller todos califican alto su informe y luego descubren que era idéntico. Reflexionan sin ridiculizar a quien se identificó. Quien organiza agradece la participación y explica cómo evaluar un informe real.",
+"practica": "Escribe cinco frases Barnum y cinco afirmaciones específicas y comprobables, y explica cómo pedirías elegir el propio perfil a ciegas. Añade el guion de la explicación que darías al terminar el ejercicio.",
+"mito": "Si me describe bien, el test es válido.",
+"correccion": "La sensación de acierto no demuestra que la puntuación distinga personas ni prediga algo.",
+"autoevaluacion": [
+[
+"¿Qué hizo Forer?",
+"Dio a todos el mismo perfil como si fuera individual."
+],
+[
+"¿Qué rasgos favorecen la aceptación?",
+"Vaguedad, halago y aparente personalización."
+],
+[
+"¿Por qué revelar al final?",
+"Para respetar a los participantes y corregir la creencia inducida."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Evaluar una explicación de la conducta en un caso",
+"pregunta": "¿Qué teoría aporta más a un problema concreto?",
+"explicacion": "Se analiza un caso ficticio definiendo primero la conducta, frecuencia, contextos e impacto. Después se generan hipótesis de varias tradiciones, se distinguen datos e inferencias y se busca evidencia discriminante. Meehl comparó el juicio clínico con fórmulas actuariales y halló ventajas frecuentes de combinar datos sistemáticamente. La elección de un marco debe considerar evidencia, finalidad, preferencias de la persona y riesgos, documentando cada paso y evitando un eclecticismo que acepte cualquier explicación.",
+"contexto": "La comparación entre juicio experto y reglas estadísticas, abierta en 1954, sigue recordando que la confianza subjetiva no mide la precisión. Sus conclusiones siguen generando resistencia entre profesionales.",
+"conceptos": [
+[
+"Hipótesis rival",
+"Explicación alternativa que compite con la inicial."
+],
+[
+"Evidencia discriminante",
+"Dato que favorece una hipótesis sobre otra."
+],
+[
+"Juicio actuarial",
+"Combinar datos mediante reglas establecidas."
+],
+[
+"Eclecticismo acrítico",
+"Mezclar ideas sin criterio de coherencia ni evidencia."
+]
+],
+"evidencia_favor": "Metaanálisis indican que la combinación mecánica de datos iguala o supera con frecuencia al juicio informal para predecir. El registro sistemático permite además detectar patrones que una entrevista aislada no muestra.",
+"limites": "No existen fórmulas validadas para toda pregunta. Las comprensiones individuales siguen necesitando escucha y pueden no reducirse a predicción. Las reglas además heredan los sesgos de los datos con que se construyen.",
+"caso": "Ficticio: Isidora abandona proyectos cerca del final. Registros muestran que ocurre ante evaluaciones públicas, lo que orienta hipótesis y apoyo. Acuerdan exponer avances parciales y comprobar si así disminuye el abandono.",
+"practica": "Redacta dos hipótesis rivales sobre el caso, un plan de recogida de datos y el criterio que te haría preferir una. Incluye el consentimiento de la persona antes de reunir cualquier registro.",
+"mito": "Un profesional experimentado acierta sin contrastar sus impresiones.",
+"correccion": "La experiencia no garantiza precisión sin retroalimentación y comprobación sistemática.",
+"autoevaluacion": [
+[
+"¿Qué se define primero?",
+"La conducta y sus contextos."
+],
+[
+"¿Qué es evidencia discriminante?",
+"Información que separa explicaciones rivales."
+],
+[
+"¿Qué comparó Meehl?",
+"Predicción clínica y actuarial."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Mapa de las grandes teorías de la personalidad",
+"pregunta": "¿Qué conserva la disciplina de su propia historia?",
+"explicacion": "La síntesis ubica tipologías, psicodinámica, conductismo, humanismo, enfoques cognitivos, sociocognitivos y de rasgos según preguntas, métodos, supuestos sobre libertad y cambio y apoyo empírico. McAdams y Pals ofrecen un marco integrador por niveles. Se diferencian ideas respaldadas, transformadas, abiertas e históricas. También se examina quién quedó fuera de las muestras y teorías. El mapa prepara el estudio de los cinco grandes, el temperamento, la identidad y la cultura, sin que ningún marco baste por sí solo.",
+"contexto": "Desde fines del siglo veinte la disciplina pasó de la competencia entre grandes escuelas a integrar hallazgos de alcance más delimitado. Hoy esa integración sigue siendo un proyecto incompleto.",
+"conceptos": [
+[
+"Integración",
+"Articular niveles compatibles sin borrar diferencias."
+],
+[
+"Nivel de análisis",
+"Escala o tipo de fenómeno que se estudia."
+],
+[
+"Legado transformado",
+"Idea que persiste reformulada y contrastable."
+],
+[
+"Pluralismo crítico",
+"Admitir varios enfoques exigiendo evidencia a cada uno."
+]
+],
+"evidencia_favor": "Las líneas de rasgos, aprendizaje y autorregulación acumulan resultados replicables que pueden combinarse para comprender conductas. La investigación narrativa y de apego aporta además detalle sobre la experiencia individual.",
+"limites": "No existe una teoría unificada aceptada. La integración por niveles organiza el campo, pero no resuelve sus contradicciones ni sus sesgos de muestreo, y el apoyo empírico de sus tesis es muy desigual.",
+"caso": "Ficticio: un grupo estudia a Octavio con rasgos, metas y relato vital; discrepan y anotan qué pregunta responde cada aporte. Terminan con un cuadro de coincidencias, desacuerdos y datos que faltan.",
+"practica": "Crea un mapa visual con seis tradiciones y para cada una una aportación, un límite y un ejemplo de predicción o su ausencia. Une con flechas las ideas que una tradición heredó de otra.",
+"mito": "Todas las teorías son igualmente válidas porque cada persona es distinta.",
+"correccion": "La singularidad no elimina los criterios de evidencia; algunas afirmaciones han sido refutadas.",
+"autoevaluacion": [
+[
+"¿Qué organiza el marco de McAdams?",
+"Niveles de rasgos, adaptaciones y narrativas."
+],
+[
+"Da un ejemplo de legado transformado.",
+"Los procesos no conscientes, estudiados sin la teoría freudiana completa."
+],
+[
+"¿Qué es pluralismo crítico?",
+"Usar varios enfoques con exigencia de evidencia."
+]
+],
+"nivel": "CONSISTENTE"
+}
+]
+}

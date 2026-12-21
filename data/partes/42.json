@@ -1,0 +1,1031 @@
+{
+ "parte": 42,
+ "nombre": "Psicología comunitaria",
+ "objetivo": "Comprender el bienestar en su contexto social y diseñar, junto a comunidades, acciones de participación, prevención y apoyo con evaluación y cuidado ético.",
+ "de_que_trata": [
+  "La psicología comunitaria desplaza la mirada desde el individuo aislado hacia las relaciones, organizaciones, territorios y políticas que hacen posible o dificultan el bienestar. La parte presenta sus orígenes en el norte y en América Latina, el modelo ecológico y valores como participación, justicia y diversidad. La comunidad no se idealiza: puede proteger y acoger, pero también excluir, controlar o reproducir desigualdades entre sus propios miembros.",
+  "Un segundo bloque estudia conceptos y procesos: sentido de comunidad, capital social, eficacia colectiva, redes de apoyo, empoderamiento y vulnerabilidad. Se trabaja el diagnóstico participativo, el mapeo de activos y la investigación-acción, que tratan a las personas como coautoras del conocimiento y no como simples informantes. También se analiza cómo el poder de los profesionales, los financiamientos y las instituciones condiciona quién define el problema y la solución.",
+  "El bloque final aborda la prevención universal, selectiva e indicada, la promoción de salud mental, la implementación y la evaluación, con ejemplos de programas que ayudaron, que no lograron efectos o que causaron daño. En Chile se consideran las juntas de vecinos y organizaciones comunitarias, la participación ciudadana en la gestión pública y la red de atención primaria. La meta es actuar con la comunidad, rindiendo cuentas."
+ ],
+ "por_que_aqui": "Requiere método científico, psicología social, desarrollo y salud. Prepara la intervención en crisis y emergencias, el estudio de cultura y problemas sociales, y la ética de trabajar con grupos en situación de vulnerabilidad. Aporta además herramientas para trabajar con organizaciones y servicios locales.",
+ "antes_de_empezar": "Repasa grupos, prejuicio, apoyo social, determinantes de salud y diseños cuasiexperimentales. Piensa en una comunidad que conozcas, sin recoger datos de personas reales durante los ejercicios. Anota también qué voces conoces menos en ese lugar. Considera además quién decide allí y cómo.",
+ "debate_central": "La disciplina debate si debe limitarse a aportar evidencia y servicios o comprometerse abiertamente con la transformación de condiciones injustas. Junto a ello se tensiona la fidelidad a programas probados con la adaptación local, y la participación real con las exigencias de plazos y financiadores. También se discute cuánto pueden demostrar los diseños disponibles cuando la intervención cambia mientras se construye con la comunidad.",
+ "errores_frecuentes": [
+  "Hablar de «la comunidad» como si tuviera una sola voz e interés.",
+  "Llamar participación a informar o consultar sin capacidad de decidir.",
+  "Describir un territorio solo por sus carencias y problemas.",
+  "Suponer que un programa bienintencionado no puede causar daño.",
+  "Trasladar un programa de otro contexto sin evaluar su adaptación e implementación."
+ ],
+ "glosario": [
+  {
+   "termino": "Modelo ecológico",
+   "tecnica": "Marco que sitúa el desarrollo en sistemas anidados e interdependientes, desde el entorno inmediato hasta la cultura.",
+   "simple": "Cada persona vive dentro de círculos que se influyen."
+  },
+  {
+   "termino": "Sentido de comunidad",
+   "tecnica": "Percepción de pertenencia, influencia, satisfacción de necesidades y conexión emocional compartida.",
+   "simple": "Sentirse parte y que ese lugar importa."
+  },
+  {
+   "termino": "Empoderamiento",
+   "tecnica": "Proceso por el que personas y colectivos ganan control sobre decisiones que afectan sus vidas.",
+   "simple": "Poder decidir y actuar sobre lo propio."
+  },
+  {
+   "termino": "Capital social",
+   "tecnica": "Recursos accesibles a través de redes, normas y confianza.",
+   "simple": "Lo que se logra gracias a los vínculos."
+  },
+  {
+   "termino": "Eficacia colectiva",
+   "tecnica": "Cohesión y confianza combinadas con disposición a intervenir por el bien común.",
+   "simple": "Vecinos que confían y actúan juntos."
+  },
+  {
+   "termino": "Investigación-acción participativa",
+   "tecnica": "Enfoque cíclico en que los involucrados investigan y transforman su realidad de forma conjunta.",
+   "simple": "Investigar con la gente para cambiar algo."
+  },
+  {
+   "termino": "Activo comunitario",
+   "tecnica": "Recurso, capacidad, relación o espacio que puede contribuir al bienestar local.",
+   "simple": "Lo bueno con lo que ya se cuenta."
+  },
+  {
+   "termino": "Prevención selectiva",
+   "tecnica": "Acciones dirigidas a grupos con riesgo mayor que el promedio, sin signos necesariamente presentes.",
+   "simple": "Apoyar a quienes están más expuestos."
+  },
+  {
+   "termino": "Fidelidad",
+   "tecnica": "Grado en que un programa se implementa conforme a sus componentes esenciales.",
+   "simple": "Hacerlo como está pensado en lo que importa."
+  },
+  {
+   "termino": "Efecto iatrogénico",
+   "tecnica": "Daño producido por la propia intervención.",
+   "simple": "Cuando la ayuda termina perjudicando."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Diagnóstico participativo y teoría de cambio",
+  "proposito": "Definir con actores de un barrio ficticio un problema prioritario, sus recursos y una acción evaluable.",
+  "pasos": [
+   "Identifica actores, incluidos quienes suelen quedar fuera, y sus intereses y cuotas de poder.",
+   "Redacta acuerdos de participación, información y manejo de datos.",
+   "Elabora un mapa de activos y otro de dificultades con voces simuladas diversas.",
+   "Prioriza un problema con criterios decididos en conjunto y registra los desacuerdos.",
+   "Construye una teoría de cambio con actividades, mecanismos, resultados y supuestos.",
+   "Define indicadores, posibles daños, mecanismo de reclamo y devolución de resultados."
+  ],
+  "entregable": "Informe de tres páginas con mapa de actores, activos, problema priorizado, teoría de cambio y plan de evaluación participativa."
+ },
+ "caso": {
+  "titulo": "El taller que nadie pidió",
+  "situacion": "FICTICIO. Una fundación llega a un barrio con fondos para talleres de habilidades parentales, diseñados en otra ciudad. Asisten pocas personas, casi siempre las mismas mujeres. La coordinadora concluye que a las familias no les interesa criar bien. Las vecinas señalan que el horario coincide con turnos, que no hay cuidado de niños, que la plaza está sin luz y que nadie les preguntó qué necesitaban. La junta de vecinos se siente utilizada para justificar el proyecto. El financiador pide además informar resultados antes de fin de año, contando asistentes como principal medida de éxito del programa.",
+  "analisis": "El problema se definió desde fuera y la baja asistencia se interpretó como déficit moral. Faltaron diagnóstico, poder de decisión y condiciones para participar. Conviene detener la implementación rígida, reconocer el error, abrir un proceso con actores diversos, renegociar con el financiador objetivos y uso de recursos, incorporar horarios y cuidado, y valorar iniciativas ya existentes. La evaluación debe incluir a quienes no asistieron. Reconocer el trabajo local ayuda además a reconstruir confianza. Las vecinas deben participar en cada decisión posterior.",
+  "contracaso": "Si las familias hubieran solicitado ese taller, codiseñado horarios y contenidos y la asistencia fuese alta, mantener el formato sería razonable, evaluando igualmente resultados y exclusiones. La coordinadora preguntaría además por quienes no pudieron llegar y ajustaría los apoyos según sus respuestas. Se ajustaría además el diseño según esa revisión conjunta."
+ },
+ "fuentes": [
+  {
+   "autor": "Bronfenbrenner, Urie",
+   "anio": 1979,
+   "titulo": "The Ecology of Human Development",
+   "tipo": "manual"
+  },
+  {
+   "autor": "McMillan, David W. y Chavis, David M.",
+   "anio": 1986,
+   "titulo": "Sense of community: A definition and theory",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Rappaport, Julian",
+   "anio": 1987,
+   "titulo": "Terms of empowerment/exemplars of prevention: Toward a theory for community psychology",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Montero, Maritza",
+   "anio": 2004,
+   "titulo": "Introducción a la psicología comunitaria",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Sampson, Robert J., Raudenbush, Stephen W. y Earls, Felton",
+   "anio": 1997,
+   "titulo": "Neighborhoods and violent crime: A multilevel study of collective efficacy",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Durlak, Joseph A. y DuPre, Emily P.",
+   "anio": 2008,
+   "titulo": "Implementation matters: A review of research on the influence of implementation on program outcomes",
+   "tipo": "revisión"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Orígenes de una psicología comunitaria",
+   "pregunta": "¿Por qué surgió una psicología que mira más allá del consultorio?",
+   "explicacion": "Se revisan la conferencia de Swampscott de 1965 en Estados Unidos, el movimiento de salud mental comunitaria y la desinstitucionalización, junto con la trayectoria latinoamericana vinculada a la educación popular, las ciencias sociales críticas y las luchas territoriales desde los años setenta. Se comparan énfasis en prevención y servicios con énfasis en transformación y concientización. Se presentan los roles de facilitador, investigador, evaluador y colaborador, distintos del experto que diagnostica y decide por otros.",
+   "contexto": "La crisis de relevancia de la psicología social y la insatisfacción con la atención asilar impulsaron en los sesenta y setenta respuestas situadas en la comunidad.",
+   "conceptos": [
+    [
+     "Salud mental comunitaria",
+     "Atención situada en el entorno de vida de las personas."
+    ],
+    [
+     "Desinstitucionalización",
+     "Sustitución del encierro prolongado por apoyos en la comunidad."
+    ],
+    [
+     "Facilitador",
+     "Rol que apoya procesos sin apropiarse de las decisiones."
+    ],
+    [
+     "Transformación social",
+     "Cambio de condiciones que producen malestar."
+    ]
+   ],
+   "evidencia_favor": "Los servicios comunitarios bien dotados permiten que muchas personas con trastornos graves vivan fuera de instituciones con resultados favorables. Las experiencias latinoamericanas muestran además que la organización local puede sostener cambios.",
+   "limites": "Cerrar camas sin crear apoyos suficientes dejó a muchas personas desprotegidas. Las distintas tradiciones no comparten siempre fines ni métodos. La evaluación comparativa de muchas experiencias de transformación es todavía escasa.",
+   "caso": "FICTICIO. Una psicóloga recién llegada quiere atender casos uno a uno. La agrupación local le pide además apoyar la organización para recuperar un espacio de encuentro. Acuerdan juntas qué tiempo dedicará a cada tarea.",
+   "practica": "Compara una respuesta clínica y una comunitaria ante un problema inventado. Entrega actores, objetivos, supuestos y cómo podrían complementarse. Indica además qué decisiones quedarían en manos de la comunidad.",
+   "mito": "Psicología comunitaria es hacer terapia gratuita en un barrio.",
+   "correccion": "Trabaja con relaciones, organizaciones y condiciones colectivas, no solo traslada la consulta.",
+   "autoevaluacion": [
+    [
+     "¿Qué fue Swampscott?",
+     "Una reunión de 1965 considerada hito fundacional de la disciplina en Estados Unidos."
+    ],
+    [
+     "¿Qué caracteriza a la tradición latinoamericana?",
+     "Su énfasis en participación, conciencia crítica y transformación."
+    ],
+    [
+     "¿Qué falló en algunas desinstitucionalizaciones?",
+     "No se crearon apoyos comunitarios suficientes."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "El modelo ecológico y los niveles de intervención",
+   "pregunta": "¿Dónde está el problema cuando varios sistemas influyen en él?",
+   "explicacion": "Se estudian micro, meso, exo y macrosistema de Bronfenbrenner, la dimensión temporal y las revisiones del propio autor hacia un modelo de proceso, persona, contexto y tiempo. En el ámbito comunitario, Kelly aportó principios ecológicos como interdependencia y sucesión. Se analiza el ajuste persona-entorno, los cambios de primer y segundo orden y la trampa de intervenir en el nivel más cómodo en vez del más pertinente. Las hipótesis sobre niveles deben contrastarse, no darse por supuestas.",
+   "contexto": "Bronfenbrenner criticó una psicología del desarrollo que estudiaba conductas en situaciones artificiales, ajenas a la vida cotidiana de los niños. Su marco se convirtió en referencia central para la disciplina comunitaria.",
+   "conceptos": [
+    [
+     "Microsistema",
+     "Entorno de interacción directa."
+    ],
+    [
+     "Mesosistema",
+     "Relaciones entre entornos directos."
+    ],
+    [
+     "Exosistema",
+     "Contexto que afecta sin participación directa."
+    ],
+    [
+     "Cambio de segundo orden",
+     "Modificación de reglas y estructura del sistema."
+    ]
+   ],
+   "evidencia_favor": "Estudios multinivel muestran que variables de escuela o barrio explican parte de las diferencias más allá de características individuales. Las intervenciones que coordinan familia y escuela aprovechan además esas relaciones.",
+   "limites": "El modelo es descriptivo y difícil de probar completo. Los efectos contextuales suelen ser modestos y confundidos por la selección residencial. Conviene formular pocas hipótesis claras y recoger datos para cada una.",
+   "caso": "FICTICIO. El ausentismo de un niño se atribuye a desinterés, pero el recorrido escolar se suspendió y su madre no puede pedir permiso. El equipo interviene ambos niveles. También coordina un apoyo temporal mientras vuelve el transporte.",
+   "practica": "Dibuja un mapa ecológico de un problema inventado. Entrega un factor por sistema, una interacción y el dato que permitiría comprobarla. Señala además en qué nivel intervendrías primero y por qué.",
+   "mito": "El modelo ecológico consiste en dibujar círculos concéntricos.",
+   "correccion": "Exige explicar interacciones y procesos y usar ese análisis para decidir dónde actuar.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el exosistema?",
+     "Un contexto como el trabajo de un padre, que afecta al niño sin que participe."
+    ],
+    [
+     "¿Qué distingue un cambio de segundo orden?",
+     "Altera las reglas que generan el problema y no solo sus manifestaciones."
+    ],
+    [
+     "¿Qué es la selección residencial?",
+     "Que las personas no se distribuyen al azar entre barrios, lo que dificulta inferir efectos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Valores, poder y posición del profesional",
+   "pregunta": "¿Desde dónde y para quién actúa quien interviene?",
+   "explicacion": "Se analizan valores de bienestar, autodeterminación, justicia social, diversidad y participación propuestos en la literatura, y su posible conflicto. Se revisan formas de poder para decidir agendas, controlar recursos e influir en lo que se considera problema, con aportes de Prilleltensky. La reflexividad invita a examinar la propia posición, los supuestos y los incentivos. Se discuten neutralidad, abogacía y los límites de hablar en nombre de otros, con decisiones documentadas y abiertas a la crítica.",
+   "contexto": "La tradición crítica sostuvo que presentar la intervención como técnica neutral ocultaba decisiones políticas sobre prioridades y beneficiarios. Hoy se discute además cómo descolonizar conocimientos y prácticas de intervención.",
+   "conceptos": [
+    [
+     "Reflexividad",
+     "Examen de cómo la propia posición influye en el trabajo."
+    ],
+    [
+     "Poder de agenda",
+     "Capacidad de decidir qué se discute."
+    ],
+    [
+     "Autodeterminación",
+     "Derecho a definir objetivos propios."
+    ],
+    [
+     "Abogacía",
+     "Apoyo público a intereses o derechos."
+    ]
+   ],
+   "evidencia_favor": "Las investigaciones sobre alianzas describen mayor confianza y pertinencia cuando se explicitan poderes, expectativas y reglas de decisión. Las reglas claras sobre decisiones ayudan además a manejar desacuerdos inevitables.",
+   "limites": "Los valores son amplios y no resuelven conflictos concretos. La evidencia sobre efectos de la reflexividad es principalmente cualitativa. Medir cuánto cambian las relaciones de poder sigue siendo metodológicamente difícil.",
+   "caso": "FICTICIO. El financiador exige mostrar menos denuncias; las vecinas quieren más canales para denunciar. El equipo hace visible el conflicto antes de fijar indicadores. Registra además las razones de la decisión tomada.",
+   "practica": "Completa una matriz de poder para un proyecto inventado. Entrega quién decide, paga, se beneficia y asume riesgos, y una redistribución posible. Indica además quién podría impedir esa redistribución y por qué.",
+   "mito": "El buen profesional interviene sin valores ni posición.",
+   "correccion": "Toda intervención prioriza algo; conviene explicitarlo y someterlo a discusión.",
+   "autoevaluacion": [
+    [
+     "¿Por qué importa el poder de agenda?",
+     "Define qué problemas existen oficialmente y qué soluciones se consideran."
+    ],
+    [
+     "¿Qué es reflexividad?",
+     "Revisar supuestos, intereses y efectos de la propia posición."
+    ],
+    [
+     "¿Puede chocar autodeterminación con justicia?",
+     "Sí, cuando la preferencia mayoritaria perjudica a una minoría."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Sentido de comunidad y sus sombras",
+   "pregunta": "¿Qué hace que las personas se sientan parte de un lugar o grupo?",
+   "explicacion": "McMillan y Chavis propusieron cuatro componentes: membresía, influencia, integración y satisfacción de necesidades, y conexión emocional compartida, a partir de la idea de Sarason sobre sentido psicológico de comunidad. Se distinguen comunidades territoriales y relacionales, incluidas las digitales. Se revisan asociaciones con participación y bienestar, problemas de medición y el lado excluyente: fronteras rígidas, presión a la conformidad, rumores y rechazo a quienes llegan, como personas migrantes o con historias estigmatizadas.",
+   "contexto": "Sarason planteó en 1974 que el sentido de comunidad debía ser el concepto central de la disciplina, ante la experiencia de aislamiento urbano. Su propuesta sigue guiando gran parte de la investigación sobre pertenencia.",
+   "conceptos": [
+    [
+     "Membresía",
+     "Sensación de pertenecer con ciertos límites."
+    ],
+    [
+     "Influencia",
+     "Capacidad mutua entre miembro y grupo."
+    ],
+    [
+     "Conexión emocional",
+     "Historia y experiencias compartidas."
+    ],
+    [
+     "Comunidad relacional",
+     "Grupo unido por intereses o identidad más que por territorio."
+    ]
+   ],
+   "evidencia_favor": "El sentido de comunidad se asocia con participación cívica, satisfacción y bienestar en diversos grupos. Quienes se sienten parte suelen además implicarse más en asuntos comunes.",
+   "limites": "Los estudios son mayormente transversales y la estructura de los cuatro factores no siempre se confirma. Puede coexistir con exclusión. Las medidas desarrolladas en un contexto pueden no funcionar igual en otros.",
+   "caso": "FICTICIO. Un comité muy unido rechaza incorporar a familias recién llegadas. La facilitadora propone actividades comunes y reglas de participación sin negar sus temores. Acuerdan revisar la experiencia después de unos meses.",
+   "practica": "Analiza un grupo ficticio según los cuatro componentes. Entrega una fortaleza, una frontera excluyente y una acción para ampliarla. Indica además cómo consultarías a quienes hoy quedan fuera.",
+   "mito": "Más sentido de comunidad siempre es mejor para todos.",
+   "correccion": "Una pertenencia intensa puede construirse contra otros o exigir conformidad.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los cuatro componentes?",
+     "Membresía, influencia, satisfacción de necesidades y conexión emocional."
+    ],
+    [
+     "¿Se limita a un territorio?",
+     "No; también puede basarse en intereses o identidades."
+    ],
+    [
+     "¿Qué riesgo tienen los límites de membresía?",
+     "Protegen la identidad pero pueden excluir."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Redes y apoyo social comunitario",
+   "pregunta": "¿Cómo circulan los recursos entre las personas?",
+   "explicacion": "Se describen tamaño, densidad, reciprocidad y diversidad de redes, la distinción de Granovetter entre vínculos fuertes y débiles y las funciones de apoyo. Se revisan grupos de ayuda mutua, agentes comunitarios y pares, con el principio de terapia del ayudador de Riessman, según el cual ayudar también beneficia a quien ayuda. Se consideran sobrecarga, conflictos, desinformación y obligaciones asfixiantes. Intervenir sobre redes supone fortalecer conexiones deseadas y respetar la privacidad de quienes participan.",
+   "contexto": "El análisis de redes desde los años setenta permitió describir la estructura de las relaciones en lugar de hablar genéricamente de apoyo. Hoy se aplica también al estudio de comunidades y apoyos en línea.",
+   "conceptos": [
+    [
+     "Densidad",
+     "Proporción de vínculos existentes entre miembros."
+    ],
+    [
+     "Vínculo débil",
+     "Relación poco intensa que conecta círculos distintos."
+    ],
+    [
+     "Ayuda mutua",
+     "Apoyo recíproco entre quienes comparten una situación."
+    ],
+    [
+     "Agente comunitario",
+     "Persona local capacitada para orientar y conectar."
+    ]
+   ],
+   "evidencia_favor": "El trabajo de agentes comunitarios y pares ha mostrado beneficios en acceso y algunos resultados de salud cuando hay capacitación y supervisión. La reciprocidad en las relaciones se asocia además con apoyo más sostenible.",
+   "limites": "Los efectos varían y los grupos de ayuda atraen a quienes ya desean participar. No sustituyen servicios profesionales cuando se requieren. Las redes cambian con el tiempo y su medición puede resultar invasiva.",
+   "caso": "FICTICIO. Una red vecinal deja toda la ayuda en dos mujeres mayores. Se reparten turnos, se definen límites y se conecta con la atención primaria. También reconocen el trabajo que ya realizaron.",
+   "practica": "Dibuja una red inventada con tipos de apoyo. Entrega nodos sobrecargados, personas aisladas y dos acciones consentidas. Indica además cómo resguardarás los nombres y vínculos registrados.",
+   "mito": "Una red densa siempre protege más.",
+   "correccion": "La densidad facilita apoyo pero también control, presión y menor acceso a información nueva.",
+   "autoevaluacion": [
+    [
+     "¿Qué aportan los vínculos débiles?",
+     "Acceso a información y oportunidades fuera del círculo cercano."
+    ],
+    [
+     "¿Qué es el principio del ayudador?",
+     "Que prestar ayuda puede beneficiar a quien la presta."
+    ],
+    [
+     "¿Qué requieren los agentes comunitarios?",
+     "Formación, supervisión, límites claros y reconocimiento."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Capital social y eficacia colectiva",
+   "pregunta": "¿Por qué barrios con carencias similares tienen resultados distintos?",
+   "explicacion": "Se comparan las nociones de capital social de Bourdieu, Coleman y Putnam, con sus formas de unión, puente y vinculación con instituciones. Sampson, Raudenbush y Earls hallaron en Chicago que la eficacia colectiva, cohesión más disposición a intervenir, se asociaba con menor violencia y mediaba parte del efecto de la desventaja concentrada. Se discuten dirección causal, medición, el lado negativo del capital social y el riesgo de pedir a barrios pobres que resuelvan solos problemas estructurales.",
+   "contexto": "La investigación ecológica de la escuela de Chicago sobre delincuencia, desde comienzos del siglo XX, es antecedente directo de estos estudios. Hoy se usan medidas vecinales para estudiar salud, violencia y desarrollo.",
+   "conceptos": [
+    [
+     "Capital de unión",
+     "Lazos entre personas semejantes."
+    ],
+    [
+     "Capital puente",
+     "Lazos entre grupos distintos."
+    ],
+    [
+     "Capital de vinculación",
+     "Relaciones con instituciones y niveles de poder."
+    ],
+    [
+     "Desventaja concentrada",
+     "Acumulación territorial de carencias."
+    ]
+   ],
+   "evidencia_favor": "Los estudios multinivel relacionan la eficacia colectiva con menor violencia y mejores indicadores en varios contextos urbanos. El efecto se observó además al considerar características individuales y violencia previa.",
+   "limites": "La evidencia es observacional, los resultados fuera de Estados Unidos son variables y construir eficacia colectiva mediante programas es difícil. Las instituciones ausentes pueden limitar lo que la confianza vecinal logra.",
+   "caso": "FICTICIO. Vecinos confían entre sí pero no conocen cómo pedir reparación de luminarias. El proyecto fortalece vínculos con el municipio además de la convivencia. Preparan juntos una solicitud formal con registro.",
+   "practica": "Clasifica los recursos relacionales de un barrio ficticio en unión, puente y vinculación. Entrega un vacío, una acción y quién más debe responder. Indica además cómo medirás si la acción produjo cambios.",
+   "mito": "Si los vecinos se organizan, la pobreza deja de importar.",
+   "correccion": "La organización puede amortiguar y exigir cambios, pero no reemplaza recursos ni políticas.",
+   "autoevaluacion": [
+    [
+     "¿Qué combina la eficacia colectiva?",
+     "Cohesión y confianza con expectativa de intervención."
+    ],
+    [
+     "¿Para qué sirve el capital puente?",
+     "Conecta grupos y abre acceso a recursos distintos."
+    ],
+    [
+     "¿Cuál es un riesgo del capital de unión?",
+     "Encerrar al grupo y excluir a externos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Empoderamiento como proceso y resultado",
+   "pregunta": "¿Cómo se gana control sobre las decisiones que afectan la vida?",
+   "explicacion": "Rappaport propuso el empoderamiento como concepto guía, orientado a derechos y capacidades además de necesidades. Zimmerman distinguió componentes intrapersonales, interaccionales y conductuales, y niveles individual, organizacional y comunitario. Se revisan escenarios que lo favorecen, liderazgo compartido y narrativas colectivas. Se critica que puede usarse para trasladar responsabilidades a las personas, o que la sensación de control aumente sin que cambie el poder real. Nadie empodera a otro por decreto.",
+   "contexto": "El término se difundió desde movimientos de derechos civiles, feministas y de autoayuda antes de convertirse en concepto académico y lema institucional. Hoy aparece con frecuencia en políticas, programas sociales y organizaciones.",
+   "conceptos": [
+    [
+     "Control percibido",
+     "Creencia de poder influir."
+    ],
+    [
+     "Conciencia crítica",
+     "Comprensión de las causas sociales de la propia situación."
+    ],
+    [
+     "Escenario empoderador",
+     "Organización que ofrece roles, apoyo y voz."
+    ],
+    [
+     "Poder efectivo",
+     "Capacidad real de modificar decisiones y recursos."
+    ]
+   ],
+   "evidencia_favor": "La participación en organizaciones con roles significativos se asocia con mayor control percibido y habilidades cívicas. Los roles rotativos y el apoyo entre pares favorecen además esas experiencias.",
+   "limites": "La dirección causal es incierta, las medidas se centran en percepciones y el concepto se usa de forma vaga. Los procesos requieren tiempo y pueden revertirse cuando desaparecen los apoyos.",
+   "caso": "FICTICIO. Un programa celebra la confianza ganada por las participantes, pero el presupuesto sigue decidiéndose sin ellas. La evaluación incorpora cambios en esa regla. Proponen participar en la asignación del año siguiente.",
+   "practica": "Define para un proyecto inventado un indicador intrapersonal, uno conductual y uno de poder efectivo. Entrega cómo los obtendrías. Indica además quién decidirá si el proyecto tuvo éxito.",
+   "mito": "Empoderar es entregar confianza mediante una charla motivacional.",
+   "correccion": "Requiere oportunidades, recursos y capacidad real de decisión sostenidos.",
+   "autoevaluacion": [
+    [
+     "¿Qué niveles se distinguen?",
+     "Individual, organizacional y comunitario."
+    ],
+    [
+     "¿Basta sentirse con poder?",
+     "No; debe observarse si cambian decisiones y accesos."
+    ],
+    [
+     "¿Cómo puede usarse mal?",
+     "Para justificar el retiro de apoyos y responsabilizar a los afectados."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Niveles y calidad de la participación",
+   "pregunta": "¿Cuándo participar significa decidir?",
+   "explicacion": "La escalera de Arnstein ordena desde la manipulación y terapia, pasando por información y consulta, hasta asociación, delegación y control ciudadano. Se analizan alternativas que no suponen un peldaño ideal único, barreras de tiempo, cuidado, idioma, discapacidad y experiencias de frustración, y la captura por élites locales. En Chile la Ley 20.500 regula asociaciones y participación en la gestión pública, y la Ley 19.418 rige las juntas de vecinos y demás organizaciones comunitarias.",
+   "contexto": "Arnstein escribió en 1969 a partir de programas urbanos estadounidenses donde la participación se anunciaba sin ceder poder. Su esquema sigue usándose para evaluar mecanismos de participación ciudadana.",
+   "conceptos": [
+    [
+     "Consulta",
+     "Recoger opiniones sin garantizar su efecto."
+    ],
+    [
+     "Cogestión",
+     "Decisión compartida con responsabilidades."
+    ],
+    [
+     "Captura por élites",
+     "Apropiación del proceso por grupos con más poder."
+    ],
+    [
+     "Devolución",
+     "Informar qué se hizo con los aportes."
+    ]
+   ],
+   "evidencia_favor": "Revisiones de participación comunitaria en salud encuentran asociaciones con pertinencia, confianza y algunos resultados favorables. Cuando los aportes tienen respuesta visible, suele además sostenerse el involucramiento.",
+   "limites": "La participación consume tiempo, puede excluir a los más cargados y sus efectos sobre resultados finales son heterogéneos. La legislación abre canales, pero no asegura incidencia efectiva en cada municipio.",
+   "caso": "FICTICIO. La municipalidad hace una asamblea a las tres de la tarde y aprueba lo ya definido. Se propone cambiar horarios, abrir opciones y publicar respuestas. Ofrecen además cuidado infantil y aportes por escrito.",
+   "practica": "Ubica tres mecanismos ficticios en la escalera. Entrega qué poder ceden, quién queda fuera y una mejora factible. Indica además cómo comunicarías las decisiones que no acogieron aportes.",
+   "mito": "Si hubo una reunión, hubo participación.",
+   "correccion": "La asistencia no garantiza voz ni influencia sobre las decisiones.",
+   "autoevaluacion": [
+    [
+     "¿Qué peldaños considera Arnstein no participación?",
+     "La manipulación y la llamada terapia."
+    ],
+    [
+     "¿Debe todo proyecto buscar control total?",
+     "No necesariamente; el nivel debe acordarse y ser transparente."
+    ],
+    [
+     "¿Por qué devolver resultados?",
+     "Muestra cómo influyeron los aportes y sostiene la confianza."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Vulnerabilidad, exclusión y resiliencia colectiva",
+   "pregunta": "¿Cómo nombrar el riesgo sin estigmatizar?",
+   "explicacion": "Se entiende la vulnerabilidad como resultado de exposición, sensibilidad y capacidad de respuesta, producido en parte por condiciones sociales y no como rasgo de las personas. Se estudian exclusión, discriminación, estrés de minorías descrito por Meyer e interseccionalidad formulada por Crenshaw. Se revisa la resiliencia comunitaria, con recursos como información confiable, liderazgo y redes, y la crítica a celebrarla como sustituto de protección. El lenguaje y los datos pueden etiquetar territorios completos y afectar su trato.",
+   "contexto": "El análisis de desastres mostró que amenazas semejantes dañan de forma desigual según condiciones previas, desplazando la atención hacia lo social. Este enfoque orienta hoy la gestión del riesgo de desastres.",
+   "conceptos": [
+    [
+     "Exposición",
+     "Contacto con una amenaza."
+    ],
+    [
+     "Estrés de minorías",
+     "Carga añadida por estigma y discriminación."
+    ],
+    [
+     "Interseccionalidad",
+     "Combinación de posiciones sociales que genera experiencias específicas."
+    ],
+    [
+     "Resiliencia comunitaria",
+     "Capacidad colectiva de afrontar y adaptarse."
+    ]
+   ],
+   "evidencia_favor": "La discriminación percibida se asocia consistentemente con peor salud mental en metaanálisis. El apoyo y la identidad compartida pueden además amortiguar parte de ese impacto.",
+   "limites": "La resiliencia comunitaria tiene definiciones y medidas dispares. Las categorías de vulnerabilidad pueden ocultar capacidades y diferencias internas. Conviene describir condiciones concretas en lugar de asignar etiquetas a grupos.",
+   "caso": "FICTICIO. Un informe llama «zona problema» a una población. Las residentes piden describir condiciones concretas, recursos y responsabilidades institucionales. El informe se corrige y vuelve a discutirse. Acuerdan además cómo presentarlo.",
+   "practica": "Reescribe un párrafo estigmatizante inventado. Entrega la versión, los datos que la sostienen y las capacidades que omitía el original. Indica además quién tiene responsabilidad sobre las condiciones descritas.",
+   "mito": "Las comunidades resilientes no necesitan ayuda externa.",
+   "correccion": "La resiliencia depende también de recursos y protección que la comunidad no siempre puede crear sola.",
+   "autoevaluacion": [
+    [
+     "¿Es la vulnerabilidad una cualidad personal?",
+     "No solo; depende de exposición y de condiciones sociales."
+    ],
+    [
+     "¿Qué añade la interseccionalidad?",
+     "Que las desventajas no se suman de forma simple y producen experiencias propias."
+    ],
+    [
+     "¿Qué riesgo tiene mapear riesgos por barrio?",
+     "Estigmatizar y justificar tratos discriminatorios."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Diagnóstico participativo y mapeo de activos",
+   "pregunta": "¿Cómo conocer una comunidad sin reducirla a sus carencias?",
+   "explicacion": "Se comparan la evaluación de necesidades y el enfoque de activos de Kretzmann y McKnight, que inventaría capacidades de personas, asociaciones, instituciones, espacios y relaciones. Se combinan datos secundarios, observación, entrevistas, grupos, recorridos y cartografía social. La priorización usa criterios explícitos como gravedad, alcance, factibilidad y equidad. Se discute el muestreo de voces ausentes, el consentimiento, la confidencialidad en lugares donde todos se conocen y el compromiso de devolver información.",
+   "contexto": "El enfoque de activos surgió en los años noventa como respuesta a diagnósticos que definían barrios pobres únicamente por sus déficits. Hoy ambos enfoques suelen combinarse en los diagnósticos de desarrollo local.",
+   "conceptos": [
+    [
+     "Necesidad",
+     "Brecha entre situación actual y deseada."
+    ],
+    [
+     "Activo",
+     "Recurso disponible o movilizable."
+    ],
+    [
+     "Cartografía social",
+     "Construcción colectiva de mapas del territorio."
+    ],
+    [
+     "Saturación",
+     "Punto en que nuevas entrevistas aportan poca información distinta."
+    ]
+   ],
+   "evidencia_favor": "Combinar fuentes y voces mejora la pertinencia del diagnóstico y revela recursos que los registros oficiales no captan. Los recorridos con residentes permiten además identificar lugares percibidos como inseguros.",
+   "limites": "Los estudios sobre resultados del enfoque de activos son escasos. Destacar recursos no debe ocultar carencias ni deberes del Estado. Los diagnósticos pierden vigencia y deben actualizarse cuando cambian las condiciones.",
+   "caso": "FICTICIO. El registro municipal no muestra actividades juveniles. En un recorrido aparecen un grupo de música y una cancha autogestionada que pueden ser aliados. Invitan a sus integrantes a participar en la priorización.",
+   "practica": "Construye un mapa inventado con diez activos y cinco necesidades. Entrega criterios de priorización y voces que faltan. Indica además cómo devolverás el mapa a quienes aportaron.",
+   "mito": "El profesional puede diagnosticar el barrio solo con estadísticas.",
+   "correccion": "Las cifras describen parte de la realidad; significados y recursos requieren la voz de quienes viven allí.",
+   "autoevaluacion": [
+    [
+     "¿Qué aporta el mapeo de activos?",
+     "Identifica capacidades desde las que construir."
+    ],
+    [
+     "¿Por qué es delicada la confidencialidad local?",
+     "Los detalles pueden identificar a alguien aun sin nombre."
+    ],
+    [
+     "¿Quién prioriza?",
+     "Los actores involucrados con criterios acordados y transparentes."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Investigación-acción participativa",
+   "pregunta": "¿Puede investigarse y transformar a la vez?",
+   "explicacion": "Se revisan los ciclos de planificar, actuar, observar y reflexionar de Lewin, la investigación-acción participativa de Fals Borda y la educación problematizadora de Freire, así como la psicología de la liberación de Martín-Baró. Las personas involucradas participan en preguntas, datos, interpretación y uso. Se examinan criterios de rigor como triangulación, registro de decisiones y validación con participantes, los conflictos de autoría y propiedad de datos, y la distancia entre el ideal participativo y la práctica.",
+   "contexto": "En América Latina, Fals Borda impulsó desde los años setenta un trabajo que unía conocimiento académico y saber popular. Su legado sigue presente en universidades y organizaciones de la región.",
+   "conceptos": [
+    [
+     "Ciclo de acción",
+     "Secuencia iterativa de planificación, acción y reflexión."
+    ],
+    [
+     "Saber popular",
+     "Conocimiento surgido de la experiencia colectiva."
+    ],
+    [
+     "Concientización",
+     "Desarrollo de comprensión crítica y capacidad de actuar."
+    ],
+    [
+     "Coautoría",
+     "Participación reconocida en la producción del conocimiento."
+    ]
+   ],
+   "evidencia_favor": "Revisiones de investigación participativa indican mejoras en pertinencia, reclutamiento y uso de resultados. Compartir la interpretación permite además corregir lecturas equivocadas de los datos. El efecto depende del proceso.",
+   "limites": "Es intensiva en tiempo, difícil de comparar y vulnerable a sesgos compartidos. Participar no garantiza cambios estructurales. Las instituciones académicas no siempre reconocen los plazos y autorías colectivas.",
+   "caso": "FICTICIO. Vecinos diseñan una encuesta sobre traslado. El equipo enseña muestreo, ellos corrigen preguntas incomprensibles y juntos deciden cómo presentar resultados. Acuerdan además quién guardará los datos recogidos. Luego revisan juntos el borrador.",
+   "practica": "Planifica un ciclo completo para un problema inventado. Entrega pregunta acordada, roles, datos, reflexión prevista y regla de autoría. Indica además cómo se resolverán los desacuerdos sobre los resultados.",
+   "mito": "La investigación participativa no necesita rigor porque busca cambiar.",
+   "correccion": "Precisamente porque orienta acciones requiere datos cuidadosos y revisión de supuestos.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace cíclico al proceso?",
+     "La reflexión sobre lo hecho alimenta una nueva planificación."
+    ],
+    [
+     "¿Qué aportó Martín-Baró?",
+     "Una psicología orientada desde las mayorías oprimidas y sus problemas."
+    ],
+    [
+     "¿Cómo cuidar el rigor?",
+     "Triangulando, documentando decisiones y discutiendo interpretaciones."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Prevención universal, selectiva e indicada",
+   "pregunta": "¿A quién conviene dirigir una acción preventiva?",
+   "explicacion": "Se comparan la clasificación de Caplan en prevención primaria, secundaria y terciaria con la de Gordon, adoptada por el Instituto de Medicina de Estados Unidos, en universal, selectiva e indicada. Se estudian factores de riesgo y protección, la paradoja preventiva de Rose, según la cual muchos casos surgen del gran grupo de riesgo bajo, y el balance entre alcance, intensidad, costo y estigma. La promoción de la salud busca además fortalecer capacidades y condiciones positivas.",
+   "contexto": "Albee defendió que ningún trastorno extendido se ha controlado atendiendo solo a las personas ya afectadas, sino mediante prevención. Su clasificación y la de Gordon organizan aún muchas políticas preventivas.",
+   "conceptos": [
+    [
+     "Universal",
+     "Dirigida a toda una población."
+    ],
+    [
+     "Selectiva",
+     "Dirigida a grupos con mayor riesgo."
+    ],
+    [
+     "Indicada",
+     "Dirigida a quienes muestran señales tempranas."
+    ],
+    [
+     "Paradoja preventiva",
+     "Una medida poblacional beneficia mucho al conjunto y poco a cada individuo."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis muestran que programas psicológicos pueden reducir la incidencia o síntomas de problemas como la depresión en ciertos grupos. Los programas con práctica de habilidades suelen superar a la sola información.",
+   "limites": "Los efectos suelen ser pequeños, decaen y requieren muestras grandes. La selección por riesgo genera falsos positivos y etiquetas. El balance entre beneficio y costo debe revisarse para cada población.",
+   "caso": "FICTICIO. Una escuela quiere señalar a alumnos «en riesgo» para un taller. El equipo combina actividades para todo el curso con apoyos discretos y consentidos. También informa a las familias con lenguaje no estigmatizante.",
+   "practica": "Diseña una acción de cada nivel para un problema inventado. Entrega destinatarios, costo, riesgo de estigma e indicador. Indica además cómo comprobarías que no se produjo daño.",
+   "mito": "Prevenir es siempre dar charlas informativas a todos.",
+   "correccion": "La información aislada suele cambiar poco; se requieren habilidades, apoyos y entornos.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue selectiva de indicada?",
+     "La primera usa riesgo del grupo; la segunda, señales en la persona."
+    ],
+    [
+     "¿Qué plantea la paradoja preventiva?",
+     "Que intervenir sobre muchos con bajo riesgo puede evitar más casos que centrarse en pocos."
+    ],
+    [
+     "¿Qué daño puede causar la selección?",
+     "Estigma o preocupación en quienes nunca desarrollarían el problema."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Cuando las buenas intenciones causan daño",
+   "pregunta": "¿Cómo puede un programa empeorar lo que quiere prevenir?",
+   "explicacion": "Se analizan el estudio Cambridge-Somerville, cuyo seguimiento por McCord halló peores resultados en el grupo intervenido; los programas de «susto» para jóvenes, que una revisión de Petrosino asoció con más delito; el entrenamiento en desviación entre pares descrito por Dishion, y la sesión única obligatoria de interrogatorio psicológico tras trauma, no recomendada. Se estudian mecanismos plausibles y la necesidad de monitorear daños, contar con grupos de comparación y detener intervenciones perjudiciales.",
+   "contexto": "El seguimiento a largo plazo de programas antiguos mostró que la satisfacción y el entusiasmo de sus participantes no garantizaban beneficios. Desde entonces se recomienda medir posibles daños además de beneficios esperados.",
+   "conceptos": [
+    [
+     "Iatrogenia",
+     "Daño causado por la intervención."
+    ],
+    [
+     "Entrenamiento en desviación",
+     "Refuerzo entre pares de conductas problemáticas."
+    ],
+    [
+     "Seguimiento",
+     "Medición prolongada tras terminar."
+    ],
+    [
+     "Regla de detención",
+     "Criterio previo para suspender."
+    ]
+   ],
+   "evidencia_favor": "Ensayos y revisiones han documentado daños en algunas intervenciones sociales bien intencionadas, algo invisible sin comparación. Estos hallazgos impulsaron además exigir ensayos antes de extender ciertos programas.",
+   "limites": "Los mecanismos del daño no siempre están claros y no toda intervención grupal produce contagio; depende de composición y conducción. Detectar daños poco frecuentes requiere muestras grandes y seguimiento prolongado.",
+   "caso": "FICTICIO. Un taller reúne solo a adolescentes sancionados y las faltas aumentan. El equipo suspende, revisa el formato y mezcla actividades con adultos mentores. Informa además a las familias sobre lo observado.",
+   "practica": "Identifica posibles daños en una propuesta inventada. Entrega mecanismos, señales, forma de reporte y criterio de suspensión. Indica además quién tendrá autoridad para suspender el programa.",
+   "mito": "Lo peor que puede pasar con un programa social es que no sirva.",
+   "correccion": "Puede causar daño y además desplazar recursos de alternativas útiles.",
+   "autoevaluacion": [
+    [
+     "¿Qué enseñó Cambridge-Somerville?",
+     "Que una intervención bien recibida puede asociarse a peores resultados a largo plazo."
+    ],
+    [
+     "¿Cómo reducir el contagio entre pares?",
+     "Evitando agrupar solo a quienes presentan el problema y supervisando la interacción."
+    ],
+    [
+     "¿Por qué medir eventos adversos?",
+     "Porque lo que no se busca difícilmente se detecta."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Implementación, fidelidad y adaptación cultural",
+   "pregunta": "¿Qué ocurre entre un programa prometedor y su aplicación real?",
+   "explicacion": "Durlak y DuPre mostraron que la calidad de implementación se asocia con los resultados. Se revisan fidelidad, dosis, alcance, calidad, respuesta de participantes y adaptación, además de la capacidad organizacional, formación y apoyo continuo. Se distingue entre componentes centrales y aspectos adaptables, como ejemplos, lengua u horario. En pueblos indígenas y comunidades migrantes la adaptación exige participación, respeto de saberes y no limitarse a traducir. Se documenta cada cambio con su razón.",
+   "contexto": "La ciencia de la implementación creció al comprobar que muchas intervenciones eficaces en ensayos se diluían en servicios habituales. Hoy se estudian además estrategias para sostener los programas en el tiempo.",
+   "conceptos": [
+    [
+     "Componente central",
+     "Elemento necesario para el efecto esperado."
+    ],
+    [
+     "Dosis",
+     "Cantidad de intervención recibida."
+    ],
+    [
+     "Adaptación cultural",
+     "Ajuste sistemático a significados y contextos."
+    ],
+    [
+     "Capacidad organizacional",
+     "Recursos y apoyo para ejecutar."
+    ]
+   ],
+   "evidencia_favor": "Los programas mejor implementados tienden a mostrar efectos mayores, y las adaptaciones planificadas pueden mejorar aceptación y participación. El acompañamiento técnico durante la ejecución mejora además la calidad del trabajo.",
+   "limites": "A menudo no se sabe cuáles componentes son centrales. La tensión entre fidelidad y ajuste local no tiene una fórmula única. Medir la implementación consume recursos que muchos equipos pequeños no tienen.",
+   "caso": "FICTICIO. Un programa de crianza usa ejemplos ajenos a familias locales. Ellas proponen situaciones propias sin eliminar la práctica con retroalimentación. Luego prueban la versión ajustada y recogen opiniones. Deciden revisar el formato con las familias.",
+   "practica": "Crea una tabla de componentes de un programa inventado: conservar, adaptar o revisar. Entrega razones y cómo registrar la fidelidad. Indica además quién participará en decidir cada ajuste.",
+   "mito": "Adaptar un programa es siempre traicionar su evidencia.",
+   "correccion": "Algunos ajustes son necesarios; deben preservar mecanismos y evaluarse.",
+   "autoevaluacion": [
+    [
+     "¿Qué dimensiones tiene la implementación?",
+     "Entre ellas fidelidad, dosis, calidad, alcance y respuesta."
+    ],
+    [
+     "¿Basta traducir?",
+     "No; también importan valores, ejemplos, formatos y relaciones."
+    ],
+    [
+     "¿Para qué registrar adaptaciones?",
+     "Para saber qué se aplicó realmente e interpretar resultados."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Teoría de cambio y evaluación de programas",
+   "pregunta": "¿Cómo sabremos si la acción funcionó y por qué?",
+   "explicacion": "La teoría de cambio explicita cómo se espera que actividades produzcan resultados, con supuestos y contexto; el modelo lógico los resume. Se distinguen evaluación de necesidades, proceso, resultados e impacto, y diseños aleatorizados por conglomerados, series temporales, diferencias en diferencias y estudios de caso. La evaluación realista de Pawson y Tilley pregunta qué funciona, para quién y en qué circunstancias. La evaluación participativa permite que los involucrados definan el éxito y usen los hallazgos.",
+   "contexto": "La exigencia de rendición de cuentas en programas sociales desde los años sesenta dio origen a la evaluación como campo profesional. Hoy se reconoce además el valor de evaluar mientras se ejecuta.",
+   "conceptos": [
+    [
+     "Modelo lógico",
+     "Esquema de recursos, actividades, productos y resultados."
+    ],
+    [
+     "Supuesto",
+     "Condición que debe cumplirse para que ocurra el cambio."
+    ],
+    [
+     "Contrafactual",
+     "Lo que habría pasado sin la intervención."
+    ],
+    [
+     "Evaluación de proceso",
+     "Examen de cómo se ejecutó."
+    ]
+   ],
+   "evidencia_favor": "Explicitar mecanismos y medir proceso ayuda a distinguir una idea fallida de una mala ejecución. Acordar indicadores con la comunidad aumenta además el uso de los hallazgos.",
+   "limites": "Los sistemas comunitarios cambian por muchas causas y los ensayos pueden ser inviables. Un modelo lógico puede simplificar en exceso. Los efectos no esperados pueden quedar fuera si solo se miden objetivos.",
+   "caso": "FICTICIO. Se cuentan cincuenta talleres como éxito. La evaluadora pregunta qué cambió, para quién, comparado con qué y qué efectos no esperados hubo. Propone revisar registros y conversar con participantes.",
+   "practica": "Elabora una teoría de cambio con un indicador por eslabón. Entrega además dos supuestos y cómo verificarlos. Indica además qué resultado te llevaría a cambiar el programa.",
+   "mito": "El número de asistentes demuestra el impacto.",
+   "correccion": "Es un producto o alcance; el impacto requiere cambios atribuibles.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el contrafactual?",
+     "La estimación de lo que habría ocurrido sin el programa."
+    ],
+    [
+     "¿Qué pregunta la evaluación realista?",
+     "Qué funciona, para quién, cómo y en qué contexto."
+    ],
+    [
+     "¿Para qué medir el proceso?",
+     "Para interpretar los resultados y corregir a tiempo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Salud mental comunitaria y prevención del suicidio con cuidado",
+   "pregunta": "¿Qué puede hacer una comunidad por la salud mental sin reemplazar la atención profesional?",
+   "explicacion": "Se estudian el modelo de salud mental comunitaria y su integración en la atención primaria, el reparto de tareas a agentes entrenados y supervisados, la reducción del estigma mediante contacto y los primeros auxilios psicológicos. La prevención del suicidio combina acceso a atención, apoyo, comunicación responsable y protocolos de derivación; no se describen métodos. En Chile la Ley 21.331 reconoce derechos en la atención de salud mental. Ante riesgo inmediato se activa ayuda de urgencia sin prometer secreto.",
+   "contexto": "La Declaración de Alma-Ata de 1978 puso la atención primaria y la participación como ejes, base para integrar después la salud mental. Hoy la atención primaria es puerta de entrada habitual en muchos países.",
+   "conceptos": [
+    [
+     "Reparto de tareas",
+     "Asignación supervisada de apoyos a personal no especialista."
+    ],
+    [
+     "Estigma",
+     "Etiquetas y discriminación asociadas a una condición."
+    ],
+    [
+     "Derivación",
+     "Conexión efectiva con un servicio competente."
+    ],
+    [
+     "Comunicación segura",
+     "Informar sin sensacionalismo ni detalles peligrosos."
+    ]
+   ],
+   "evidencia_favor": "Intervenciones breves dadas por personas no especialistas entrenadas han mostrado beneficios en ensayos, y el contacto reduce actitudes estigmatizantes. La coordinación con la atención primaria facilita además la continuidad del cuidado.",
+   "limites": "Los resultados dependen de supervisión y red de derivación. La formación de «guardianes» mejora conocimientos con evidencia menor sobre conducta suicida. La evidencia local sobre varias estrategias comunitarias es todavía limitada.",
+   "caso": "FICTICIO. Una dirigente escucha que un vecino no quiere seguir viviendo. No promete guardar el secreto, permanece con él y contacta apoyo de urgencia según el protocolo local. Después informa solo a quienes necesitan saberlo.",
+   "practica": "Diseña una ruta de apoyo para un barrio ficticio. Entrega quién escucha, cuándo derivar, contacto urgente por verificar, seguimiento y cuidado del equipo. Indica además cómo cuidarás la privacidad de quien consulta.",
+   "mito": "Preguntar por ideas suicidas incita a la persona.",
+   "correccion": "La evidencia no muestra que preguntar con cuidado aumente el riesgo; permite ofrecer ayuda.",
+   "autoevaluacion": [
+    [
+     "¿Qué requiere el reparto de tareas?",
+     "Entrenamiento, límites, supervisión y derivación disponible."
+    ],
+    [
+     "¿Qué hacer ante riesgo inmediato?",
+     "No dejar sola a la persona y activar urgencias."
+    ],
+    [
+     "¿Por qué cuidar los mensajes públicos?",
+     "Ciertas formas de difusión pueden aumentar el riesgo en personas vulnerables."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Acción colectiva, organizaciones y políticas",
+   "pregunta": "¿Cómo se pasa de un taller a cambiar condiciones?",
+   "explicacion": "Se revisan coaliciones, organización comunitaria en la tradición de Alinsky, abogacía y formulación de políticas. El modelo de identidad social de la acción colectiva de van Zomeren destaca injusticia percibida, eficacia e identidad. Se examinan la sostenibilidad de organizaciones, liderazgo y relevo, conflicto productivo, cooptación y agotamiento de activistas. El impacto colectivo exige agenda, medidas y coordinación, pero puede imponer jerarquías. El psicólogo aporta datos, facilitación y evaluación sin sustituir a los actores.",
+   "contexto": "La organización de barrios obreros en Chicago desde los años treinta inspiró métodos de acción comunitaria difundidos en muchos países. Sus métodos se adaptaron luego a causas ambientales, laborales y de vivienda.",
+   "conceptos": [
+    [
+     "Coalición",
+     "Alianza de actores con objetivo común."
+    ],
+    [
+     "Cooptación",
+     "Absorción que neutraliza la autonomía."
+    ],
+    [
+     "Eficacia grupal",
+     "Creencia de que la acción conjunta puede lograr cambios."
+    ],
+    [
+     "Sostenibilidad",
+     "Continuidad de capacidades y efectos."
+    ]
+   ],
+   "evidencia_favor": "La identidad, la injusticia percibida y la eficacia predicen participación en acciones colectivas según metaanálisis. Las alianzas amplias aportan además recursos y legitimidad ante quienes deciden.",
+   "limites": "La evidencia de que las coaliciones mejoren resultados de salud o sociales es mixta, y los logros políticos son difíciles de atribuir. La permanencia depende de relevos, recursos y manejo de conflictos internos.",
+   "caso": "FICTICIO. Tras conseguir un paradero, el grupo se disuelve. En una nueva iniciativa definen rotación de tareas, registro de aprendizajes y celebración de avances. También revisan qué permitió lograr el primer resultado.",
+   "practica": "Diseña una estrategia de incidencia para un problema inventado. Entrega decisor, demanda, aliados, evidencia, riesgos y plan si hay rechazo. Indica además cómo protegerás a quienes den la cara.",
+   "mito": "Buscar cambios de política no es asunto de la psicología.",
+   "correccion": "Las políticas moldean condiciones de bienestar y la disciplina puede informar su diseño con transparencia sobre sus valores.",
+   "autoevaluacion": [
+    [
+     "¿Qué predice la acción colectiva?",
+     "Identidad compartida, percepción de injusticia y eficacia."
+    ],
+    [
+     "¿Qué es cooptación?",
+     "Que la institución incorpore al grupo y debilite su voz."
+    ],
+    [
+     "¿Cuál es el rol profesional?",
+     "Apoyar con herramientas sin apropiarse de la causa."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio de diagnóstico y diseño participativo",
+   "pregunta": "¿Cómo construir una intervención pertinente desde el inicio?",
+   "explicacion": "El laboratorio integra mapa de actores y poder, acuerdos éticos, diagnóstico de activos y necesidades, priorización deliberativa, teoría de cambio y plan de evaluación en un barrio inventado. Se simulan desacuerdos entre jóvenes, personas mayores, organizaciones y municipio, registrando posiciones minoritarias. El diseño incluye condiciones de acceso, presupuesto, responsabilidades, mecanismos de reclamo, cierre y devolución. Se revisa con un par que asume el punto de vista de quienes no fueron convocados.",
+   "contexto": "Las herramientas de planificación participativa se difundieron en programas de desarrollo local y hoy se usan en salud y educación. Muchas metodologías actuales combinan talleres, recorridos, votaciones y deliberación.",
+   "conceptos": [
+    [
+     "Mapa de actores",
+     "Identificación de partes, intereses e influencia."
+    ],
+    [
+     "Deliberación",
+     "Intercambio de razones antes de decidir."
+    ],
+    [
+     "Criterio de priorización",
+     "Regla explícita para elegir."
+    ],
+    [
+     "Cierre responsable",
+     "Finalización que comunica y deja continuidad."
+    ]
+   ],
+   "evidencia_favor": "Planificar con actores diversos facilita detectar barreras y supuestos erróneos antes de gastar recursos. Las reglas acordadas al inicio facilitan además resolver discrepancias posteriores. Facilitan además asignar responsabilidades.",
+   "limites": "La simulación no reproduce desconfianzas, historias ni conflictos reales, y el consenso rápido puede ocultar desigualdades. El proceso puede requerir varias rondas y presupuesto para sostener la participación.",
+   "caso": "FICTICIO. Jóvenes priorizan una cancha y personas mayores, iluminación. Descubren que la luz permite ambos usos, pero registran la discrepancia sobre horarios. Acuerdan probar horarios y revisarlos en un mes.",
+   "practica": "Desarrolla el diagnóstico y diseño completos. Entrega mapa, matriz de priorización, teoría de cambio, presupuesto básico y mecanismo de reclamo. Indica además cómo incorporarás las observaciones del revisor.",
+   "mito": "Participar garantiza que todos queden de acuerdo.",
+   "correccion": "Puede hacer visibles desacuerdos legítimos que requieren reglas justas de decisión.",
+   "autoevaluacion": [
+    [
+     "¿Por qué registrar posiciones minoritarias?",
+     "Permite revisar impactos y evita presentar un consenso falso."
+    ],
+    [
+     "¿Qué incluye un cierre responsable?",
+     "Devolución, traspaso de capacidades y claridad sobre lo pendiente."
+    ],
+    [
+     "¿Quién falta habitualmente?",
+     "Personas con poco tiempo, movilidad, dominio del idioma o confianza en instituciones."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada de un programa barrial",
+   "pregunta": "¿Qué decidir cuando los resultados son mixtos?",
+   "explicacion": "Se analiza un programa ficticio de mentorías y espacios juveniles con datos de asistencia, encuestas, entrevistas y registros. La percepción de pertenencia mejora, pero no la asistencia escolar y un subgrupo abandona. Se examinan medidas, comparación, implementación, cambios externos, voces discrepantes y daños posibles. Las opciones son mantener, modificar, ampliar o detener, y deben justificarse con criterios acordados. El informe presenta incertidumbre, se devuelve en formato accesible y permite que la comunidad responda.",
+   "contexto": "La toma de decisiones con evidencia parcial es la situación habitual de programas locales, con plazos de financiamiento breves. Esto exige decidir con honestidad sobre aquello que todavía no se sabe.",
+   "conceptos": [
+    [
+     "Resultado mixto",
+     "Cambios favorables en unas medidas y no en otras."
+    ],
+    [
+     "Análisis por subgrupos",
+     "Examen de diferencias, interpretado con cautela."
+    ],
+    [
+     "Triangulación",
+     "Contraste de métodos y fuentes."
+    ],
+    [
+     "Decisión condicionada",
+     "Continuar sujeta a ajustes y revisión."
+    ]
+   ],
+   "evidencia_favor": "Integrar datos cuantitativos y cualitativos ayuda a entender por qué un programa beneficia a unos y no a otros. Revisar los datos con participantes ayuda además a detectar explicaciones no consideradas.",
+   "limites": "Los subgrupos pequeños producen hallazgos inestables y sin comparación no se pueden atribuir los cambios. La presión por asegurar financiamiento puede además sesgar cómo se informan.",
+   "caso": "FICTICIO. Las jóvenes dejan de asistir porque el regreso es inseguro. El equipo modifica horarios y traslado antes de concluir que no les interesa. Acuerdan evaluar de nuevo la asistencia después del cambio.",
+   "practica": "Redacta un informe con los datos inventados. Entrega decisión, razones, incertidumbres, ajuste, indicador de revisión y resumen para vecinos. Indica además cómo registrarás las opiniones que discrepen de tu decisión.",
+   "mito": "Un programa querido por la comunidad no debe evaluarse.",
+   "correccion": "La aceptación es valiosa, pero hay que saber si beneficia, a quién y sin daños.",
+   "autoevaluacion": [
+    [
+     "¿Cómo leer una mejora de pertenencia sin cambio escolar?",
+     "Como un posible logro específico, sin extenderlo a resultados no observados."
+    ],
+    [
+     "¿Por qué cautela con subgrupos?",
+     "Con pocos casos el azar puede parecer un efecto."
+    ],
+    [
+     "¿Qué significa devolver resultados?",
+     "Presentarlos de forma comprensible y abrirlos a discusión."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: actuar con la comunidad y rendir cuentas",
+   "pregunta": "¿Cómo unir evidencia, participación y justicia en una práctica coherente?",
+   "explicacion": "La síntesis conecta modelo ecológico, poder, sentido de comunidad, redes, empoderamiento, diagnóstico, prevención, implementación y evaluación. Se formula un proyecto integrador con varios niveles de acción, decisiones compartidas, resguardo de datos, prevención de daños y sostenibilidad. Se discuten tensiones entre valores y evidencia, lealtades institucionales y límites de la profesión. Se propone rendir cuentas a la comunidad además de al financiador, con información clara sobre lo logrado, lo fallido y lo pendiente.",
+   "contexto": "La disciplina ha reclamado integrar rigor científico y compromiso social sin que uno justifique descuidar el otro. Ese equilibrio sigue siendo una tarea abierta en cada proyecto concreto.",
+   "conceptos": [
+    [
+     "Rendición de cuentas",
+     "Obligación de informar y responder por decisiones."
+    ],
+    [
+     "Acción multinivel",
+     "Intervenciones coordinadas en persona, organización y política."
+    ],
+    [
+     "Humildad cultural",
+     "Disposición a aprender y revisar los propios supuestos."
+    ],
+    [
+     "Legado",
+     "Capacidades y efectos que permanecen."
+    ]
+   ],
+   "evidencia_favor": "Los proyectos con alianzas sostenidas, implementación apoyada y evaluación continua tienen mejores condiciones para adaptarse y mantenerse. Revisar periódicamente los acuerdos permite además corregir rumbos antes de escalar.",
+   "limites": "Los cambios estructurales exigen plazos largos y alianzas que un psicólogo no controla, y su evaluación es compleja. La distribución del poder puede cambiar poco aun con procesos participativos.",
+   "caso": "FICTICIO. Al terminar los fondos, la organización local conserva materiales, roles y acuerdos con el consultorio, y declara abiertamente lo que no podrá continuar. También devuelven a la comunidad un informe final.",
+   "practica": "Presenta un proyecto integrador para un territorio inventado. Entrega diagnóstico, acciones por nivel, gobernanza, evaluación, riesgos y plan de cierre. Indica además cómo se escucharán reclamos después del cierre.",
+   "mito": "La intervención termina cuando se acaba el último taller.",
+   "correccion": "Quedan expectativas, datos, relaciones y compromisos que deben cerrarse o traspasarse.",
+   "autoevaluacion": [
+    [
+     "¿Ante quién se rinde cuentas?",
+     "Ante participantes y comunidad además de instituciones y financiadores."
+    ],
+    [
+     "¿Qué es humildad cultural?",
+     "Aprender de otros revisando supuestos y asimetrías."
+    ],
+    [
+     "¿Cómo sostener lo logrado?",
+     "Distribuyendo capacidades, asegurando vínculos institucionales y planificando recursos desde el inicio."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

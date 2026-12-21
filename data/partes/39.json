@@ -1,0 +1,1031 @@
+{
+ "parte": 39,
+ "nombre": "Psicología de la salud",
+ "objetivo": "Explicar cómo procesos conductuales, psicológicos y sociales se relacionan con la salud y la enfermedad, y diseñar apoyos evaluables para conducta, dolor y adherencia.",
+ "de_que_trata": [
+  "Esta parte examina la salud desde un modelo que integra biología, experiencia y contexto. Parte por el modelo biopsicosocial y sus críticas, los determinantes sociales y la fisiología del estrés, y distingue con cuidado entre asociación y causa. Se evita la idea de que la mente controla la enfermedad a voluntad, porque esa creencia carece de respaldo y suele culpar a quienes enferman por no haber pensado o sentido de la manera correcta.",
+  "Un segundo bloque estudia por qué las personas actúan como lo hacen respecto de su salud: creencias, intenciones, hábitos, oportunidades y representaciones de la enfermedad. Se comparan modelos como creencias en salud, conducta planificada y COM-B, y técnicas como planes de implementación, autorregistro y entrevista motivacional. La brecha entre intención y conducta se vuelve el problema práctico central para actividad física, sueño, alimentación, consumo y uso de servicios preventivos.",
+  "El último bloque se ocupa de vivir con enfermedad: adherencia, dolor, enfermedades crónicas, procedimientos médicos, comunicación clínica, cuidadores y agotamiento de equipos. Se revisan intervenciones con evidencia y sus tamaños generalmente modestos, el papel de las desigualdades y la coordinación con medicina y enfermería. En Chile se considera el marco de derechos de pacientes y las garantías en salud, sin ofrecer indicaciones médicas ni reemplazar la atención profesional."
+ ],
+ "por_que_aqui": "Requiere bases biológicas, estadística, aprendizaje, motivación e intervención cognitivo-conductual. Prepara neuropsicología, deporte, psicología comunitaria y la salud mental digital, donde conducta y contexto vuelven a encontrarse. Aporta además un lenguaje común para colaborar con equipos sanitarios y comunidades. Sirve de base.",
+ "antes_de_empezar": "Repasa eje hipotálamo-hipófisis-suprarrenal, diseños longitudinales y aleatorizados, confusión y condicionamiento. Ningún contenido sirve para diagnosticar ni para modificar tratamientos indicados por un equipo de salud. Repasa también la diferencia entre riesgo relativo y absoluto, y piensa en barreras cotidianas de acceso a la atención.",
+ "debate_central": "Se discute cuánto influyen los factores psicológicos en la aparición y el curso de enfermedades, y cuánto pueden modificarse con intervenciones individuales. El estrés y la conducta importan, pero varias afirmaciones célebres sobre personalidad y enfermedad no resistieron mejores estudios. Además, concentrarse en la voluntad personal puede ocultar condiciones de trabajo, ingreso, vivienda y acceso que explican buena parte de las desigualdades sanitarias.",
+ "errores_frecuentes": [
+  "Afirmar que una actitud positiva cura el cáncer u otras enfermedades.",
+  "Atribuir la falta de adherencia solo a irresponsabilidad de la persona.",
+  "Suponer que entregar información basta para cambiar la conducta.",
+  "Considerar imaginario un dolor porque no se encuentra una lesión proporcional.",
+  "Inferir causalidad a partir de una correlación entre rasgo y enfermedad."
+ ],
+ "glosario": [
+  {
+   "termino": "Modelo biopsicosocial",
+   "tecnica": "Marco que integra niveles biológicos, psicológicos y sociales para comprender salud y enfermedad.",
+   "simple": "La salud depende del cuerpo, la persona y su entorno a la vez."
+  },
+  {
+   "termino": "Carga alostática",
+   "tecnica": "Desgaste acumulado asociado a la activación repetida o mal regulada de sistemas de adaptación.",
+   "simple": "El costo que deja en el cuerpo estar exigido demasiado tiempo."
+  },
+  {
+   "termino": "Afrontamiento",
+   "tecnica": "Esfuerzos cognitivos y conductuales para manejar demandas evaluadas como exigentes.",
+   "simple": "Lo que hacemos para lidiar con un problema o su malestar."
+  },
+  {
+   "termino": "Autoeficacia",
+   "tecnica": "Creencia en la propia capacidad de ejecutar acciones necesarias en situaciones específicas.",
+   "simple": "Sentir que uno es capaz de hacerlo."
+  },
+  {
+   "termino": "Adherencia",
+   "tecnica": "Grado en que la conducta de una persona corresponde a recomendaciones acordadas con profesionales de salud.",
+   "simple": "Seguir un plan de cuidado que se ha conversado y aceptado."
+  },
+  {
+   "termino": "Intención de implementación",
+   "tecnica": "Plan condicional que vincula una situación concreta con una respuesta específica.",
+   "simple": "Un «si pasa esto, haré aquello»."
+  },
+  {
+   "termino": "Representación de enfermedad",
+   "tecnica": "Creencias sobre identidad, causa, duración, consecuencias y control de una afección.",
+   "simple": "La historia que cada quien se hace sobre lo que tiene."
+  },
+  {
+   "termino": "Catastrofización",
+   "tecnica": "Orientación amenazante hacia el dolor con rumiación, magnificación e indefensión.",
+   "simple": "Ponerse en lo peor y no poder dejar de pensar en el dolor."
+  },
+  {
+   "termino": "Automanejo",
+   "tecnica": "Capacidades para gestionar síntomas, tratamientos y cambios asociados a una condición crónica.",
+   "simple": "Aprender a llevar la enfermedad en el día a día."
+  },
+  {
+   "termino": "Determinante social",
+   "tecnica": "Condición en que las personas nacen, viven y trabajan que influye en su salud.",
+   "simple": "Cosas como ingreso, vivienda o estudios que afectan la salud."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Diagnóstico conductual y plan de apoyo a una conducta de salud",
+  "proposito": "Analizar una conducta ficticia con el modelo COM-B y diseñar un apoyo acordado, factible y medible.",
+  "pasos": [
+   "Define la conducta objetivo indicando quién, qué, cuándo y dónde.",
+   "Entrevista a un participante simulado sobre capacidad, oportunidad y motivación.",
+   "Identifica barreras estructurales que no dependen de la voluntad individual.",
+   "Selecciona dos técnicas de cambio vinculadas explícitamente a las barreras.",
+   "Redacta un plan de implementación y un autorregistro breve.",
+   "Define indicadores de proceso y resultado, criterios de revisión y señales de derivación."
+  ],
+  "entregable": "Plan de dos páginas con análisis COM-B, técnicas justificadas, registro, indicadores y consideraciones de equidad."
+ },
+ "caso": {
+  "titulo": "El control que siempre se posterga",
+  "situacion": "FICTICIO. Osvaldo, de 52 años, con una condición crónica, omite controles y toma su tratamiento de forma irregular. El equipo lo describe como poco comprometido y le repite los riesgos. Él trabaja por turnos, viaja largo hasta el centro de salud, teme efectos secundarios que no ha comentado y cree que si no siente molestias está controlado. Ha intentado organizarse, pero sus horarios cambian cada semana. Vive además con su pareja y dos nietos, a quienes cuida por las tardes.",
+  "analisis": "La irregularidad combina oportunidad limitada, temores no explorados y una representación de enfermedad guiada por síntomas. Repetir advertencias no aborda ninguno. Se propone escuchar preocupaciones y derivarlas al prescriptor, aclarar que la ausencia de molestias no informa el control, asociar la toma a rutinas estables de cada turno y gestionar horarios flexibles. El resultado se revisa sin juzgar y los cambios de tratamiento los decide el equipo médico. La comunicación respetuosa y sin reproches es parte central del plan. Nada de esto supone culparlo.",
+  "contracaso": "Si Osvaldo conociera bien su condición, tuviera horarios estables y solo olvidara ocasionalmente, bastarían recordatorios y una señal ambiental, sin intervenir sobre creencias ni acceso. El equipo revisaría igualmente con él si la solución le resulta cómoda y si los olvidos disminuyen con el paso de las semanas. Se revisaría luego."
+ },
+ "fuentes": [
+  {
+   "autor": "Engel, George L.",
+   "anio": 1977,
+   "titulo": "The need for a new medical model: A challenge for biomedicine",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Melzack, Ronald y Wall, Patrick D.",
+   "anio": 1965,
+   "titulo": "Pain mechanisms: A new theory",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Lazarus, Richard S. y Folkman, Susan",
+   "anio": 1984,
+   "titulo": "Stress, Appraisal, and Coping",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Organización Mundial de la Salud (Sabaté, Eduardo, ed.)",
+   "anio": 2003,
+   "titulo": "Adherence to Long-Term Therapies: Evidence for Action",
+   "tipo": "guía"
+  },
+  {
+   "autor": "Michie, Susan, van Stralen, Maartje M. y West, Robert",
+   "anio": 2011,
+   "titulo": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Vlaeyen, Johan W. S. y Linton, Steven J.",
+   "anio": 2000,
+   "titulo": "Fear-avoidance and its consequences in chronic musculoskeletal pain: A state of the art",
+   "tipo": "revisión"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Del modelo biomédico al modelo biopsicosocial",
+   "pregunta": "¿Por qué la biología sola no basta para explicar la salud?",
+   "explicacion": "Se presenta la propuesta de Engel frente a un modelo biomédico centrado en mecanismos físicos, y la definición amplia de salud de la OMS. Se estudian interacciones entre tejidos, emociones, conducta, relaciones e instituciones, la diferencia entre enfermedad como proceso y padecimiento como experiencia, y el campo de la psicología de la salud frente a la medicina conductual y la clínica. Se examina cómo formular un problema integrando niveles sin asignar peso igual a todos ni perder precisión biológica.",
+   "contexto": "Engel publicó su propuesta en 1977, cuando las enfermedades crónicas ya dominaban la carga sanitaria y los límites de un enfoque exclusivamente biomédico se hacían visibles.",
+   "conceptos": [
+    [
+     "Modelo biomédico",
+     "Explicación centrada en alteraciones biológicas."
+    ],
+    [
+     "Padecimiento",
+     "Experiencia subjetiva y social de estar enfermo."
+    ],
+    [
+     "Multicausalidad",
+     "Contribución de varios factores a un resultado."
+    ],
+    [
+     "Niveles de análisis",
+     "Escalas desde molecular hasta social."
+    ]
+   ],
+   "evidencia_favor": "Las enfermedades crónicas muestran influencia de conducta, ambiente y acceso, y las intervenciones multidisciplinarias han mejorado funcionamiento en condiciones como el dolor persistente. Integrar información de varios niveles ayuda además a planificar apoyos complementarios.",
+   "limites": "Se critica que el modelo es un marco amplio más que una teoría comprobable, que no especifica cómo interactúan los niveles y que puede aplicarse de forma superficial.",
+   "caso": "FICTICIO. Dos personas con hallazgos médicos semejantes funcionan de modo muy distinto. La psicóloga explora creencias, apoyos y trabajo sin poner en duda la base física. También pregunta a cada uno qué actividades quiere recuperar.",
+   "practica": "Dibuja un mapa biopsicosocial de un caso inventado. Entrega al menos dos factores por nivel, sus posibles interacciones y cuáles son solo hipótesis. Señala además qué dato permitiría comprobar cada interacción propuesta.",
+   "mito": "Biopsicosocial significa que toda enfermedad es psicológica.",
+   "correccion": "El marco integra factores sin reemplazar la biología; el peso de cada nivel varía según el problema.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade el concepto de padecimiento?",
+     "La experiencia, el significado y las consecuencias sociales, que no se deducen solo de la lesión."
+    ],
+    [
+     "¿Cuál es una crítica al modelo?",
+     "Que no precisa mecanismos ni predicciones por sí mismo."
+    ],
+    [
+     "¿Por qué importa en enfermedades crónicas?",
+     "Su curso depende en parte de conductas, apoyos y acceso sostenidos en el tiempo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Determinantes sociales y desigualdades en salud",
+   "pregunta": "¿Por qué la salud sigue un gradiente social?",
+   "explicacion": "Se estudian ingreso, educación, empleo, vivienda, barrio, discriminación y acceso como condiciones que moldean exposición a riesgos y posibilidades de cuidado. Los estudios Whitehall, asociados a Marmot, mostraron un gradiente en funcionarios según jerarquía, no solo una brecha entre pobres y el resto. Se analizan vías materiales, conductuales y psicosociales, la causalidad inversa y la alfabetización en salud. Se discute por qué las campañas centradas en decisiones individuales pueden ampliar desigualdades al beneficiar primero a quienes tienen recursos.",
+   "contexto": "El informe Black en el Reino Unido (1980) y la Comisión de la OMS sobre Determinantes Sociales (2008) situaron las desigualdades sanitarias en la agenda política.",
+   "conceptos": [
+    [
+     "Gradiente social",
+     "Mejora progresiva de la salud al ascender en posición social."
+    ],
+    [
+     "Alfabetización en salud",
+     "Capacidad y condiciones para comprender y usar información."
+    ],
+    [
+     "Causalidad inversa",
+     "La enfermedad influye en la posición social."
+    ],
+    [
+     "Equidad",
+     "Ausencia de diferencias injustas y evitables."
+    ]
+   ],
+   "evidencia_favor": "El gradiente se observa en numerosos países e indicadores, y estudios longitudinales indican que la posición social precede a muchas diferencias de morbilidad. La pauta se repite además con mortalidad y con salud autopercibida.",
+   "limites": "Separar las vías causales es complejo y la magnitud depende del indicador. Mejorar un determinante no produce efectos inmediatos ni uniformes. Las comparaciones entre países requieren atención a cómo se mide la posición social.",
+   "caso": "FICTICIO. Un programa de alimentación saludable fracasa en un barrio sin ferias cercanas y con jornadas extensas. El equipo incorpora horarios, costos y gestión local antes de culpar la motivación.",
+   "practica": "Analiza una campaña ficticia de actividad física. Entrega tres grupos que podrían no beneficiarse, la barrera de cada uno y un ajuste estructural. Indica además cómo consultarías a esos grupos antes del cambio.",
+   "mito": "La salud es principalmente resultado de las elecciones de cada persona.",
+   "correccion": "Las elecciones ocurren dentro de condiciones que amplían o restringen las opciones disponibles.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue un gradiente de una brecha?",
+     "El gradiente recorre toda la escala social y no solo separa a los más desfavorecidos."
+    ],
+    [
+     "¿Cómo puede una campaña aumentar desigualdad?",
+     "Si la aprovechan sobre todo quienes ya tienen tiempo, dinero y acceso."
+    ],
+    [
+     "¿Qué es causalidad inversa aquí?",
+     "Que la mala salud reduzca ingresos o empleo, contribuyendo a la asociación."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Fisiología del estrés y carga alostática",
+   "pregunta": "¿Cómo puede una demanda psicológica afectar al organismo?",
+   "explicacion": "Se revisan el sistema simpático-adrenomedular y el eje hipotálamo-hipófisis-suprarrenal, la respuesta de lucha o huida de Cannon, el síndrome general de adaptación de Selye y la noción de alostasis desarrollada por Sterling, Eyer y McEwen. La activación aguda es adaptativa; la repetida o prolongada puede contribuir a cambios cardiovasculares, metabólicos e inmunitarios. Se distinguen estresor, evaluación y respuesta, las diferencias individuales y los problemas de medir estrés con un solo biomarcador como el cortisol.",
+   "contexto": "Selye popularizó el término estrés desde los años treinta; la idea de carga alostática, en los noventa, buscó describir el costo acumulado de adaptarse. Hoy se prefiere hablar de sistemas regulatorios que se anticipan a demandas.",
+   "conceptos": [
+    [
+     "Alostasis",
+     "Mantenimiento de estabilidad mediante cambios anticipatorios."
+    ],
+    [
+     "Carga alostática",
+     "Costo acumulado de activaciones repetidas o mal reguladas."
+    ],
+    [
+     "Eje HHS",
+     "Circuito neuroendocrino que culmina en la liberación de glucocorticoides."
+    ],
+    [
+     "Recuperación",
+     "Retorno de la activación tras la demanda."
+    ]
+   ],
+   "evidencia_favor": "Estudios experimentales y prospectivos vinculan estrés crónico con cambios fisiológicos y mayor riesgo de algunos problemas de salud, con mecanismos plausibles. Los efectos parecen mayores cuando faltan descanso, control y apoyo social.",
+   "limites": "Las medidas de carga alostática varían entre estudios y gran parte de la evidencia es observacional. El cortisol fluctúa y no es un termómetro simple del estrés.",
+   "caso": "FICTICIO. Rosa cuida a un familiar y trabaja de noche. El equipo evalúa sueño, recuperación y apoyos en vez de interpretar una sola medición hormonal. Deriva a su médico si el cansancio persiste.",
+   "practica": "Construye un diagrama que distinga estresor, evaluación, respuesta, conducta y recuperación en un caso inventado. Marca qué eslabones podrían medirse y con qué límite. Señala además dónde podría intervenir un apoyo social.",
+   "mito": "La «fatiga adrenal» explica el cansancio por estrés crónico.",
+   "correccion": "No es un diagnóstico reconocido ni respaldado por la endocrinología; el cansancio persistente requiere evaluación médica.",
+   "autoevaluacion": [
+    [
+     "¿Es dañina toda respuesta de estrés?",
+     "No; la activación aguda permite afrontar demandas, el problema es la persistencia sin recuperación."
+    ],
+    [
+     "¿Qué añade la carga alostática?",
+     "La idea de desgaste acumulado en varios sistemas."
+    ],
+    [
+     "¿Por qué no basta medir cortisol?",
+     "Varía según hora y circunstancias y no refleja por sí solo experiencia ni carga."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Evaluación cognitiva y afrontamiento",
+   "pregunta": "¿Por qué una misma situación estresa de manera distinta a cada persona?",
+   "explicacion": "El modelo transaccional de Lazarus y Folkman propone una evaluación primaria sobre lo que está en juego y una secundaria sobre recursos y opciones, que se reevalúan con nueva información. Se distinguen afrontamiento centrado en el problema, en la emoción y en el significado, y la idea de flexibilidad: la utilidad de una estrategia depende de la controlabilidad y del plazo. La evitación puede aliviar momentáneamente y perjudicar cuando retrasa consultas necesarias o decisiones importantes.",
+   "contexto": "Lazarus desplazó el foco desde el estresor objetivo hacia la relación entre persona y ambiente, integrando la cognición en la investigación sobre estrés. Su modelo sigue siendo referencia en investigación y programas de manejo del estrés.",
+   "conceptos": [
+    [
+     "Evaluación primaria",
+     "Juicio sobre amenaza, daño o desafío."
+    ],
+    [
+     "Evaluación secundaria",
+     "Juicio sobre recursos y posibilidades de actuar."
+    ],
+    [
+     "Flexibilidad de afrontamiento",
+     "Ajuste de estrategias a las demandas."
+    ],
+    [
+     "Reevaluación",
+     "Cambio del significado atribuido a la situación."
+    ]
+   ],
+   "evidencia_favor": "Manipular la interpretación de una demanda altera respuestas emocionales y fisiológicas en experimentos, y los recursos percibidos se asocian con el ajuste. Las estrategias centradas en el problema resultan útiles cuando existe margen de acción.",
+   "limites": "El modelo es difícil de falsar porque evaluación y respuesta se miden a veces con autoinformes solapados. No existe una estrategia universalmente saludable. La investigación longitudinal muestra efectos variables según contexto y momento.",
+   "caso": "FICTICIO. Ante un resultado pendiente, Marcela prepara preguntas para su control y luego sale a caminar; combina acción sobre lo controlable con regulación de la espera. Revisa después cuál de las dos le ayudó.",
+   "practica": "Registra para una situación ficticia lo controlable y lo no controlable. Entrega una estrategia para cada parte, su posible costo y cuándo revisarla. Añade además qué apoyo externo facilitaría la estrategia elegida.",
+   "mito": "Afrontar bien significa enfrentar siempre el problema directamente.",
+   "correccion": "Cuando algo no puede modificarse, regular la emoción o reconstruir el significado puede ser más adaptativo.",
+   "autoevaluacion": [
+    [
+     "¿Qué se pregunta en la evaluación secundaria?",
+     "Qué puede hacerse y con qué recursos se cuenta."
+    ],
+    [
+     "¿Cuándo daña la evitación?",
+     "Cuando impide atender algo modificable o buscar ayuda necesaria."
+    ],
+    [
+     "¿Por qué importa la flexibilidad?",
+     "Porque las demandas cambian y una estrategia útil hoy puede no serlo después."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Estrés e inmunidad: la psiconeuroinmunología",
+   "pregunta": "¿Influyen los estados psicológicos en la respuesta inmunitaria?",
+   "explicacion": "Se revisan la comunicación entre sistema nervioso, endocrino e inmune y los estudios de condicionamiento de Ader y Cohen. Cohen, Tyrrell y Smith expusieron voluntarios a virus respiratorios y observaron más infecciones con mayor estrés; Kiecolt-Glaser documentó cicatrización más lenta en cuidadoras estresadas. La síntesis de Segerstrom y Miller sugiere que estresores breves y crónicos tienen efectos distintos. Se diferencia un cambio en marcadores de laboratorio de una consecuencia clínica relevante.",
+   "contexto": "El término psiconeuroinmunología se consolidó en los años ochenta al mostrarse que el sistema inmune podía responder a señales aprendidas y neuroendocrinas. Hoy el campo estudia vías de ida y vuelta entre cerebro e inmunidad.",
+   "conceptos": [
+    [
+     "Inmunidad innata",
+     "Defensa rápida no específica."
+    ],
+    [
+     "Inflamación",
+     "Respuesta de protección que, sostenida, puede contribuir a daño."
+    ],
+    [
+     "Marcador",
+     "Medida biológica usada como indicador."
+    ],
+    [
+     "Relevancia clínica",
+     "Importancia real para síntomas o enfermedad."
+    ]
+   ],
+   "evidencia_favor": "Diseños prospectivos con exposición controlada a virus y estudios de heridas muestran asociaciones entre estrés y desenlaces inmunitarios observables. Las diferencias fueron graduales y no se limitaron a niveles extremos de estrés.",
+   "limites": "Muchos cambios en marcadores son pequeños y de significado incierto. De ello no se sigue que técnicas de relajación prevengan o traten enfermedades específicas. Los resultados dependen del tipo de estresor, la medida y la población.",
+   "caso": "FICTICIO. Un taller promete «subir las defensas» con visualizaciones. La asesora pide evidencia de desenlaces clínicos y ofrece presentarlo solo como apoyo al bienestar. Evita además cualquier promesa de prevención de enfermedades.",
+   "practica": "Evalúa tres afirmaciones publicitarias inventadas sobre mente e inmunidad. Entrega qué midió el supuesto estudio, qué falta y una redacción honesta. Explica además por qué cada afirmación podría inducir a error.",
+   "mito": "Pensar en positivo fortalece las defensas y evita enfermarse.",
+   "correccion": "Las vías entre estrés e inmunidad existen, pero no permiten controlar infecciones o tumores mediante pensamientos.",
+   "autoevaluacion": [
+    [
+     "¿Qué mostró el diseño con exposición a virus?",
+     "Que el estrés previo se asoció con mayor probabilidad de enfermar tras una exposición equivalente."
+    ],
+    [
+     "¿Equivale un cambio de marcador a mejor salud?",
+     "No necesariamente; debe demostrarse su efecto clínico."
+    ],
+    [
+     "¿Difieren estrés agudo y crónico?",
+     "Sí; la evidencia sugiere perfiles inmunitarios distintos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Personalidad, emociones y enfermedad bajo examen",
+   "pregunta": "¿Existe una personalidad que enferme?",
+   "explicacion": "Se recorre el patrón de conducta tipo A de Friedman y Rosenman, cuya relación con enfermedad coronaria no se sostuvo en estudios posteriores, y el interés que se trasladó a la hostilidad. Se revisan la depresión como factor asociado al pronóstico cardíaco, la conciencia como rasgo ligado a longevidad y las afirmaciones sobre una personalidad propensa al cáncer, debilitadas por grandes análisis y por serias dudas sobre trabajos asociados a Grossarth-Maticek y Eysenck. Se analizan confusión y causalidad inversa.",
+   "contexto": "La medicina psicosomática de mediados del siglo XX asignó personalidades específicas a distintas enfermedades, hipótesis que la epidemiología prospectiva fue corrigiendo. El tema conserva interés porque esas creencias siguen muy extendidas.",
+   "conceptos": [
+    [
+     "Patrón tipo A",
+     "Estilo competitivo y apremiado antes vinculado al riesgo coronario."
+    ],
+    [
+     "Hostilidad",
+     "Disposición a la desconfianza y el antagonismo."
+    ],
+    [
+     "Confusión",
+     "Tercer factor que explica parte de una asociación."
+    ],
+    [
+     "Estudio prospectivo",
+     "Medición del factor antes de aparecer el resultado."
+    ]
+   ],
+   "evidencia_favor": "La depresión y la baja conciencia se asocian prospectivamente con peores resultados de salud, en parte mediante conducta, adherencia y procesos fisiológicos. Los hallazgos justifican además detectar y atender el ánimo en personas enfermas.",
+   "limites": "Las asociaciones suelen ser modestas y con confusión residual. Tratar la depresión mejora el ánimo, pero no siempre reduce eventos físicos. Ningún rasgo permite anticipar de forma fiable quién enfermará.",
+   "caso": "FICTICIO. Tras su diagnóstico, Inés cree que enfermó por guardar rabia. El equipo aclara que no hay base para esa atribución y atiende la culpa que genera. Le ofrece apoyo y la invita a expresar sus dudas.",
+   "practica": "Lee la descripción de un estudio ficticio que vincula rasgo y enfermedad. Entrega tres explicaciones alternativas y un diseño que ayude a distinguirlas. Indica además qué hallazgo cambiaría tu interpretación del estudio.",
+   "mito": "Reprimir las emociones produce cáncer.",
+   "correccion": "La evidencia no sostiene una personalidad cancerígena y la idea culpabiliza injustamente a los pacientes.",
+   "autoevaluacion": [
+    [
+     "¿Qué pasó con el patrón tipo A?",
+     "Estudios posteriores no confirmaron de forma consistente su relación global con enfermedad coronaria."
+    ],
+    [
+     "¿Por qué la conciencia se asocia a salud?",
+     "Puede favorecer conductas preventivas y adherencia, entre otras vías."
+    ],
+    [
+     "¿Qué aporta un diseño prospectivo?",
+     "Reduce el riesgo de que la enfermedad haya causado el rasgo medido, aunque no elimina confusión."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Apoyo social y salud",
+   "pregunta": "¿Cómo protegen o perjudican las relaciones?",
+   "explicacion": "Se distinguen integración social, apoyo percibido y apoyo recibido, con sus formas emocional, instrumental e informativa. Cohen y Wills describieron efectos principales y de amortiguación frente al estrés. Metaanálisis como el de Holt-Lunstad asocian relaciones sociales más sólidas con menor mortalidad. Se examinan aislamiento, soledad, apoyo no deseado que resta autonomía y relaciones conflictivas. Las intervenciones para aumentar apoyo muestran resultados menos claros que las asociaciones observacionales, lo que obliga a diseñarlas con cuidado.",
+   "contexto": "En 1979 Berkman y Syme informaron, a partir del estudio del condado de Alameda, que quienes tenían menos vínculos presentaban mayor mortalidad posterior. Investigaciones posteriores ampliaron esos hallazgos a múltiples poblaciones y países.",
+   "conceptos": [
+    [
+     "Apoyo percibido",
+     "Creencia de contar con ayuda cuando se necesite."
+    ],
+    [
+     "Amortiguación",
+     "Reducción del impacto del estrés gracias a recursos sociales."
+    ],
+    [
+     "Aislamiento",
+     "Escasez objetiva de contactos."
+    ],
+    [
+     "Soledad",
+     "Malestar por la brecha entre vínculos deseados y existentes."
+    ]
+   ],
+   "evidencia_favor": "Numerosos estudios prospectivos vinculan integración y apoyo con mortalidad y ajuste a la enfermedad, incluso tras controlar varios factores. La ayuda percibida como disponible suele asociarse de forma especialmente consistente.",
+   "limites": "La causalidad inversa y la confusión son posibles. Agregar grupos o contactos no garantiza beneficios y el apoyo mal ajustado puede generar dependencia o incomodidad.",
+   "caso": "FICTICIO. Tras una cirugía, la familia hace todo por Don Aníbal y él se siente inútil. Acuerdan qué ayuda pide y qué tareas retomará con supervisión médica. Revisan el acuerdo después de algunas semanas.",
+   "practica": "Construye el mapa de apoyos de una persona inventada. Entrega tipo de ayuda, disponibilidad, posibles costos y un vacío que pueda abordarse. Señala además cómo consultarías a la persona antes de actuar.",
+   "mito": "Más compañía siempre es mejor apoyo.",
+   "correccion": "Importan la calidad, la pertinencia y que la ayuda respete la autonomía.",
+   "autoevaluacion": [
+    [
+     "¿Difieren soledad y aislamiento?",
+     "Sí; uno es subjetivo y el otro se refiere a contactos objetivos."
+    ],
+    [
+     "¿Qué es el efecto amortiguador?",
+     "Que el apoyo reduce el impacto del estrés especialmente cuando este es alto."
+    ],
+    [
+     "¿Por qué las intervenciones son menos concluyentes?",
+     "Crear apoyo significativo es difícil y distinto de observar el que surge naturalmente."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Modelos de creencias, intención y autoeficacia",
+   "pregunta": "¿Qué creencias anteceden las conductas de salud?",
+   "explicacion": "Se comparan el modelo de creencias en salud, vinculado a Rosenstock, con susceptibilidad, gravedad, beneficios, barreras y señales para actuar; la teoría de la conducta planificada de Ajzen, con actitud, norma y control percibido; y la autoeficacia de Bandura. Se aplican a vacunación, exámenes preventivos y actividad física. Se analiza que la intención predice solo en parte la conducta, que emociones y hábitos quedan a veces fuera y que las intervenciones deben medir si cambiaron sus blancos.",
+   "contexto": "El modelo de creencias en salud surgió en los años cincuenta en Estados Unidos para entender la baja participación en programas gratuitos de detección. Desde entonces inspiró campañas y numerosas investigaciones sobre prevención.",
+   "conceptos": [
+    [
+     "Susceptibilidad percibida",
+     "Probabilidad que la persona atribuye a verse afectada."
+    ],
+    [
+     "Norma subjetiva",
+     "Percepción de lo que otros significativos esperan."
+    ],
+    [
+     "Control percibido",
+     "Facilidad o dificultad atribuida a la conducta."
+    ],
+    [
+     "Autoeficacia",
+     "Confianza específica en poder ejecutar una acción."
+    ]
+   ],
+   "evidencia_favor": "Actitudes, control y autoeficacia se asocian de forma consistente con intenciones, y en menor grado con conducta, en muchos dominios de salud. Explorar estas creencias ayuda además a decidir qué barreras abordar primero.",
+   "limites": "La brecha intención-conducta es amplia. Se ha criticado a la conducta planificada por su poco valor para generar intervenciones y explicar cambios. Las mediciones por autoinforme pueden inflar las relaciones observadas entre constructos.",
+   "caso": "FICTICIO. Julia quiere hacerse un examen preventivo y lo considera útil, pero cree que no podrá pedir permiso laboral. El apoyo se centra en esa barrera y no en repetir riesgos.",
+   "practica": "Formula preguntas para explorar creencias sobre una conducta ficticia. Entrega las respuestas simuladas, el constructo asociado y una acción por barrera. Indica además qué barrera no depende de la persona.",
+   "mito": "Si alguien entiende el riesgo, cambiará su conducta.",
+   "correccion": "El conocimiento es insuficiente cuando faltan capacidad, oportunidad, confianza o hábito.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade la norma subjetiva?",
+     "La influencia de las expectativas percibidas de personas importantes."
+    ],
+    [
+     "¿Es la autoeficacia un rasgo global?",
+     "No; se refiere a conductas y situaciones específicas."
+    ],
+    [
+     "¿Qué limita a estos modelos?",
+     "Que intenciones y creencias explican solo parte de la conducta real."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Etapas de cambio y entrevista motivacional",
+   "pregunta": "¿Cómo acompañar a quien duda entre cambiar y seguir igual?",
+   "explicacion": "Se presenta el modelo transteórico de Prochaska y DiClemente, con precontemplación, contemplación, preparación, acción y mantenimiento, y las críticas a sus fronteras arbitrarias y al valor de ajustar intervenciones por etapa. La entrevista motivacional de Miller y Rollnick aborda la ambivalencia mediante preguntas abiertas, afirmaciones, escucha reflexiva y resúmenes, evocando razones propias de cambio y respetando la autonomía. Se distingue de persuadir, confrontar o manipular, y se revisan sus efectos, habitualmente pequeños a moderados y variables.",
+   "contexto": "La entrevista motivacional nació en los años ochenta en el tratamiento de problemas con el alcohol, como alternativa a estilos confrontativos. Su uso se extendió después a enfermedades crónicas y otras conductas.",
+   "conceptos": [
+    [
+     "Ambivalencia",
+     "Coexistencia de razones para cambiar y no cambiar."
+    ],
+    [
+     "Discurso de cambio",
+     "Expresiones propias a favor de modificar la conducta."
+    ],
+    [
+     "Reflexión",
+     "Devolución que comprueba y profundiza la comprensión."
+    ],
+    [
+     "Autonomía",
+     "Derecho de la persona a decidir sobre su conducta."
+    ]
+   ],
+   "evidencia_favor": "Revisiones de ensayos muestran beneficios de la entrevista motivacional frente a consejo habitual en varias conductas, especialmente consumo y adherencia. La calidad de la relación y la fidelidad parecen influir en los resultados.",
+   "limites": "La heterogeneidad es alta y los efectos pueden atenuarse. El modelo de etapas tiene apoyo débil como guía diferencial de intervenciones. La formación breve sin supervisión rara vez asegura un dominio suficiente.",
+   "caso": "FICTICIO. Sergio dice que le gustaría fumar menos, pero teme irritarse. La profesional refleja ambos lados y le pregunta qué haría que el cambio valiera la pena. Respeta además que él decida el siguiente paso.",
+   "practica": "Reescribe cinco intervenciones confrontativas en preguntas o reflejos. Entrega los pares y explica cómo cada versión protege la autonomía. Indica además qué respuesta esperarías de la persona.",
+   "mito": "Hay que asustar a la persona para que se motive.",
+   "correccion": "La presión suele generar resistencia; explorar razones propias resulta más colaborativo.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la ambivalencia?",
+     "Tener a la vez motivos a favor y en contra del cambio, algo normal."
+    ],
+    [
+     "¿Es la entrevista motivacional una técnica de persuasión encubierta?",
+     "No debe serlo; requiere transparencia y respeto por la decisión de la persona."
+    ],
+    [
+     "¿Qué se critica a las etapas?",
+     "Sus límites poco claros y la escasa ventaja demostrada de emparejar intervenciones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "De la intención a la acción: planes y autorregulación",
+   "pregunta": "¿Cómo acortar la brecha entre querer y hacer?",
+   "explicacion": "Se estudian metas específicas, intenciones de implementación de Gollwitzer, planificación de afrontamiento ante obstáculos, autorregistro y retroalimentación, apoyados en la teoría de control de Carver y Scheier. Se distinguen planes de acción y de recuperación tras una interrupción. Harkin y colaboradores encontraron que monitorear el progreso favorece el logro de metas. Se discute cuándo el registro se vuelve carga u obsesión y la necesidad de metas acordadas, realistas y compatibles con indicaciones sanitarias.",
+   "contexto": "La investigación de los años noventa sobre planes condicionales mostró que especificar cuándo y dónde actuar ayuda a traducir intenciones en conductas. Estas ideas se aplican hoy en programas y herramientas digitales de salud.",
+   "conceptos": [
+    [
+     "Plan si-entonces",
+     "Vínculo previo entre señal y respuesta."
+    ],
+    [
+     "Automonitoreo",
+     "Observación sistemática de la propia conducta."
+    ],
+    [
+     "Plan de afrontamiento",
+     "Respuesta anticipada a un obstáculo."
+    ],
+    [
+     "Retroalimentación",
+     "Información sobre la distancia respecto de la meta."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis muestran que las intenciones de implementación y el automonitoreo mejoran en promedio el logro de conductas, sobre todo si ya existe motivación. Los planes funcionan mejor cuando la señal elegida es concreta y frecuente.",
+   "limites": "Los efectos en salud suelen ser menores que en estudios generales y decaen. No compensan barreras materiales ni una meta que la persona no desea.",
+   "caso": "FICTICIO. Teresa acuerda: «si termino el turno de mañana, caminaré hasta el paradero siguiente». También define qué hará los días de lluvia sin considerarlos un fracaso. Revisan el plan al cabo de dos semanas.",
+   "practica": "Redacta tres planes condicionales y un registro de una semana para una meta inventada. Entrega criterios para ajustar el plan sin juzgar la persona. Indica además qué obstáculo anticipa cada plan propuesto.",
+   "mito": "Cambiar es solo cuestión de fuerza de voluntad.",
+   "correccion": "La planificación, las señales y el ambiente pueden reducir la dependencia del esfuerzo momentáneo.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace específico a un plan si-entonces?",
+     "Define la situación desencadenante y la respuesta que seguirá."
+    ],
+    [
+     "¿Cuándo conviene revisar el automonitoreo?",
+     "Si genera ansiedad, rigidez o una carga mayor que su utilidad."
+    ],
+    [
+     "¿Sirve un plan sin motivación?",
+     "Poco; ayuda sobre todo a ejecutar metas que la persona ya valora."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Hábitos y entornos que facilitan la salud",
+   "pregunta": "¿Cómo se vuelven automáticas las conductas saludables?",
+   "explicacion": "Se define hábito como respuesta activada por señales tras repetición en contextos estables, con trabajos de Wood y de Lally, que hallaron gran variación en el tiempo necesario para automatizar. Se analizan fricción, disponibilidad, opciones predeterminadas y diseño de ambientes, junto con impuestos, etiquetado o regulación. Chile adoptó etiquetado de advertencia en alimentos con la Ley 20.606. Se discuten la evidencia cambiante sobre empujones, el sesgo de publicación y la legitimidad de influir sin informar.",
+   "contexto": "El giro hacia el ambiente responde a la constatación de que muchas conductas cotidianas se ejecutan con poca deliberación. Esto amplió las intervenciones desde la persona hacia los lugares que habita.",
+   "conceptos": [
+    [
+     "Hábito",
+     "Asociación aprendida entre contexto y respuesta."
+    ],
+    [
+     "Fricción",
+     "Esfuerzo que facilita o dificulta una acción."
+    ],
+    [
+     "Arquitectura de elección",
+     "Forma en que se presentan las opciones."
+    ],
+    [
+     "Opción predeterminada",
+     "Alternativa que ocurre si no se elige otra."
+    ]
+   ],
+   "evidencia_favor": "Cambios de disponibilidad, precio y opciones predeterminadas pueden modificar conductas sin exigir deliberación constante a cada persona. La repetición en contextos estables favorece además que la conducta se mantenga.",
+   "limites": "Los efectos de los empujones se han revisado a la baja al considerar sesgo de publicación, y varían mucho según conducta y contexto. Conviene medir también efectos indeseados y diferencias entre grupos de personas.",
+   "caso": "FICTICIO. Un comedor laboral pone agua visible y gratuita y mantiene las otras opciones. Mide consumo y opiniones antes de declarar que la medida funciona. Comunica con transparencia el propósito del cambio.",
+   "practica": "Observa un entorno inventado e identifica fricciones y señales. Entrega dos cambios, su justificación ética y un indicador para evaluarlos. Señala además quién podría resultar perjudicado por cada cambio.",
+   "mito": "Un hábito se forma siempre en veintiún días.",
+   "correccion": "No existe un plazo fijo; depende de la conducta, la persona, la repetición y la estabilidad del contexto.",
+   "autoevaluacion": [
+    [
+     "¿Qué activa un hábito?",
+     "Señales del contexto asociadas a la respuesta por repetición."
+    ],
+    [
+     "¿Qué es añadir fricción?",
+     "Aumentar el esfuerzo necesario para una conducta que se desea reducir."
+    ],
+    [
+     "¿Por qué evaluar un empujón localmente?",
+     "Porque sus efectos promedio son inciertos y dependientes del contexto."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Adherencia a tratamientos prolongados",
+   "pregunta": "¿Por qué no se siguen planes de cuidado que se consideran necesarios?",
+   "explicacion": "El informe de la OMS de 2003 describió la adherencia como multidimensional: factores socioeconómicos, del sistema de salud, de la condición, del tratamiento y de la persona. Se diferencia no adherencia intencional, ligada a creencias y preocupaciones como describe Horne, de la no intencional por olvido o dificultad. Se revisan medidas indirectas y sus sesgos, simplificación de regímenes, recordatorios, apoyo y decisiones compartidas. Toda modificación terapéutica corresponde al profesional que prescribe, con quien deben comunicarse las preocupaciones.",
+   "contexto": "El paso del término cumplimiento al de adherencia buscó reflejar un acuerdo entre paciente y equipo en lugar de obediencia. El concepto sigue revisándose para dar mayor peso a la perspectiva del paciente.",
+   "conceptos": [
+    [
+     "No adherencia intencional",
+     "Decisión de no seguir o alterar lo acordado."
+    ],
+    [
+     "No adherencia no intencional",
+     "Fallo por olvido, confusión o imposibilidad."
+    ],
+    [
+     "Creencias de necesidad",
+     "Juicio sobre cuánto se requiere el tratamiento."
+    ],
+    [
+     "Preocupaciones",
+     "Temores sobre efectos o dependencia."
+    ]
+   ],
+   "evidencia_favor": "Las intervenciones combinadas y ajustadas a la barrera específica tienden a mejorar la adherencia más que la información genérica. El apoyo continuo y la relación de confianza con el equipo también ayudan.",
+   "limites": "Los efectos suelen ser modestos, las medidas imperfectas y no siempre mejoran resultados clínicos. El autoinforme tiende a sobrestimar el seguimiento. Las intervenciones complejas son además costosas de mantener en servicios habituales.",
+   "caso": "FICTICIO. Pedro suspende dosis por temor a acostumbrarse. La profesional explora la preocupación sin recriminar y organiza una conversación con su médico. Acuerdan anotar sus dudas para la consulta. Revisan el resultado después.",
+   "practica": "Analiza una historia inventada y clasifica barreras intencionales y no intencionales. Entrega un apoyo para cada una y qué consultar al equipo tratante. Indica además cómo preguntarías sin que suene a reproche.",
+   "mito": "Quien no adhiere no quiere mejorar.",
+   "correccion": "La no adherencia puede deberse a costos, olvidos, efectos adversos, dudas o un sistema difícil de usar.",
+   "autoevaluacion": [
+    [
+     "¿Por qué distinguir los dos tipos?",
+     "Porque requieren apoyos diferentes: conversar creencias o facilitar la ejecución."
+    ],
+    [
+     "¿Qué sesgo tiene el autoinforme?",
+     "La persona puede sobrestimar su adherencia o responder para agradar."
+    ],
+    [
+     "¿Debe el psicólogo ajustar el fármaco?",
+     "No; comunica y deriva al profesional competente."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Representaciones de enfermedad y sentido común",
+   "pregunta": "¿Cómo interpretan las personas sus síntomas y qué hacen en consecuencia?",
+   "explicacion": "El modelo de autorregulación del sentido común de Leventhal describe representaciones sobre identidad, causa, curso temporal, consecuencias y control, que guían afrontamiento y evaluación de resultados, en paralelo con la respuesta emocional. Se estudian búsqueda de ayuda, demora en consultar, atribución de síntomas, sesgo de optimismo y creencias culturales. Comprender la representación permite corregir malentendidos con respeto y coordinar expectativas, sin ridiculizar explicaciones ni suponer que un conocimiento médico correcto garantiza la conducta.",
+   "contexto": "Leventhal y colaboradores desarrollaron el modelo desde estudios sobre mensajes de temor, observando la importancia de cómo se representa concretamente la amenaza. El modelo se ha aplicado después a muchas condiciones de salud distintas.",
+   "conceptos": [
+    [
+     "Identidad",
+     "Etiqueta y síntomas que la persona asocia a la condición."
+    ],
+    [
+     "Curso temporal",
+     "Idea de que es aguda, crónica o intermitente."
+    ],
+    [
+     "Control",
+     "Creencia sobre lo que puede influir en la enfermedad."
+    ],
+    [
+     "Coherencia",
+     "Grado en que la condición se comprende."
+    ]
+   ],
+   "evidencia_favor": "Las percepciones de control, consecuencias e identidad se relacionan con afrontamiento, funcionamiento y adherencia en diversas condiciones. Intervenciones breves dirigidas a estas creencias han mostrado resultados prometedores.",
+   "limites": "Las asociaciones con conducta suelen ser débiles a moderadas y varían entre enfermedades. Gran parte proviene de estudios transversales. Faltan además ensayos amplios que confirmen cambios sostenidos en la conducta.",
+   "caso": "FICTICIO. Elba cree que su presión solo está alta cuando le duele la cabeza. El equipo explica que puede no dar señales y acuerda una forma de seguimiento. También le pregunta qué significaría para ella controlarse.",
+   "practica": "Diseña cinco preguntas abiertas para explorar una representación. Aplícalas a un personaje inventado y entrega un resumen con malentendidos y fortalezas. Incluye además una pregunta sobre lo que la persona teme.",
+   "mito": "Los síntomas indican de forma fiable cuándo una enfermedad está activa.",
+   "correccion": "Muchas condiciones cursan sin molestias y requieren controles objetivos.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son las dimensiones principales?",
+     "Identidad, causa, tiempo, consecuencias y control, con coherencia y emoción."
+    ],
+    [
+     "¿Por qué explorar antes de corregir?",
+     "Permite responder a lo que la persona realmente cree y teme."
+    ],
+    [
+     "¿Basta una representación correcta?",
+     "No; también influyen oportunidad, hábitos y recursos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "El dolor como experiencia: de la compuerta a la neuromatriz",
+   "pregunta": "¿Por qué el dolor no es proporcional al daño observado?",
+   "explicacion": "La definición de la IASP describe el dolor como experiencia sensorial y emocional desagradable asociada, o similar a la asociada, a daño real o potencial. La teoría de la compuerta de Melzack y Wall propuso modulación espinal y descendente; luego se desarrollaron ideas de neuromatriz y sensibilización central. Se distinguen nocicepción y dolor, agudo y crónico, y la influencia de atención, expectativas, emoción y contexto. Se subraya que la modulación psicológica es real y que el dolor no es imaginario.",
+   "contexto": "La teoría de 1965 desafió la concepción de una vía directa desde el tejido al cerebro e impulsó el estudio multidisciplinar del dolor. La investigación posterior amplió el papel del cerebro en esa modulación.",
+   "conceptos": [
+    [
+     "Nocicepción",
+     "Procesamiento neural de estímulos potencialmente dañinos."
+    ],
+    [
+     "Modulación descendente",
+     "Influencia del cerebro sobre señales en la médula."
+    ],
+    [
+     "Sensibilización",
+     "Mayor respuesta del sistema a estímulos."
+    ],
+    [
+     "Dolor crónico",
+     "Dolor persistente o recurrente más allá de tres meses."
+    ]
+   ],
+   "evidencia_favor": "Experimentos y neurofisiología muestran que expectativas, atención y contexto modifican la intensidad informada y la actividad de sistemas de dolor. Estos hallazgos sustentan además abordajes que combinan medicina, movimiento y psicología.",
+   "limites": "Algunos detalles de la compuerta original resultaron inexactos. La neuromatriz es difícil de contrastar y la imagen cerebral no sirve como detector individual de dolor.",
+   "caso": "FICTICIO. A Gabriel le dicen que sus exámenes son normales y concluye que no le creen. La profesional valida su experiencia y explica mecanismos de sensibilización como posibilidad. Coordina además una revisión con el equipo tratante.",
+   "practica": "Escribe una explicación accesible sobre dolor y daño en menos de 150 palabras. Entrégala con una comprobación de comprensión y sin frases que sugieran invención.",
+   "mito": "Si no se ve la lesión, el dolor está solo en la cabeza.",
+   "correccion": "El dolor es una experiencia real producida por el sistema nervioso, aun sin daño tisular proporcional.",
+   "autoevaluacion": [
+    [
+     "¿Difieren nocicepción y dolor?",
+     "Sí; la primera es señalización neural y el dolor es la experiencia consciente."
+    ],
+    [
+     "¿Qué aportó la teoría de la compuerta?",
+     "La idea de que la señal se modula antes de llegar a la experiencia."
+    ],
+    [
+     "¿Puede una resonancia demostrar que no hay dolor?",
+     "No; no existe una imagen que verifique o descarte la experiencia individual."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Miedo, evitación e intervención en dolor persistente",
+   "pregunta": "¿Cómo se mantiene la discapacidad por dolor y qué puede ayudar?",
+   "explicacion": "El modelo de miedo-evitación de Vlaeyen y Linton propone que interpretar el dolor como amenaza catastrófica favorece miedo, hipervigilancia y evitación, con pérdida de actividad y participación. Se revisan exposición graduada, activación, ritmo de actividades, terapia cognitivo-conductual y terapia de aceptación y compromiso dentro de programas interdisciplinarios. Las metas priorizan funcionamiento y vida valiosa, no eliminar todo dolor. La actividad física se planifica tras evaluación médica y adaptada a la condición de cada persona.",
+   "contexto": "Fordyce introdujo en los años setenta un enfoque operante del dolor, antecedente de los tratamientos cognitivo-conductuales actuales. Desde entonces el foco se amplió desde el síntoma hacia el funcionamiento.",
+   "conceptos": [
+    [
+     "Kinesiofobia",
+     "Temor al movimiento por creer que causará daño."
+    ],
+    [
+     "Exposición graduada",
+     "Acercamiento progresivo a actividades temidas."
+    ],
+    [
+     "Ritmo de actividad",
+     "Distribución del esfuerzo para sostener la función."
+    ],
+    [
+     "Aceptación",
+     "Disposición a actuar sin que la lucha contra el dolor domine."
+    ]
+   ],
+   "evidencia_favor": "Revisiones de terapia cognitivo-conductual para dolor crónico encuentran beneficios en discapacidad, ánimo y catastrofización, además de apoyo para programas interdisciplinarios. Los cambios en catastrofización y autoeficacia acompañan además parte de la mejoría.",
+   "limites": "Los efectos son en promedio pequeños y no todos mejoran. El modelo de miedo-evitación no explica todos los casos ni debe usarse para atribuir el dolor al temor.",
+   "caso": "FICTICIO. Nora dejó de ir al mercado por miedo a empeorar. Con el equipo define pasos graduales y mide lo que logra hacer, no solo la intensidad del dolor. Celebran cada avance sin forzar el ritmo.",
+   "practica": "Construye una jerarquía de actividades para un caso inventado. Entrega metas funcionales, apoyos, registro y criterios para consultar antes de avanzar. Añade además cómo se manejará un aumento transitorio del dolor.",
+   "mito": "Ante dolor crónico siempre hay que reposar hasta que desaparezca.",
+   "correccion": "La inactividad prolongada puede agravar la discapacidad; la actividad debe graduarse con orientación profesional.",
+   "autoevaluacion": [
+    [
+     "¿Cómo perpetúa la evitación el problema?",
+     "Impide comprobar que ciertas actividades son seguras y reduce capacidad y participación."
+    ],
+    [
+     "¿Cuál es la meta principal?",
+     "Recuperar funcionamiento y calidad de vida."
+    ],
+    [
+     "¿Funciona igual en todos?",
+     "No; la respuesta es variable y los efectos promedio modestos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Comunicación clínica, decisiones compartidas y procedimientos",
+   "pregunta": "¿Cómo entregar información que la persona pueda usar?",
+   "explicacion": "Se estudian la comprensión y el olvido de información médica, el lenguaje claro, la técnica de pedir que la persona explique con sus palabras, la entrega de malas noticias y los modelos de decisión compartida. Se revisa la preparación psicológica para procedimientos con información sensorial y habilidades de regulación, y los efectos placebo y nocebo sobre síntomas. En Chile la Ley 20.584 reconoce derechos de información y consentimiento. Comunicar riesgos con frecuencias absolutas reduce confusiones habituales.",
+   "contexto": "La medicina transitó desde un modelo paternalista, donde a veces se ocultaban diagnósticos, hacia el consentimiento informado y la participación del paciente. Hoy la participación informada se considera además un derecho de las personas.",
+   "conceptos": [
+    [
+     "Decisión compartida",
+     "Elección que integra evidencia y valores de la persona."
+    ],
+    [
+     "Devolución comprensiva",
+     "Pedir que explique lo entendido para detectar vacíos."
+    ],
+    [
+     "Riesgo absoluto",
+     "Probabilidad de un evento en un grupo y plazo."
+    ],
+    [
+     "Efecto nocebo",
+     "Síntomas favorecidos por expectativas negativas."
+    ]
+   ],
+   "evidencia_favor": "Las ayudas para decisiones mejoran conocimiento y claridad de valores según revisiones sistemáticas; presentar frecuencias absolutas facilita comprender riesgos. Las indicaciones escritas sencillas ayudan también a recordar lo conversado.",
+   "limites": "La participación deseada varía y el tiempo clínico es limitado. Las ayudas no garantizan mejores desenlaces y el placebo no corrige toda condición. Las preferencias pueden cambiar según la gravedad y el momento de la enfermedad.",
+   "caso": "FICTICIO. Tras oír un diagnóstico, Raúl asiente sin comprender. La profesional hace una pausa, pregunta qué entendió y prioriza dos mensajes antes de continuar. Ofrece además un resumen escrito y otra cita.",
+   "practica": "Reescribe una información de riesgo inventada usando frecuencias absolutas y lenguaje claro. Entrega la versión y dos preguntas para explorar valores. Indica además cómo responderías ante una señal de angustia.",
+   "mito": "Si el paciente no hace preguntas, ha comprendido.",
+   "correccion": "El silencio puede reflejar impacto, vergüenza o falta de tiempo; la comprensión debe verificarse.",
+   "autoevaluacion": [
+    [
+     "¿Por qué preferir riesgo absoluto?",
+     "Evita que un cambio relativo parezca más grande de lo que es."
+    ],
+    [
+     "¿Qué es decidir de forma compartida?",
+     "Combinar información de opciones con lo que la persona valora."
+    ],
+    [
+     "¿Para qué la devolución comprensiva?",
+     "Para revisar si la explicación fue clara, sin examinar a la persona."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Enfermedad crónica, cuidadores y bienestar de los equipos",
+   "pregunta": "¿Cómo se sostiene una vida y un cuidado a largo plazo?",
+   "explicacion": "Se revisan adaptación a enfermedades crónicas, identidad, incertidumbre, comorbilidad con ansiedad y depresión y programas de automanejo como los desarrollados por Lorig en Stanford. Se estudia la carga y los beneficios percibidos del cuidado informal, con su distribución de género, y el agotamiento de profesionales descrito por Maslach. Los cuidados paliativos atienden sufrimiento en múltiples dimensiones. Se distingue entre herramientas individuales y cambios organizacionales o comunitarios necesarios para que el apoyo sea sostenible.",
+   "contexto": "El movimiento de cuidados paliativos impulsado por Cicely Saunders introdujo la idea de dolor total, que integra dimensiones físicas, emocionales, sociales y espirituales. Estos aportes ampliaron el objetivo desde curar hacia cuidar y acompañar.",
+   "conceptos": [
+    [
+     "Automanejo",
+     "Habilidades para gestionar la condición en la vida diaria."
+    ],
+    [
+     "Sobrecarga del cuidador",
+     "Demandas que superan recursos de quien cuida."
+    ],
+    [
+     "Burnout",
+     "Agotamiento, distanciamiento y menor eficacia ligados al trabajo."
+    ],
+    [
+     "Respiro",
+     "Relevo temporal que permite descansar al cuidador."
+    ]
+   ],
+   "evidencia_favor": "Programas de automanejo muestran mejoras modestas en autoeficacia y algunos síntomas; las intervenciones para cuidadores pueden reducir carga. El reconocimiento y el descanso programado también se asocian con menor agotamiento.",
+   "limites": "Los beneficios a largo plazo son inciertos y la participación es selectiva. Talleres de autocuidado no compensan falta de personal ni de apoyos. La investigación sobre soluciones organizacionales cuenta todavía con ensayos limitados.",
+   "caso": "FICTICIO. Mónica cuida sola a su padre y falta a sus propios controles. El plan incluye relevo familiar y redes locales, además de habilidades de regulación. También se agenda el control pendiente de Mónica.",
+   "practica": "Elabora un plan de apoyo para un cuidador ficticio con tareas, relevos, señales de sobrecarga y recursos. Entrega qué requiere acción institucional. Señala además cómo se revisará el plan en un mes.",
+   "mito": "El agotamiento se resuelve con que cada uno se cuide mejor.",
+   "correccion": "Las condiciones de carga, control y apoyo en la organización son determinantes centrales.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el automanejo?",
+     "Gestionar síntomas, tratamiento y vida cotidiana con apoyo del equipo."
+    ],
+    [
+     "¿Por qué ofrecer respiro?",
+     "Permite recuperación y hace más sostenible el cuidado."
+    ],
+    [
+     "¿Puede el cuidado tener aspectos positivos?",
+     "Sí; puede aportar sentido sin que desaparezca la carga."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio de diseño de cambio conductual",
+   "pregunta": "¿Cómo vincular barreras identificadas con técnicas concretas?",
+   "explicacion": "El laboratorio aplica el modelo COM-B y la rueda del cambio de Michie y colaboradores: definir la conducta, analizar capacidad, oportunidad y motivación, seleccionar funciones de intervención y técnicas, y planificar evaluación. Se usa una taxonomía de técnicas para describir la intervención de modo replicable. El diseño incorpora la voz de usuarios, factibilidad, equidad y posibles efectos indeseados. Antes de escalar se realiza una prueba piloto que evalúa aceptabilidad y ejecución, no solo resultados favorables.",
+   "contexto": "La rueda del cambio de 2011 sintetizó marcos previos para evitar intervenciones elegidas por intuición o costumbre. Desde entonces se usa en salud pública y en diseño de servicios.",
+   "conceptos": [
+    [
+     "COM-B",
+     "Capacidad, oportunidad y motivación como condiciones de la conducta."
+    ],
+    [
+     "Técnica de cambio",
+     "Componente activo, observable y replicable."
+    ],
+    [
+     "Piloto",
+     "Prueba a pequeña escala de factibilidad."
+    ],
+    [
+     "Fidelidad",
+     "Grado en que se aplica lo planificado."
+    ]
+   ],
+   "evidencia_favor": "Describir componentes con una taxonomía común mejora la claridad y permite comparar y replicar intervenciones. También facilita identificar por qué una intervención no produjo el cambio esperado.",
+   "limites": "No está demostrado que diseñar con este marco produzca siempre mejores resultados. El análisis depende de la calidad de los datos recogidos. El marco orienta decisiones, pero no sustituye el juicio ni la consulta.",
+   "caso": "FICTICIO. Un equipo quería enviar folletos para aumentar asistencia. El análisis muestra que el problema es el horario y propone atención extendida y confirmación por el canal preferido. El equipo prevé medir la asistencia antes y después.",
+   "practica": "Completa el ciclo para una conducta ficticia. Entrega definición, análisis COM-B, dos técnicas, piloto, indicadores y un posible daño. Explica además cómo recogerás la opinión de los usuarios.",
+   "mito": "Toda intervención de salud debe empezar educando.",
+   "correccion": "La educación sirve cuando la barrera es de conocimiento; otras barreras requieren otras acciones.",
+   "autoevaluacion": [
+    [
+     "¿Qué significan las letras COM-B?",
+     "Capacidad, oportunidad, motivación y conducta."
+    ],
+    [
+     "¿Para qué hacer un piloto?",
+     "Para detectar problemas de aceptabilidad y aplicación antes de ampliar."
+    ],
+    [
+     "¿Qué permite una taxonomía de técnicas?",
+     "Describir con precisión qué se hizo y replicarlo."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada de un programa de salud",
+   "pregunta": "¿Cómo saber si un programa realmente ayudó y a quiénes?",
+   "explicacion": "Se analiza un programa ficticio de actividad física en un centro de salud que informa gran satisfacción. La evaluación distingue resultados de autoinforme y objetivos, considera abandono, regresión a la media, ausencia de grupo de comparación y duración. Se aplica el marco RE-AIM de Glasgow: alcance, efectividad, adopción, implementación y mantenimiento. También se examinan subgrupos excluidos, costos y efectos indeseados. La recomendación final debe graduar la certeza y proponer un diseño mejor sin desechar información útil.",
+   "contexto": "El marco RE-AIM se propuso en 1999 para evaluar el impacto de salud pública más allá de la eficacia en condiciones ideales. Hoy se usa para planificar programas y no solo para evaluarlos.",
+   "conceptos": [
+    [
+     "Alcance",
+     "Proporción y representatividad de quienes participan."
+    ],
+    [
+     "Regresión a la media",
+     "Tendencia de valores extremos a moderarse al repetir."
+    ],
+    [
+     "Mantenimiento",
+     "Persistencia de efectos y del programa."
+    ],
+    [
+     "Análisis por intención de tratar",
+     "Evaluar según asignación original, incluyendo abandonos."
+    ]
+   ],
+   "evidencia_favor": "Los diseños con comparación, medidas previas y seguimiento permiten separar mejor el efecto del programa de cambios espontáneos. Registrar la implementación ayuda además a interpretar por qué hubo o no efectos.",
+   "limites": "La aleatorización no siempre es factible y la evaluación consume recursos. Un efecto medio puede ocultar quienes no se benefician. Los resultados de un centro pueden no trasladarse a otros contextos.",
+   "caso": "FICTICIO. El informe celebra mejoras entre quienes completaron, pero la mitad abandonó, sobre todo trabajadores por turnos. La evaluadora exige incluirlos en el análisis y rediseñar horarios. Propone además consultar a quienes dejaron de asistir.",
+   "practica": "Evalúa los datos inventados de un programa con RE-AIM. Entrega una tabla por dimensión, amenazas a la validez y un diseño de seguimiento. Indica además qué decisión recomendarías con la evidencia disponible.",
+   "mito": "Si los participantes quedan satisfechos, el programa funciona.",
+   "correccion": "La satisfacción no demuestra cambios de conducta o salud ni representa a quienes abandonaron.",
+   "autoevaluacion": [
+    [
+     "¿Por qué analizar solo a quienes completan sesga?",
+     "Suelen ser quienes mejor responden o tienen menos barreras."
+    ],
+    [
+     "¿Qué es la regresión a la media?",
+     "Que mediciones extremas tienden a acercarse al promedio aun sin intervención."
+    ],
+    [
+     "¿Qué mide el alcance?",
+     "Cuántos y cuáles de los destinatarios participan."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: salud sin culpa y con evidencia",
+   "pregunta": "¿Cómo apoyar la salud respetando contexto y autonomía?",
+   "explicacion": "La síntesis conecta modelo biopsicosocial, determinantes, estrés, creencias, conducta, adherencia, dolor y cuidado. Se ordenan afirmaciones según su solidez, se corrigen promesas de control mental de la enfermedad y se discute la ética de influir en la conducta. El producto integrador combina acciones individuales, clínicas, organizacionales y comunitarias, con indicadores y derivaciones. Se enfatiza que la responsabilidad por la salud se distribuye entre personas, equipos, instituciones y políticas, sin negar la capacidad de decidir de cada quien.",
+   "contexto": "La Carta de Ottawa de 1986 definió la promoción de la salud como capacitación de las personas y creación de entornos favorables, no solo educación individual.",
+   "conceptos": [
+    [
+     "Promoción de la salud",
+     "Proceso de aumentar control sobre la salud y sus condiciones."
+    ],
+    [
+     "Culpabilización",
+     "Atribuir al enfermo la responsabilidad de su condición sin fundamento."
+    ],
+    [
+     "Intervención multinivel",
+     "Acciones coordinadas en varias escalas."
+    ],
+    [
+     "Autonomía relacional",
+     "Decisión propia ejercida dentro de vínculos y condiciones."
+    ]
+   ],
+   "evidencia_favor": "Las estrategias que combinan cambios ambientales y apoyo individual abordan más mecanismos que las acciones aisladas de información. Coordinar acciones permite además sostener los cambios más allá de cada consulta.",
+   "limites": "Las intervenciones complejas son difíciles de evaluar y sostener. Persisten tensiones entre beneficio colectivo, libertad individual y distribución de costos. La distribución de responsabilidades requiere además deliberación pública sobre valores.",
+   "caso": "FICTICIO. Un consultorio rediseña su apoyo a personas con condiciones crónicas: horarios flexibles, explicación clara, planes conjuntos y coordinación con la junta de vecinos. Revisan el diseño junto con quienes lo usan.",
+   "practica": "Diseña un mapa multinivel para un problema inventado. Entrega una acción por nivel, evidencia que la justifica, indicador y riesgo ético. Explica además cómo participarán las personas destinatarias en las decisiones.",
+   "mito": "Cuidar la salud es solo responsabilidad individual.",
+   "correccion": "Las posibilidades de cuidado dependen también de servicios, trabajo, barrio y políticas.",
+   "autoevaluacion": [
+    [
+     "¿Cómo evitar culpabilizar?",
+     "Explicando factores múltiples y explorando barreras sin atribuciones morales."
+    ],
+    [
+     "¿Por qué combinar niveles?",
+     "Porque conducta y salud tienen causas en distintas escalas."
+    ],
+    [
+     "¿Cuándo derivar?",
+     "Ante síntomas, riesgo o decisiones que exceden la competencia psicológica."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

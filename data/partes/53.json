@@ -1,0 +1,1026 @@
+{
+ "parte": 53,
+ "nombre": "Cultura e interculturalidad",
+ "objetivo": "Analizar cómo cultura, contexto y migración se relacionan con procesos psicológicos, cuestionar la generalización desde muestras WEIRD y practicar una investigación y atención culturalmente competentes sin estereotipar.",
+ "de_que_trata": [
+  "La cultura no es un barniz sobre una mente ya terminada: las personas aprenden a percibir, sentir, razonar y relacionarse participando en prácticas, instituciones y significados compartidos, y a la vez los transforman. Esta parte distingue psicología transcultural, cultural e indígena, y muestra por qué una cultura no equivale a un país ni determina a sus miembros. Las diferencias promedio conviven con una enorme variación interna y con similitudes amplias.",
+  "Se examina el problema de las muestras WEIRD, es decir, occidentales, educadas, industrializadas, ricas y democráticas, sobre las que se ha construido buena parte del conocimiento. Se revisan el yo independiente e interdependiente, el individualismo y colectivismo, la cognición, la emoción, la crianza, la moral y la salud mental, junto a los problemas de medir lo mismo en lenguas y contextos distintos, y los fallos de replicación de algunas afirmaciones llamativas.",
+  "El último bloque se ocupa de la migración, la aculturación, el refugio, los pueblos indígenas, el racismo y la competencia cultural en los servicios. Se trabaja la formulación cultural, el uso de intérpretes y la adaptación de intervenciones. El laboratorio diseña una adaptación de un instrumento, la evaluación aplica la formulación a un caso y la síntesis propone humildad cultural con rigor, evitando tanto el universalismo ingenuo como el relativismo que renuncia a proteger derechos."
+ ],
+ "por_que_aqui": "Integra psicología social, desarrollo, personalidad, psicometría, psicopatología y comunitaria. Prepara conducta colectiva, problemas sociales, ética y la crítica de la ciencia psicológica. Entrega además criterios para atender e investigar con personas cuyas vidas difieren de las descritas en la mayoría de los manuales disponibles.",
+ "antes_de_empezar": "Repase validez, invariancia de medida y diferencias entre efectos grupales e individuales. Piense en sus propias costumbres como algo aprendido, no como el punto neutro desde el que comparar. Anote también qué supuestos da por obvios sobre familia y salud.",
+ "debate_central": "¿Qué procesos psicológicos son universales y cuáles dependen de la cultura? Los universalistas destacan capacidades compartidas y replicaciones transnacionales; las posiciones culturalistas señalan que incluso percepción, emoción o yo varían con las prácticas, y que las categorías de investigación son locales. La disputa depende del nivel de descripción y exige muestras diversas, equivalencia de medida y colaboración real con investigadores de distintos contextos.",
+ "errores_frecuentes": [
+  "Tratar un país como una cultura homogénea.",
+  "Predecir la conducta de una persona a partir del promedio de su grupo.",
+  "Creer que traducir un cuestionario basta para usarlo en otro contexto.",
+  "Considerar universal un hallazgo obtenido solo con estudiantes universitarios de países ricos.",
+  "Pensar que la competencia cultural consiste en memorizar rasgos de cada nacionalidad."
+ ],
+ "glosario": [
+  {
+   "termino": "Cultura",
+   "tecnica": "Sistemas dinámicos de significados, prácticas, normas y artefactos transmitidos socialmente.",
+   "simple": "Lo que un grupo aprende, comparte y va cambiando."
+  },
+  {
+   "termino": "WEIRD",
+   "tecnica": "Acrónimo en inglés para sociedades occidentales, educadas, industrializadas, ricas y democráticas.",
+   "simple": "El tipo de población más estudiada y poco representativa del mundo."
+  },
+  {
+   "termino": "Enculturación",
+   "tecnica": "Adquisición de la cultura propia mediante participación y aprendizaje.",
+   "simple": "Aprender la manera de vivir de los propios."
+  },
+  {
+   "termino": "Aculturación",
+   "tecnica": "Cambios culturales y psicológicos derivados del contacto continuado entre grupos.",
+   "simple": "Lo que cambia al vivir entre culturas."
+  },
+  {
+   "termino": "Etnocentrismo",
+   "tecnica": "Juzgar otras culturas usando la propia como norma.",
+   "simple": "Creer que lo mío es lo normal."
+  },
+  {
+   "termino": "Emic y etic",
+   "tecnica": "Perspectivas interna, propia de un contexto, y externa o comparativa.",
+   "simple": "Mirar desde dentro o desde fuera."
+  },
+  {
+   "termino": "Invariancia de medida",
+   "tecnica": "Propiedad por la que un instrumento mide el mismo constructo de la misma forma entre grupos.",
+   "simple": "La regla mide igual en todos lados."
+  },
+  {
+   "termino": "Concepto cultural de malestar",
+   "tecnica": "Manera en que un grupo experimenta, entiende y comunica el sufrimiento, según el DSM-5.",
+   "simple": "Formas propias de estar mal y explicarlo."
+  },
+  {
+   "termino": "Humildad cultural",
+   "tecnica": "Actitud de autorreflexión continua, atención a asimetrías de poder y apertura a la perspectiva del otro.",
+   "simple": "No presumir que se sabe; preguntar y revisarse."
+  },
+  {
+   "termino": "Interseccionalidad",
+   "tecnica": "Marco que analiza cómo se combinan posiciones sociales y sistemas de desigualdad.",
+   "simple": "Varias identidades y desventajas actúan juntas."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Adaptar un cuestionario a otro contexto",
+  "proposito": "Practicar un proceso de adaptación lingüística y cultural con un cuestionario breve ficticio de apoyo social.",
+  "pasos": [
+   "Definir el constructo y discutir con informantes si existe y cómo se expresa en el contexto de destino.",
+   "Traducir de forma independiente por dos personas y reconciliar versiones.",
+   "Revisar con un comité que incluya conocimiento lingüístico, psicométrico y local.",
+   "Realizar entrevistas cognitivas simuladas con al menos cinco perfiles ficticios.",
+   "Documentar cada cambio y su razón.",
+   "Planificar el estudio de estructura, fiabilidad e invariancia.",
+   "Acordar con la comunidad el uso y devolución de resultados."
+  ],
+  "entregable": "Informe de adaptación con tabla de ítems originales y modificados, razones y plan de validación."
+ },
+ "caso": {
+  "titulo": "La tristeza que se contaba como dolor de cabeza",
+  "situacion": "FICTICIO. Amina, mujer adulta que llegó hace un año desde otro país, consulta en un centro de salud por dolores de cabeza y cansancio. Puntúa bajo en un cuestionario de ánimo traducido automáticamente. Su hijo de doce años hace de intérprete. Ella habla de un «corazón apretado» desde que supo de la situación de sus padres, pero el niño no traduce esa frase porque no quiere preocupar a nadie. El equipo dispone de quince minutos por consulta y no cuenta todavía con un protocolo para pacientes de otras lenguas.",
+  "analisis": "El puntaje no es interpretable: no hay evidencia de equivalencia y la mediación del hijo altera y expone. Se requiere intérprete profesional, entrevista de formulación cultural, exploración médica de los síntomas y preguntas sobre su explicación del malestar, pérdidas, situación migratoria, redes y práctica religiosa. No se debe psicologizar el dolor ni descartar el sufrimiento emocional. Además, el centro debe revisar su propio funcionamiento: tiempos de consulta, acceso a intérpretes y formación del personal, para que el problema no dependa de la buena voluntad de cada profesional ni recaiga otra vez sobre la familia de la paciente.",
+  "contracaso": "Con un instrumento validado en su lengua, intérprete formado y una paciente que prefiere describir su experiencia como tristeza, el cribado aportaría un dato útil dentro de la entrevista. Incluso entonces habría que confirmar con ella qué entiende por esa palabra, explorar causas médicas de los dolores y preguntar por su situación vital, porque ningún puntaje explica por sí solo lo que le ocurre."
+ },
+ "fuentes": [
+  {
+   "autor": "Kleinman, A.",
+   "anio": 1980,
+   "titulo": "Patients and Healers in the Context of Culture",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Markus, H. R. y Kitayama, S.",
+   "anio": 1991,
+   "titulo": "Culture and the self: Implications for cognition, emotion, and motivation",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Berry, J. W.",
+   "anio": 1997,
+   "titulo": "Immigration, acculturation, and adaptation",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Henrich, J., Heine, S. J. y Norenzayan, A.",
+   "anio": 2010,
+   "titulo": "The weirdest people in the world?",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "American Psychiatric Association",
+   "anio": 2013,
+   "titulo": "Manual diagnóstico y estadístico de los trastornos mentales (DSM-5)",
+   "tipo": "manual"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Qué es cultura para la psicología",
+   "pregunta": "¿Cómo definir la cultura sin reducirla a nacionalidad?",
+   "explicacion": "La cultura incluye significados, prácticas, normas, instituciones y objetos que se aprenden y transforman. Se reproduce en rutinas cotidianas, lenguaje y tecnologías, y está atravesada por clase, región, generación, religión y género. Una persona participa en varias a la vez y puede resistirlas. Se distinguen cultura, etnia, nacionalidad y la idea de raza, que carece de base para dividir a la humanidad en tipos biológicos discretos aunque tenga efectos sociales muy reales.",
+   "contexto": "La antropología de Boas y sus discípulos cuestionó a comienzos del siglo XX las jerarquías culturales evolucionistas. Desde entonces la antropología y la psicología discuten cómo definir y estudiar la cultura.",
+   "conceptos": [
+    [
+     "Práctica cultural",
+     "Actividad compartida y repetida con significado."
+    ],
+    [
+     "Norma",
+     "Expectativa sobre lo apropiado."
+    ],
+    [
+     "Etnia",
+     "Pertenencia basada en ascendencia e historia percibidas como comunes."
+    ],
+    [
+     "Raza como categoría social",
+     "Clasificación construida con consecuencias reales."
+    ]
+   ],
+   "evidencia_favor": "Comparaciones dentro y entre países muestran que prácticas regionales, de clase y religiosas se relacionan con diferencias psicológicas. Además, esas comparaciones ayudan a identificar qué prácticas concretas explican mejor una diferencia observada.",
+   "limites": "La definición es amplia y difícil de operacionalizar; usar país como sustituto confunde economía, historia y clima. Además, las culturas cambian con rapidez y los estudios antiguos pueden describir situaciones ya desaparecidas.",
+   "caso": "Un formulario clasifica a Yuri solo por nacionalidad. En entrevista, su pertenencia rural, su religión y su generación resultan más relevantes. La profesional ajusta sus preguntas y deja de suponer que conoce sus costumbres por el pasaporte.",
+   "practica": "Dibuje su propio mapa de pertenencias con una norma aprendida en cada una y un ejemplo de conflicto entre ellas. Añada qué norma ha cambiado respecto de la generación anterior.",
+   "mito": "Cada país tiene una personalidad y sus habitantes la comparten.",
+   "correccion": "La variación dentro de los países es enorme y el promedio no describe a cada persona.",
+   "autoevaluacion": [
+    [
+     "¿Cultura es lo mismo que nacionalidad?",
+     "No; un país contiene muchas y una cultura puede cruzar fronteras."
+    ],
+    [
+     "¿La raza es irrelevante si es social?",
+     "No; sus efectos sobre oportunidades y salud son reales."
+    ],
+    [
+     "¿Las personas son pasivas ante la cultura?",
+     "No; la interpretan, negocian y cambian."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Universalismo, relativismo y enfoques culturales",
+   "pregunta": "¿Desde dónde se comparan las mentes?",
+   "explicacion": "La psicología transcultural compara grupos para probar la generalidad de procesos; la psicología cultural, con autores como Shweder y Cole, estudia cómo cultura y mente se constituyen mutuamente; las psicologías indígenas parten de problemas y conceptos locales. Se explican las perspectivas emic y etic y el etic impuesto, cuando una categoría local se exporta como universal. Cada enfoque aporta y tiene riesgos: simplificar, aislar o romantizar. Los tres enfoques pueden complementarse con cuidado.",
+   "contexto": "Vygotsky ya subrayó el origen social e histórico de las funciones psicológicas superiores. Su obra inspiró después a buena parte de la psicología cultural contemporánea.",
+   "conceptos": [
+    [
+     "Universalidad",
+     "Proceso presente en toda la especie, con posible variación de expresión."
+    ],
+    [
+     "Relativismo metodológico",
+     "Comprender algo en su contexto antes de juzgarlo."
+    ],
+    [
+     "Etic impuesto",
+     "Aplicar categorías propias como si fueran universales."
+    ],
+    [
+     "Psicología indígena",
+     "Conocimiento desarrollado desde un contexto y sus conceptos."
+    ]
+   ],
+   "evidencia_favor": "Combinar estudios internos y comparativos revela tanto regularidades como supuestos locales que pasaban inadvertidos. Además, el diálogo entre enfoques obliga a justificar cada comparación y a revisar el significado de las categorías antes de medirlas.",
+   "limites": "La clasificación de enfoques es esquemática y las comparaciones arriesgan tratar grupos como variables fijas. Además, algunos estudios mezclan los enfoques sin declarar qué supuestos adoptan, lo que dificulta evaluar sus conclusiones.",
+   "caso": "Keiko investiga «autoestima» y descubre que sus entrevistados hablan de cumplir bien con otros; añade ese concepto antes de comparar. Descubre así que su cuestionario original habría puntuado como baja autoestima una forma distinta de valorarse a uno mismo.",
+   "practica": "Tome un constructo y plantee una pregunta emic y otra etic, indicando cómo se complementan. Explique además qué se perdería si solo se usara una de las dos preguntas en un estudio.",
+   "mito": "Ser relativista obliga a aprobar cualquier práctica.",
+   "correccion": "Comprender el contexto no impide evaluar el daño ni proteger derechos.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el etic impuesto?",
+     "Exportar una categoría como universal sin comprobarlo."
+    ],
+    [
+     "¿Qué estudia la psicología cultural?",
+     "La constitución mutua de cultura y procesos psicológicos."
+    ],
+    [
+     "¿Universal significa idéntico?",
+     "No; puede variar en frecuencia y expresión."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "El problema de las muestras WEIRD",
+   "pregunta": "¿A quién representa la psicología publicada?",
+   "explicacion": "Henrich, Heine y Norenzayan argumentaron en 2010 que gran parte de los datos procede de sociedades occidentales, educadas, industrializadas, ricas y democráticas, a menudo estudiantes, y que en varios dominios estas poblaciones ocupan extremos, no el promedio humano. Arnett había señalado antes la concentración en población estadounidense. Se discute que la etiqueta es gruesa, que hay diversidad dentro y fuera, y que se requiere justificar a qué población se pretende generalizar.",
+   "contexto": "El artículo, publicado en Behavioral and Brain Sciences, se convirtió en referencia de la reforma de las prácticas de muestreo. Desde entonces revistas y financiadores piden con más frecuencia describir bien las muestras.",
+   "conceptos": [
+    [
+     "Generalización",
+     "Extender un resultado más allá de la muestra."
+    ],
+    [
+     "Muestra por conveniencia",
+     "Participantes fáciles de reclutar."
+    ],
+    [
+     "Declaración de límites de generalidad",
+     "Explicitar a quién se espera que se apliquen los hallazgos."
+    ],
+    [
+     "Colaboración multisitio",
+     "Recoger datos coordinados en muchos lugares."
+    ]
+   ],
+   "evidencia_favor": "Juegos económicos, percepción y razonamiento muestran diferencias considerables entre poblaciones que cuestionan supuestos de universalidad. Además, reconocer la diversidad de muestras abre preguntas sobre los mecanismos que producen esas diferencias, como escolaridad, mercados o ecología.",
+   "limites": "No todo fenómeno varía mucho; proyectos multisitio hallan a veces poca diferencia. La dicotomía WEIRD contra no WEIRD también homogeneiza. Además, muchos estudios comparativos usan universitarios también fuera de Occidente.",
+   "caso": "Un artículo concluye cómo «decide el ser humano» con 40 estudiantes de una universidad. Liliana propone reformular el título y el alcance. El cambio no invalida los datos; precisa qué puede afirmarse con ellos y qué queda por probar.",
+   "practica": "Escriba una declaración de límites de generalidad para un estudio ficticio y un plan para ampliar la muestra. Indique además qué variable podría hacer que el efecto no apareciera en otra población distinta.",
+   "mito": "Los procesos básicos son iguales, así que cualquier muestra sirve.",
+   "correccion": "Eso es una hipótesis que debe comprobarse, incluso para procesos que parecen básicos.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa WEIRD?",
+     "Occidentales, educadas, industrializadas, ricas y democráticas."
+    ],
+    [
+     "¿Basta añadir un segundo país?",
+     "No; una comparación de dos grupos confunde muchas variables."
+    ],
+    [
+     "¿Qué debe declarar un estudio?",
+     "Población objetivo, muestra y razones para generalizar."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Yo independiente e interdependiente",
+   "pregunta": "¿Varía la forma de concebirse a sí mismo?",
+   "explicacion": "Markus y Kitayama propusieron que en algunos contextos predomina un yo independiente, definido por atributos internos, y en otros uno interdependiente, definido por relaciones y roles, con consecuencias para cognición, emoción y motivación. La idea fue muy fértil, pero el contraste Oriente-Occidente resultó simplificador. Vignoles y colaboradores mostraron en 2016 varias dimensiones distintas de autoconstrucción y patrones que no encajan en una sola oposición, con América Latina como ejemplo. La idea sigue evaluándose.",
+   "contexto": "El artículo de 1991 se apoyó especialmente en comparaciones entre Japón y Estados Unidos. Ese contraste orientó durante décadas una gran cantidad de estudios comparativos en psicología.",
+   "conceptos": [
+    [
+     "Yo independiente",
+     "Énfasis en autonomía y rasgos propios."
+    ],
+    [
+     "Yo interdependiente",
+     "Énfasis en vínculos y contexto."
+    ],
+    [
+     "Autoconstrucción",
+     "Modo de definirse a sí mismo."
+    ],
+    [
+     "Variación situacional",
+     "La forma activada cambia según el contexto."
+    ]
+   ],
+   "evidencia_favor": "Diversos estudios encuentran diferencias promedio en descripciones de sí y atención a relaciones acordes con la propuesta. Además, la propuesta permitió formular hipótesis contrastables sobre por qué ciertas emociones y motivaciones se expresan de forma distinta.",
+   "limites": "Las escalas tienen problemas de validez, los efectos varían y todas las personas combinan ambas formas. Además, muchos resultados con técnicas de activación experimental han sido difíciles de replicar en muestras nuevas.",
+   "caso": "Haruto se describe como hijo y miembro de un equipo; Emma como creativa. En otra situación, ambos responden de manera distinta. Ninguno encaja por completo en una sola categoría, y eso es lo habitual en las personas reales.",
+   "practica": "Complete diez veces la frase «yo soy» en dos situaciones imaginadas y clasifique rasgos, roles y relaciones. Comente qué cambió entre ambas situaciones y qué permaneció estable.",
+   "mito": "Los occidentales son independientes y los orientales interdependientes.",
+   "correccion": "Es una simplificación: hay varias dimensiones y gran variación interna.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue ambos polos?",
+     "Definirse por atributos propios o por relaciones."
+    ],
+    [
+     "¿Qué mostró el trabajo de 2016?",
+     "Que la autoconstrucción es multidimensional."
+    ],
+    [
+     "¿Puede alguien usar ambas?",
+     "Sí, según contexto y momento."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Dimensiones culturales: individualismo y colectivismo",
+   "pregunta": "¿Sirven las dimensiones para comparar sociedades?",
+   "explicacion": "Hofstede derivó dimensiones como distancia al poder e individualismo a partir de encuestas a empleados de una multinacional. Schwartz propuso orientaciones de valores; Gelfand distinguió culturas estrictas y laxas según la fuerza de las normas. El metaanálisis de Oyserman y colaboradores de 2002 halló que las diferencias de individualismo y colectivismo eran menos consistentes de lo supuesto. Se enseña la falacia ecológica: relaciones entre países no describen necesariamente relaciones entre individuos.",
+   "contexto": "Culture's Consequences, publicado en 1980, popularizó la comparación cuantitativa de culturas nacionales. Su influencia en la gestión internacional ha sido enorme, a menudo sin las cautelas necesarias.",
+   "conceptos": [
+    [
+     "Dimensión cultural",
+     "Eje para comparar valores o normas agregadas."
+    ],
+    [
+     "Falacia ecológica",
+     "Inferir individuos a partir de datos de grupos."
+    ],
+    [
+     "Rigidez normativa",
+     "Fuerza de las normas y tolerancia a desviaciones."
+    ],
+    [
+     "Valores",
+     "Metas deseables que guían juicios."
+    ]
+   ],
+   "evidencia_favor": "Las dimensiones agregadas se asocian con indicadores sociales e históricos y ofrecen hipótesis comparativas. Además, permiten ordenar grandes volúmenes de información comparativa y detectar patrones que merecen estudios más finos en cada lugar.",
+   "limites": "Datos antiguos, muestras no representativas, solapamiento con riqueza y uso estereotipado en capacitación empresarial. Además, la estructura de las dimensiones no siempre se reproduce al analizar individuos en vez de países.",
+   "caso": "Un consultor dice a Ramón que su colega será sumisa por la puntuación de su país. La predicción falla: no puede aplicarse a ella. Conocerla mejor exige observar y preguntar, no consultar una tabla de puntuaciones nacionales sobre su país.",
+   "practica": "Construya un ejemplo numérico donde la relación entre promedios de tres grupos difiera de la relación dentro de cada uno. Explique después qué error cometería quien confundiera ambos niveles de análisis.",
+   "mito": "La puntuación de un país indica cómo es cada ciudadano.",
+   "correccion": "Las puntuaciones son agregados; inferir individuos es falacia ecológica.",
+   "autoevaluacion": [
+    [
+     "¿De dónde salieron los datos de Hofstede?",
+     "De empleados de una empresa multinacional."
+    ],
+    [
+     "¿Qué halló el metaanálisis de 2002?",
+     "Diferencias menos uniformes de lo esperado."
+    ],
+    [
+     "¿Qué distingue culturas estrictas y laxas?",
+     "La fuerza de las normas y la tolerancia a romperlas."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Percepción y cognición en contexto",
+   "pregunta": "¿Influye la experiencia cultural en cómo se ve y razona?",
+   "explicacion": "Segall, Campbell y Herskovits hallaron en los años sesenta que la susceptibilidad a la ilusión de Müller-Lyer variaba entre sociedades, y propusieron el papel de entornos construidos, hipótesis aún discutida. Nisbett describió estilos analítico y holístico, con diferencias de atención a objetos o contexto. Talhelm relacionó agricultura del arroz con pensamiento holístico dentro de China. Algunas de estas diferencias se replican de forma desigual y sus explicaciones causales son debatidas.",
+   "contexto": "Ya la expedición al estrecho de Torres de 1898, con Rivers, comparó capacidades perceptivas entre pueblos. Sus resultados abrieron la pregunta de cuánto moldea la experiencia a la percepción.",
+   "conceptos": [
+    [
+     "Estilo analítico",
+     "Atención centrada en objetos y categorías."
+    ],
+    [
+     "Estilo holístico",
+     "Atención a relaciones y contexto."
+    ],
+    [
+     "Hipótesis del entorno carpintero",
+     "Los ambientes con ángulos rectos moldean la percepción."
+    ],
+    [
+     "Explicación ecológica",
+     "Atribuir diferencias a condiciones de subsistencia."
+    ]
+   ],
+   "evidencia_favor": "Hay diferencias grupales observadas en varias tareas perceptivas y atencionales, compatibles con aprendizaje por experiencia. Además, la relación con entornos y formas de subsistencia ofrece hipótesis que pueden contrastarse dentro de un mismo país, con menos confusiones.",
+   "limites": "Muestras pequeñas, replicaciones mixtas y explicaciones alternativas impiden conclusiones firmes sobre sus causas. Además, el tamaño de algunas diferencias disminuye al usar muestras grandes y procedimientos preregistrados en varios sitios.",
+   "caso": "Al describir una escena de pecera, Mei menciona el entorno y Tom los peces grandes. Con dos personas no puede concluirse nada cultural. Haría falta comparar muchos participantes con las mismas instrucciones, escenas e idioma de prueba.",
+   "practica": "Diseñe una tarea de descripción de imágenes con controles de lengua, escolaridad y familiaridad con los objetos. Indique además qué resultado contradiría la hipótesis que motiva el diseño.",
+   "mito": "Unas culturas razonan lógicamente y otras no.",
+   "correccion": "Las diferencias observadas son de estrategias y familiaridad, no de capacidad lógica jerarquizable.",
+   "autoevaluacion": [
+    [
+     "¿Qué ilusión se comparó clásicamente?",
+     "La de Müller-Lyer."
+    ],
+    [
+     "¿Qué propone la teoría del arroz?",
+     "Que la cooperación exigida por ese cultivo favoreció el pensamiento holístico."
+    ],
+    [
+     "¿Qué controlar en comparaciones cognitivas?",
+     "Escolaridad, lengua, familiaridad y motivación."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Lenguaje, pensamiento y bilingüismo",
+   "pregunta": "¿La lengua determina lo que podemos pensar?",
+   "explicacion": "La versión fuerte de la hipótesis Sapir-Whorf, que la lengua determina el pensamiento, no se sostiene; versiones débiles reciben apoyo: las categorías lingüísticas pueden influir en atención y memoria de color, espacio o número en ciertas tareas. El bilingüismo implica dos sistemas disponibles y contextos de uso. La supuesta ventaja ejecutiva general ha mostrado replicación inconsistente. En consulta, la lengua elegida puede modificar la cercanía emocional y la facilidad de narrar.",
+   "contexto": "Whorf escribió sobre lengua y pensamiento en las décadas de 1930 y 1940, con ejemplos luego muy cuestionados. Sus ideas pasaron a la cultura popular en versiones mucho más fuertes que la evidencia.",
+   "conceptos": [
+    [
+     "Relatividad lingüística",
+     "La lengua influye en ciertos procesos."
+    ],
+    [
+     "Determinismo lingüístico",
+     "La lengua fija lo pensable."
+    ],
+    [
+     "Cambio de código",
+     "Alternar lenguas en una conversación."
+    ],
+    [
+     "Resonancia emocional",
+     "Intensidad afectiva asociada a una lengua."
+    ]
+   ],
+   "evidencia_favor": "Estudios sobre discriminación de colores y orientación espacial muestran efectos del lenguaje en tareas concretas. Además, la forma en que una lengua obliga a marcar ciertos rasgos puede orientar la atención hacia ellos al prepararse para hablar.",
+   "limites": "Los efectos dependen de la tarea y son moderados; la ventaja bilingüe en control ejecutivo es controvertida. Además, comparar lenguas suele comparar a la vez escolaridad, ecología y costumbres distintas.",
+   "caso": "Fátima relata una pérdida en su segunda lengua con distancia y, al cambiar a la materna con intérprete, aparecen detalles afectivos. La terapeuta le ofrece elegir la lengua en cada momento y confirma con el intérprete los matices importantes.",
+   "practica": "Compare cómo dos lenguas o variedades expresan parentesco o emoción y proponga una tarea que pruebe si afecta la memoria. Incluya además cómo descartaría que la diferencia se deba a otras costumbres.",
+   "mito": "Si una lengua no tiene una palabra, sus hablantes no pueden sentirlo.",
+   "correccion": "Pueden experimentar y describir aquello con otras expresiones; la lengua facilita, no encierra.",
+   "autoevaluacion": [
+    [
+     "¿Qué versión tiene apoyo?",
+     "La débil o influencia."
+    ],
+    [
+     "¿Todos los bilingües tienen ventaja ejecutiva?",
+     "No está establecido."
+    ],
+    [
+     "¿Por qué importa la lengua en terapia?",
+     "Afecta comprensión, matiz y expresión emocional."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Emoción: lo compartido y lo aprendido",
+   "pregunta": "¿Son universales las emociones y sus expresiones?",
+   "explicacion": "Ekman y Friesen hallaron reconocimiento por encima del azar de ciertas expresiones en una sociedad de Nueva Guinea; estudios con respuestas libres y otras poblaciones encuentran más variación. Las reglas de exhibición dictan cuándo mostrar. La teoría de la emoción construida de Barrett discute categorías biológicas fijas. Mesquita destaca que las emociones se hacen en las relaciones y valores locales, de modo que enojo o vergüenza pueden tener funciones distintas.",
+   "contexto": "Darwin planteó en 1872 la continuidad de expresiones emocionales, punto de partida de un largo debate. La discusión continúa hoy con métodos que van más allá de las fotografías posadas.",
+   "conceptos": [
+    [
+     "Reglas de exhibición",
+     "Normas sobre expresar u ocultar."
+    ],
+    [
+     "Elección forzada",
+     "Formato que limita las respuestas posibles."
+    ],
+    [
+     "Ajuste cultural emocional",
+     "Semejanza entre las emociones propias y las típicas del entorno."
+    ],
+    [
+     "Ideal afectivo",
+     "Estado emocional valorado."
+    ]
+   ],
+   "evidencia_favor": "Hay cierto reconocimiento transcultural de valencia, activación y algunas expresiones prototípicas. Además, el acuerdo aumenta cuando hay contexto, gestos y situación, que es como las personas interpretan emociones a diario en la vida real.",
+   "limites": "El formato de elección y las fotos posadas inflan la concordancia; no existe lectura infalible del rostro. Además, la mayoría de las comparaciones usa materiales producidos en un solo país y luego exportados a otros contextos.",
+   "caso": "Un profesor interpreta la sonrisa de Linh como burla. Ella la usa al sentirse avergonzada; preguntar evita el malentendido. Acuerdan hablar de cómo cada uno expresa incomodidad y el profesor revisa su primera impresión sobre lo ocurrido.",
+   "practica": "Describa tres reglas de exhibición de su entorno y cómo podrían malinterpretarse en otro. Indique además qué pregunta respetuosa haría antes de interpretar el gesto de otra persona en cada caso.",
+   "mito": "Una sonrisa significa lo mismo en todas partes y situaciones.",
+   "correccion": "Puede expresar alegría, cortesía, vergüenza o tensión según el contexto.",
+   "autoevaluacion": [
+    [
+     "¿Qué limita los estudios clásicos?",
+     "Fotos posadas y opciones cerradas."
+    ],
+    [
+     "¿Qué son reglas de exhibición?",
+     "Normas sobre cómo y cuándo mostrar emociones."
+    ],
+    [
+     "¿Variación implica nada compartido?",
+     "No; hay regularidades junto a diferencias."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Crianza y desarrollo en distintos mundos",
+   "pregunta": "¿Existe una sola forma adecuada de criar?",
+   "explicacion": "Los cuidados varían en sueño, contacto, número de cuidadores, autonomía y participación en tareas. Super y Harkness propusieron el nicho de desarrollo: entornos, costumbres y creencias de cuidadores. Rogoff describió aprendizaje por observación y participación. Las categorías de apego y estilos parentales, desarrolladas en ciertos contextos, requieren cuidado al transferirse. La diversidad no legitima el maltrato: se evalúan seguridad y bienestar infantil junto con el significado local. Conviene observar antes de juzgar lo distinto.",
+   "contexto": "Los estudios de Whiting y colaboradores sobre infancia en varias culturas inauguraron comparaciones sistemáticas a mediados del siglo XX. Trabajos posteriores mostraron que el aprendizaje infantil se organiza de maneras muy distintas.",
+   "conceptos": [
+    [
+     "Nicho de desarrollo",
+     "Entorno físico y social, prácticas y creencias de cuidado."
+    ],
+    [
+     "Cuidado alomaterno",
+     "Participación de otros además de la madre."
+    ],
+    [
+     "Participación guiada",
+     "Aprender haciendo junto a otros."
+    ],
+    [
+     "Etnoteoría parental",
+     "Creencias de cuidadores sobre el desarrollo."
+    ]
+   ],
+   "evidencia_favor": "La observación en muchos contextos muestra diversas vías hacia un desarrollo competente. Además, esta diversidad amplía las opciones que se pueden ofrecer a las familias y evita presentar una costumbre local como requisito universal del desarrollo sano.",
+   "limites": "Separar cultura de pobreza, escolaridad y salud es difícil, y la evidencia de algunas regiones es escasa. Además, gran parte de las teorías del desarrollo se construyó con familias urbanas de pocos países.",
+   "caso": "Una enfermera alarma a la familia de Sami porque duerme con su abuela. Se informa sobre sueño seguro sin juzgar el arreglo familiar. La familia participa en decidir cómo adaptar su costumbre para que sea segura y conserve su sentido afectivo.",
+   "practica": "Compare dos prácticas de cuidado ficticias: propósito, supuestos, riesgos y preguntas que haría antes de opinar. Indique también qué señales de daño exigirían actuar con independencia del significado que la familia atribuya a la práctica.",
+   "mito": "Un niño necesita un único cuidador principal para desarrollarse bien.",
+   "correccion": "Muchos niños se desarrollan bien con varios cuidadores estables y sensibles.",
+   "autoevaluacion": [
+    [
+     "¿Qué compone el nicho de desarrollo?",
+     "Entornos, costumbres y psicología de los cuidadores."
+    ],
+    [
+     "¿Es toda práctica tradicional segura?",
+     "No; se valora el daño con respeto al contexto."
+    ],
+    [
+     "¿Qué aporta Rogoff?",
+     "El aprendizaje mediante participación en actividades compartidas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Moral, religión y cooperación",
+   "pregunta": "¿Cómo varían los juicios sobre lo correcto?",
+   "explicacion": "Shweder distinguió éticas de autonomía, comunidad y divinidad. La teoría de los fundamentos morales de Haidt propone intuiciones como cuidado, justicia, lealtad, autoridad y pureza, con debates sobre su medida y número. Los juegos del ultimátum en sociedades de pequeña escala mostraron variación de ofertas relacionada con integración de mercados y cooperación cotidiana. La religión y la espiritualidad son recursos, marcos de sentido y, a veces, fuentes de conflicto. La variación convive con preocupaciones que son compartidas.",
+   "contexto": "Kohlberg propuso estadios universales de razonamiento moral, criticados por Gilligan y por investigadores culturales. Desde entonces se discute cuánto de la moralidad es razonamiento y cuánto intuición aprendida.",
+   "conceptos": [
+    [
+     "Fundamentos morales",
+     "Intuiciones propuestas como base de juicios."
+    ],
+    [
+     "Juego del ultimátum",
+     "Una persona propone un reparto que otra acepta o rechaza."
+    ],
+    [
+     "Norma de equidad",
+     "Expectativa sobre repartos justos."
+    ],
+    [
+     "Afrontamiento religioso",
+     "Uso de creencias y prácticas ante el estrés."
+    ]
+   ],
+   "evidencia_favor": "Estudios comparativos muestran preocupación extendida por equidad y cuidado junto con amplias diferencias en su aplicación. Además, explicitar los principios en juego ayuda a transformar un choque de acusaciones en una conversación sobre prioridades y daños concretos.",
+   "limites": "La estructura de los fundamentos morales no es invariante en todas partes y los juegos capturan situaciones artificiales. Además, muchas comparaciones usan dilemas poco familiares para los participantes de ciertos lugares.",
+   "caso": "Dos vecinos discuten un reparto de herencia: uno prioriza mérito y otro obligación con el hermano mayor. Explicitan sus principios antes de negociar. Descubren que ambos quieren un trato justo y que difieren en qué cuenta como justo en su familia.",
+   "practica": "Analice un dilema cotidiano desde las tres éticas de Shweder sin declarar de antemano una superior. Señale además qué daños concretos seguirían siendo inaceptables bajo cualquiera de las tres perspectivas propuestas.",
+   "mito": "Quien juzga distinto carece de moral.",
+   "correccion": "A menudo pondera principios diferentes, lo que no impide discutir daños.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son las tres éticas?",
+     "Autonomía, comunidad y divinidad."
+    ],
+    [
+     "¿Qué mostraron los juegos comparativos?",
+     "Variación ligada a instituciones y modos de vida."
+    ],
+    [
+     "¿Religión siempre protege la salud mental?",
+     "No; puede apoyar o generar culpa y conflicto."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Culturas y expresiones del sufrimiento",
+   "pregunta": "¿Se manifiesta el malestar de igual forma?",
+   "explicacion": "Kleinman diferenció enfermedad como experiencia y enfermedad como categoría biomédica, y propuso explorar modelos explicativos: causa, curso, temor y tratamiento esperado. El DSM-5 habla de conceptos culturales del malestar: síndromes, modismos y explicaciones, como ataque de nervios. Algunos trastornos aparecen ampliamente, con expresión y pronóstico influidos por el contexto; las categorías occidentales también son culturales. Se evitan los exotismos y la atribución automática a la cultura de síntomas que requieren examen.",
+   "contexto": "La antropología médica de las décadas de 1970 y 1980 cuestionó la aplicación acrítica de categorías psiquiátricas. Desde entonces se reconoce que preguntar el significado mejora la comprensión clínica.",
+   "conceptos": [
+    [
+     "Modelo explicativo",
+     "Ideas de la persona sobre su problema."
+    ],
+    [
+     "Síndrome cultural",
+     "Conjunto de síntomas reconocido en un contexto."
+    ],
+    [
+     "Somatización",
+     "Malestar expresado principalmente por el cuerpo."
+    ],
+    [
+     "Ensombrecimiento cultural",
+     "Atribuir a la cultura lo que es un problema clínico."
+    ]
+   ],
+   "evidencia_favor": "Estudios etnográficos y epidemiológicos documentan variaciones de expresión y búsqueda de ayuda entre contextos. Además, conocer esas expresiones permite detectar sufrimiento que un cuestionario con lenguaje ajeno podría pasar por alto, y favorece que la persona se sienta escuchada.",
+   "limites": "La comparación de prevalencias depende de instrumentos no siempre equivalentes y las etiquetas culturales pueden estereotipar. Además, los manuales recogen solo una parte pequeña y simplificada de la diversidad existente en el mundo.",
+   "caso": "Lucho habla de «susto» tras un accidente. El profesional explora qué significa para él, sus síntomas y la ayuda que ya recibe. Acuerdan un plan que respeta esa ayuda y añade evaluación de los síntomas que persisten tras el accidente.",
+   "practica": "Redacte ocho preguntas abiertas para conocer el modelo explicativo de una persona, sin sugerir respuestas. Ensáyelas con un compañero y reescriba las que orienten la respuesta o usen términos técnicos que puedan confundir.",
+   "mito": "Los trastornos mentales son solo inventos occidentales.",
+   "correccion": "El sufrimiento grave existe en muchos contextos; varían su comprensión, expresión y manejo.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un modismo de malestar?",
+     "Una forma compartida de comunicar sufrimiento."
+    ],
+    [
+     "¿Qué diferencia planteó Kleinman?",
+     "La experiencia vivida frente a la categoría biomédica."
+    ],
+    [
+     "¿La somatización es exclusiva de algunos pueblos?",
+     "No; es frecuente en todas partes."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Medir entre culturas: equivalencia y sesgo",
+   "pregunta": "¿Cuándo pueden compararse puntuaciones?",
+   "explicacion": "Van de Vijver y Leung distinguieron sesgo de constructo, de método y de ítem. La adaptación requiere más que traducción y retrotraducción: comité experto, entrevistas cognitivas y pruebas empíricas. La invariancia se examina por niveles, configural, métrica y escalar, con análisis factorial o funcionamiento diferencial de ítems. Sin invariancia escalar, comparar medias es cuestionable. Los estilos de respuesta, como usar extremos, y el grupo de referencia también distorsionan. La equivalencia se demuestra, nunca se presume de antemano.",
+   "contexto": "La Comisión Internacional de Tests publicó directrices para la adaptación de instrumentos, revisadas en la década de 2010. Su aplicación se volvió central al multiplicarse las comparaciones internacionales con un mismo cuestionario.",
+   "conceptos": [
+    [
+     "Sesgo de constructo",
+     "El concepto no es equivalente entre grupos."
+    ],
+    [
+     "Sesgo de método",
+     "La forma de aplicar o responder genera diferencias."
+    ],
+    [
+     "Funcionamiento diferencial del ítem",
+     "A igual nivel del rasgo, grupos responden distinto."
+    ],
+    [
+     "Efecto del grupo de referencia",
+     "Cada persona se compara con su entorno."
+    ]
+   ],
+   "evidencia_favor": "Los análisis de invariancia detectan ítems problemáticos y evitan conclusiones falsas sobre diferencias de medias. Además, anclar las respuestas con situaciones descritas puede ayudar a corregir diferencias en el uso de las escalas entre grupos distintos.",
+   "limites": "La invariancia estadística no garantiza equivalencia de significado y requiere muestras amplias. Además, la invariancia completa rara vez se cumple y las soluciones parciales implican decisiones discutibles que deben informarse con transparencia.",
+   "caso": "Un ítem sobre «sentirse azul» se traduce literalmente y nadie lo asocia con tristeza; las entrevistas cognitivas lo revelan. El equipo reemplaza la metáfora por una expresión comprensible y vuelve a probar el ítem con nuevas personas antes de aplicarlo.",
+   "practica": "Identifique sesgos en cinco ítems ficticios inventados por usted y proponga alternativas justificadas. Explique además qué tipo de sesgo representa cada ítem y con qué procedimiento empírico lo comprobaría en una muestra suficiente.",
+   "mito": "Una buena retrotraducción prueba que el test es equivalente.",
+   "correccion": "Puede conservar palabras sin conservar significado ni propiedades de medida.",
+   "autoevaluacion": [
+    [
+     "¿Qué permite la invariancia escalar?",
+     "Comparar medias con mayor fundamento."
+    ],
+    [
+     "¿Qué es funcionamiento diferencial?",
+     "Que un ítem opere distinto a igual nivel del rasgo."
+    ],
+    [
+     "¿Usar normas extranjeras es válido?",
+     "No sin evidencia para la población evaluada."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Migración y aculturación",
+   "pregunta": "¿Cómo se adapta una persona entre culturas?",
+   "explicacion": "Berry distinguió integración, asimilación, separación y marginalización según mantener la cultura de origen y participar en la receptora. La integración suele asociarse con mejor adaptación, pero el modelo se discute porque las estrategias varían por ámbito y no dependen solo de la voluntad. Se diferencian adaptación psicológica y sociocultural. La paradoja del inmigrante, mejores indicadores de salud en algunos grupos recién llegados, no es universal. Las políticas y la discriminación condicionan el proceso.",
+   "contexto": "Redfield, Linton y Herskovits definieron la aculturación en 1936 como cambios por contacto continuado entre grupos. La definición sigue vigente y hoy se amplía a contactos a distancia y digitales.",
+   "conceptos": [
+    [
+     "Integración",
+     "Mantener herencia y participar en la sociedad receptora."
+    ],
+    [
+     "Estrés aculturativo",
+     "Tensión asociada a la adaptación."
+    ],
+    [
+     "Brecha de aculturación",
+     "Ritmos distintos dentro de una familia."
+    ],
+    [
+     "Contexto de recepción",
+     "Leyes y actitudes del lugar de llegada."
+    ]
+   ],
+   "evidencia_favor": "Un metaanálisis de Nguyen y Benet-Martínez de 2013 asoció el biculturalismo con mejor ajuste. Además, poder participar en ambos mundos abre más redes de apoyo, información y oportunidades, especialmente cuando el entorno receptor lo permite y valora.",
+   "limites": "La asociación no prueba causalidad y las cuatro categorías simplifican trayectorias cambiantes. Además, los instrumentos miden la aculturación de formas muy distintas, lo que complica comparar estudios y acumular conclusiones firmes.",
+   "caso": "En casa de Daniela hija, el idioma nuevo domina; su madre se siente excluida. Acuerdan espacios para ambas lenguas. La conversación reconoce que ambas pertenencias tienen valor y que ninguna tiene que renunciar a la suya para convivir.",
+   "practica": "Describa la aculturación de una persona ficticia en trabajo, familia y amistades, y qué barreras externas influyen. Añada además qué cambiaría si la sociedad receptora ofreciera cursos de idioma, reconocimiento de títulos y protección frente a la discriminación.",
+   "mito": "Para adaptarse bien hay que abandonar la cultura de origen.",
+   "correccion": "Con frecuencia participar en ambas se asocia con buen ajuste.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son las cuatro estrategias?",
+     "Integración, asimilación, separación y marginalización."
+    ],
+    [
+     "¿Todo depende de la elección del migrante?",
+     "No; la sociedad receptora limita opciones."
+    ],
+    [
+     "¿Qué es la brecha de aculturación?",
+     "Diferencias de ritmo entre miembros, a menudo generacionales."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Refugio, desplazamiento y salud mental",
+   "pregunta": "¿Qué necesitan quienes huyen de la violencia o el desastre?",
+   "explicacion": "Las personas refugiadas pueden afrontar adversidades antes, durante y después del desplazamiento. Las tasas de estrés postraumático y depresión suelen ser mayores, aunque varían mucho y muchas no presentan trastorno. Las dificultades posteriores, incertidumbre legal, separación, pobreza y aislamiento, pesan de forma importante, como sintetizaron Porter y Haslam. La guía del IASC propone una pirámide: seguridad y servicios básicos, apoyo comunitario, apoyo focalizado y atención especializada. Las necesidades cambian con el tiempo y el lugar.",
+   "contexto": "La Convención sobre el Estatuto de los Refugiados de 1951 define la protección internacional básica. El derecho internacional y la salud mental humanitaria se han desarrollado desde entonces de forma conectada.",
+   "conceptos": [
+    [
+     "Refugiado",
+     "Persona protegida por temor fundado a persecución u otras causas reconocidas."
+    ],
+    [
+     "Estresores posmigratorios",
+     "Dificultades en el lugar de acogida."
+    ],
+    [
+     "Pirámide de intervención",
+     "Niveles complementarios de apoyo."
+    ],
+    [
+     "No devolución",
+     "Prohibición de retornar a alguien a un peligro grave."
+    ]
+   ],
+   "evidencia_favor": "Intervenciones como terapias centradas en el trauma y apoyos breves por no especialistas formados muestran beneficios en varios ensayos. Además, restablecer rutinas, escuela, trabajo y reunificación familiar apoya la recuperación de muchas personas sin necesidad de tratamiento especializado.",
+   "limites": "Los resultados dependen del contexto y no bastan cuando persisten amenazas y precariedad. Además, la mayoría de las personas desplazadas vive en países con pocos recursos, donde se ha investigado mucho menos.",
+   "caso": "Yasmín espera resolución de asilo y no duerme. Antes de procesar recuerdos, se atienden seguridad, orientación legal, vínculo comunitario y sueño. También se ofrece evaluación especializada si aparecen señales de riesgo o si el malestar no cede con el tiempo.",
+   "practica": "Ubique diez necesidades de un grupo ficticio en los niveles de la pirámide y asigne responsables. Señale además qué necesidad atendería primero y por qué, consultando a las personas del grupo sobre sus prioridades.",
+   "mito": "Todo refugiado está traumatizado y necesita terapia.",
+   "correccion": "Las respuestas son diversas y muchas necesidades son de seguridad, derechos y comunidad.",
+   "autoevaluacion": [
+    [
+     "¿Por qué importan los estresores posteriores?",
+     "Influyen fuertemente en la salud mental y pueden modificarse."
+    ],
+    [
+     "¿Qué hay en la base de la pirámide?",
+     "Seguridad y servicios básicos dignos."
+    ],
+    [
+     "¿Pueden ayudar no especialistas?",
+     "Sí, con formación y supervisión, en intervenciones definidas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Pueblos indígenas y conocimientos propios",
+   "pregunta": "¿Cómo investigar y apoyar sin repetir el colonialismo?",
+   "explicacion": "La historia de despojo, asimilación forzada y racismo se relaciona con desigualdades actuales; se habla de trauma histórico, concepto útil pero debatido en su medición. Las nociones de bienestar pueden integrar territorio, comunidad, lengua y espiritualidad. Chandler y Lalonde asociaron continuidad cultural y autogobierno con menores tasas de suicidio juvenil entre comunidades de Columbia Británica. La investigación ética exige consentimiento colectivo además del individual, soberanía sobre datos, beneficios compartidos y devolución.",
+   "contexto": "La Declaración de las Naciones Unidas sobre los derechos de los pueblos indígenas se adoptó en 2007. Su adopción reforzó las demandas de autodeterminación y consulta previa en la investigación.",
+   "conceptos": [
+    [
+     "Trauma histórico",
+     "Daño colectivo acumulado entre generaciones."
+    ],
+    [
+     "Continuidad cultural",
+     "Posibilidad de sostener identidad e instituciones."
+    ],
+    [
+     "Soberanía de datos",
+     "Control comunitario sobre su información."
+    ],
+    [
+     "Investigación participativa",
+     "La comunidad codirige preguntas y usos."
+    ]
+   ],
+   "evidencia_favor": "Trabajos comunitarios sugieren que autodeterminación y fortalecimiento cultural se asocian con mejores resultados. Además, los proyectos diseñados con autoridades y organizaciones propias tienen más probabilidades de responder a prioridades reales y de sostenerse en el tiempo.",
+   "limites": "Gran parte es correlacional, los pueblos son muy diversos y no deben presentarse como definidos por el daño. Además, los registros oficiales a menudo identifican mal la pertenencia, lo que distorsiona cualquier estimación de desigualdades.",
+   "caso": "Un investigador llega con su cuestionario listo. La comunidad de Ayelén pide decidir las preguntas y quién guardará los datos. El investigador acepta rediseñar el estudio, compartir la autoría y devolver los resultados en un formato útil para la comunidad.",
+   "practica": "Redacte un acuerdo de colaboración con propiedad de datos, beneficios, vocerías y derecho a detener el estudio. Indique además cómo se resolverían los desacuerdos sobre la publicación de resultados sensibles para la comunidad.",
+   "mito": "Las comunidades indígenas son iguales y están ancladas al pasado.",
+   "correccion": "Son diversas, contemporáneas y cambiantes.",
+   "autoevaluacion": [
+    [
+     "¿Basta el consentimiento individual?",
+     "No cuando hay intereses colectivos y autoridades propias."
+    ],
+    [
+     "¿Qué asociaron Chandler y Lalonde?",
+     "Continuidad cultural con menor suicidio juvenil entre comunidades."
+    ],
+    [
+     "¿Qué riesgo tiene el concepto de trauma histórico?",
+     "Reducir la identidad al daño o desatender causas presentes."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Racismo, prejuicio y salud",
+   "pregunta": "¿Cómo afecta la discriminación a quienes la viven?",
+   "explicacion": "El racismo opera en lo interpersonal, institucional e interiorizado. Metaanálisis como el de Paradies y colaboradores de 2015 asocian experiencias de racismo con peor salud mental y, en menor medida, física. Los profesionales pueden reproducir sesgos en diagnóstico y trato. El concepto de microagresión describe ofensas sutiles, con debates sobre definición y medición. Las pruebas implícitas no sirven para diagnosticar individuos y cambiar sus puntuaciones no garantiza cambiar conductas. Todo sesgo exige revisión continua.",
+   "contexto": "Los estudios de Kenneth y Mamie Clark en los años cuarenta documentaron efectos de la segregación en niños. Sus resultados fueron citados en el fallo que declaró inconstitucional la segregación escolar estadounidense.",
+   "conceptos": [
+    [
+     "Racismo estructural",
+     "Desigualdad producida por sistemas e instituciones."
+    ],
+    [
+     "Discriminación percibida",
+     "Experiencia de trato injusto."
+    ],
+    [
+     "Sesgo implícito",
+     "Asociaciones que pueden influir sin reflexión."
+    ],
+    [
+     "Microagresión",
+     "Ofensa sutil y reiterada hacia un grupo."
+    ]
+   ],
+   "evidencia_favor": "La asociación entre discriminación y malestar es consistente en muchos estudios y poblaciones. Además, reconocer estas experiencias en la atención evita atribuir a un problema individual lo que responde a un trato injusto reiterado y verificable.",
+   "limites": "Causalidad y mecanismos son difíciles de aislar; las capacitaciones breves contra sesgos muestran efectos limitados. Además, las medidas de discriminación percibida varían mucho entre estudios, y la mayor parte de los datos proviene de pocos países.",
+   "caso": "A Kevin lo siguen en una tienda con frecuencia. Su terapeuta no lo reinterpreta como distorsión y explora impacto, apoyo y opciones. Acuerdan también cómo cuidarse del desgaste y en qué casos presentar un reclamo formal ante la tienda o una autoridad.",
+   "practica": "Analice un procedimiento de admisión ficticio e identifique dónde puede producir desigualdad aunque nadie tenga mala intención. Proponga además un indicador para comprobar si el cambio de procedimiento reduce la desigualdad sin crear otra nueva en su lugar.",
+   "mito": "Sin intención de discriminar no hay racismo.",
+   "correccion": "Normas e instituciones pueden producir desventajas sin intención individual.",
+   "autoevaluacion": [
+    [
+     "¿Qué niveles se distinguen?",
+     "Estructural, interpersonal e interiorizado."
+    ],
+    [
+     "¿Sirve un test implícito para etiquetar a alguien?",
+     "No."
+    ],
+    [
+     "¿Qué hacer ante un relato de discriminación?",
+     "Escuchar, validar la experiencia y explorar consecuencias y recursos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Competencia cultural y humildad en la atención",
+   "pregunta": "¿Qué prácticas mejoran la atención intercultural?",
+   "explicacion": "Sue y colaboradores describieron conciencia de los propios supuestos, conocimientos y habilidades. Tervalon y Murray-García propusieron en 1998 la humildad cultural, con autocrítica continua y atención al poder. La entrevista de formulación cultural del DSM-5 explora definición del problema, contexto, apoyos y expectativas. Los intérpretes profesionales superan a familiares. Las adaptaciones culturales de intervenciones muestran beneficios en metaanálisis, aunque varía qué se adapta y contra qué se compara. Ningún enfoque sustituye la escucha.",
+   "contexto": "La formación en competencia multicultural se desarrolló desde los años setenta y ochenta en consejería psicológica. Hoy se discute pasar de la competencia como logro a una práctica permanente de aprendizaje.",
+   "conceptos": [
+    [
+     "Formulación cultural",
+     "Integración del contexto en la comprensión clínica."
+    ],
+    [
+     "Intérprete profesional",
+     "Mediador formado y sujeto a confidencialidad."
+    ],
+    [
+     "Adaptación cultural",
+     "Ajuste de una intervención conservando componentes esenciales."
+    ],
+    [
+     "Autorreflexión",
+     "Examen de los propios supuestos."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis encuentran ventajas de intervenciones adaptadas, en particular con ajustes de lengua y significado. Además, explicar la confidencialidad y el papel de cada participante al comenzar facilita que la persona hable con mayor confianza y corrija malentendidos.",
+   "limites": "La competencia cultural se define de muchas formas y su formación rara vez demuestra mejores resultados de pacientes. Además, el tiempo y el presupuesto de los servicios limitan a menudo el acceso real a intérpretes formados.",
+   "caso": "Antes de la sesión, Belén acuerda con la intérprete traducir en primera persona, conservar expresiones dudosas y señalar matices. Al terminar revisan juntas qué expresiones fueron difíciles y cómo prepararlas para el próximo encuentro con la paciente.",
+   "practica": "Haga un juego de roles ficticio de diez minutos con preguntas de formulación cultural y anote supuestos detectados. Comparta las observaciones con su compañero y acuerden dos cambios concretos para repetir el ejercicio de nuevo.",
+   "mito": "Ser competente es conocer las costumbres de cada país.",
+   "correccion": "Ningún listado sustituye preguntar a la persona y revisar los propios supuestos.",
+   "autoevaluacion": [
+    [
+     "¿Por qué no usar hijos como intérpretes?",
+     "Compromete exactitud, confidencialidad y los carga con un rol inadecuado."
+    ],
+    [
+     "¿Qué añade la humildad cultural?",
+     "Autocrítica permanente y atención al poder."
+    ],
+    [
+     "¿Adaptar es cambiar todo?",
+     "No; se ajusta preservando lo que sostiene la eficacia."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Laboratorio de adaptación de un instrumento",
+   "pregunta": "¿Cómo adaptar con rigor y participación?",
+   "explicacion": "Se trabaja con un cuestionario ficticio de apoyo social, sin reproducir pruebas protegidas. El proceso comprueba relevancia del constructo, permisos de autor, traducciones independientes, reconciliación, comité, entrevistas cognitivas, piloto y plan de análisis de estructura, fiabilidad, validez e invariancia. Cada decisión queda documentada. Se involucra a la población desde el inicio y se acuerda cómo se informarán resultados y límites de uso, evitando decisiones individuales antes de validar. Cada paso queda registrado.",
+   "contexto": "Las directrices internacionales recomiendan adaptar en lugar de traducir literalmente y documentar evidencia para cada uso. Estas pautas buscan evitar errores graves observados en el uso apresurado de pruebas traducidas.",
+   "conceptos": [
+    [
+     "Traducción independiente",
+     "Dos versiones hechas por separado para detectar problemas."
+    ],
+    [
+     "Entrevista cognitiva",
+     "Explorar cómo se entiende cada ítem."
+    ],
+    [
+     "Estudio piloto",
+     "Prueba inicial de procedimiento y materiales."
+    ],
+    [
+     "Trazabilidad",
+     "Registro de cambios y motivos."
+    ]
+   ],
+   "evidencia_favor": "Los comités multidisciplinarios y las entrevistas cognitivas detectan errores de comprensión antes de recoger datos a gran escala. Además, involucrar a la población desde el inicio mejora la pertinencia del contenido y la aceptación del instrumento entre quienes lo responderán.",
+   "limites": "Una muestra cualitativa pequeña no establece propiedades psicométricas; se necesita un estudio empírico posterior. Además, los plazos y costos del proceso suelen llevar a omitir pasos, con consecuencias sobre las interpretaciones.",
+   "caso": "En el piloto ficticio de Simón, «vecino» excluye a familiares cercanos que sí apoyan; se revisa el constructo, no solo la palabra. El equipo vuelve a definir qué entiende por apoyo y prueba la nueva redacción con otros perfiles antes de continuar.",
+   "practica": "Complete el laboratorio de la parte y entregue la tabla de cambios con al menos seis decisiones razonadas. Incluya además el plan para informar los resultados a quienes participaron en la adaptación.",
+   "mito": "Un traductor bilingüe basta para adaptar un test.",
+   "correccion": "Se requieren conocimiento del constructo, del contexto y evidencia empírica.",
+   "autoevaluacion": [
+    [
+     "¿Qué revisar antes de traducir?",
+     "Permisos y si el constructo es relevante."
+    ],
+    [
+     "¿Qué aporta la entrevista cognitiva?",
+     "Muestra interpretaciones no previstas."
+    ],
+    [
+     "¿Cuándo usarlo para decidir sobre personas?",
+     "Solo tras reunir evidencia de validez para ese uso."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada: formulación cultural de un caso",
+   "pregunta": "¿Cómo formular sin estereotipar ni ignorar el contexto?",
+   "explicacion": "Se analiza un adulto ficticio que migró y consulta por insomnio y conflictos familiares. La respuesta debe recoger su definición del problema, modelo explicativo, identidades relevantes, estresores, apoyos, lengua y expectativas; considerar explicaciones médicas y clínicas; distinguir hechos de inferencias; decidir sobre intérprete e instrumentos, y proponer un plan negociado. Debe señalar hipótesis que la persona puede corregir y situaciones de riesgo que se atienden con independencia de las costumbres.",
+   "contexto": "La formulación de caso integra teoría y datos; la dimensión cultural es parte de ella, no un apéndice. La tradición clínica y la antropología médica aportan hoy herramientas para hacerlo con método.",
+   "conceptos": [
+    [
+     "Hipótesis revisable",
+     "Explicación provisional sometida a contraste."
+    ],
+    [
+     "Negociación del plan",
+     "Acordar objetivos y medios."
+    ],
+    [
+     "Riesgo",
+     "Posibilidad de daño que exige protección."
+    ],
+    [
+     "Red de apoyo",
+     "Personas y grupos que sostienen."
+    ]
+   ],
+   "evidencia_favor": "Preguntar de forma estructurada por el contexto ayuda a obtener información relevante y a mejorar el entendimiento mutuo. Además, compartir la formulación permite corregir errores, acordar prioridades y que la persona reconozca su propia experiencia en el plan propuesto.",
+   "limites": "La entrevista no garantiza diagnóstico más exacto ni mejores resultados por sí sola. Además, el resultado depende de la habilidad de quien entrevista y del tiempo disponible en cada servicio.",
+   "caso": "Osvaldo explica su insomnio por «fallar como proveedor». El plan incluye sueño, trámites laborales y una conversación familiar que él elige. También acuerdan revisar en unas semanas si la explicación sigue pareciéndole acertada y qué convendría cambiar del plan.",
+   "practica": "Redacte una formulación de 500 palabras separando datos, hipótesis y preguntas pendientes, con un plan compartido. Incluya además qué señales obligarían a actuar con urgencia y a quién recurriría en ese caso concreto.",
+   "mito": "Conociendo su origen ya se sabe qué le pasa.",
+   "correccion": "El origen sugiere preguntas, no respuestas.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue dato de inferencia?",
+     "El dato fue observado o dicho; la inferencia es una interpretación."
+    ],
+    [
+     "¿Las costumbres anulan la evaluación de riesgo?",
+     "No."
+    ],
+    [
+     "¿Cómo validar la formulación?",
+     "Compartirla y revisarla con la persona."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: universalidad humilde y contextos diversos",
+   "pregunta": "¿Cómo construir una psicología que valga para más personas?",
+   "explicacion": "La síntesis propone tratar la generalidad como hipótesis, diversificar muestras y autores, medir con equivalencia, especificar qué aspecto cultural explicaría una diferencia y probarlo. En la práctica, combinar conocimiento general con escucha particular, revisar el propio punto de vista y actuar sobre barreras institucionales. Se evita tanto exportar normas sin examen como convertir la cultura en explicación total. La colaboración equitativa mejora preguntas, métodos e interpretación. Así se construye conocimiento más amplio.",
+   "contexto": "Consorcios multinacionales recientes intentan replicar y ampliar hallazgos con equipos de muchos países. Estos esfuerzos responden a las críticas sobre muestras estrechas y a la crisis de replicación reciente en la disciplina.",
+   "conceptos": [
+    [
+     "Desempaquetar la cultura",
+     "Identificar variables concretas que explican diferencias."
+    ],
+    [
+     "Colaboración equitativa",
+     "Compartir decisiones, autoría y recursos."
+    ],
+    [
+     "Validez ecológica",
+     "Correspondencia con la vida real."
+    ],
+    [
+     "Pluralidad",
+     "Coexistencia de marcos y experiencias."
+    ]
+   ],
+   "evidencia_favor": "Los proyectos multisitio permiten estimar cuánto varía un efecto y evitan depender de una sola población. Además, especificar mecanismos convierte diferencias descriptivas en hipótesis que pueden fallar y, por tanto, en conocimiento que se acumula con el tiempo.",
+   "limites": "Aún dominan instituciones y lenguas de pocos países, y añadir sitios no asegura participación real. Además, los incentivos académicos premian publicar rápido, lo que dificulta construir colaboraciones largas y equitativas.",
+   "caso": "Un consorcio ficticio invita a Zuri solo a recoger datos. Ella negocia participar en diseño e interpretación. Consigue que las preguntas cambien, que se validen las medidas en su contexto y que su equipo firme como coautor de los resultados.",
+   "practica": "Reescriba un proyecto ficticio para diversificar preguntas, muestra, medidas y autoría, con límites declarados. Explique además qué conclusión dejaría de poder sostenerse y cuál ganaría respaldo si el efecto variara entre los sitios estudiados.",
+   "mito": "Una buena teoría no necesita considerar el contexto.",
+   "correccion": "Debe especificar sus condiciones de aplicación y ponerse a prueba en ellas.",
+   "autoevaluacion": [
+    [
+     "¿Qué es desempaquetar la cultura?",
+     "Sustituir la etiqueta por mecanismos concretos medibles."
+    ],
+    [
+     "¿Qué hace equitativa una colaboración?",
+     "Decisiones, crédito y recursos compartidos."
+    ],
+    [
+     "¿Cuál es la actitud recomendada ante la universalidad?",
+     "Tratarla como hipótesis a comprobar."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

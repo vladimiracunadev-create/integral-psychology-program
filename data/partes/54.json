@@ -1,0 +1,1032 @@
+{
+ "parte": 54,
+ "nombre": "Conducta colectiva",
+ "objetivo": "Explicar masas, rumores, movimientos, propaganda, polarización, grupos de alta exigencia y coerción con evidencia actual, para comprender, prevenir daños y apoyar, nunca para manipular.",
+ "de_que_trata": [
+  "Las personas actúan de forma distinta cuando se perciben parte de una multitud, un movimiento o un grupo cerrado, pero eso no significa que pierdan la razón. Esta parte contrasta las viejas teorías de la mente de masas con modelos que muestran cómo la identidad compartida y las normas guían la conducta colectiva. Se revisan protestas, disturbios, evacuaciones, rumores y difusión de conductas, corrigiendo mitos populares sobre pánico y contagio irracional.",
+  "El segundo bloque estudia la persuasión a gran escala: propaganda, desinformación, repetición, cámaras de eco, algoritmos y polarización, distinguiendo desacuerdo ideológico de hostilidad afectiva. Se examinan intervenciones como la corrección, los avisos de exactitud y la inoculación psicológica, con sus efectos acotados. La intención es desarrollar defensas y criterio. Las técnicas de influencia se describen para reconocerlas, sin ofrecer manuales para aplicarlas sobre otras personas.",
+  "El tercer bloque aborda la coerción: sectas o grupos de alto control, radicalización violenta, abuso de autoridad y violencia colectiva. Se discute por qué la expresión lavado de cerebro es problemática, qué dinámicas limitan la autonomía y cómo apoyar a quien sale de un grupo. El laboratorio analiza un rumor ficticio, la evaluación aplica los criterios a un grupo preocupante y la síntesis integra libertad de creencia, protección de derechos y responsabilidad."
+ ],
+ "por_que_aqui": "Se apoya en psicología social, cognición, emoción, comunitaria, cibersicología y cultura. Prepara el estudio de problemas sociales, ética profesional y pensamiento crítico frente a pseudociencias. Entrega además herramientas para informar, moderar espacios, acompañar familias y reconocer riesgos sin estigmatizar a ningún colectivo ni creencia.",
+ "antes_de_empezar": "Repase conformidad, obediencia, identidad social y sesgos de razonamiento. Trate los ejemplos políticos o religiosos con simetría: se analizan conductas y daños verificables, no la legitimidad de sostener una creencia. Separe siempre lo que se observó de lo que se supone.",
+ "debate_central": "¿La pertenencia a un colectivo anula el juicio individual o lo reorienta? La tradición de Le Bon habló de contagio e irracionalidad; los enfoques de identidad social muestran acciones selectivas y ligadas a normas. Un debate paralelo enfrenta el modelo de manipulación que controla a víctimas pasivas con explicaciones que reconocen agencia, necesidades y contexto, sin negar que existen coerción y abuso reales.",
+ "errores_frecuentes": [
+  "Creer que las multitudes son irracionales por naturaleza y que el pánico es su respuesta típica.",
+  "Suponer que solo personas ingenuas o enfermas ingresan en grupos coercitivos.",
+  "Pensar que corregir una falsedad la refuerza casi siempre.",
+  "Confundir desacuerdo intenso con polarización en todos sus sentidos.",
+  "Llamar secta a cualquier grupo religioso o político que resulta extraño."
+ ],
+ "glosario": [
+  {
+   "termino": "Identidad social",
+   "tecnica": "Parte del autoconcepto derivada de pertenecer a grupos y del significado asociado.",
+   "simple": "El «nosotros» que forma parte del «yo»."
+  },
+  {
+   "termino": "Desindividuación",
+   "tecnica": "Estado hipotetizado de menor autoconciencia en grupo o anonimato, con conducta más regida por señales situacionales.",
+   "simple": "Sentirse uno más y actuar según el ambiente."
+  },
+  {
+   "termino": "Norma emergente",
+   "tecnica": "Regla de conducta que surge en una situación ambigua mediante la interacción del grupo.",
+   "simple": "La multitud va decidiendo qué es apropiado."
+  },
+  {
+   "termino": "Propaganda",
+   "tecnica": "Comunicación deliberada y sistemática para moldear percepciones y conductas en favor de los fines del emisor.",
+   "simple": "Mensajes organizados para que pienses y actúes como alguien quiere."
+  },
+  {
+   "termino": "Desinformación",
+   "tecnica": "Información falsa o engañosa difundida con intención de engañar.",
+   "simple": "Mentiras puestas a circular a propósito."
+  },
+  {
+   "termino": "Polarización afectiva",
+   "tecnica": "Diferencia creciente entre el afecto hacia el propio grupo político y la hostilidad hacia el contrario.",
+   "simple": "Querer a los míos y rechazar cada vez más a los otros."
+  },
+  {
+   "termino": "Polarización de grupo",
+   "tecnica": "Tendencia a que la deliberación entre afines desplace la posición media hacia un extremo ya preferido.",
+   "simple": "Conversar solo entre parecidos radicaliza."
+  },
+  {
+   "termino": "Inoculación psicológica",
+   "tecnica": "Exposición anticipada a versiones debilitadas de argumentos o tácticas engañosas, con su refutación, para aumentar la resistencia.",
+   "simple": "Una vacuna contra el engaño."
+  },
+  {
+   "termino": "Control coercitivo de grupo",
+   "tecnica": "Patrón de regulación intensa de información, relaciones, tiempo y decisiones mediante presión, amenaza o dependencia.",
+   "simple": "El grupo maneja la vida de sus miembros y castiga salirse."
+  },
+  {
+   "termino": "Radicalización violenta",
+   "tecnica": "Proceso por el que una persona o grupo llega a justificar o ejercer violencia en nombre de una causa.",
+   "simple": "Pasar a creer que dañar a otros está justificado."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Anatomía de un rumor y una respuesta responsable",
+  "proposito": "Analizar la difusión de un rumor ficticio y diseñar una comunicación que informe sin amplificar ni estigmatizar.",
+  "pasos": [
+   "Redactar un rumor ficticio sobre un problema local sin señalar a grupos reales.",
+   "Identificar ambigüedad, importancia, emociones y necesidades de información que lo alimentan.",
+   "Dibujar la red de difusión e identificar fuentes de confianza.",
+   "Distinguir hechos verificados, incógnitas y afirmaciones falsas.",
+   "Escribir un mensaje que comience por el hecho, explique el error y diga cuándo habrá más información.",
+   "Probar la comprensión con lectores simulados de distinto perfil.",
+   "Definir indicadores de seguimiento y revisar efectos no deseados."
+  ],
+  "entregable": "Informe con mapa de difusión, tabla de hechos e incógnitas, mensaje final y plan de seguimiento."
+ },
+ "caso": {
+  "titulo": "El grupo de crecimiento que ocupaba todos los días",
+  "situacion": "FICTICIO. Ignacio, de 24 años, ingresó en un grupo de desarrollo personal. En seis meses asiste todas las noches, entrega parte creciente de su sueldo, dejó a sus amistades porque son «personas bajas» y teme que abandonar le traiga fracaso. Sus padres piden a la psicóloga que lo convenza de salir con cualquier método, incluso engañándolo para una intervención sorpresa. Él no ha solicitado ayuda. Ignacio afirma que nunca se había sentido tan acompañado y no ve ningún problema, mientras la familia asegura que ya no lo reconoce.",
+  "analisis": "Hay señales de aislamiento, explotación económica y miedo inducido, pero la psicóloga no evalúa a quien no ha consultado ni engaña o retiene a un adulto. Puede orientar a la familia: mantener contacto sin ridiculizar, preguntar con curiosidad, ofrecer apoyo concreto, documentar posibles delitos y conocer vías legales. Si Ignacio consulta, se exploran sus necesidades, dudas y libertad para decidir. También conviene aclarar a los padres que presionar o burlarse suele confirmar lo que el grupo anticipa sobre los de fuera, y que deben actuar de urgencia solo ante riesgos graves para su salud o la de terceros.",
+  "contracaso": "Un grupo exigente, como un coro o comunidad religiosa, donde Ignacio mantuviera vínculos externos, finanzas propias, pudiera criticar y salir sin represalias, no justificaría alarma. Aun así, la familia podría conversar con él sobre cuánto tiempo y dinero quiere dedicar, escuchar lo que valora de esa pertenencia y mantenerse disponible sin tratar su entusiasmo como un problema que resolver ni vigilar su vida adulta."
+ },
+ "fuentes": [
+  {
+   "autor": "Le Bon, G.",
+   "anio": 1895,
+   "titulo": "Psychologie des foules",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Lifton, R. J.",
+   "anio": 1961,
+   "titulo": "Thought Reform and the Psychology of Totalism",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Reicher, S. D.",
+   "anio": 1984,
+   "titulo": "The St. Pauls riot: An explanation of the limits of crowd action in terms of a social identity model",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Postmes, T. y Spears, R.",
+   "anio": 1998,
+   "titulo": "Deindividuation and antinormative behavior: A meta-analysis",
+   "tipo": "metaanálisis"
+  },
+  {
+   "autor": "Iyengar, S., Sood, G. y Lelkes, Y.",
+   "anio": 2012,
+   "titulo": "Affect, not ideology: A social identity perspective on polarization",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Vosoughi, S., Roy, D. y Aral, S.",
+   "anio": 2018,
+   "titulo": "The spread of true and false news online",
+   "tipo": "primaria"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "La mente de las masas según Le Bon",
+   "pregunta": "¿De dónde viene la idea de la multitud irracional?",
+   "explicacion": "Le Bon sostuvo que en la multitud se disolvía la personalidad consciente y predominaban sugestión, contagio y emoción. Freud reinterpretó el vínculo con el líder en 1921. Estas obras influyeron en políticos y en la imagen popular de la turba. Se analiza su contexto de temor a las movilizaciones obreras, su falta de observación sistemática y el modo en que la explicación por irracionalidad despoja de motivos a la protesta y puede justificar la represión.",
+   "contexto": "La obra de Le Bon apareció en la Francia de finales del siglo XIX, marcada por la Comuna de París y el ascenso de la política de masas.",
+   "conceptos": [
+    [
+     "Mente colectiva",
+     "Supuesta unidad mental que reemplaza a las individuales."
+    ],
+    [
+     "Contagio",
+     "Propagación rápida de emociones y actos."
+    ],
+    [
+     "Sugestión",
+     "Aceptación sin examen crítico."
+    ],
+    [
+     "Ideología del control",
+     "Uso de una teoría para legitimar represión."
+    ]
+   ],
+   "evidencia_favor": "Las emociones y conductas pueden propagarse en grupos, y Le Bon señaló la importancia del anonimato y de la sensación de poder. Además, sus observaciones abrieron preguntas sobre liderazgo y repetición de mensajes que luego se investigaron con métodos más rigurosos.",
+   "limites": "Sus afirmaciones carecen de método y generalizan con prejuicios; no explican por qué las multitudes actúan de forma selectiva. Además, describía a las multitudes con estereotipos sobre clase, género y raza propios de su época.",
+   "caso": "Un noticiero describe una manifestación ficticia como «turba ciega». Julieta observa que los participantes protegieron escuelas y atacaron solo un objetivo concreto. Ese patrón selectivo pide explicar qué querían los participantes y cómo interpretaban lo que estaba ocurriendo.",
+   "practica": "Reescriba una noticia inventada sobre disturbios sustituyendo metáforas de enfermedad por descripciones verificables de actores y motivos. Indique después qué datos faltarían para saber cómo y por qué comenzaron los incidentes descritos.",
+   "mito": "En una multitud todos pierden la razón.",
+   "correccion": "La conducta colectiva suele mostrar patrones, límites y sentido para quienes participan.",
+   "autoevaluacion": [
+    [
+     "¿Qué proponía Le Bon?",
+     "Que la multitud anula la personalidad consciente."
+    ],
+    [
+     "¿Por qué se le critica?",
+     "Por especulación, prejuicio y descontextualización."
+    ],
+    [
+     "¿Qué consecuencia política tiene la idea?",
+     "Puede presentar toda protesta como patología a reprimir."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Desindividuación y anonimato",
+   "pregunta": "¿El anonimato vuelve antisocial a la gente?",
+   "explicacion": "Zimbardo y otros propusieron que anonimato y activación reducen autocontrol. El metaanálisis de Postmes y Spears de 1998 halló poco apoyo a que la desindividuación produzca conducta antinormativa en general, y más apoyo a que aumenta la influencia de las normas del grupo saliente. El modelo SIDE explica que el anonimato puede reforzar la identidad compartida. Según la norma, puede facilitar agresión, pero también ayuda o franqueza. El anonimato por sí solo no determina la conducta.",
+   "contexto": "Festinger, Pepitone y Newcomb introdujeron el término desindividuación en 1952. Desde entonces la idea se ha revisado varias veces a la luz de nuevos experimentos y de la comunicación digital.",
+   "conceptos": [
+    [
+     "Anonimato",
+     "Imposibilidad percibida de ser identificado."
+    ],
+    [
+     "Autoconciencia",
+     "Atención a uno mismo y a las propias normas."
+    ],
+    [
+     "Modelo SIDE",
+     "Identidad social y efectos de la desindividuación."
+    ],
+    [
+     "Norma situacional",
+     "Lo que se considera apropiado en ese grupo y momento."
+    ]
+   ],
+   "evidencia_favor": "El metaanálisis respalda que la conducta en condiciones de anonimato sigue en parte las normas situacionales del grupo. Además, ello permite intervenir sobre las normas visibles y la moderación, no solo sobre la identificación de cada persona.",
+   "limites": "El concepto original es difícil de medir y los experimentos de laboratorio no reproducen multitudes reales. Además, el anonimato en línea difiere según la plataforma y casi nunca es completo ni percibido igual.",
+   "caso": "En un foro anónimo de estudiantes, Renzo recibe apoyo generoso; en otro, insultos. Difieren las normas y la moderación, no solo el anonimato. Rediseñar las reglas visibles del segundo foro sería una primera medida razonable antes de eliminar el anonimato.",
+   "practica": "Diseñe dos normas de comunidad para un foro ficticio y prediga cómo actuarían con el mismo nivel de anonimato. Explique además cómo comprobaría que la norma se cumple sin vigilar en exceso a los participantes.",
+   "mito": "El anonimato saca el verdadero yo violento de las personas.",
+   "correccion": "Sus efectos dependen de la identidad y las normas activas.",
+   "autoevaluacion": [
+    [
+     "¿Qué concluyó el metaanálisis?",
+     "Que la norma del grupo importa más que una pérdida general de control."
+    ],
+    [
+     "¿Puede el anonimato favorecer conductas positivas?",
+     "Sí."
+    ],
+    [
+     "¿Qué propone SIDE?",
+     "Que el anonimato puede acentuar la identidad grupal."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Identidad social en la multitud",
+   "pregunta": "¿Qué organiza la acción de una multitud?",
+   "explicacion": "Reicher estudió el disturbio de St. Pauls en Bristol en 1980 y observó que la violencia se dirigió a objetivos ligados a lo percibido como agresión y tuvo límites geográficos. El modelo de identidad social propone que las personas pasan a una identidad compartida cuyas normas guían lo aceptable. El modelo elaborado de Drury y Reicher muestra que la interacción con otro grupo, por ejemplo la policía, puede cambiar identidades, objetivos y sensación de poder.",
+   "contexto": "Deriva de la teoría de la identidad social de Tajfel y Turner y de la autocategorización. Ese marco ha permitido estudiar de forma comparable protestas, celebraciones y emergencias en distintos países.",
+   "conceptos": [
+    [
+     "Autocategorización",
+     "Verse como miembro intercambiable de una categoría."
+    ],
+    [
+     "Límites de la acción",
+     "Conductas que el grupo considera fuera de lugar."
+    ],
+    [
+     "Dinámica intergrupal",
+     "Cambios por la interacción entre grupos."
+    ],
+    [
+     "Empoderamiento",
+     "Percepción de capacidad colectiva."
+    ]
+   ],
+   "evidencia_favor": "Estudios de campo de protestas y eventos deportivos encuentran patrones coherentes con normas identitarias y escalada por trato indiscriminado. Además, el enfoque orienta una gestión policial que facilite las conductas legítimas y actúe solo sobre quienes causan daño.",
+   "limites": "Son en buena parte cualitativos y retrospectivos, y no explican toda violencia oportunista o planificada. Además, identificar qué normas rigen exige acceso a participantes dispuestos a hablar después de los hechos.",
+   "caso": "Hinchas pacíficos son dispersados sin distinción. Camilo, que no quería conflicto, empieza a sentir a la policía como adversaria común. Una intervención que distinguiera entre quienes agreden y quienes observan probablemente habría evitado que él cambiara de actitud.",
+   "practica": "Represente en un diagrama cómo una intervención indiscriminada y otra diferenciada cambian identidades en una escena ficticia. Explique además qué decisión de comunicación reduciría la tensión antes de que la escalada comience en esa escena.",
+   "mito": "Los disturbios se deben a unos pocos agitadores que hipnotizan al resto.",
+   "correccion": "La escalada depende también de identidades, agravios e interacciones.",
+   "autoevaluacion": [
+    [
+     "¿Qué observó Reicher?",
+     "Acciones selectivas y con límites."
+    ],
+    [
+     "¿Cómo puede escalar un conflicto?",
+     "Al tratar a todos como peligrosos se unifica a la multitud contra quien interviene."
+    ],
+    [
+     "¿Implica que toda acción colectiva es justa?",
+     "No; explicar no es justificar."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Normas emergentes y umbrales de participación",
+   "pregunta": "¿Cómo se pasa de observar a actuar?",
+   "explicacion": "Turner y Killian propusieron que en situaciones ambiguas las personas construyen normas emergentes mediante observación y conversación. Granovetter formalizó en 1978 modelos de umbral: cada cual participa cuando suficientes otros lo hacen, y distribuciones casi iguales pueden producir resultados muy distintos. La ignorancia pluralista ocurre cuando muchos dudan en privado pero creen que los demás aprueban. Estas ideas ayudan a entender cadenas, silencios y movilizaciones sin suponer irracionalidad. Ambas ideas evitan suponer contagio ciego.",
+   "contexto": "La teoría de la norma emergente se difundió desde 1957 con el manual de Turner y Killian sobre conducta colectiva. Su propuesta sigue siendo una referencia para entender situaciones sin guion establecido de antemano.",
+   "conceptos": [
+    [
+     "Norma emergente",
+     "Criterio construido en la situación."
+    ],
+    [
+     "Umbral",
+     "Proporción de participantes que lleva a alguien a sumarse."
+    ],
+    [
+     "Ignorancia pluralista",
+     "Creer erróneamente que la propia duda es minoritaria."
+    ],
+    [
+     "Cascada",
+     "Sucesión de adhesiones que se alimenta a sí misma."
+    ]
+   ],
+   "evidencia_favor": "Experimentos de difusión y observación de normas muestran que lo que se cree que hacen otros influye en la conducta. Además, los modelos de umbral ayudan a entender por qué es difícil prever el estallido de una conducta colectiva.",
+   "limites": "Los modelos de umbral simplifican redes y motivos; los umbrales rara vez se miden directamente. Además, las personas pueden imitar, coordinarse o compartir información, procesos que producen curvas parecidas y difíciles de separar.",
+   "caso": "Nadie cuestiona una broma humillante en el grupo de Vale. Cuando ella objeta, otros dicen que tampoco les gustaba. Desde entonces el grupo acuerda que señalar la incomodidad es aceptable y que nadie tiene que reír para pertenecer.",
+   "practica": "Simule diez personas con umbrales de 0 a 9 y observe qué ocurre al cambiar un solo valor. Explique además qué intervención real equivaldría a modificar ese umbral dentro de un grupo concreto de personas.",
+   "mito": "Si el grupo hizo algo extremo, todos tenían actitudes extremas.",
+   "correccion": "Una cadena de umbrales puede arrastrar a personas moderadas.",
+   "autoevaluacion": [
+    [
+     "¿Qué pasa si se cambia el umbral 1 por 2 en la simulación?",
+     "La cascada se detiene tras el primer participante."
+    ],
+    [
+     "¿Qué es ignorancia pluralista?",
+     "Malinterpretar el silencio ajeno como acuerdo."
+    ],
+    [
+     "¿Cómo romperla?",
+     "Haciendo visible la opinión real de forma segura."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Emergencias, evacuaciones y el mito del pánico",
+   "pregunta": "¿Cómo actúa la gente en un desastre?",
+   "explicacion": "La investigación de desastres, con Quarantelli entre sus referentes, muestra que el pánico egoísta generalizado es raro; predominan búsqueda de información, ayuda mutua y, a menudo, demora en evacuar. Drury y colaboradores describen una identidad compartida que surge del destino común y favorece la cooperación. Las aglomeraciones letales suelen deberse a densidad, diseño y gestión más que a estampidas irracionales. Informar con claridad y pronto ayuda a actuar; ocultar datos por temor al pánico perjudica.",
+   "contexto": "Los estudios de campo del Disaster Research Center, fundado en 1963, cuestionaron las imágenes de caos. Sus hallazgos cambiaron la planificación de emergencias, que hoy considera a la población como parte activa de la respuesta.",
+   "conceptos": [
+    [
+     "Demora de evacuación",
+     "Tiempo en reconocer la amenaza y decidir moverse."
+    ],
+    [
+     "Resiliencia colectiva",
+     "Apoyo mutuo surgido entre afectados."
+    ],
+    [
+     "Densidad crítica",
+     "Concentración que impide el movimiento voluntario."
+    ],
+    [
+     "Comunicación de riesgo",
+     "Información para decidir ante un peligro."
+    ]
+   ],
+   "evidencia_favor": "Entrevistas tras atentados, incendios y accidentes documentan cooperación frecuente entre desconocidos. Además, los registros de cámaras y los informes de investigación muestran a menudo desplazamientos ordenados incluso en situaciones de peligro real, con ayuda a personas lentas o heridas.",
+   "limites": "Pueden ocurrir huidas desordenadas; los testimonios tienen sesgos y cada emergencia difiere. Además, el estado de shock, la discapacidad, el humo o el desconocimiento del lugar pueden impedir una respuesta adecuada aunque exista voluntad de cooperar.",
+   "caso": "Suena una alarma en el edificio de Olga y todos esperan que otro se mueva. Una instrucción precisa por altavoz inicia la salida. Los vecinos ayudan a bajar a quien tiene dificultades y esperan en el punto de encuentro acordado.",
+   "practica": "Redacte un aviso de evacuación de tres frases con qué pasa, qué hacer y por dónde, apto para distintas capacidades. Pruebe que una persona ajena pueda cumplirlo leyéndolo una sola vez.",
+   "mito": "Hay que ocultar información para que la gente no entre en pánico.",
+   "correccion": "La falta de información aumenta la demora y la desconfianza.",
+   "autoevaluacion": [
+    [
+     "¿Qué respuesta es frecuente al inicio?",
+     "Buscar confirmación y demorar."
+    ],
+    [
+     "¿Qué causa muchas tragedias en aglomeraciones?",
+     "La densidad extrema y la mala gestión."
+    ],
+    [
+     "¿Por qué contar con los afectados?",
+     "Suelen ayudarse y son un recurso real."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Rumores y sentido compartido",
+   "pregunta": "¿Por qué circulan informaciones no confirmadas?",
+   "explicacion": "Allport y Postman propusieron en 1947 que la difusión de rumores depende de la importancia y la ambigüedad, y estudiaron nivelación, agudización y asimilación al transmitir relatos. Shibutani los describió como noticias improvisadas para interpretar situaciones inciertas. La ansiedad, la confianza en quien comparte y la utilidad social influyen. No todo rumor es falso ni malicioso. La respuesta oportuna reconoce incertidumbre, ofrece hechos y usa mensajeros creíbles para cada comunidad.",
+   "contexto": "El estudio del rumor cobró impulso en la Segunda Guerra Mundial por su efecto en la moral civil. Su trabajo clásico abrió una línea que hoy estudia cómo circulan relatos en redes digitales.",
+   "conceptos": [
+    [
+     "Rumor",
+     "Afirmación en circulación sin verificación."
+    ],
+    [
+     "Nivelación",
+     "Pérdida de detalles al retransmitir."
+    ],
+    [
+     "Agudización",
+     "Realce de algunos elementos."
+    ],
+    [
+     "Asimilación",
+     "Ajuste del relato a expectativas previas."
+    ]
+   ],
+   "evidencia_favor": "Experimentos de transmisión en cadena muestran transformaciones sistemáticas de los relatos. Además, entender qué necesidad de información satisface un rumor permite responder a la preocupación y no solo desmentir la frase que circula, con mayor posibilidad de ser escuchado.",
+   "limites": "Las cadenas de laboratorio difieren de redes reales, donde se conversa, se corrige y se copia textualmente. Además, medir su origen y alcance es difícil, sobre todo en conversaciones privadas y mensajería cerrada.",
+   "caso": "Ante un corte de agua, el barrio de Ulises difunde que está contaminada. Un aviso con hora del próximo informe reduce la especulación. La asociación de vecinos ayuda además a difundirlo a quienes no usan teléfono ni redes sociales.",
+   "practica": "Haga una cadena de cinco relevos con un relato ficticio y codifique pérdidas, realces y adaptaciones. Compare el primer y el último relato e identifique qué expectativa previa de los participantes podría explicar cada cambio observado.",
+   "mito": "Solo la gente poco instruida difunde rumores.",
+   "correccion": "Cualquiera puede hacerlo cuando el tema importa y falta información.",
+   "autoevaluacion": [
+    [
+     "¿Qué dos factores destacaron Allport y Postman?",
+     "Importancia y ambigüedad."
+    ],
+    [
+     "¿Todo rumor es falso?",
+     "No; es información aún no verificada."
+    ],
+    [
+     "¿Qué debe decir quien no sabe aún?",
+     "Qué se sabe, qué no y cuándo informará."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Contagio emocional y difusión en redes",
+   "pregunta": "¿Se contagian emociones y conductas?",
+   "explicacion": "Hatfield y colaboradores describieron mimetismo y sincronía como vías de contagio emocional. En redes, las similitudes entre conectados pueden deberse a influencia, homofilia o contexto común, difíciles de separar. El experimento de Facebook publicado en 2014 halló efectos muy pequeños al modificar el flujo de noticias y causó críticas por falta de consentimiento. Centola mostró que ciertas conductas requieren refuerzo de varios contactos, a diferencia de la mera información. La difusión en redes exige diseños cuidadosos.",
+   "contexto": "Las metáforas epidemiológicas de difusión se aplicaron a innovaciones y conductas desde mediados del siglo XX. Con internet se hizo posible observar cadenas de difusión a una escala antes imposible de estudiar.",
+   "conceptos": [
+    [
+     "Contagio emocional",
+     "Convergencia afectiva por interacción."
+    ],
+    [
+     "Homofilia",
+     "Tendencia a vincularse con semejantes."
+    ],
+    [
+     "Contagio complejo",
+     "Requiere exposición desde varias fuentes."
+    ],
+    [
+     "Confusión",
+     "Factor común que aparenta influencia."
+    ]
+   ],
+   "evidencia_favor": "Experimentos en redes controladas muestran que la estructura y el refuerzo social afectan la adopción. Además, saber que algunas conductas requieren apoyo repetido orienta a reforzar vínculos cercanos en programas de salud, en lugar de depender solo de un mensaje masivo.",
+   "limites": "Muchas afirmaciones observacionales de contagio no separan bien influencia de selección. Además, las plataformas restringen el acceso a sus datos y cambian sus algoritmos, lo que dificulta replicar hallazgos y conocer qué vio realmente cada usuario.",
+   "caso": "Las amigas de Romina corren; no se sabe si la animaron o si se hicieron amigas por compartir esa afición. Para distinguirlo habría que saber cuándo empezó cada una y cómo surgió la amistad entre ellas.",
+   "practica": "Plantee tres explicaciones de una semejanza en una red ficticia y un diseño para distinguirlas. Indique además qué dato recogido antes de formarse los vínculos ayudaría a descartar una de las explicaciones propuestas en la red.",
+   "mito": "Las ideas se transmiten como virus a mentes pasivas.",
+   "correccion": "Las personas seleccionan, interpretan y rechazan, y la red condiciona qué encuentran.",
+   "autoevaluacion": [
+    [
+     "¿Qué es homofilia?",
+     "Juntarse con parecidos."
+    ],
+    [
+     "¿Qué distingue un contagio complejo?",
+     "Necesita confirmación de varios contactos."
+    ],
+    [
+     "¿Qué problema ético tuvo el experimento de 2014?",
+     "Se manipuló el contenido sin consentimiento informado específico."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Movimientos sociales y acción colectiva",
+   "pregunta": "¿Por qué algunas personas se movilizan juntas?",
+   "explicacion": "El modelo de identidad social de la acción colectiva de van Zomeren, Postmes y Spears integra injusticia percibida, identificación y eficacia grupal; después se ha añadido la obligación moral. La privación relativa explica que se compare con lo que se cree merecido, no solo con carencias absolutas. Influyen recursos, redes y oportunidades políticas. La movilización puede ampliar derechos o restringirlos; la psicología explica participación sin decidir por sí sola la justicia de una causa.",
+   "contexto": "Las teorías de movilización de recursos de los años setenta corrigieron la idea de protesta como mero desahogo irracional. Antes predominaban explicaciones centradas en la frustración individual y en la privación objetiva de los participantes.",
+   "conceptos": [
+    [
+     "Privación relativa",
+     "Sentirse en desventaja injusta por comparación."
+    ],
+    [
+     "Eficacia grupal",
+     "Creer que juntos pueden lograr cambios."
+    ],
+    [
+     "Identidad politizada",
+     "Pertenencia orientada a disputar una situación."
+    ],
+    [
+     "Problema del polizón",
+     "Beneficiarse sin contribuir."
+    ]
+   ],
+   "evidencia_favor": "Un metaanálisis de van Zomeren y colaboradores de 2008 respaldó injusticia, identidad y eficacia como predictores. Además, el modelo orienta a comprender por qué personas sin beneficio directo apoyan causas de otros con quienes se identifican.",
+   "limites": "Predomina la intención autoinformada sobre la conducta y las muestras de ciertos países. Además, la relación también va en sentido inverso: participar puede fortalecer la identidad y la percepción de eficacia.",
+   "caso": "Beatriz sufre hace años un transporte deficiente. Se suma cuando sus vecinos se reconocen afectados y ven una vía concreta de cambio. Si las autoridades respondieran con un diálogo efectivo, probablemente cambiaría la forma de acción que el grupo elige.",
+   "practica": "Analice una campaña ficticia por una plaza en términos de agravio, identidad, eficacia y recursos. Indique además qué medirías antes y después para saber si la campaña fortaleció la eficacia percibida de los vecinos.",
+   "mito": "La gente protesta solo cuando está en la peor situación.",
+   "correccion": "Importan la comparación, la identidad, las expectativas de cambio y los recursos.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los tres predictores centrales?",
+     "Injusticia, identidad y eficacia."
+    ],
+    [
+     "¿Qué es privación relativa?",
+     "Percibir desventaja respecto de lo esperado o de otros."
+    ],
+    [
+     "¿Explicar la participación valida la causa?",
+     "No."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Propaganda: recursos y contexto",
+   "pregunta": "¿Cómo se intenta moldear la opinión a gran escala?",
+   "explicacion": "Se reconocen recursos como simplificación, enemigo único, apelación al miedo, testimonios, repetición, falsa unanimidad y control de la agenda. La repetición aumenta la verdad percibida, el efecto de verdad ilusoria. La propaganda suele reforzar disposiciones existentes más que convertir a cualquiera, y depende del monopolio informativo, la confianza y la coerción. Herman y Chomsky propusieron en 1988 un análisis estructural de filtros en los medios, discutido en su alcance. Conocer estos recursos ayuda a detenerse antes de aceptar.",
+   "contexto": "El Institute for Propaganda Analysis estadounidense difundió a finales de los años treinta una lista de recursos propagandísticos. La propaganda estatal del siglo XX convirtió su estudio en una prioridad para la psicología y la comunicación social.",
+   "conceptos": [
+    [
+     "Verdad ilusoria",
+     "Creer más lo repetido."
+    ],
+    [
+     "Fijación de agenda",
+     "Influir en qué temas se consideran importantes."
+    ],
+    [
+     "Enmarcado",
+     "Presentar un asunto resaltando ciertos aspectos."
+    ],
+    [
+     "Deshumanización",
+     "Negar humanidad plena a un grupo."
+    ]
+   ],
+   "evidencia_favor": "La verdad ilusoria y los efectos de agenda cuentan con amplio respaldo; Fazio y colaboradores mostraron que el conocimiento previo no siempre protege. Además, los experimentos muestran que la repetición aumenta la familiaridad y con ella la impresión de verdad.",
+   "limites": "Los efectos persuasivos directos de campañas suelen ser menores de lo que se supone y difíciles de aislar. Además, las audiencias interpretan, resisten y comentan los mensajes según su experiencia y sus vínculos.",
+   "caso": "Matías oye veinte veces que su barrio es el más peligroso. Al revisar datos ficticios descubre que la sensación venía de la repetición. La experiencia le lleva a preguntar quién repite la cifra, con qué fuente y qué datos quedan fuera del relato.",
+   "practica": "Analice un afiche inventado identificando recursos, emoción buscada, información omitida y fuente. Indique además qué fuente independiente consultaría para contrastar cada afirmación y cómo presentaría el resultado sin repetir el eslogan original del afiche inventado.",
+   "mito": "La propaganda solo afecta a los demás.",
+   "correccion": "Todos somos susceptibles a la repetición y al enmarcado; creerse inmune reduce la vigilancia.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la verdad ilusoria?",
+     "La repetición aumenta la credibilidad percibida."
+    ],
+    [
+     "¿Qué es efecto de tercera persona?",
+     "Creer que los medios influyen más en otros que en uno."
+    ],
+    [
+     "¿Toda persuasión es propaganda?",
+     "No; importan la intención, el engaño, la asimetría y la posibilidad de réplica."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Desinformación y por qué se cree",
+   "pregunta": "¿Qué hace atractiva y persistente una falsedad?",
+   "explicacion": "Se distinguen error, desinformación y uso dañino de datos ciertos. Intervienen falta de atención a la exactitud, razonamiento motivado, confianza en la fuente, identidad y familiaridad; su peso relativo se debate. Vosoughi y colaboradores hallaron en Twitter que las noticias falsas verificadas se difundían más lejos y rápido que las verdaderas. Otros estudios muestran que la exposición se concentra en una minoría, por lo que difusión no equivale a persuasión masiva.",
+   "contexto": "El interés académico se intensificó tras los procesos electorales y la pandemia de la segunda mitad de la década de 2010 en adelante. La investigación reciente combina experimentos, encuestas y datos de plataformas para estudiar su alcance real.",
+   "conceptos": [
+    [
+     "Razonamiento motivado",
+     "Evaluar según lo que se desea concluir."
+    ],
+    [
+     "Influencia continuada",
+     "La información corregida sigue afectando inferencias."
+    ],
+    [
+     "Heurística de fuente",
+     "Juzgar por quién lo dice."
+    ],
+    [
+     "Conspiracionismo",
+     "Explicar sucesos mediante complots ocultos sin evidencia suficiente."
+    ]
+   ],
+   "evidencia_favor": "Pedir a las personas que consideren la exactitud antes de compartir ha reducido en varios experimentos la difusión de titulares falsos. Además, estas intervenciones son baratas, respetan la libertad de decidir qué compartir y pueden probarse de manera rigurosa antes de extenderlas.",
+   "limites": "Los efectos son pequeños, los datos de plataformas son parciales y existen conspiraciones reales que deben probarse con evidencia. Además, etiquetar como desinformación lo que es una discrepancia legítima daña la confianza en quien verifica.",
+   "caso": "Antonia comparte una alerta porque quiere proteger a su familia. Se le propone verificar fuente y fecha antes, sin ridiculizarla. Ella descubre que la alerta era antigua y avisa a su familia, sin sentirse juzgada por haberla creído.",
+   "practica": "Cree una ficha de verificación de cinco pasos y aplíquela a una noticia inventada. Justifique cada paso y señale cuál aplicaría primero si solo dispusiera de un minuto antes de decidir compartirla.",
+   "mito": "Creer una falsedad demuestra falta de inteligencia.",
+   "correccion": "Procesos comunes como la familiaridad, la identidad y la prisa afectan a todos.",
+   "autoevaluacion": [
+    [
+     "¿Difundirse es convencer?",
+     "No necesariamente."
+    ],
+    [
+     "¿Qué es la influencia continuada?",
+     "Que la falsedad sigue pesando tras corregirse."
+    ],
+    [
+     "¿Qué es lectura lateral?",
+     "Salir de la página para averiguar quién es la fuente."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Corregir e inocular contra el engaño",
+   "pregunta": "¿Qué protege frente a la manipulación informativa?",
+   "explicacion": "Las correcciones suelen acercar las creencias a los hechos, y el llamado efecto contraproducente es menos frecuente de lo que se temió, como mostraron Wood y Porter. Conviene ofrecer una explicación alternativa. McGuire propuso la inoculación con argumentos; van der Linden, Roozenbeek y colaboradores la extendieron a técnicas engañosas mediante juegos y videos. También ayudan la lectura lateral y la alfabetización informativa. Los efectos se desvanecen y requieren refuerzo. La prevención necesita además repetirse con regularidad.",
+   "contexto": "McGuire desarrolló la teoría de la inoculación a comienzos de los años sesenta, por analogía con las vacunas. Hoy sus ideas se aplican en educación, salud pública y campañas de prevención de fraudes digitales en varios países.",
+   "conceptos": [
+    [
+     "Refutación previa",
+     "Advertir y desmontar antes de la exposición."
+    ],
+    [
+     "Explicación alternativa",
+     "Causa correcta que ocupa el lugar de la falsa."
+    ],
+    [
+     "Efecto contraproducente",
+     "Aumento de la creencia tras corregir, poco habitual."
+    ],
+    [
+     "Refuerzo",
+     "Recordatorio que prolonga la resistencia."
+    ]
+   ],
+   "evidencia_favor": "Experimentos muestran mejoras en reconocer tácticas engañosas y que las correcciones reducen en promedio la creencia errónea. Además, explicar la táctica permite transferir la defensa a mensajes nuevos con contenidos que la persona nunca había visto antes.",
+   "limites": "Parte de las mejoras puede reflejar desconfianza general; el efecto sobre conducta real y a largo plazo es incierto. Además, quienes más difunden engaños pueden ser los menos expuestos a las intervenciones preventivas.",
+   "caso": "Antes de una campaña de estafas, un centro enseña a Norberto a reconocer urgencias falsas y a confirmar por otra vía. Semanas después recibe un mensaje urgente, se detiene, llama a su familiar por el número habitual y evita el fraude.",
+   "practica": "Escriba un mensaje preventivo que explique una táctica con un ejemplo evidente y ficticio, y cómo verificar. Pruebe el mensaje con dos lectores ficticios y ajuste lo que pudiera enseñar a engañar en vez de a protegerse.",
+   "mito": "Corregir un bulo siempre lo fortalece.",
+   "correccion": "En promedio corregir ayuda, especialmente con explicación clara y fuente confiable.",
+   "autoevaluacion": [
+    [
+     "¿Qué enseña la inoculación?",
+     "A reconocer y refutar antes de ser expuesto."
+    ],
+    [
+     "¿Qué acompaña a una buena corrección?",
+     "Una explicación alternativa."
+    ],
+    [
+     "¿Qué hay que medir además de rechazar falsedades?",
+     "Que no se rechacen también las verdades."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Polarización de grupo y afectiva",
+   "pregunta": "¿Por qué los bandos se alejan y se rechazan?",
+   "explicacion": "La polarización de grupo, sintetizada por Sunstein, surge de argumentos persuasivos, comparación social e identidad. Iyengar y colaboradores distinguieron la polarización afectiva, hostilidad hacia partidarios contrarios, de las diferencias de opinión. Las personas tienden a exagerar cuán extremos son los otros, la falsa polarización. Se analizan medios, élites, clasificación social e internet. No hay una tendencia idéntica en todos los países ni todo conflicto intenso es indeseable para la democracia.",
+   "contexto": "Stoner describió en 1961 el desplazamiento hacia el riesgo, luego generalizado como polarización de grupo por Moscovici y Zavalloni. El hallazgo contradijo la expectativa de que los grupos decidirían con más prudencia que sus miembros por separado.",
+   "conceptos": [
+    [
+     "Polarización ideológica",
+     "Distancia en posiciones sobre temas."
+    ],
+    [
+     "Polarización afectiva",
+     "Distancia en afectos entre bandos."
+    ],
+    [
+     "Falsa polarización",
+     "Sobreestimar las diferencias."
+    ],
+    [
+     "Clasificación social",
+     "Alineación de identidades que antes se cruzaban."
+    ]
+   ],
+   "evidencia_favor": "El efecto de la deliberación entre afines y las brechas entre percepción y opinión real están ampliamente documentados. Además, el fenómeno se ha observado en jurados simulados, comités y conversaciones en línea entre personas que ya coincidían de partida en su postura.",
+   "limites": "Las causas varían por país y período; atribuirlo todo a las redes sociales no se sostiene. Además, las medidas de afecto hacia partidos se trasladan mal a sistemas con muchos partidos o sin identidades partidarias estables.",
+   "caso": "En un chat solo de afines, la opinión de Dante se endurece. Al conversar con un vecino contrario descubre acuerdos que no imaginaba. Siguen votando distinto, pero dejan de atribuirse mutuamente mala intención y acuerdan colaborar en un asunto local.",
+   "practica": "Estime la opinión de un grupo ficticio opuesto, compárela con datos inventados de encuesta y explique la brecha. Proponga además cómo presentar el dato real sin ridiculizar al grupo que se había equivocado en su estimación inicial.",
+   "mito": "Las redes sociales son la única causa de la polarización.",
+   "correccion": "Intervienen instituciones, élites, medios, desigualdad e historia, además de la tecnología.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue la afectiva?",
+     "El rechazo al otro grupo, no solo discrepar."
+    ],
+    [
+     "¿Por qué discutir entre afines radicaliza?",
+     "Se oyen más argumentos en una dirección y se compite por encarnar la norma."
+    ],
+    [
+     "¿Qué es falsa polarización?",
+     "Creer al otro más extremo de lo que es."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Algoritmos, cámaras de eco y contacto",
+   "pregunta": "¿Encierran las plataformas a las personas y qué reduce la hostilidad?",
+   "explicacion": "Las ideas de burbuja de filtro de Pariser y cámara de eco son plausibles, pero los datos muestran que muchas personas encuentran fuentes variadas y que la elección propia pesa. Exponer a opiniones contrarias no siempre modera: Bail y colaboradores observaron en 2018 un endurecimiento en algunos usuarios. Experimentos de 2023 que cambiaron el flujo en Facebook e Instagram alteraron la exposición sin cambios claros de polarización en el periodo. El contacto cooperativo y corregir percepciones ofrecen efectos modestos.",
+   "contexto": "Allport formuló en 1954 la hipótesis del contacto, ampliada después por Pettigrew y Tropp. Las redes digitales han dado nueva vigencia a la pregunta sobre qué contacto reduce la hostilidad entre grupos.",
+   "conceptos": [
+    [
+     "Cámara de eco",
+     "Entorno donde circulan sobre todo opiniones afines."
+    ],
+    [
+     "Exposición selectiva",
+     "Preferir información que confirma."
+    ],
+    [
+     "Contacto intergrupal",
+     "Interacción entre miembros de grupos distintos."
+    ],
+    [
+     "Metapercepción",
+     "Lo que se cree que otros piensan de uno."
+    ]
+   ],
+   "evidencia_favor": "El contacto en condiciones favorables se asocia con menor prejuicio y corregir metapercepciones puede reducir animosidad. Además, la cooperación en una tarea concreta permite conocer a la otra persona más allá de la etiqueta política que la define en el debate público cotidiano.",
+   "limites": "Los efectos suelen ser breves o pequeños, y un contacto hostil puede empeorar actitudes. Además, quienes aceptan participar en estas actividades suelen estar menos polarizados que quienes las rechazan.",
+   "caso": "Un taller reúne a Elvira y a un opositor para arreglar juntos un huerto antes de debatir. Disminuye la caricatura, no el desacuerdo. Acuerdan reglas para la conversación posterior y la posibilidad de retirarse si alguno se siente agredido.",
+   "practica": "Diseñe una actividad de contacto con meta común, estatus equivalente, apoyo institucional y salida voluntaria. Indique además cómo mediría la hostilidad antes, justo después y un mes más tarde, y qué resultado le haría modificar la actividad.",
+   "mito": "Basta con exponer a la gente a la opinión contraria.",
+   "correccion": "Sin confianza ni buenas condiciones puede no cambiar o incluso endurecer posturas.",
+   "autoevaluacion": [
+    [
+     "¿Qué condiciones favorecen el contacto?",
+     "Igual estatus, metas comunes, cooperación y apoyo de la autoridad."
+    ],
+    [
+     "¿Qué hallaron los experimentos de 2023?",
+     "Cambios de exposición sin efectos claros en polarización a corto plazo."
+    ],
+    [
+     "¿Acordar es el objetivo?",
+     "No necesariamente; puede serlo discrepar sin deshumanizar."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Grupos de alto control y el problema del lavado de cerebro",
+   "pregunta": "¿Qué distingue un grupo exigente de uno coercitivo?",
+   "explicacion": "Lifton describió características del totalismo como control del entorno, exigencia de pureza, confesión y lenguaje cargado. La noción popular de lavado de cerebro sugiere una programación irresistible que la evidencia no apoya: muchos abandonan y la mayoría de los invitados no se quedan, como mostró Barker con un movimiento religioso. Sí existen abuso, engaño, aislamiento, explotación y miedo. Se evalúan conductas verificables y libertad de salida, no la rareza de las creencias.",
+   "contexto": "El término lavado de cerebro se popularizó en los años cincuenta, durante la guerra de Corea. Desde entonces se discute su validez para describir la adhesión a grupos religiosos, políticos o de otro tipo.",
+   "conceptos": [
+    [
+     "Totalismo",
+     "Sistema que abarca todas las esferas y no admite disenso."
+    ],
+    [
+     "Lenguaje cargado",
+     "Fórmulas que cierran la reflexión."
+    ],
+    [
+     "Costo de salida",
+     "Pérdidas y represalias al marcharse."
+    ],
+    [
+     "Libertad de creencia",
+     "Derecho a sostener convicciones, sin amparar daños."
+    ]
+   ],
+   "evidencia_favor": "Testimonios, investigaciones judiciales y estudios clínicos documentan daños asociados a aislamiento, control y explotación en ciertos grupos. Además, los criterios centrados en conductas permiten actuar ante abusos sin perseguir creencias, y ofrecen a las familias un lenguaje menos estigmatizante para conversar.",
+   "limites": "Las muestras de exmiembros que buscan ayuda no representan a todos y no hay criterio único ni diagnóstico de secta. Además, la etiqueta se usa a veces para desacreditar a minorías sin evidencia de daño.",
+   "caso": "El grupo de Paloma le prohíbe ver a su hermana y le dice que enfermará si se va. Las conductas, no la doctrina, son lo preocupante. Se le ofrece mantener el contacto con su hermana y conocer recursos legales y de apoyo, sin exigirle romper de inmediato.",
+   "practica": "Construya una escala descriptiva de conductas de control y aplíquela a un club y a un grupo coercitivo ficticios. Explique además en qué puntos difieren y qué información faltaría antes de concluir que existe coerción.",
+   "mito": "Los miembros de estos grupos han perdido toda voluntad.",
+   "correccion": "Conservan agencia, aunque restringida por presión, dependencia e información controlada.",
+   "autoevaluacion": [
+    [
+     "¿Qué mostró Barker?",
+     "Que la mayoría de quienes asistían a actividades no terminaban quedándose."
+    ],
+    [
+     "¿Qué observar para evaluar riesgo?",
+     "Aislamiento, explotación, engaño, castigo del disenso y costo de salida."
+    ],
+    [
+     "¿Una creencia inusual basta?",
+     "No."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Influencia gradual, compromiso y profecías fallidas",
+   "pregunta": "¿Cómo se llega a sostener lo que antes parecía impensable?",
+   "explicacion": "El compromiso escalonado, la justificación del esfuerzo, la dependencia social y la reinterpretación de fracasos ayudan a entender trayectorias graduales. Festinger, Riecken y Schachter narraron en 1956 un grupo cuya profecía falló y que intensificó su proselitismo, como ejemplo de disonancia; análisis posteriores cuestionan la generalidad y reanálisis de archivos han discutido la fidelidad del relato original. Muchos grupos se disuelven o se reorganizan de formas diversas. Reconocer estos procesos facilita detenerse y reconsiderar.",
+   "contexto": "La teoría de la disonancia cognitiva de Festinger, publicada en 1957, se nutrió de este tipo de observaciones. Sus trabajos inspiraron décadas de investigación sobre cómo las personas reducen la incoherencia entre lo que creen y hacen.",
+   "conceptos": [
+    [
+     "Compromiso escalonado",
+     "Pasos pequeños que facilitan otros mayores."
+    ],
+    [
+     "Justificación del esfuerzo",
+     "Valorar más lo que costó."
+    ],
+    [
+     "Disonancia",
+     "Tensión entre cogniciones incompatibles."
+    ],
+    [
+     "Costos hundidos",
+     "Persistir por lo ya invertido."
+    ]
+   ],
+   "evidencia_favor": "Estudios sobre compromiso y costos hundidos muestran que las decisiones previas influyen en las siguientes. Además, conocer estos procesos permite introducir pausas, segundas opiniones y puntos de salida acordados antes de invertir más tiempo, dinero o reputación.",
+   "limites": "El caso de la profecía fue observación encubierta con intervención de los investigadores; no permite una ley general. Además, los efectos de compromiso son mucho menores que los relatos dramáticos que a menudo los ilustran.",
+   "caso": "Gaspar lleva dos años pagando cursos que no cumplen lo prometido. Se pregunta si hoy empezaría, separando pasado y futuro. Decide pedir las cuentas y los contenidos prometidos, consultar a alguien externo y no pagar el siguiente curso todavía.",
+   "practica": "Dibuje una secuencia de compromisos ficticia y marque puntos donde una pausa o una opinión externa habrían ayudado. Escriba además una frase que un amigo podría decir en cada punto sin ridiculizar las decisiones anteriores de la persona afectada.",
+   "mito": "Cuando una profecía falla, los creyentes siempre creen con más fuerza.",
+   "correccion": "Las reacciones varían: abandono, reinterpretación o persistencia.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la justificación del esfuerzo?",
+     "Dar más valor a lo que exigió sacrificio."
+    ],
+    [
+     "¿Qué limita el estudio de 1956?",
+     "Un solo grupo, observación encubierta e influencia de los observadores."
+    ],
+    [
+     "¿Qué pregunta protege ante costos hundidos?",
+     "Si elegiría lo mismo con la información actual y sin lo invertido."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Radicalización violenta y desvinculación",
+   "pregunta": "¿Cómo se llega a justificar la violencia y cómo se sale?",
+   "explicacion": "No existe un perfil único. McCauley y Moskalenko distinguen mecanismos individuales, grupales y de masas, y separan opiniones radicales de acciones violentas: la mayoría de quienes sostienen ideas extremas no actúan. Agravios, redes, identidad, búsqueda de significado y oportunidad interactúan. La desvinculación de la conducta puede ocurrir sin abandonar las ideas. La prevención debe evitar estigmatizar comunidades y tratar creencias como delitos. Los instrumentos de riesgo tienen límites y requieren especialistas.",
+   "contexto": "La investigación creció tras 2001, con críticas a los modelos lineales por etapas. El tema atrajo grandes recursos públicos, a menudo orientados más por urgencias de seguridad que por preguntas científicas.",
+   "conceptos": [
+    [
+     "Radicalización de opinión",
+     "Adhesión a ideas extremas."
+    ],
+    [
+     "Radicalización de acción",
+     "Implicación en conducta violenta."
+    ],
+    [
+     "Desvinculación",
+     "Cese de la participación violenta."
+    ],
+    [
+     "Desradicalización",
+     "Cambio de las creencias que la justifican."
+    ]
+   ],
+   "evidencia_favor": "Estudios de trayectorias muestran la importancia de vínculos sociales tanto para entrar como para salir. Además, los relatos de quienes abandonan grupos violentos destacan relaciones alternativas, desilusión y oportunidades de trabajo como apoyos para sostener la salida.",
+   "limites": "Bases pequeñas, sin grupos de comparación adecuados, y programas de prevención con evaluación escasa. Además, el acceso a participantes activos es muy limitado y gran parte de los datos procede de fuentes judiciales o periodísticas incompletas.",
+   "caso": "Leandro repite consignas hostiles en línea. Una mentora mantiene el diálogo, explora su aislamiento y activa protocolos solo ante indicios concretos de daño. Le propone además actividades fuera de la pantalla donde encuentre reconocimiento y compañía sin hostilidad hacia otros.",
+   "practica": "Analice una trayectoria ficticia identificando factores de empuje, atracción y protección, sin rotular a ningún colectivo real. Proponga para cada factor de protección una acción concreta, respetuosa de los derechos, que una comunidad pueda ofrecer.",
+   "mito": "Se puede reconocer a un extremista violento por su perfil psicológico.",
+   "correccion": "No hay perfil fiable y la mayoría de personas con agravios no recurre a la violencia.",
+   "autoevaluacion": [
+    [
+     "¿Opinión radical equivale a violencia?",
+     "No."
+    ],
+    [
+     "¿Puede haber desvinculación sin desradicalización?",
+     "Sí."
+    ],
+    [
+     "¿Qué riesgo tiene vigilar comunidades enteras?",
+     "Estigmatiza, erosiona confianza y puede alimentar agravios."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Obediencia, atrocidad y quienes resisten",
+   "pregunta": "¿Cómo participan personas corrientes en violencia colectiva?",
+   "explicacion": "Los estudios de obediencia de Milgram se reinterpretan hoy como identificación con la autoridad y la causa más que mera sumisión, según Haslam y Reicher. El experimento de la prisión de Stanford ha sido severamente cuestionado por instrucciones a los guardias y falta de control. Bandura describió mecanismos de desconexión moral. La violencia masiva requiere organización, ideología, deshumanización y gradualidad. También importan la desobediencia, el rescate y las instituciones que protegen a quien disiente.",
+   "contexto": "El juicio a Eichmann en 1961 y la obra de Arendt sobre la banalidad del mal motivaron décadas de investigación y polémica. La pregunta sigue abierta y atraviesa la historia, la sociología, el derecho y la psicología social.",
+   "conceptos": [
+    [
+     "Seguimiento comprometido",
+     "Participar por creer en la causa."
+    ],
+    [
+     "Desconexión moral",
+     "Justificaciones que suspenden la autocensura."
+    ],
+    [
+     "Deshumanización",
+     "Excluir a otros del círculo moral."
+    ],
+    [
+     "Desobediencia",
+     "Negativa a cumplir una orden dañina."
+    ]
+   ],
+   "evidencia_favor": "Archivos históricos y replicaciones parciales muestran el papel de la legitimidad percibida, la gradualidad y la presencia de disidentes. Además, los registros de quienes se negaron o ayudaron a perseguidos muestran que la resistencia existe incluso bajo presiones intensas y con costos reales.",
+   "limites": "Los experimentos clásicos tienen problemas éticos y de interpretación y no equivalen a un genocidio. Además, explicar la participación nunca reduce la responsabilidad de quienes ordenan o ejecutan los daños contra otras personas.",
+   "caso": "En un simulacro administrativo ficticio, Abril se niega a falsificar un registro; otra compañera la secunda al verla. El grupo documenta la orden y la comunica por el canal de denuncias, que protege a quienes la presentan.",
+   "practica": "Identifique en un escenario ficticio tres mecanismos de desconexión moral y tres salvaguardas institucionales. Indique además cómo se protegería a quien denuncia y quién, fuera de la jerarquía implicada, revisaría el caso.",
+   "mito": "Cualquiera obedece ciegamente a la autoridad.",
+   "correccion": "Muchos se resisten y la respuesta depende de legitimidad, identificación y apoyo.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade la lectura de identidad a Milgram?",
+     "La obediencia depende de identificarse con el propósito."
+    ],
+    [
+     "¿Por qué no citar Stanford como prueba firme?",
+     "Hubo orientación de la conducta y graves fallas metodológicas."
+    ],
+    [
+     "¿Qué facilita desobedecer?",
+     "Ver a otros disentir y contar con protección."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Laboratorio: analizar y responder a un rumor",
+   "pregunta": "¿Cómo informar sin amplificar ni estigmatizar?",
+   "explicacion": "Se trabaja con un rumor ficticio durante una interrupción de servicios. El equipo identifica incertidumbres y temores, traza canales y mensajeros, clasifica afirmaciones y redacta una respuesta que comienza por el hecho, menciona lo falso solo cuando es necesario, explica la causa correcta y anuncia la próxima actualización. Se prueba comprensión en distintos públicos y se vigilan efectos. La transparencia incluye admitir errores y corregirlos visiblemente. La respuesta se revisa a medida que llega información.",
+   "contexto": "Las guías de comunicación de riesgo de organismos de salud subrayan rapidez, transparencia, empatía y coordinación. Se han afinado a partir de la experiencia en epidemias, desastres y otras crisis de salud pública.",
+   "conceptos": [
+    [
+     "Mensajero de confianza",
+     "Persona creíble para una comunidad."
+    ],
+    [
+     "Vacío informativo",
+     "Ausencia de datos que la especulación ocupa."
+    ],
+    [
+     "Sándwich de verdad",
+     "Hecho, mención del error y regreso al hecho."
+    ],
+    [
+     "Seguimiento",
+     "Observar difusión, dudas y efectos."
+    ]
+   ],
+   "evidencia_favor": "La información oportuna, coherente y con fuentes creíbles favorece decisiones y reduce especulación. Además, coordinar fuentes evita mensajes contradictorios y anunciar la hora de la próxima actualización reduce la necesidad de buscar respuestas en canales dudosos.",
+   "limites": "No hay formato eficaz para todos, y la desconfianza institucional acumulada no se resuelve con un mensaje. Además, los efectos de un mensaje son difíciles de medir mientras la situación cambia y otros actores difunden a la vez sus propias versiones.",
+   "caso": "El equipo de Celeste publica «es falso» sin más. Las preguntas crecen; la segunda versión explica los análisis y su horario. Añade una línea para consultas y pide a comerciantes conocidos del barrio que difundan el aviso a quienes no usan redes.",
+   "practica": "Complete el laboratorio de la parte y compare dos versiones del mensaje con tres lectores simulados. Explique además qué versión elegiría, qué dudas quedaron abiertas y cuándo publicaría la siguiente actualización del servicio.",
+   "mito": "Lo mejor ante un rumor es siempre guardar silencio.",
+   "correccion": "Cuando ya circula y puede dañar, el silencio deja un vacío; hay que valorar alcance y riesgo.",
+   "autoevaluacion": [
+    [
+     "¿Cuándo no conviene desmentir?",
+     "Cuando casi nadie lo ha visto y responder lo difundiría."
+    ],
+    [
+     "¿Cómo empezar el mensaje?",
+     "Con el hecho verificado."
+    ],
+    [
+     "¿Qué hacer si la propia institución se equivocó?",
+     "Reconocerlo y corregir de forma visible."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada: un grupo que preocupa a una familia",
+   "pregunta": "¿Cómo orientar respetando autonomía y protegiendo derechos?",
+   "explicacion": "Se analiza el caso ficticio de un adulto en un grupo de desarrollo personal. Hay que separar datos de inferencias, identificar conductas de control, evaluar riesgos para terceros y menores, definir quién es el consultante, respetar confidencialidad y autonomía, y conocer vías legales. Se descartan el secuestro, el engaño o la confrontación humillante. El apoyo a quienes salen atiende duelo, culpa, vergüenza, finanzas, red social y recuperación de decisiones propias.",
+   "contexto": "Las intervenciones coactivas de extracción aplicadas en el pasado generaron daños y conflictos legales y éticos. Hoy se prefieren apoyos voluntarios, centrados en la persona, sus derechos y la reconstrucción de sus vínculos.",
+   "conceptos": [
+    [
+     "Consultante",
+     "Quien solicita el servicio y con quien se acuerda."
+    ],
+    [
+     "Puente relacional",
+     "Vínculo que se mantiene abierto para pedir ayuda."
+    ],
+    [
+     "Reducción de daños",
+     "Disminuir riesgos aunque la persona continúe."
+    ],
+    [
+     "Reintegración",
+     "Reconstrucción de vida y apoyos tras salir."
+    ]
+   ],
+   "evidencia_favor": "Mantener vínculos no hostiles ofrece oportunidades de contraste y ayuda cuando surgen dudas. Además, ofrecer ayuda práctica sin condiciones facilita que la persona tenga adónde acudir si decide tomar distancia, sin tener que admitir antes que se equivocó.",
+   "limites": "La evidencia sobre intervenciones para salidas es escasa y principalmente clínica y testimonial. Además, no existen protocolos validados con ensayos, y los casos difieren mucho entre sí en riesgos y contexto.",
+   "caso": "La familia de Mauro deja de discutir la doctrina y acuerda llamarlo cada semana para hablar de su vida y ofrecer ayuda concreta. Anotan los cambios preocupantes con fechas y consultan qué vías legales existen si aparece explotación o peligro concreto.",
+   "practica": "Redacte un plan de orientación de una página con hechos, hipótesis, límites éticos, acciones y señales de urgencia. Indique además qué información compartiría con la familia y qué quedaría protegido si la persona adulta llegara a consultar por su cuenta.",
+   "mito": "Hay que sacar a la persona a la fuerza para salvarla.",
+   "correccion": "La coacción vulnera derechos, daña la confianza y puede reforzar el vínculo con el grupo.",
+   "autoevaluacion": [
+    [
+     "¿Quién es el consultante en el caso?",
+     "La familia; no se diagnostica al ausente."
+    ],
+    [
+     "¿Cuándo actuar de urgencia?",
+     "Ante riesgo grave e inminente, abuso de menores u otras obligaciones legales."
+    ],
+    [
+     "¿Qué necesita quien sale?",
+     "Seguridad, escucha sin reproches, apoyo práctico y red."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: pensar en grupo sin renunciar al juicio",
+   "pregunta": "¿Qué condiciones favorecen colectivos lúcidos y seguros?",
+   "explicacion": "La síntesis conecta identidad, normas, redes, comunicación e instituciones. Los mismos procesos sostienen solidaridad y exclusión. La sabiduría de las multitudes exige cierta diversidad e independencia de juicios, mientras el pensamiento grupal descrito por Janis, con apoyo empírico desigual, advierte sobre la presión a la unanimidad. Se proponen disenso protegido, información plural, derecho de salida, transparencia y simetría al juzgar causas propias y ajenas. El conocimiento sirve para proteger, no para dirigir masas.",
+   "contexto": "Janis formuló el pensamiento grupal en 1972 a partir de decisiones políticas históricas. La noción se popularizó en la gestión y la política, a veces aplicada sin verificar sus condiciones.",
+   "conceptos": [
+    [
+     "Sabiduría de las multitudes",
+     "Agregar juicios diversos e independientes puede reducir errores."
+    ],
+    [
+     "Pensamiento grupal",
+     "Búsqueda de consenso que debilita la evaluación."
+    ],
+    [
+     "Disenso protegido",
+     "Posibilidad segura de objetar."
+    ],
+    [
+     "Simetría crítica",
+     "Aplicar el mismo estándar a los propios."
+    ]
+   ],
+   "evidencia_favor": "Recoger opiniones antes de discutir y permitir la crítica mejora en varios contextos el uso de información. Además, asignar el papel de crítico y registrar las opiniones minoritarias facilita revisar la decisión cuando aparecen datos nuevos que la contradicen.",
+   "limites": "El modelo de Janis se ha verificado solo parcialmente y la agregación falla si los errores están correlacionados. Además, el disenso puede usarse para bloquear sin aportar información, por lo que requiere reglas claras.",
+   "caso": "La asamblea de Regina vota primero en privado, asigna a alguien buscar objeciones y deja constancia de la minoría. Tres meses después revisan el resultado frente a lo previsto y corrigen la decisión sin buscar culpables.",
+   "practica": "Elabore una guía de deliberación de una página y pruébela con un problema ficticio, registrando cambios de juicio. Explique además qué regla de la guía protegería a quien piensa distinto de represalias o burlas posteriores.",
+   "mito": "Pensar por uno mismo significa no pertenecer a ningún grupo.",
+   "correccion": "Se piensa siempre entre otros; importa poder contrastar, disentir y salir.",
+   "autoevaluacion": [
+    [
+     "¿Qué requiere la sabiduría colectiva?",
+     "Diversidad, independencia y un buen método de agregación."
+    ],
+    [
+     "¿Cómo prevenir la unanimidad forzada?",
+     "Voto previo, abogado crítico y protección del disenso."
+    ],
+    [
+     "¿Para qué no usar este conocimiento?",
+     "Para manipular o coaccionar."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

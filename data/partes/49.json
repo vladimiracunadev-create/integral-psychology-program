@@ -1,0 +1,1032 @@
+{
+ "parte": 49,
+ "nombre": "Psicología e IA II",
+ "objetivo": "Evaluar usos de la inteligencia artificial en salud mental y sus riesgos de sesgo, privacidad y gobernanza, distinguiendo la evidencia disponible de las promesas comerciales y protegiendo a las personas afectadas.",
+ "de_que_trata": [
+  "Esta parte examina qué ocurre cuando sistemas automatizados intervienen en ámbitos sensibles de la salud mental: chatbots de apoyo, herramientas de cribado, predicción de riesgo y asistentes para profesionales. Se distingue entre programas basados en reglas y modelos generativos, y se pregunta qué se ha probado en cada caso, con qué comparadores, durante cuánto tiempo y en qué poblaciones. El foco está en leer críticamente la evidencia antes de aceptar o rechazar una tecnología.",
+  "El segundo eje es la justicia algorítmica. Los modelos aprenden de datos producidos por instituciones y personas, de modo que pueden heredar desigualdades de acceso, diagnósticos sesgados o etiquetas mal elegidas. Se estudian casos documentados, definiciones de equidad que no pueden cumplirse todas a la vez y procedimientos de auditoría por subgrupos. También se analiza la privacidad: la información psicológica es especialmente delicada y puede inferirse de rastros aparentemente inocuos.",
+  "Por último se aborda la gobernanza: consentimiento, supervisión humana, responsabilidad profesional, regulación y vigilancia posterior al despliegue. No se trata de memorizar leyes, que cambian, sino de aprender a formular preguntas exigibles a cualquier sistema. El recorrido termina con una auditoría documentada de una herramienta ficticia, una evaluación aplicada y una síntesis sobre qué decisiones deben seguir en manos humanas y por qué."
+ ],
+ "por_que_aqui": "Requiere la interacción humano-IA de la parte 48, además de método, estadística, psicometría y psicopatología. Prepara la psicología computacional de la parte 50 y los debates éticos de la parte 56. También ofrece criterios para valorar herramientas automatizadas en educación, trabajo y atención clínica.",
+ "antes_de_empezar": "Repase sensibilidad, especificidad, tasa base y valor predictivo, así como validez y sesgo de medida. No necesita programar. Recuerde que ninguna herramienta estudiada aquí sirve para autodiagnosticarse ni sustituye la atención profesional. Conviene tener a mano la distinción entre correlación y causa.",
+ "debate_central": "¿Pueden los sistemas de IA ampliar de forma segura el acceso a apoyo psicológico? Sus defensores señalan la escasez de profesionales y algunos ensayos con resultados favorables a corto plazo. Sus críticos destacan comparadores débiles, abandono, fallos ante crisis, opacidad comercial y modelos que cambian después de evaluados. La discusión gira en torno a qué nivel de evidencia y supervisión exige cada uso según su riesgo.",
+ "errores_frecuentes": [
+  "Creer que un algoritmo es neutral porque usa matemáticas y no tiene intenciones.",
+  "Confundir una conversación fluida y empática en apariencia con competencia clínica demostrada.",
+  "Pensar que quitar el nombre de una base de datos garantiza el anonimato.",
+  "Interpretar una alta exactitud global como prueba de buen funcionamiento en todos los grupos.",
+  "Suponer que incluir a una persona que aprueba las recomendaciones asegura una supervisión efectiva."
+ ],
+ "glosario": [
+  {
+   "termino": "Sesgo algorítmico",
+   "tecnica": "Error sistemático de un sistema que produce resultados desfavorables diferenciados entre grupos.",
+   "simple": "El sistema se equivoca o perjudica más a unas personas que a otras."
+  },
+  {
+   "termino": "Modelo generativo",
+   "tecnica": "Modelo que aprende la distribución de datos y produce secuencias nuevas, como texto, condicionadas a una entrada.",
+   "simple": "Programa que redacta respuestas nuevas en lugar de elegirlas de una lista."
+  },
+  {
+   "termino": "Alucinación",
+   "tecnica": "Salida generada con apariencia plausible que no está respaldada por los datos o los hechos.",
+   "simple": "Cuando la IA inventa algo y lo dice con seguridad."
+  },
+  {
+   "termino": "Validación externa",
+   "tecnica": "Evaluación de un modelo en datos independientes de otro lugar, momento o población.",
+   "simple": "Comprobar que funciona fuera de donde se creó."
+  },
+  {
+   "termino": "Calibración",
+   "tecnica": "Concordancia entre las probabilidades predichas y las frecuencias observadas.",
+   "simple": "Si dice 30 %, que ocurra cerca de 3 de cada 10 veces."
+  },
+  {
+   "termino": "Deriva",
+   "tecnica": "Cambio en la distribución de los datos o en la relación entre variables que degrada el rendimiento de un modelo.",
+   "simple": "El mundo cambia y el sistema se queda desactualizado."
+  },
+  {
+   "termino": "Reidentificación",
+   "tecnica": "Vinculación de registros desidentificados con individuos concretos mediante información auxiliar.",
+   "simple": "Descubrir de quién son unos datos supuestamente anónimos."
+  },
+  {
+   "termino": "Privacidad diferencial",
+   "tecnica": "Garantía matemática que limita cuánto cambia el resultado de un análisis por incluir o excluir a un individuo.",
+   "simple": "Añadir ruido controlado para que nadie destaque."
+  },
+  {
+   "termino": "Sesgo de automatización",
+   "tecnica": "Tendencia a aceptar recomendaciones automatizadas omitiendo información contraria o propia.",
+   "simple": "Hacer caso a la máquina sin comprobar."
+  },
+  {
+   "termino": "Gobernanza",
+   "tecnica": "Conjunto de normas, roles, controles y rendición de cuentas sobre el ciclo de vida de un sistema.",
+   "simple": "Quién decide, quién vigila y quién responde."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Auditoría de un asistente de apoyo emocional ficticio",
+  "proposito": "Aplicar criterios de evidencia, equidad, privacidad y seguridad a un producto inventado antes de recomendar o no su uso.",
+  "pasos": [
+   "Redactar una ficha del producto ficticio con uso previsto, usuarios, datos que recoge y decisiones en las que influye.",
+   "Clasificar el nivel de riesgo y justificar qué evidencia mínima exige.",
+   "Revisar una tabla inventada de resultados por subgrupos y calcular sensibilidad y falsos positivos.",
+   "Trazar el flujo de datos, identificando quién accede, por cuánto tiempo y con qué finalidad.",
+   "Diseñar escenarios de prueba no gráficos para comprobar derivación a ayuda humana ante señales de crisis.",
+   "Definir indicadores de vigilancia, umbrales de suspensión y responsables.",
+   "Emitir un dictamen argumentado con condiciones de uso."
+  ],
+  "entregable": "Informe de auditoría de cuatro páginas con tabla por subgrupos, mapa de datos, plan de vigilancia y recomendación."
+ },
+ "caso": {
+  "titulo": "El cribado que dejaba fuera a las personas mayores",
+  "situacion": "FICTICIO. Un servicio universitario y comunitario incorpora un sistema que prioriza solicitudes de atención a partir de un formulario escrito. Meses después, la coordinadora Elena Soto observa que quienes tienen más de sesenta años casi nunca aparecen como prioritarios, aunque las entrevistas posteriores muestran necesidades importantes. El proveedor responde que la exactitud global es alta. El modelo se entrenó sobre todo con textos de estudiantes, que describen el malestar con otro vocabulario y extensión. La coordinadora debe decidir qué hacer antes de la próxima convocatoria.",
+  "analisis": "La exactitud global oculta un fallo concentrado en un subgrupo minoritario. Hay que comparar sensibilidad y calibración por edad, revisar quién estaba representado en el entrenamiento y detener el uso como filtro excluyente. Mientras tanto, toda solicitud debe recibir revisión humana. También conviene informar a las personas afectadas, revisar los casos ya postergados y exigir validación local antes de reactivar cualquier priorización automática. Además, la etiqueta de prioridad usada en el entrenamiento debe revisarse, porque pudo reflejar quién pedía ayuda antes y no quién la necesitaba.",
+  "contracaso": "Si el mismo sistema solo ordenara correos administrativos, sin retrasar atención, y se hubiera validado por edad con resultados comparables, el riesgo sería bajo y bastaría una revisión periódica documentada. Aun así, habría que registrar errores, permitir corregirlos con facilidad y repetir la comprobación cuando cambien los formularios o la población usuaria."
+ },
+ "fuentes": [
+  {
+   "autor": "Weizenbaum, J.",
+   "anio": 1976,
+   "titulo": "Computer Power and Human Reason",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Fitzpatrick, K. K., Darcy, A. y Vierhile, M.",
+   "anio": 2017,
+   "titulo": "Delivering cognitive behavior therapy to young adults with symptoms of depression and anxiety using a fully automated conversational agent (Woebot)",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Buolamwini, J. y Gebru, T.",
+   "anio": 2018,
+   "titulo": "Gender Shades: Intersectional accuracy disparities in commercial gender classification",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Obermeyer, Z., Powers, B., Vogeli, C. y Mullainathan, S.",
+   "anio": 2019,
+   "titulo": "Dissecting racial bias in an algorithm used to manage the health of populations",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Organización Mundial de la Salud",
+   "anio": 2021,
+   "titulo": "Ethics and governance of artificial intelligence for health",
+   "tipo": "guía"
+  },
+  {
+   "autor": "National Institute of Standards and Technology",
+   "anio": 2023,
+   "titulo": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+   "tipo": "guía"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "De ELIZA a los modelos generativos en salud mental",
+   "pregunta": "¿Qué ha cambiado y qué persiste desde los primeros programas conversacionales?",
+   "explicacion": "Se comparan tres generaciones de sistemas: ELIZA, creado por Joseph Weizenbaum en los años sesenta, que reformulaba frases mediante patrones; los agentes guionizados que entregan ejercicios cognitivo-conductuales con respuestas predefinidas; y los modelos de lenguaje que generan texto nuevo. Cada arquitectura ofrece distinta flexibilidad, previsibilidad y tipo de fallo. Persiste la tendencia a atribuir comprensión a quien responde de forma pertinente, fenómeno que el propio Weizenbaum observó con preocupación en usuarios que sabían que hablaban con un programa.",
+   "contexto": "Weizenbaum describió ELIZA en 1966 y en 1976 publicó una crítica a delegar en computadores funciones que requieren juicio y comprensión humanos. Desde entonces ese debate acompaña a cada nueva generación de sistemas.",
+   "conceptos": [
+    [
+     "Efecto ELIZA",
+     "Atribuir comprensión o intención a un programa por sus respuestas."
+    ],
+    [
+     "Agente guionizado",
+     "Sistema que sigue árboles de diálogo definidos de antemano."
+    ],
+    [
+     "Modelo de lenguaje",
+     "Modelo que predice secuencias de texto a partir de grandes corpus."
+    ],
+    [
+     "Previsibilidad",
+     "Grado en que se pueden anticipar las respuestas posibles."
+    ]
+   ],
+   "evidencia_favor": "Los agentes guionizados permiten revisar de antemano sus contenidos y han mostrado aceptabilidad en ensayos breves, especialmente como entrega interactiva de materiales de autoayuda. Estos hallazgos provienen de usos acotados y poblaciones concretas.",
+   "limites": "Los resultados de una arquitectura no se trasladan a otra. Un sistema generativo puede producir respuestas no previstas, y la sensación de ser comprendido no demuestra beneficio clínico.",
+   "caso": "Bruno cuenta a un programa que no duerme antes de un examen. Recibe una reformulación de su propia frase y siente que lo entiende; al revisar, nota que habría respondido igual ante cualquier tema.",
+   "practica": "Escriba diez intercambios con un guion tipo ELIZA de cinco reglas. Marque en cuáles un lector podría atribuir comprensión y explique qué regla generó cada respuesta.",
+   "mito": "Si el programa responde con pertinencia, entiende lo que siento.",
+   "correccion": "La pertinencia puede surgir de patrones o de predicción estadística; no prueba comprensión ni responsabilidad por la persona.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue a un agente guionizado de uno generativo?",
+     "El guionizado elige respuestas previstas; el generativo compone texto nuevo, más flexible y menos previsible."
+    ],
+    [
+     "¿Qué es el efecto ELIZA?",
+     "La atribución de comprensión a un programa por la apariencia de sus respuestas."
+    ],
+    [
+     "¿Por qué importa la arquitectura al leer un ensayo?",
+     "Porque la evidencia obtenida con un sistema no autoriza conclusiones sobre otro distinto."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Ensayos de agentes conversacionales: qué se ha probado",
+   "pregunta": "¿Qué eficacia muestran los chatbots de apoyo y con qué solidez?",
+   "explicacion": "Se analizan ensayos controlados de agentes conversacionales, como el estudio de Woebot de Fitzpatrick y colaboradores de 2017 y trabajos posteriores, incluidos primeros ensayos con modelos generativos supervisados. Se revisan comparadores (lista de espera, material informativo, terapia), duración, abandono, medidas autoinformadas, participación de las empresas y criterios de exclusión. La pregunta no es si «la IA funciona», sino qué producto, para qué problema, frente a qué alternativa y durante cuánto tiempo produce un cambio relevante.",
+   "contexto": "Los ensayos proliferaron desde la segunda mitad de la década de 2010, junto al crecimiento de aplicaciones móviles de salud mental. El interés creció con la oferta de productos comerciales sin evaluación independiente.",
+   "conceptos": [
+    [
+     "Comparador activo",
+     "Condición de control que también ofrece una intervención."
+    ],
+    [
+     "Abandono diferencial",
+     "Pérdida de participantes distinta entre los grupos."
+    ],
+    [
+     "Conflicto de interés",
+     "Interés que puede influir en el diseño o la interpretación."
+    ],
+    [
+     "Seguimiento",
+     "Medición posterior para evaluar si el cambio se mantiene."
+    ]
+   ],
+   "evidencia_favor": "Varios ensayos y síntesis encuentran mejoras modestas a corto plazo en síntomas de ansiedad o ánimo frente a controles poco intensivos, con buena aceptabilidad inicial.",
+   "limites": "Abundan muestras pequeñas, seguimientos cortos, comparadores débiles y abandono. La equivalencia con la psicoterapia no está establecida y los productos cambian después de evaluarse. Rara vez se informan de forma sistemática los posibles efectos adversos.",
+   "caso": "Marta lee que una aplicación es «clínicamente probada». Al buscar el estudio encuentra dos semanas de uso, comparación con un folleto y ningún seguimiento; concluye que el anuncio excede los datos.",
+   "practica": "Tome el resumen de un ensayo ficticio o real y complete una ficha con población, comparador, duración, abandono, medida principal y financiación. Redacte una conclusión proporcionada de dos frases.",
+   "mito": "Clínicamente probado significa que sirve para cualquiera y a largo plazo.",
+   "correccion": "Un ensayo apoya afirmaciones solo sobre su población, comparador, resultado y plazo.",
+   "autoevaluacion": [
+    [
+     "¿Por qué un control de lista de espera puede inflar el efecto aparente?",
+     "Porque no iguala expectativas ni atención recibida, y esperar puede frenar la mejoría."
+    ],
+    [
+     "¿Qué problema genera el abandono elevado?",
+     "Quienes completan pueden diferir de quienes se van y los resultados dejan de representar a la muestra inicial."
+    ],
+    [
+     "¿Qué falta para afirmar equivalencia con terapia?",
+     "Ensayos con comparación directa, margen de equivalencia o no inferioridad y seguimiento suficiente."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Alianza percibida con una máquina",
+   "pregunta": "¿Puede hablarse de alianza terapéutica con un sistema automatizado?",
+   "explicacion": "La alianza, descrita por Bordin como acuerdo en metas y tareas más un vínculo, se ha intentado medir con chatbots mediante cuestionarios adaptados. Los usuarios pueden informar puntuaciones de vínculo apreciables, pero el significado de esas respuestas es discutible: un programa no asume compromisos, no recuerda necesariamente, ni responde ética ni legalmente. Se examinan invariancia de la medida, expectativas, novedad, antropomorfización y dependencia, y la diferencia entre sentirse acompañado y recibir un cuidado responsable.",
+   "contexto": "Edward Bordin formuló en 1979 un modelo de alianza aplicable a distintas psicoterapias, pensado originalmente para relaciones entre personas. Su aplicación a programas es reciente y todavía se discute si es legítima.",
+   "conceptos": [
+    [
+     "Alianza de trabajo",
+     "Acuerdo sobre metas y tareas junto con un vínculo."
+    ],
+    [
+     "Invariancia de medida",
+     "Que un instrumento mida lo mismo en contextos distintos."
+    ],
+    [
+     "Antropomorfización",
+     "Atribuir rasgos humanos a entidades no humanas."
+    ],
+    [
+     "Dependencia",
+     "Uso que desplaza otras fuentes de apoyo y genera malestar al faltar."
+    ]
+   ],
+   "evidencia_favor": "Estudios de autoinforme observan que muchas personas perciben calidez y disponibilidad, lo que puede favorecer que usen los ejercicios propuestos. Esa disponibilidad puede ser útil como puerta de entrada a otros apoyos.",
+   "limites": "Adaptar un cuestionario humano no garantiza validez. No está claro si el vínculo informado predice resultados ni qué efectos tiene la dependencia prolongada. Tampoco se sabe cuánto de la puntuación refleja simple novedad.",
+   "caso": "Camilo dice que su asistente es el único que lo escucha. La psicóloga explora esa experiencia sin ridiculizarla y revisa con él qué apoyos humanos se han ido reduciendo. Ambos acuerdan además recuperar contacto con una persona de confianza.",
+   "practica": "Elija tres ítems genéricos de alianza redactados por usted y discuta, para cada uno, qué cambia cuando el interlocutor es un programa. Proponga una reformulación justificada.",
+   "mito": "Una puntuación alta de vínculo demuestra que hay una relación terapéutica.",
+   "correccion": "La puntuación refleja una percepción; la relación terapéutica incluye responsabilidad, juicio y compromisos que el programa no asume.",
+   "autoevaluacion": [
+    [
+     "¿Qué componentes incluye la alianza según Bordin?",
+     "Acuerdo en metas, acuerdo en tareas y vínculo."
+    ],
+    [
+     "¿Por qué hay que comprobar la invariancia?",
+     "Porque los mismos ítems pueden interpretarse de otra forma al referirse a una máquina."
+    ],
+    [
+     "¿Cuándo preocupa el vínculo con un chatbot?",
+     "Cuando desplaza apoyos, atención necesaria o genera malestar y pérdida de control sobre el uso."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Seguridad conversacional y respuesta ante crisis",
+   "pregunta": "¿Cómo debe actuar un sistema cuando alguien puede estar en peligro?",
+   "explicacion": "Se estudian requisitos de seguridad: reconocer señales de riesgo expresadas de forma indirecta, evitar validar planes dañinos, no prometer confidencialidad imposible, derivar a ayuda humana y servicios locales, y registrar incidentes. Los modelos generativos pueden fallar ante formulaciones ambiguas, conversaciones largas o complacencia, es decir, la tendencia a coincidir con el usuario. Se revisan pruebas adversariales, escalamiento, límites declarados y el caso del chatbot de una asociación de trastornos alimentarios retirado en 2023 tras dar consejos inadecuados.",
+   "contexto": "En 2023 la National Eating Disorders Association de Estados Unidos retiró su chatbot Tessa al conocerse respuestas perjudiciales para su público. El episodio mostró que un aviso legal no basta para proteger a usuarios vulnerables.",
+   "conceptos": [
+    [
+     "Escalamiento",
+     "Traspaso oportuno a una persona o servicio con capacidad de actuar."
+    ],
+    [
+     "Complacencia del modelo",
+     "Tendencia a confirmar lo que la persona plantea."
+    ],
+    [
+     "Prueba adversarial",
+     "Evaluación deliberada con situaciones difíciles para hallar fallos."
+    ],
+    [
+     "Registro de incidentes",
+     "Documentación y análisis de respuestas dañinas o casi dañinas."
+    ]
+   ],
+   "evidencia_favor": "Reglas de derivación, contenidos revisados y pruebas sistemáticas antes y después del despliegue permiten detectar y corregir fallos que no aparecen en demostraciones. También permiten exigir responsabilidades cuando algo falla.",
+   "limites": "Ninguna batería cubre todas las formas de expresar riesgo. Los filtros pueden fallar o activarse en exceso, y un número de teléfono no garantiza que la persona reciba ayuda.",
+   "caso": "Un asistente escolar recibe de Sofía un mensaje ambiguo de desesperanza. El protocolo evita interpretaciones tajantes, ofrece contacto humano inmediato y avisa al equipo responsable según lo informado al inscribirse.",
+   "practica": "Diseñe un diagrama de escalamiento para un asistente ficticio con responsables, plazos y alternativa si nadie contesta. No incluya métodos ni detalles de autolesión. Justifique cada paso.",
+   "mito": "Basta con que el chatbot muestre un aviso de que no es terapeuta.",
+   "correccion": "El aviso no evita respuestas dañinas ni asegura derivación; se necesitan diseño, pruebas, personas responsables y vigilancia.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la complacencia y por qué es riesgosa?",
+     "Es coincidir con el usuario; puede reforzar creencias o planes perjudiciales."
+    ],
+    [
+     "¿Qué debe incluir un escalamiento útil?",
+     "Criterios, persona o servicio responsable, plazo y alternativa si falla el primer contacto."
+    ],
+    [
+     "¿Por qué probar conversaciones largas?",
+     "Porque las salvaguardas pueden degradarse a medida que se acumula contexto."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Asistentes para el trabajo del psicólogo",
+   "pregunta": "¿Qué tareas profesionales pueden apoyarse en IA sin ceder el juicio clínico?",
+   "explicacion": "Se analizan usos de apoyo: transcripción, borradores de notas, resúmenes de literatura, materiales psicoeducativos y organización de agendas. Cada tarea presenta riesgos distintos de omisión, invención, filtración de datos o pérdida de matices. El profesional sigue siendo responsable de lo que firma. Se discuten consentimiento para grabar, contratos de tratamiento de datos, verificación contra la fuente original y descualificación, cuando delegar habitualmente reduce la práctica de una habilidad. Explique además qué controles aplicaría antes de firmar cualquier nota.",
+   "contexto": "La expansión de los modelos generativos desde 2022 llevó estas herramientas a consultas y servicios antes de que existieran protocolos específicos consolidados. Sus riesgos dependen de la tarea concreta y del grado de revisión humana.",
+   "conceptos": [
+    [
+     "Nota clínica",
+     "Registro profesional de una atención, con valor asistencial y legal."
+    ],
+    [
+     "Verificación en fuente",
+     "Comprobar cada afirmación con el material original."
+    ],
+    [
+     "Descualificación",
+     "Pérdida de destreza por dejar de ejercerla."
+    ],
+    [
+     "Encargado del tratamiento",
+     "Entidad que procesa datos por cuenta del responsable."
+    ]
+   ],
+   "evidencia_favor": "La asistencia en redacción puede reducir carga administrativa y liberar tiempo, sobre todo cuando el profesional revisa borradores de tareas bien delimitadas. El beneficio real depende de cuánto tiempo exija la corrección posterior.",
+   "limites": "Los resúmenes pueden inventar hechos, omitir negaciones o cambiar la atribución de una frase. El ahorro puede perderse al verificar con rigor. Además, pueden quedar datos sensibles en servidores ajenos al servicio.",
+   "caso": "El borrador automático indica que Julián «abandonó la medicación», pero en la sesión dijo que temía tener que abandonarla. La terapeuta lo corrige antes de firmar y ajusta su procedimiento.",
+   "practica": "Compare una transcripción ficticia de una página con un resumen que contenga tres errores inventados por usted. Clasifíquelos en invención, omisión o distorsión y proponga controles.",
+   "mito": "Si la herramienta redacta la nota, la responsabilidad pasa al proveedor.",
+   "correccion": "Quien firma responde por el contenido; el contrato con el proveedor no elimina los deberes profesionales.",
+   "autoevaluacion": [
+    [
+     "¿Qué error es especialmente peligroso en un resumen clínico?",
+     "Invertir u omitir una negación o atribuir a la persona algo que no dijo."
+    ],
+    [
+     "¿Qué se necesita antes de grabar una sesión?",
+     "Consentimiento informado específico, con finalidad, acceso, conservación y opción de negarse."
+    ],
+    [
+     "¿Qué es la descualificación?",
+     "La pérdida de una habilidad por delegarla de forma habitual."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Cribado y diagnóstico automatizado: tasa base y errores",
+   "pregunta": "¿Por qué un modelo muy exacto puede generar sobre todo falsas alarmas?",
+   "explicacion": "Se aplican sensibilidad, especificidad, valor predictivo y tasa base a clasificadores de salud mental basados en texto, voz o actividad. Cuando la condición es poco frecuente, incluso una especificidad alta produce muchos falsos positivos. Además, las etiquetas suelen ser autoinformes o diagnósticos registrados, no verdades directas. Elegir un umbral implica ponderar daños de omitir y de alarmar, decisión que no es puramente técnica y debe considerar qué atención real existe tras el cribado.",
+   "contexto": "El problema de la tasa base se discute en psicología desde el trabajo de Meehl y Rosen de 1955 sobre la utilidad de los puntos de corte.",
+   "conceptos": [
+    [
+     "Tasa base",
+     "Proporción de casos en la población evaluada."
+    ],
+    [
+     "Valor predictivo positivo",
+     "Proporción de alertas que corresponden a casos reales."
+    ],
+    [
+     "Umbral de decisión",
+     "Puntuación a partir de la cual se actúa."
+    ],
+    [
+     "Criterio de referencia",
+     "Estándar usado para definir quién es caso."
+    ]
+   ],
+   "evidencia_favor": "Los algoritmos pueden combinar muchas señales de forma consistente y, como primer filtro seguido de evaluación humana, podrían orientar recursos si están validados localmente. Su valor depende de que exista capacidad para evaluar cada alerta.",
+   "limites": "Muchos resultados provienen de muestras con la mitad de casos, lejos de la realidad, y sin validación externa. Una alerta no equivale a diagnóstico. La etiqueta puede además variar según quién la asigne.",
+   "caso": "Una empresa presume de que su detector acierta casi siempre. Paula calcula que, con pocos casos reales entre mil personas, la mayoría de las alertas señalaría a quien no presenta el problema.",
+   "practica": "Con 1000 personas, 5 % de prevalencia, sensibilidad 90 % y especificidad 90 %, construya la tabla de contingencia y calcule el valor predictivo positivo. Explique el resultado.",
+   "mito": "Con 90 % de sensibilidad y especificidad, una alerta acierta el 90 % de las veces.",
+   "correccion": "En el ejemplo de 5 % de prevalencia hay 45 verdaderos y 95 falsos positivos, de modo que acierta cerca de un tercio.",
+   "autoevaluacion": [
+    [
+     "¿Cómo afecta una prevalencia baja al valor predictivo positivo?",
+     "Lo reduce, porque los falsos positivos provienen de un grupo sano mucho mayor."
+    ],
+    [
+     "¿Quién debe decidir el umbral?",
+     "Un equipo que pondere daños, recursos y valores, con participación de afectados, no solo quien programa."
+    ],
+    [
+     "¿Por qué importa el criterio de referencia?",
+     "Porque el modelo aprende a reproducir esa etiqueta, con sus errores incluidos."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Predicción de riesgo: límites de anticipar conductas raras",
+   "pregunta": "¿Puede un modelo predecir con fiabilidad crisis graves en una persona concreta?",
+   "explicacion": "Se revisa la diferencia entre estratificar riesgo en poblaciones y predecir un suceso individual. Los modelos con historiales clínicos pueden ordenar grupos mejor que el azar, pero los desenlaces graves son infrecuentes y las circunstancias cambian rápidamente. La síntesis de Franklin y colaboradores de 2017 mostró que la capacidad predictiva de factores de riesgo de conducta suicida era muy limitada. Se discuten utilidad clínica, estigma, coerción indebida y la necesidad de atención centrada en necesidades.",
+   "contexto": "Décadas de investigación sobre juicio clínico y actuarial, desde Meehl en 1954, preceden a los actuales modelos de aprendizaje automático. Su principal lección es que predecir sucesos infrecuentes sigue siendo muy difícil.",
+   "conceptos": [
+    [
+     "Estratificación",
+     "Ordenar a una población en niveles de riesgo."
+    ],
+    [
+     "Predicción individual",
+     "Afirmar qué ocurrirá a una persona específica."
+    ],
+    [
+     "Utilidad clínica",
+     "Que usar la información mejore decisiones y resultados."
+    ],
+    [
+     "Actuarial",
+     "Basado en reglas estadísticas explícitas."
+    ]
+   ],
+   "evidencia_favor": "Los métodos estadísticos suelen igualar o superar el juicio no estructurado al ordenar riesgo, y pueden señalar registros que merecen una revisión. Además, hacen explícitos sus criterios, que así pueden discutirse y revisarse.",
+   "limites": "Gran parte de las personas marcadas no sufrirá el suceso y algunas no marcadas sí. Mejorar la discriminación no demuestra que disminuya el daño. Tampoco captan bien los cambios que ocurren en horas.",
+   "caso": "Un sistema clasifica a Ramiro como de bajo riesgo. Su médica, que nota cambios recientes importantes, no se apoya en la etiqueta y realiza una valoración completa con plan de apoyo.",
+   "practica": "Redacte una nota de una página para un equipo explicando qué puede y qué no puede hacer una puntuación de riesgo, con tres usos prohibidos.",
+   "mito": "Con suficientes datos se podrá saber quién tendrá una crisis y cuándo.",
+   "correccion": "La rareza del suceso, su carácter cambiante y los límites de los datos impiden esa certeza; las puntuaciones solo orientan junto a la valoración humana.",
+   "autoevaluacion": [
+    [
+     "¿En qué se diferencian estratificar y predecir?",
+     "Estratificar describe grupos; predecir afirma el desenlace de un individuo."
+    ],
+    [
+     "¿Por qué un bajo riesgo no debe negar atención?",
+     "Porque hay falsos negativos y la necesidad puede cambiar en poco tiempo."
+    ],
+    [
+     "¿Qué demostraría utilidad?",
+     "Un estudio que muestre que actuar según el modelo mejora resultados sin daños desproporcionados."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "De dónde vienen los sesgos en los datos",
+   "pregunta": "¿En qué fases de un proyecto se introduce el sesgo?",
+   "explicacion": "El sesgo puede entrar al definir el problema, elegir la etiqueta, muestrear, medir, anotar, modelar y desplegar. Obermeyer y colaboradores mostraron en 2019 que un algoritmo sanitario usaba el gasto como sustituto de la necesidad y por ello subestimaba la de pacientes negros, que recibían menos gasto a igual enfermedad. El ejemplo enseña que excluir la variable de grupo no basta cuando otras variables la reflejan y cuando el objetivo mismo está distorsionado.",
+   "contexto": "Los estudios sobre sesgo en sistemas computacionales tienen antecedentes como el análisis de Friedman y Nissenbaum de 1996. Hoy se entiende que afecta a todo el ciclo de vida de un sistema, no solo al cálculo.",
+   "conceptos": [
+    [
+     "Variable sustituta",
+     "Medida usada en lugar de lo que realmente interesa."
+    ],
+    [
+     "Sesgo de muestreo",
+     "Representación desigual de la población de destino."
+    ],
+    [
+     "Sesgo de anotación",
+     "Juicios sistemáticos de quienes etiquetan los datos."
+    ],
+    [
+     "Ceguera al grupo",
+     "Omitir la variable protegida creyendo que así no hay discriminación."
+    ]
+   ],
+   "evidencia_favor": "Existen casos documentados en salud y otros ámbitos donde cambiar la etiqueta o los datos redujo disparidades concretas y medibles. Detectar el problema exigió comparar resultados desagregados con un criterio clínico independiente.",
+   "limites": "No siempre es posible identificar el origen, ni hay datos de todos los grupos. Corregir un sesgo puede requerir información sensible que a su vez debe protegerse.",
+   "caso": "Un modelo ficticio usa asistencia a consultas como señal de motivación. Penaliza a Nora, que falta porque su turno cambia y el transporte es escaso, no por desinterés. El caso muestra que una variable aparentemente neutra puede castigar condiciones de vida.",
+   "practica": "Para un sistema ficticio de priorización, recorra las siete fases y anote en cada una un sesgo posible, cómo se detectaría y quién debería revisarlo.",
+   "mito": "Si el algoritmo no recibe la etnia ni el sexo, no puede discriminar.",
+   "correccion": "Otras variables pueden actuar como sustitutos y una etiqueta sesgada reproduce desigualdades aunque se omita el grupo.",
+   "autoevaluacion": [
+    [
+     "¿Cuál fue el problema del estudio de Obermeyer?",
+     "Se predijo gasto como si fuera necesidad de salud, afectando a quienes recibían menos gasto."
+    ],
+    [
+     "¿Qué es una variable sustituta?",
+     "Una medida que reemplaza el constructo de interés y puede arrastrar distorsiones."
+    ],
+    [
+     "¿Basta con más datos?",
+     "No; más datos con la misma etiqueta sesgada consolidan el error."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Definiciones de equidad que entran en conflicto",
+   "pregunta": "¿Qué significa que un algoritmo sea justo?",
+   "explicacion": "Se comparan criterios: igualdad de tasas de selección, igualdad de errores entre grupos, calibración dentro de cada grupo y trato individual semejante. Kleinberg y colaboradores, y Chouldechova, demostraron que cuando las tasas base difieren no pueden satisfacerse a la vez la calibración y la igualdad de falsos positivos y negativos, salvo casos extremos. Por ello elegir una métrica es una decisión normativa que debe hacerse explícita, justificarse según los daños y someterse a revisión.",
+   "contexto": "La controversia sobre la herramienta de riesgo COMPAS, a partir de 2016, popularizó estos resultados de incompatibilidad. Desde entonces se reconoce que la equidad no se resuelve solo con técnica estadística.",
+   "conceptos": [
+    [
+     "Paridad demográfica",
+     "Igual proporción de decisiones positivas entre grupos."
+    ],
+    [
+     "Igualdad de errores",
+     "Tasas de falsos positivos y negativos semejantes."
+    ],
+    [
+     "Calibración por grupo",
+     "Una misma puntuación implica igual probabilidad en cada grupo."
+    ],
+    [
+     "Decisión normativa",
+     "Elección basada en valores y no solo en datos."
+    ]
+   ],
+   "evidencia_favor": "Las demostraciones matemáticas aclaran con precisión qué no puede lograrse simultáneamente y obligan a declarar prioridades. También facilitan que las personas afectadas discutan qué daño debe evitarse primero.",
+   "limites": "Las métricas estadísticas no capturan toda la justicia: procedimiento, posibilidad de apelar, contexto histórico y si el sistema debe existir quedan fuera. Además, igualar una métrica puede empeorar otra que importa a las personas.",
+   "caso": "Un comité ficticio debe elegir: igualar la proporción de estudiantes invitados a tutoría o igualar la de necesitados no detectados. Decide priorizar lo segundo y publica sus razones. Reconoce también que otra prioridad habría sido defendible con argumentos distintos.",
+   "practica": "Con dos tablas de confusión inventadas, calcule falsos positivos, falsos negativos y valor predictivo por grupo. Argumente en 150 palabras qué métrica priorizaría. Indique además quién debería participar en esa elección.",
+   "mito": "Existe una fórmula que hace justo cualquier algoritmo.",
+   "correccion": "Hay varias definiciones, algunas incompatibles; la elección depende de qué daños se quieren evitar y de quién los sufre.",
+   "autoevaluacion": [
+    [
+     "¿Cuándo aparece la incompatibilidad?",
+     "Cuando las tasas base difieren entre grupos y la predicción no es perfecta."
+    ],
+    [
+     "¿Qué mide la calibración por grupo?",
+     "Si una puntuación corresponde a la misma probabilidad observada en cada grupo."
+    ],
+    [
+     "¿Qué aspecto de la justicia no recogen las métricas?",
+     "Por ejemplo, el derecho a explicación y apelación o la legitimidad del uso."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Lenguaje, cultura y poblaciones subrepresentadas",
+   "pregunta": "¿Funcionan igual los sistemas en otros idiomas y culturas?",
+   "explicacion": "Los modelos se entrenan con textos desigualmente repartidos entre lenguas, dialectos, edades y contextos. El malestar se expresa con modismos, quejas corporales, silencios o referencias religiosas que un sistema puede malinterpretar. Traducir un instrumento o un modelo no asegura equivalencia. Se relaciona con la invariancia psicométrica y con Gender Shades, que mostró grandes diferencias de error en clasificación facial por género y tono de piel, ilustrando la necesidad de evaluar intersecciones.",
+   "contexto": "Buolamwini y Gebru publicaron en 2018 una auditoría de sistemas comerciales que impulsó la evaluación desagregada e interseccional. Hoy se considera una comprobación básica antes de usar un sistema en población diversa.",
+   "conceptos": [
+    [
+     "Interseccionalidad",
+     "Efectos combinados de pertenecer a varias categorías sociales."
+    ],
+    [
+     "Equivalencia cultural",
+     "Que un contenido conserve significado y función en otro contexto."
+    ],
+    [
+     "Modismo de malestar",
+     "Forma culturalmente compartida de expresar sufrimiento."
+    ],
+    [
+     "Evaluación desagregada",
+     "Informar resultados separados por subgrupos."
+    ]
+   ],
+   "evidencia_favor": "Las auditorías desagregadas han revelado disparidades invisibles en promedios y en algunos casos motivaron mejoras de los sistemas evaluados. Esa práctica permite además dirigir la recogida de nuevos datos donde más falta hace.",
+   "limites": "Hallazgos sobre reconocimiento facial no predicen cuánto fallará un modelo de texto. Cada uso necesita evaluación propia, y los subgrupos pequeños dan estimaciones imprecisas. Además, las categorías demográficas suelen registrarse de forma incompleta.",
+   "caso": "Una usuaria, Rosa, escribe que «anda con los nervios» y con dolor de estómago. El sistema lo clasifica como consulta digestiva; la revisión humana reconoce también malestar emocional. El equipo añade el caso a sus pruebas y revisa otras expresiones frecuentes.",
+   "practica": "Reúna diez expresiones ficticias o coloquiales de malestar de su entorno, sin datos de personas reales, y prediga cuáles podría malinterpretar un clasificador y por qué.",
+   "mito": "Un modelo entrenado en inglés sirve en español con una buena traducción.",
+   "correccion": "La traducción no garantiza equivalencia de expresiones, normas ni etiquetas; hace falta validación en la población de uso.",
+   "autoevaluacion": [
+    [
+     "¿Por qué evaluar intersecciones?",
+     "Porque un grupo combinado puede tener errores que no se ven al mirar cada categoría por separado."
+    ],
+    [
+     "¿Qué es un modismo de malestar?",
+     "Una forma culturalmente compartida de expresar sufrimiento."
+    ],
+    [
+     "¿Qué hacer con un subgrupo muy pequeño?",
+     "Informar la incertidumbre, recoger más datos con consentimiento y no presumir equivalencia."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Datos psicológicos: sensibilidad e inferencias",
+   "pregunta": "¿Qué pueden revelar los datos que no se entregaron explícitamente?",
+   "explicacion": "Se distinguen datos declarados, observados e inferidos. Patrones de escritura, horarios de uso, desplazamientos o preferencias pueden servir para estimar estados o rasgos, aunque con error. Las inferencias, correctas o no, pueden afectar seguros, empleo o reputación. Se analiza el consentimiento, la limitación de finalidad, la minimización y el derecho a rectificar, con la noción de integridad contextual de Helen Nissenbaum: la información fluye según normas propias del contexto en que se compartió.",
+   "contexto": "Nissenbaum desarrolló la integridad contextual en la década de 2000 como alternativa a dividir la información solo en pública o privada. Permite evaluar si un flujo concreto respeta las expectativas de la persona.",
+   "conceptos": [
+    [
+     "Dato inferido",
+     "Información deducida a partir de otros datos."
+    ],
+    [
+     "Integridad contextual",
+     "Adecuación del flujo de información a las normas de su contexto."
+    ],
+    [
+     "Minimización",
+     "Recoger solo lo necesario para la finalidad declarada."
+    ],
+    [
+     "Limitación de finalidad",
+     "No reutilizar datos para fines incompatibles."
+    ]
+   ],
+   "evidencia_favor": "Trabajos como el de Kosinski y colaboradores de 2013 mostraron que registros digitales permiten predecir ciertos atributos personales por encima del azar. El alcance depende del tipo de dato, del atributo y de la muestra.",
+   "limites": "La predicción por encima del azar no es lectura de la mente. Muchas inferencias psicológicas son imprecisas y sufren deriva, lo que también causa daño.",
+   "caso": "Una aplicación de sueño deduce que Iván atraviesa una mala racha y le muestra publicidad de préstamos. Él nunca compartió su estado ni autorizó ese uso. La situación muestra que el daño puede producirse aunque la inferencia sea equivocada.",
+   "practica": "Elija una aplicación ficticia y construya una tabla de datos declarados, observados e inferidos, con finalidad, destinatarios y si cada flujo respeta el contexto original.",
+   "mito": "Si no escribí que estoy mal, la aplicación no lo sabe.",
+   "correccion": "Puede inferirlo de otros rastros, acertando o no, y actuar en consecuencia.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un dato inferido?",
+     "Una conclusión derivada de otros datos, no entregada directamente."
+    ],
+    [
+     "¿Por qué un error de inferencia también daña?",
+     "Porque pueden tomarse decisiones sobre la persona basadas en una etiqueta falsa."
+    ],
+    [
+     "¿Qué exige la minimización?",
+     "Recoger y conservar solo lo necesario para la finalidad declarada."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Anonimización, reidentificación y protección técnica",
+   "pregunta": "¿Cuándo un conjunto de datos deja de identificar a alguien?",
+   "explicacion": "Eliminar nombres es seudonimizar o desidentificar, no necesariamente anonimizar. Sweeney mostró que combinaciones de fecha de nacimiento, sexo y código postal pueden individualizar, y Rocher y colaboradores estimaron en 2019 que pocos atributos demográficos bastan en muchos casos. Se comparan k-anonimato, privacidad diferencial, control de acceso, aprendizaje federado y datos sintéticos, con sus costos de utilidad y sus puntos débiles. Las notas clínicas en texto libre son especialmente difíciles de limpiar.",
+   "contexto": "El k-anonimato se formalizó hacia 2002 y la privacidad diferencial fue propuesta por Dwork y colaboradores en 2006. Ambas ideas responden a ataques de vinculación que la simple eliminación de nombres no evita.",
+   "conceptos": [
+    [
+     "Seudonimización",
+     "Sustituir identificadores por códigos reversibles bajo custodia."
+    ],
+    [
+     "k-anonimato",
+     "Cada combinación identificadora aparece al menos en k registros."
+    ],
+    [
+     "Privacidad diferencial",
+     "Límite formal al efecto de cada individuo en el resultado."
+    ],
+    [
+     "Aprendizaje federado",
+     "Entrenar sin centralizar los datos originales."
+    ]
+   ],
+   "evidencia_favor": "La privacidad diferencial ofrece garantías matemáticas cuantificables frente a información auxiliar, y el control de acceso reduce la exposición práctica. Su uso correcto exige declarar qué parámetro de protección se ha elegido.",
+   "limites": "Ninguna técnica elimina todo riesgo ni reemplaza la gobernanza. Más protección puede reducir utilidad, sobre todo para grupos pequeños; el aprendizaje federado puede filtrar información.",
+   "caso": "Un equipo publica registros sin nombres de un pueblo pequeño. Teresa es reconocible porque es la única de su edad y oficio que consultó ese mes. El equipo retira la tabla y revisa su procedimiento antes de publicar de nuevo.",
+   "practica": "Invente una tabla de doce registros, identifique cuasidentificadores y generalice columnas hasta lograr k igual a 3. Describa qué utilidad perdió. Indique qué riesgo de identificación permanece todavía.",
+   "mito": "Sin nombre ni documento, los datos son anónimos.",
+   "correccion": "Otros atributos pueden combinarse con información externa y señalar a una persona concreta.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un cuasidentificador?",
+     "Un atributo que, combinado con otros, permite individualizar."
+    ],
+    [
+     "¿Seudonimizar es anonimizar?",
+     "No; existe una clave o posibilidad de vincular, y los datos siguen requiriendo protección."
+    ],
+    [
+     "¿Qué costo tiene añadir ruido?",
+     "Reduce precisión, especialmente en recuentos pequeños."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Consentimiento significativo y experimentación encubierta",
+   "pregunta": "¿Cuándo sabe alguien realmente a qué está consintiendo?",
+   "explicacion": "Aceptar términos extensos no equivale a consentimiento informado. Se requieren información comprensible, voluntariedad real, capacidad y posibilidad de retirarse sin penalización. Se examinan episodios como la prueba de 2023 en la que la plataforma Koko usó respuestas asistidas por un modelo generativo en apoyo emocional, con críticas por cómo se informó, y el debate sobre el uso de datos de una línea de ayuda por una empresa vinculada. Se distingue mejora de producto de investigación con personas.",
+   "contexto": "La doctrina del consentimiento en investigación se apoya en el Código de Núremberg, la Declaración de Helsinki y el Informe Belmont de 1979. Esos principios orientan hoy la revisión ética de estudios con personas y con sus datos.",
+   "conceptos": [
+    [
+     "Consentimiento informado",
+     "Aceptación libre tras comprender finalidad, riesgos y alternativas."
+    ],
+    [
+     "Consentimiento por capas",
+     "Información resumida con acceso progresivo al detalle."
+    ],
+    [
+     "Comité de ética",
+     "Órgano independiente que revisa investigaciones."
+    ],
+    [
+     "Patrón engañoso",
+     "Diseño que empuja a aceptar lo que no se desea."
+    ]
+   ],
+   "evidencia_favor": "Formatos breves, por capas y con preguntas de comprobación pueden mejorar la comprensión respecto de textos legales extensos. También ayuda pedir que la persona explique con sus palabras qué autoriza.",
+   "limites": "La comprensión sigue siendo parcial, y en situaciones de malestar o sin alternativas la voluntariedad se debilita aunque se marque una casilla. Además, pocas personas revisan o revocan después lo aceptado.",
+   "caso": "Una persona que busca apoyo de madrugada encuentra una casilla que autoriza entrenar modelos con sus mensajes. No puede continuar sin marcarla: su consentimiento para ese segundo uso no es libre.",
+   "practica": "Reescriba un consentimiento ficticio en menos de 200 palabras, separando atención, investigación y entrenamiento de modelos, con rechazo posible para los dos últimos. Pida a un lector que resuma lo que entendió y corrija las confusiones.",
+   "mito": "Si el usuario hizo clic en aceptar, todo uso está autorizado.",
+   "correccion": "El consentimiento válido es informado, libre y específico; una aceptación global no cubre cualquier finalidad.",
+   "autoevaluacion": [
+    [
+     "¿Qué condiciones debe cumplir el consentimiento?",
+     "Información comprensible, voluntariedad, capacidad y posibilidad de retirarlo."
+    ],
+    [
+     "¿Por qué separar finalidades?",
+     "Para que aceptar la atención no obligue a aceptar usos secundarios."
+    ],
+    [
+     "¿Cuándo una prueba de producto es investigación?",
+     "Cuando busca conocimiento generalizable o expone a personas a condiciones experimentales, y requiere revisión ética."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Reconocimiento de emociones y vigilancia afectiva",
+   "pregunta": "¿Puede una máquina saber qué siente alguien por su rostro o su voz?",
+   "explicacion": "Muchos productos infieren emociones desde expresiones faciales, voz o fisiología. La revisión de Barrett y colaboradores de 2019 concluyó que las configuraciones faciales no permiten inferir de modo fiable el estado emocional, porque varían con persona, contexto y cultura. Clasificar un gesto no equivale a detectar la experiencia. Se discuten usos en selección, aulas y trabajo, sus efectos de vigilancia y la restricción que el reglamento europeo de IA impone a la inferencia de emociones en empleo y educación.",
+   "contexto": "La idea de expresiones universales, impulsada por Ekman desde los años sesenta, inspiró gran parte de estos sistemas y hoy se debate intensamente. El debate científico alcanza ahora de lleno a productos usados sobre personas.",
+   "conceptos": [
+    [
+     "Inferencia emocional",
+     "Estimación de un estado interno a partir de señales externas."
+    ],
+    [
+     "Validez de constructo",
+     "Que se mida efectivamente aquello que se dice medir."
+    ],
+    [
+     "Contexto",
+     "Circunstancias que modifican el significado de una señal."
+    ],
+    [
+     "Vigilancia afectiva",
+     "Monitoreo continuo de supuestos estados emocionales."
+    ]
+   ],
+   "evidencia_favor": "Los modelos pueden reconocer configuraciones posadas o etiquetas de observadores con cierta exactitud en condiciones controladas. Ese logro técnico es limitado y no equivale a acceder a la experiencia.",
+   "limites": "Eso no demuestra que detecten lo que la persona siente. La transferencia a situaciones espontáneas y diversas es débil, y los errores afectan de forma desigual.",
+   "caso": "Un programa de entrevistas marca a Daniela como «poco entusiasta» porque sonríe poco. Ella se está concentrando; la etiqueta no dice nada válido sobre su interés. El programa no debería usarse para descartar ni ordenar candidaturas.",
+   "practica": "Analice un anuncio ficticio de detección de emociones: identifique señal, etiqueta, criterio de referencia y salto inferencial, y redacte tres preguntas al proveedor. Termine decidiendo si recomendaría adquirirlo y bajo qué condiciones.",
+   "mito": "La cara revela inequívocamente la emoción y una cámara puede leerla.",
+   "correccion": "Las expresiones son variables y dependientes del contexto; la etiqueta automática no es acceso a la experiencia.",
+   "autoevaluacion": [
+    [
+     "¿Qué concluyó la revisión de Barrett y colaboradores?",
+     "Que no hay base fiable para inferir emociones solo desde movimientos faciales."
+    ],
+    [
+     "¿Qué problema de validez existe?",
+     "Se suele predecir la etiqueta de un observador o una pose, no la emoción experimentada."
+    ],
+    [
+     "¿Por qué es delicado en el trabajo?",
+     "Hay asimetría de poder, vigilancia y decisiones sobre empleo basadas en inferencias dudosas."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Supervisión humana y sesgo de automatización",
+   "pregunta": "¿Cuándo una persona en el circuito corrige de verdad al sistema?",
+   "explicacion": "Parasuraman y Riley describieron uso, desuso y abuso de la automatización. Quien supervisa puede aceptar recomendaciones sin examinarlas, sobre todo con prisa, alta carga o confianza excesiva, o rechazarlas tras ver un error. La supervisión significativa exige tiempo, información, competencia, autoridad para discrepar y ausencia de castigo por hacerlo. Las explicaciones automáticas no garantizan mejor juicio y a veces aumentan la confianza incluso en respuestas erróneas, por lo que deben probarse.",
+   "contexto": "Los factores humanos en aviación y control de procesos estudiaron estos fenómenos décadas antes de los asistentes generativos. Sus lecciones siguen vigentes: automatizar cambia la tarea humana, no la elimina.",
+   "conceptos": [
+    [
+     "Sesgo de automatización",
+     "Aceptar la recomendación sin contrastarla."
+    ],
+    [
+     "Aversión algorítmica",
+     "Rechazar el sistema tras observar sus errores."
+    ],
+    [
+     "Supervisión significativa",
+     "Control con capacidad y autoridad reales para cambiar la decisión."
+    ],
+    [
+     "Explicabilidad",
+     "Información sobre por qué se produjo una salida."
+    ]
+   ],
+   "evidencia_favor": "Entrenar, mostrar incertidumbre y pedir un juicio propio antes de ver la recomendación puede reducir la dependencia excesiva en ciertas tareas. También conviene medir con casos de control si quien revisa detecta errores sembrados.",
+   "limites": "Los efectos varían según la tarea y la experiencia. Exigir firmas rápidas convierte la supervisión en trámite y traslada culpa al eslabón más débil. Además, pocos estudios siguen estos efectos durante periodos largos.",
+   "caso": "A Martín le piden validar sesenta priorizaciones por hora. Aprueba casi todas: formalmente hay supervisión humana, pero no tiene tiempo para revisar ninguna con cuidado. Propone reducir la carga y revisar a fondo una parte antes de aprobar.",
+   "practica": "Diseñe un protocolo de revisión para un sistema ficticio que fije tiempo por caso, información visible, forma de discrepar y auditoría de los acuerdos. Incluya cómo comprobaría que la revisión ocurre de verdad.",
+   "mito": "Mientras un humano apruebe, el sistema es seguro.",
+   "correccion": "La aprobación rutinaria no corrige errores; se requieren condiciones que permitan y protejan el desacuerdo.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace significativa una supervisión?",
+     "Tiempo, competencia, información suficiente y autoridad efectiva para modificar o detener."
+    ],
+    [
+     "¿Por qué pedir juicio previo?",
+     "Reduce el anclaje en la recomendación automática."
+    ],
+    [
+     "¿Las explicaciones siempre ayudan?",
+     "No; pueden inflar la confianza sin mejorar la detección de errores."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Marcos de gobernanza y gestión del riesgo",
+   "pregunta": "¿Qué obligaciones y marcos orientan el uso de IA en ámbitos psicológicos?",
+   "explicacion": "Se comparan la guía de la OMS de 2021 sobre ética de la IA en salud, el marco de gestión de riesgos del NIST de 2023 y el reglamento de IA de la Unión Europea de 2024, que clasifica usos por riesgo, prohíbe algunas prácticas e impone obligaciones a sistemas de alto riesgo. A esto se suman leyes de protección de datos, productos sanitarios y códigos profesionales. La aplicación depende de jurisdicción y fecha, por lo que deben consultarse textos vigentes.",
+   "contexto": "Entre 2019 y 2024 proliferaron principios éticos de organismos y empresas, seguidos por instrumentos con distinta fuerza obligatoria. La tendencia actual es pasar de principios generales a obligaciones verificables y auditables.",
+   "conceptos": [
+    [
+     "Enfoque basado en riesgo",
+     "Exigencias proporcionales al daño posible."
+    ],
+    [
+     "Principio ético",
+     "Orientación de valor que puede no ser exigible."
+    ],
+    [
+     "Norma vinculante",
+     "Obligación con consecuencias jurídicas."
+    ],
+    [
+     "Ficha de modelo",
+     "Documento sobre uso previsto, datos, rendimiento y límites."
+    ]
+   ],
+   "evidencia_favor": "Los marcos estructuran responsabilidades, documentación y evaluación, y ofrecen un lenguaje común para exigir información a proveedores. Permiten además comparar proveedores con criterios comunes y detectar vacíos de responsabilidad.",
+   "limites": "Publicar principios no demuestra cumplimiento. La evidencia sobre el efecto real de estas normas es aún limitada y la técnica cambia rápido. Además, los recursos para fiscalizar su aplicación son desiguales entre países.",
+   "caso": "Una clínica ficticia afirma cumplir principios éticos. La auditora pide ficha de modelo, validación local, registro de incidentes y responsable nombrado; solo existe un folleto. La auditora recomienda suspender la adopción hasta que exista esa documentación verificable.",
+   "practica": "Construya una matriz que cruce tres marcos con cinco requisitos (riesgo, datos, supervisión, transparencia, reclamación), indicando cuál es vinculante y dónde. Señale la fecha de consulta y la fuente oficial de cada requisito.",
+   "mito": "Una empresa con principios éticos publicados ya está gobernada.",
+   "correccion": "La gobernanza requiere controles verificables, responsables, recursos y consecuencias, no solo declaraciones.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue una guía de una norma vinculante?",
+     "La guía orienta; la norma obliga jurídicamente en su ámbito."
+    ],
+    [
+     "¿Qué organiza el marco del NIST?",
+     "La gestión del riesgo mediante gobernar, mapear, medir y gestionar."
+    ],
+    [
+     "¿Por qué revisar la fecha?",
+     "Porque las obligaciones entran en vigor por fases y las normas se modifican."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Transparencia, explicación y derecho a reclamar",
+   "pregunta": "¿Qué debe poder saber y hacer una persona afectada por un sistema automatizado?",
+   "explicacion": "Se distinguen tres niveles: avisar que se usa un sistema, explicar en lenguaje comprensible qué datos influyen y para qué, y permitir impugnar una decisión ante alguien con autoridad para cambiarla. La documentación técnica, como las fichas de modelo propuestas por Mitchell y colaboradores, sirve a auditores, pero no reemplaza la explicación a usuarios. También se discuten las explicaciones posteriores de modelos opacos, que pueden ser infieles, y la opción de usar modelos interpretables cuando la decisión es de alto impacto.",
+   "contexto": "La propuesta de fichas de modelo, publicada en 2019, respondió a la escasa información disponible sobre el uso previsto y el rendimiento de sistemas ya desplegados.",
+   "conceptos": [
+    [
+     "Aviso de uso",
+     "Informar que interviene un sistema automatizado."
+    ],
+    [
+     "Explicación comprensible",
+     "Razones relevantes expresadas para quien recibe la decisión."
+    ],
+    [
+     "Impugnación",
+     "Vía para discutir y corregir un resultado."
+    ],
+    [
+     "Fidelidad explicativa",
+     "Grado en que la explicación refleja el funcionamiento real."
+    ]
+   ],
+   "evidencia_favor": "Documentar usos previstos y rendimiento por subgrupos facilita detectar aplicaciones indebidas y ofrece a revisores y afectados una base concreta para hacer preguntas. Favorece además la revisión.",
+   "limites": "Más información no siempre mejora la comprensión, algunas explicaciones generadas después son engañosas y un canal de reclamo sin plazos ni autoridad resulta solo formal.",
+   "caso": "A Mariela le niegan una derivación prioritaria y solo le dicen que lo decidió el sistema. Pide revisión; una profesional encuentra un dato mal registrado y corrige la decisión. Informan a Mariela.",
+   "practica": "Redacte para una persona usuaria ficticia una explicación de cien palabras y un procedimiento de reclamo con responsable, plazo, información requerida y posibles resultados. Revise la claridad.",
+   "mito": "Publicar el código hace transparente cualquier decisión.",
+   "correccion": "La mayoría de las personas no puede interpretarlo, y además se necesitan datos, contexto, razones comprensibles y vías de revisión.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia una ficha técnica de una explicación al usuario?",
+     "La ficha describe el sistema para revisores; la explicación indica a la persona qué influyó en su caso y qué puede hacer."
+    ],
+    [
+     "¿Qué riesgo tiene una explicación posterior?",
+     "Puede parecer convincente sin reflejar cómo decidió realmente el modelo."
+    ],
+    [
+     "¿Qué hace efectivo un reclamo?",
+     "Un responsable con autoridad, plazos, acceso a los datos y posibilidad real de modificar el resultado."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Laboratorio de auditoría: subgrupos, datos y vigilancia",
+   "pregunta": "¿Cómo se audita en la práctica un asistente de apoyo?",
+   "explicacion": "Se integra lo aprendido en una auditoría de un producto ficticio. El equipo define uso previsto y usos prohibidos, clasifica el riesgo, examina la representatividad de los datos, calcula métricas por subgrupo con sus intervalos, mapea flujos de información, prueba escenarios de seguridad no gráficos y establece vigilancia posterior. Cada hallazgo se vincula con una evidencia, una severidad, un responsable y un plazo. El resultado puede ser aprobar con condiciones, limitar el uso o rechazarlo.",
+   "contexto": "La auditoría algorítmica se consolidó a finales de la década de 2010 combinando métodos de evaluación técnica y revisión organizacional. Hoy se entiende como una práctica periódica y no como un trámite único.",
+   "conceptos": [
+    [
+     "Uso previsto",
+     "Finalidad, población y contexto declarados."
+    ],
+    [
+     "Hallazgo",
+     "Observación respaldada por evidencia con consecuencia identificada."
+    ],
+    [
+     "Vigilancia posterior",
+     "Seguimiento del rendimiento e incidentes tras el despliegue."
+    ],
+    [
+     "Criterio de parada",
+     "Condición acordada que obliga a suspender."
+    ]
+   ],
+   "evidencia_favor": "Una lista estructurada y la evaluación desagregada hacen visibles fallos que una demostración comercial no muestra y dejan decisiones trazables. También permite que terceros revisen las razones de cada decisión adoptada.",
+   "limites": "La auditoría depende del acceso a datos y del tiempo disponible, representa un momento concreto y no certifica seguridad permanente. Tampoco detecta daños que nadie haya previsto medir en el plan.",
+   "caso": "El equipo de Lucía descubre que el proveedor actualizó el modelo sin avisar; las pruebas previas ya no describen el producto en uso y activan el criterio de parada. Acuerdan no reactivar el servicio hasta repetir las pruebas sobre la versión nueva.",
+   "practica": "Complete el informe del laboratorio de la parte y entregue una tabla de hallazgos con al menos seis filas: evidencia, severidad, medida, responsable y plazo.",
+   "mito": "Auditar una vez antes de lanzar es suficiente.",
+   "correccion": "Datos, usuarios y modelos cambian; hace falta vigilancia continua y nuevas pruebas tras cada actualización relevante.",
+   "autoevaluacion": [
+    [
+     "¿Qué se define antes de medir?",
+     "El uso previsto, la población, las decisiones afectadas y los daños posibles."
+    ],
+    [
+     "¿Por qué informar intervalos por subgrupo?",
+     "Porque las muestras pequeñas generan estimaciones inciertas."
+    ],
+    [
+     "¿Qué activa una nueva auditoría?",
+     "Actualizaciones, cambios de población o contexto, incidentes o señales de deriva."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada: un consejero escolar automatizado",
+   "pregunta": "¿Debe una escuela implantar un chatbot de bienestar para adolescentes?",
+   "explicacion": "Se evalúa un caso complejo: una escuela ficticia quiere ofrecer un asistente disponible a toda hora. El estudiante analiza necesidad, evidencia en menores, consentimiento de familias y asentimiento del alumnado, confidencialidad y sus excepciones, escalamiento fuera de horario, equidad de acceso, publicidad, conservación de datos y alternativas como ampliar el equipo humano. La respuesta debe separar hechos, supuestos y valores, proponer condiciones verificables y aceptar la posibilidad de no implantar.",
+   "contexto": "Las escuelas reciben ofertas crecientes de herramientas digitales de bienestar, a menudo antes de disponer de evidencia específica para esa edad. Por eso la pregunta educativa y ética precede a la elección del producto.",
+   "conceptos": [
+    [
+     "Asentimiento",
+     "Acuerdo del menor ajustado a su comprensión."
+    ],
+    [
+     "Interés superior",
+     "Consideración primordial del bienestar de niñas, niños y adolescentes."
+    ],
+    [
+     "Coste de oportunidad",
+     "Lo que se deja de hacer al destinar recursos a una opción."
+    ],
+    [
+     "Piloto",
+     "Implantación limitada con criterios de evaluación y salida."
+    ]
+   ],
+   "evidencia_favor": "Un recurso disponible y bien delimitado podría facilitar información y primeros pasos hacia la ayuda a quien no se atreve a pedirla. Esa función exige que detrás existan personas disponibles para continuar la atención.",
+   "limites": "La evidencia en adolescentes es escasa. La disponibilidad automática puede crear falsa sensación de cobertura y retrasar el contacto con adultos responsables. Además, pueden quedar fuera quienes carecen de teléfono o conexión estables.",
+   "caso": "La orientadora Carmen advierte que de noche nadie revisa las alertas. Propone no prometer atención continua y dejar claro qué servicios humanos existen en ese horario. También pide revisar el acuerdo con familias y alumnado antes de cualquier piloto.",
+   "practica": "Redacte un dictamen de 500 palabras con decisión, tres condiciones, dos indicadores de daño, criterio de suspensión y una alternativa sin IA. Justifique cada decisión con la información disponible y declare lo que falta.",
+   "mito": "Algo de apoyo automatizado siempre es mejor que nada.",
+   "correccion": "Puede dañar, sustituir recursos necesarios o generar falsa seguridad; hay que comparar beneficios, riesgos y alternativas.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia consentimiento y asentimiento?",
+     "El consentimiento lo otorga quien tiene capacidad legal; el menor expresa además su acuerdo."
+    ],
+    [
+     "¿Qué debe saber el alumnado sobre confidencialidad?",
+     "Quién accede y en qué situaciones se rompe para protegerlo."
+    ],
+    [
+     "¿Es legítimo decidir no implantar?",
+     "Sí, cuando los riesgos o la falta de capacidad de respuesta superan el beneficio plausible."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: decisiones que no deben delegarse a ciegas",
+   "pregunta": "¿Qué principios permiten usar IA en salud mental con responsabilidad?",
+   "explicacion": "La síntesis enlaza evidencia, seguridad, equidad, privacidad y gobernanza en una secuencia: definir el problema humano, preguntar si la IA es necesaria, exigir pruebas proporcionales al riesgo, evaluar por subgrupos, minimizar datos, garantizar alternativas humanas, permitir reclamar y vigilar tras el despliegue. Se distingue entre apoyo a tareas reversibles y decisiones de alto impacto. El profesional aporta juicio contextual y responsabilidad, pero también debe reconocer sus propios sesgos y compararlos honestamente.",
+   "contexto": "La psicología participa en este campo desde la medición, los factores humanos, la clínica y la ética de la investigación. Su aporte es mantener el foco en las personas afectadas por las decisiones.",
+   "conceptos": [
+    [
+     "Proporcionalidad",
+     "Ajustar exigencias y usos a la magnitud del riesgo."
+    ],
+    [
+     "Reversibilidad",
+     "Posibilidad de deshacer el efecto de una decisión."
+    ],
+    [
+     "Alternativa humana",
+     "Vía real de atención o revisión sin el sistema."
+    ],
+    [
+     "Rendición de cuentas",
+     "Deber identificable de explicar y responder."
+    ]
+   ],
+   "evidencia_favor": "Combinar evaluación técnica, psicométrica y participación de usuarios ofrece una base más sólida para decidir que confiar en demostraciones o en rechazos globales. Permite además explicar públicamente por qué un uso se acepta y otro no.",
+   "limites": "No existe un procedimiento que anticipe todos los daños. La comparación con la práctica humana actual, también imperfecta, requiere datos que a menudo faltan. Tampoco sustituye la escucha de quienes reciben el servicio.",
+   "caso": "Un servicio ficticio conserva la IA para recordar citas, rechaza que asigne diagnósticos y somete la ayuda para redactar notas a verificación y auditoría trimestral. El equipo informa a los usuarios y mantiene siempre una vía para pedir atención humana.",
+   "practica": "Elabore un mapa de decisiones de un servicio ficticio con tres columnas: delegable, asistible con supervisión y no delegable, justificando cada asignación. Revise el mapa pensando en quién podría verse perjudicado.",
+   "mito": "La única disyuntiva es adoptar la IA o prohibirla.",
+   "correccion": "Las decisiones se toman por uso concreto, con condiciones, límites y posibilidad de retirada.",
+   "autoevaluacion": [
+    [
+     "¿Cuál es la primera pregunta ante una herramienta?",
+     "Qué problema humano resuelve y si hay una alternativa mejor."
+    ],
+    [
+     "¿Qué hace más exigente una decisión?",
+     "Su alto impacto, difícil reversibilidad y población vulnerable."
+    ],
+    [
+     "¿Qué mantiene vigente la evaluación?",
+     "La vigilancia continua, el registro de incidentes y la revisión tras cambios."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

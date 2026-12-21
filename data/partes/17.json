@@ -1,0 +1,1032 @@
+{
+"parte": 17,
+"nombre": "Personalidad II",
+"objetivo": "Analizar la estructura, medición, origen, estabilidad y cambio de los rasgos, y relacionarlos con temperamento, motivos, identidad y cultura, reconociendo la utilidad y los límites de las puntuaciones de personalidad.",
+"de_que_trata": [
+"Esta parte estudia la investigación actual sobre diferencias de personalidad. Se examinan el modelo de los cinco grandes y el HEXACO, sus facetas, la forma de medirlos y los problemas de autoinforme. Se revisan las tipologías populares, como el indicador de Myers-Briggs y el eneagrama, contrastando su atractivo con la evidencia, y se explica por qué las puntuaciones continuas suelen describir mejor que las categorías cerradas.",
+"Después se preguntan los orígenes y el recorrido de los rasgos: temperamento, genética de la conducta, sistemas biológicos, estabilidad y cambio a lo largo de la vida, efectos de las experiencias y posibilidades de intervención. Se analiza qué predicen en salud, trabajo, estudio y relaciones, con magnitudes moderadas y contextos que importan, y por qué eso no autoriza a decidir el destino de una persona a partir de un puntaje.",
+"Finalmente se abordan motivos, valores, rasgos socialmente aversivos, autoconcepto, identidad narrativa y cultura. Se discute si los mismos factores aparecen en todas las lenguas, qué significa comparar promedios entre países y cómo las categorías sociales intervienen en la experiencia de ser alguien. El propósito es describir a las personas con precisión y humildad, sin convertir diferencias en jerarquías ni en etiquetas diagnósticas."
+],
+"por_que_aqui": "Continúa Personalidad I y requiere estadística, correlación, factores, desarrollo y apego. Prepara psicología social, psicometría, evaluación, psicopatología de la personalidad, organizacional y estudios culturales. Aporta además criterios para leer informes de personalidad que circulan en empresas, escuelas y medios de comunicación.",
+"antes_de_empezar": "Repasa la historia de los modelos de rasgos, fiabilidad, validez, heredabilidad y efecto Barnum. No se reproducen ítems de pruebas protegidas y ningún ejercicio permite evaluarte ni evaluar a otras personas. Anota qué tipologías conoces y qué te parecía convincente en ellas.",
+"debate_central": "La controversia principal es qué son los rasgos: causas internas, resúmenes de conductas o redes de elementos que se refuerzan. Los cinco grandes organizan bien muchas descripciones, pero no surgen con igual claridad en todas las lenguas y poblaciones, y su número depende del método. También se discute cuánto pueden cambiar por intervención y cuánto aportan las puntuaciones a decisiones individuales. La evidencia apoya regularidades útiles, no esencias fijas.",
+"errores_frecuentes": [
+"Convertir una puntuación continua en un tipo que separa a las personas en dos bandos.",
+"Interpretar la heredabilidad como porcentaje de un rasgo individual que viene de los genes.",
+"Usar una correlación promedio para pronosticar con seguridad el futuro de alguien.",
+"Comparar puntuaciones entre países sin comprobar que el instrumento mida lo mismo.",
+"Llamar psicópata o narcisista a una persona por conductas aisladas."
+],
+"glosario": [
+{
+"termino": "Cinco grandes",
+"tecnica": "Modelo de cinco dimensiones amplias: apertura, responsabilidad, extraversión, amabilidad y neuroticismo.",
+"simple": "Cinco grandes ejes para describir cómo somos."
+},
+{
+"termino": "Faceta",
+"tecnica": "Componente más específico de un dominio amplio de personalidad.",
+"simple": "Un matiz dentro de un rasgo grande."
+},
+{
+"termino": "HEXACO",
+"tecnica": "Modelo de seis dimensiones que incluye honestidad-humildad.",
+"simple": "Una alternativa con un sexto eje sobre honestidad."
+},
+{
+"termino": "Temperamento",
+"tecnica": "Diferencias de reactividad y autorregulación visibles desde temprano.",
+"simple": "La base inicial del modo de reaccionar."
+},
+{
+"termino": "Deseabilidad social",
+"tecnica": "Tendencia a responder presentándose de manera favorable.",
+"simple": "Contestar para quedar bien."
+},
+{
+"termino": "Estabilidad de rango",
+"tecnica": "Grado en que las personas conservan su posición relativa entre mediciones.",
+"simple": "Seguir siendo más o menos que los demás."
+},
+{
+"termino": "Cambio de nivel medio",
+"tecnica": "Aumento o disminución del promedio de un rasgo en un grupo a lo largo del tiempo.",
+"simple": "Que la mayoría suba o baje algo."
+},
+{
+"termino": "Invarianza de medida",
+"tecnica": "Equivalencia de la relación entre ítems y constructo entre grupos.",
+"simple": "Que la prueba signifique lo mismo para todos."
+},
+{
+"termino": "Identidad narrativa",
+"tecnica": "Relato interiorizado y cambiante que integra el pasado y el futuro imaginado.",
+"simple": "La historia que cada uno se cuenta de su vida."
+},
+{
+"termino": "Autoconcepto",
+"tecnica": "Conjunto organizado de creencias sobre uno mismo.",
+"simple": "Lo que creo que soy."
+}
+],
+"laboratorio": {
+"titulo": "Perfil dimensional ficticio con devolución responsable",
+"proposito": "Practicar la lectura de puntuaciones de rasgos con incertidumbre, contexto y lenguaje respetuoso.",
+"pasos": [
+"Crea puntuaciones ficticias en cinco dimensiones con su media de referencia y error de medida.",
+"Representa cada puntuación con un intervalo en una gráfica.",
+"Identifica qué diferencias son demasiado pequeñas para interpretarse.",
+"Añade información ficticia de un informante y señala discrepancias.",
+"Redacta una devolución sin tipos, diagnósticos ni predicciones seguras.",
+"Pide revisión a otra persona o reléela tras un día buscando frases Barnum.",
+"Define qué decisiones no deben tomarse con ese perfil."
+],
+"entregable": "Gráfica con intervalos y devolución de una página con límites explícitos."
+},
+"caso": {
+"titulo": "El equipo de cuatro letras",
+"situacion": "Caso ficticio. Una consultora clasifica a los empleados de una oficina en tipos de cuatro letras y sugiere que solo quienes resulten extravertidos atiendan clientes. Renato, clasificado como introvertido por un margen mínimo, queda fuera pese a sus buenas evaluaciones de atención. Semanas después repite el cuestionario y obtiene la letra contraria. La gerencia sostiene que la herramienta es científica porque las descripciones resultaron reconocibles para casi todos. Varios colegas empiezan a tratarlo como si fuera incapaz de conversar con desconocidos.",
+"analisis": "Dicotomizar una dimensión hace que pequeñas variaciones cambien la etiqueta. Reconocerse en un texto no demuestra validez. La extraversión no equivale a competencia de atención, que puede observarse directamente. Excluir a alguien con buen desempeño por un tipo es injusto. Corresponde usar criterios del puesto, muestras de trabajo y retroalimentación, y limitar el cuestionario, si se usa, a conversaciones voluntarias sin consecuencias. Conviene además borrar la etiqueta de los registros y explicar al equipo por qué el resultado cambió sin que Renato cambiara.",
+"contracaso": "Si el taller fuera voluntario, presentara preferencias como gradaciones, no guardara etiquetas en expedientes y no influyera en asignaciones, podría servir para conversar sobre estilos, sin pretender diagnosticar ni seleccionar. Aun así habría que informar el margen de error, permitir no participar y explicar que las preferencias declaradas no indican lo que alguien es capaz de hacer."
+},
+"fuentes": [
+{
+"autor": "Costa, P. T. y McCrae, R. R.",
+"anio": 1992,
+"titulo": "NEO PI-R Professional Manual",
+"tipo": "manual"
+},
+{
+"autor": "Roberts, B. W. y DelVecchio, W. F.",
+"anio": 2000,
+"titulo": "The rank-order consistency of personality traits from childhood to old age",
+"tipo": "metaanálisis"
+},
+{
+"autor": "Ashton, M. C. y Lee, K.",
+"anio": 2007,
+"titulo": "Empirical, theoretical, and practical advantages of the HEXACO model of personality structure",
+"tipo": "revisión"
+},
+{
+"autor": "Markus, H. R. y Kitayama, S.",
+"anio": 1991,
+"titulo": "Culture and the self: Implications for cognition, emotion, and motivation",
+"tipo": "revisión"
+},
+{
+"autor": "Ozer, D. J. y Benet-Martínez, V.",
+"anio": 2006,
+"titulo": "Personality and the prediction of consequential outcomes",
+"tipo": "revisión"
+},
+{
+"autor": "John, O. P., Robins, R. W. y Pervin, L. A. (eds.)",
+"anio": 2008,
+"titulo": "Handbook of Personality: Theory and Research, 3.ª edición",
+"tipo": "manual"
+}
+],
+"clases": [
+{
+"titulo": "Los cinco grandes como mapa de rasgos",
+"pregunta": "¿Qué resumen las cinco dimensiones y qué dejan fuera?",
+"explicacion": "Tupes y Christal, Norman y Goldberg hallaron cinco factores recurrentes en descripciones léxicas; Costa y McCrae desarrollaron un modelo de cinco factores basado en cuestionarios. Apertura, responsabilidad, extraversión, amabilidad y neuroticismo son dimensiones continuas, aproximadamente independientes, compuestas por facetas. La teoría de los cinco factores atribuye a los rasgos una base principalmente biológica, afirmación más discutida que la estructura descriptiva. Cinco es un nivel útil de resumen, no el inventario completo de una persona.",
+"contexto": "Tradiciones que trabajaron por separado convergieron en los años ochenta y ofrecieron un lenguaje común a investigadores dispersos entre muchos cuestionarios. Ese acuerdo facilitó comparar y acumular resultados entre equipos.",
+"conceptos": [
+[
+"Apertura",
+"Interés por ideas, experiencias estéticas y variedad."
+],
+[
+"Responsabilidad",
+"Tendencia al orden, la persistencia y la autodisciplina."
+],
+[
+"Amabilidad",
+"Orientación cooperativa y compasiva."
+],
+[
+"Neuroticismo",
+"Propensión a experimentar emociones negativas."
+]
+],
+"evidencia_favor": "La estructura se recupera en muchas muestras e idiomas, converge entre autoinforme e informantes y organiza relaciones con resultados de vida. Las puntuaciones muestran además estabilidad apreciable al repetirse tras varios años.",
+"limites": "La recuperación es menos clara en algunas lenguas y poblaciones con poca escolaridad. Las dimensiones describen covariación y no explican por sí mismas los procesos.",
+"caso": "Ficticio: Amanda es muy curiosa y poco ordenada. Describir ambas dimensiones por separado informa más que llamarla creativa o desastrosa. También es cordial y bastante tranquila, algo que las etiquetas habrían ocultado.",
+"practica": "Escribe para cada dimensión dos conductas ficticias de polo alto y bajo, evitando que un polo suene moralmente superior. Indica además un contexto donde cada polo podría resultar ventajoso.",
+"mito": "Los cinco grandes son cinco tipos de personas.",
+"correccion": "Son cinco dimensiones en las que cada persona ocupa un grado; no la asignan a una sola categoría.",
+"autoevaluacion": [
+[
+"¿Cuáles son los cinco dominios?",
+"Apertura, responsabilidad, extraversión, amabilidad y neuroticismo."
+],
+[
+"¿Qué es una faceta?",
+"Un componente específico de un dominio."
+],
+[
+"¿El modelo explica causas?",
+"Principalmente describe; las causas requieren otra evidencia."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "HEXACO y la dimensión de honestidad",
+"pregunta": "¿Hacen falta seis dimensiones para describir la personalidad?",
+"explicacion": "Ashton y Lee, con estudios léxicos en varias lenguas, propusieron seis factores: honestidad-humildad, emocionalidad, extraversión, amabilidad, responsabilidad y apertura. Honestidad-humildad recoge sinceridad, equidad, modestia y baja codicia. Amabilidad y emocionalidad se reorganizan respecto de los cinco grandes. El sexto factor mejora la predicción de conductas como hacer trampa o explotar a otros en juegos económicos. La elección entre modelos depende del propósito y de la evidencia comparativa. El modelo dispone de un inventario propio, el HEXACO-PI-R.",
+"contexto": "Reanálisis de léxicos de lenguas como coreano, italiano o neerlandés a comienzos de siglo cuestionaron que cinco fuera el número natural. El modelo sumó así evidencia desde culturas distintas.",
+"conceptos": [
+[
+"Honestidad-humildad",
+"Disposición a no manipular ni aprovecharse."
+],
+[
+"Emocionalidad",
+"Sensibilidad, temor y apego sentimental."
+],
+[
+"Cooperación",
+"Actuar coordinando beneficios con otros."
+],
+[
+"Juego económico",
+"Tarea de laboratorio con decisiones sobre recursos."
+]
+],
+"evidencia_favor": "Honestidad-humildad se relaciona de modo consistente con cooperación y menor explotación en tareas experimentales y algunos informes de conducta. Los informes de conocidos coinciden también de forma apreciable en este sexto factor.",
+"limites": "Parte de sus aspectos se incluye en la amabilidad de otros inventarios. Las tareas de laboratorio tienen validez limitada para la conducta cotidiana. Además, su contenido puede confundirse con juicios morales de quien evalúa.",
+"caso": "Ficticio: dos vendedores son igual de cordiales; uno exagera beneficios para cerrar ventas. La distinción entre amabilidad y honestidad ayuda a describirlo. Solo observar sus conductas en el tiempo permite sostener esa descripción.",
+"practica": "Compara en una tabla cinco grandes y HEXACO e inventa una pregunta de investigación donde el sexto factor podría añadir predicción. Explica además cómo comprobarías esa predicción con datos independientes.",
+"mito": "Una persona amable es necesariamente honesta.",
+"correccion": "La cordialidad y la disposición a no explotar pueden variar por separado.",
+"autoevaluacion": [
+[
+"¿Qué añade HEXACO?",
+"Sobre todo la dimensión de honestidad-humildad."
+],
+[
+"¿De dónde surgió?",
+"De estudios léxicos en varios idiomas."
+],
+[
+"¿Cuál modelo es correcto?",
+"Ambos son resúmenes; su utilidad depende de la pregunta."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Medir rasgos: autoinformes e informantes",
+"pregunta": "¿Cuánto podemos confiar en lo que las personas dicen de sí?",
+"explicacion": "Los inventarios suman respuestas a afirmaciones, con evidencia de fiabilidad y validez. El autoinforme accede a experiencias internas, pero está expuesto a deseabilidad social, aquiescencia, grupo de referencia y engaño en contextos de alta consecuencia. Los informantes aportan otra mirada. Vazire propuso que uno mismo conoce mejor rasgos poco visibles y otros juzgan mejor algunos muy evaluativos. La franqueza depende además del propósito, y toda puntuación tiene error y requiere normas apropiadas.",
+"contexto": "Desde los cuestionarios de la Primera Guerra Mundial, los inventarios buscaron evaluar a muchas personas rápidamente y pronto descubrieron los sesgos de respuesta. Desde entonces se han desarrollado escalas para detectar respuestas descuidadas.",
+"conceptos": [
+[
+"Fiabilidad",
+"Consistencia de las puntuaciones."
+],
+[
+"Validez",
+"Respaldo para una interpretación y uso concretos."
+],
+[
+"Aquiescencia",
+"Tendencia a asentir sin importar el contenido."
+],
+[
+"Efecto del grupo de referencia",
+"Compararse con distintos estándares al responder."
+]
+],
+"evidencia_favor": "Autoinformes e informantes muestran acuerdo sustancial, mayor en rasgos observables y entre personas que se conocen bien. Las puntuaciones bien construidas predicen además criterios externos de manera modesta.",
+"limites": "El acuerdo no es total y ambos comparten estereotipos. En selección las respuestas pueden inflarse, y las correcciones automáticas de deseabilidad funcionan mal. La longitud del instrumento también afecta la precisión y el cansancio.",
+"caso": "Ficticio: al postular, Germán se describe extremadamente ordenado. El equipo complementa con una tarea laboral en vez de acusarlo de mentir. Comparan ambas fuentes y conversan sobre las diferencias antes de concluir nada.",
+"practica": "Diseña tres afirmaciones originales sobre una conducta, incluye una invertida y revisa ambigüedad y deseabilidad con un lector ficticio. Indica además qué otra fuente usarías para contrastar las respuestas.",
+"mito": "Un buen test detecta infaliblemente cuando alguien miente.",
+"correccion": "Ninguna escala identifica con certeza el falseamiento; las puntuaciones deben integrarse con otras fuentes.",
+"autoevaluacion": [
+[
+"¿Qué es aquiescencia?",
+"Asentir por hábito a los enunciados."
+],
+[
+"¿Quién conoce mejor un rasgo?",
+"Depende de cuán interno, visible y evaluativo sea."
+],
+[
+"¿Un test es válido en general?",
+"No; la validez se refiere a usos e interpretaciones."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Tipologías populares bajo examen",
+"pregunta": "¿Por qué convencen los tipos y qué tan sólidos son?",
+"explicacion": "El indicador de Myers-Briggs, inspirado en Jung, dicotomiza cuatro preferencias y produce dieciséis tipos. Las distribuciones de puntuaciones no muestran las dos agrupaciones que los cortes suponen, y muchas personas cambian de tipo al repetirlo. El eneagrama propone nueve tipos con evidencia débil y heterogénea. Algunos análisis encuentran agrupaciones de perfiles, como resiliente, sobrecontrolado e infracontrolado, pero dependen de muestra y método y son aproximaciones difusas, no especies de personas.",
+"contexto": "El MBTI fue desarrollado por Katharine Briggs e Isabel Myers a mediados del siglo veinte y se extendió ampliamente en empresas. Su difusión comercial antecedió a una evaluación psicométrica independiente y rigurosa.",
+"conceptos": [
+[
+"Tipo",
+"Categoría que supone diferencias cualitativas entre grupos."
+],
+[
+"Punto de corte",
+"Valor que separa puntuaciones en categorías."
+],
+[
+"Fiabilidad test-retest",
+"Consistencia al repetir la medición."
+],
+[
+"Distribución unimodal",
+"Concentración en torno a un solo centro."
+]
+],
+"evidencia_favor": "Las preferencias continuas de algunos cuestionarios tipológicos correlacionan con dimensiones de los cinco grandes, por lo que captan cierta variación. Conversar sobre preferencias puede además ayudar a reconocer diferencias de estilo en un equipo.",
+"limites": "Cortar en el centro separa a personas casi iguales. No hay base suficiente para usar tipos en selección, ascensos o compatibilidad de parejas. La evidencia que respalde esos usos es además escasa.",
+"caso": "Ficticio: Lucía cambia de letra por dos respuestas distintas. Comprende que estaba cerca del medio y abandona la idea de haberse transformado. Su jefatura acuerda no registrar esas letras en ningún expediente laboral.",
+"practica": "Grafica veinte puntuaciones ficticias, aplica un corte central y describe quiénes quedan separados pese a ser casi iguales. Calcula además cuántos cambiarían de grupo con una variación de dos puntos.",
+"mito": "Tu tipo de cuatro letras es innato y no cambia.",
+"correccion": "La etiqueta puede cambiar al repetir la prueba y no existe evidencia de tipos cerrados.",
+"autoevaluacion": [
+[
+"¿Qué problema tiene dicotomizar?",
+"Pierde información y exagera diferencias cercanas al corte."
+],
+[
+"¿Reconocerse valida el tipo?",
+"No; puede operar el efecto Barnum."
+],
+[
+"¿Para qué no debe usarse?",
+"Para seleccionar, diagnosticar o decidir compatibilidades."
+]
+],
+"nivel": "PSEUDOCIENCIA"
+},
+{
+"titulo": "Temperamento como punto de partida",
+"pregunta": "¿Cómo se relacionan el temperamento infantil y los rasgos adultos?",
+"explicacion": "Los modelos de Rothbart, Buss y Plomin, y Kagan describen reactividad, actividad, emocionalidad, sociabilidad y control desde temprano. El control voluntario se relaciona con la responsabilidad; la surgencia, con la extraversión; la afectividad negativa, con el neuroticismo. Las correspondencias no son exactas. El estudio de Dunedin, con Caspi y colaboradores, halló que estilos observados a los tres años se asociaban con características adultas, con magnitudes modestas y amplias excepciones. La expresión de una misma disposición cambia además con la edad.",
+"contexto": "Los estudios de temperamento y de rasgos adultos crecieron por separado y hoy se conciben como descripciones parcialmente continuas. Los seguimientos desde la infancia permitieron poner a prueba esa continuidad.",
+"conceptos": [
+[
+"Control voluntario",
+"Capacidad de modular atención y conducta."
+],
+[
+"Inhibición conductual",
+"Cautela marcada ante lo desconocido."
+],
+[
+"Continuidad heterotípica",
+"Una misma disposición se expresa con conductas distintas según la edad."
+],
+[
+"Ajuste",
+"Compatibilidad entre disposición y contexto."
+]
+],
+"evidencia_favor": "Seguimientos muestran vínculos entre temperamento temprano y rasgos o problemas posteriores, especialmente para inhibición y falta de control. El control voluntario temprano se relaciona además con ajuste escolar posterior.",
+"limites": "Las predicciones individuales son débiles. Los rasgos se organizan y cambian durante la infancia y los informes de padres tienen sesgos, y pocos seguimientos llegan hasta la vejez.",
+"caso": "Ficticio: Ciro era un niño muy cauteloso. De adulto habla en público tras preparación gradual, aunque sigue necesitando tiempo al llegar a grupos. Su familia respetó su ritmo sin apartarlo de las situaciones nuevas.",
+"practica": "Traza para una disposición ficticia tres expresiones a los tres, diez y treinta años, y un contexto que modifique cada una. Indica además qué dato necesitarías para afirmar que la disposición se mantiene.",
+"mito": "A los tres años ya se sabe cómo será alguien de adulto.",
+"correccion": "Hay continuidad estadística modesta, con muchas trayectorias de cambio.",
+"autoevaluacion": [
+[
+"¿Qué es continuidad heterotípica?",
+"La misma tendencia expresada de formas diferentes."
+],
+[
+"¿Temperamento y personalidad son idénticos?",
+"No; se solapan y la personalidad integra más contenidos."
+],
+[
+"¿Qué halló Dunedin?",
+"Asociaciones modestas entre estilos tempranos y características adultas."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Genes, familias y ambientes en los rasgos",
+"pregunta": "¿Qué indica que la personalidad sea parcialmente heredable?",
+"explicacion": "Los estudios de gemelos y familias suelen estimar heredabilidades moderadas para los rasgos amplios, a menudo en torno a cuatro o cinco décimas. El ambiente compartido por hermanos explica poco de sus similitudes en la adultez, mientras pesa lo no compartido, que incluye error de medida. Los estudios genómicos muestran enorme poligenicidad y explican una fracción mucho menor. Turkheimer resumió regularidades de la genética conductual, recordando que no identifican mecanismos individuales.",
+"contexto": "Estudios de gemelos criados juntos y separados, como el de Minnesota, desafiaron explicaciones exclusivamente familiares de las diferencias de carácter. Los métodos genómicos añadieron después una mirada complementaria.",
+"conceptos": [
+[
+"Ambiente compartido",
+"Influencias que hacen parecidos a quienes crecen juntos."
+],
+[
+"Ambiente no compartido",
+"Factores que hacen diferir a hermanos, incluido el error."
+],
+[
+"Heredabilidad faltante",
+"Brecha entre estimaciones familiares y genómicas."
+],
+[
+"Aditividad",
+"Suma de efectos de muchas variantes."
+]
+],
+"evidencia_favor": "Numerosos estudios de gemelos en diferentes países coinciden en una influencia genética sustancial pero parcial sobre los rasgos. Los estudios de adopción apuntan en una dirección semejante, con muestras distintas.",
+"limites": "Los supuestos de ambientes equivalentes se discuten. No hay un gen de la extraversión ni puede repartirse la personalidad de un individuo en porcentajes. Las estimaciones cambian, además, según la población y el ambiente.",
+"caso": "Ficticio: dos gemelas idénticas difieren en sociabilidad. Sus amistades, trabajos y sucesos propios ayudan a formular, sin demostrar, explicaciones. Ninguna de las dos es una versión defectuosa o incompleta de la otra.",
+"practica": "Explica a un público ficticio qué significa una heredabilidad de cuatro décimas, incluyendo tres cosas que no significa. Añade un ejemplo ficticio de cómo el mismo valor cambia entre poblaciones.",
+"mito": "La mitad de tu personalidad viene de tus genes y la otra mitad de tus padres.",
+"correccion": "La heredabilidad es poblacional y el resto no equivale a crianza parental; incluye experiencias propias y error.",
+"autoevaluacion": [
+[
+"¿Qué incluye lo no compartido?",
+"Experiencias diferenciales, azar y error de medición."
+],
+[
+"¿Existe un gen de un rasgo?",
+"No; influyen muchísimas variantes."
+],
+[
+"¿La familia no importa?",
+"Puede importar de formas específicas para cada hijo y en otros resultados."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Bases biológicas sin atajos",
+"pregunta": "¿Puede localizarse un rasgo en el cerebro?",
+"explicacion": "Gray propuso sistemas de aproximación e inhibición, revisados en la teoría de sensibilidad al refuerzo. Se han relacionado extraversión con sistemas de recompensa y neuroticismo con respuesta a amenaza. Las asociaciones estructurales o funcionales suelen ser pequeñas y muchas, obtenidas en muestras reducidas, no se replican. Trabajos como el de Marek y colaboradores muestran que las asociaciones cerebro-conducta requieren miles de participantes. La biología influye mediante redes y en interacción con la experiencia.",
+"contexto": "Desde Pavlov y Eysenck se buscó un sustrato fisiológico del temperamento; la neuroimagen renovó esas expectativas y también sus problemas. Hoy se trabaja con consorcios que reúnen miles de imágenes.",
+"conceptos": [
+[
+"Sistema de aproximación",
+"Sensibilidad a señales de recompensa."
+],
+[
+"Sistema de inhibición",
+"Detección de conflicto y cautela."
+],
+[
+"Potencia estadística",
+"Probabilidad de detectar un efecto real."
+],
+[
+"Inferencia inversa",
+"Deducir un proceso mental solo por una activación cerebral."
+]
+],
+"evidencia_favor": "Modelos animales y estudios farmacológicos y conductuales apoyan que sistemas de recompensa y amenaza contribuyen a diferencias de reactividad. Las diferencias en reactividad ante amenaza aparecen además de forma temprana en muchas personas.",
+"limites": "No hay marcador cerebral ni hormonal útil para evaluar la personalidad de alguien. Las asociaciones iniciales llamativas suelen encogerse al aumentar la muestra. Además, la relación entre sistemas y cuestionarios es indirecta.",
+"caso": "Ficticio: un anuncio vende un escáner que revela tu carácter. Javiera pide validación independiente, muestra y precisión individual, y no las hallan. Concluye que no hay base para usarlo en una decisión sobre nadie.",
+"practica": "Evalúa un titular ficticio sobre el área de la timidez y reescríbelo indicando tamaño muestral requerido, correlación e incertidumbre. Menciona además una explicación alternativa de la diferencia observada.",
+"mito": "Cada rasgo tiene su zona en el cerebro.",
+"correccion": "Los rasgos se relacionan con sistemas distribuidos y asociaciones débiles, no con un centro único.",
+"autoevaluacion": [
+[
+"¿Qué es inferencia inversa?",
+"Deducir un estado mental a partir de actividad no específica."
+],
+[
+"¿Por qué se requieren muestras grandes?",
+"Porque los efectos son pequeños."
+],
+[
+"¿Qué propuso Gray?",
+"Sistemas ligados a recompensa, amenaza y conflicto."
+]
+],
+"nivel": "EMERGENTE"
+},
+{
+"titulo": "Estabilidad y cambio a lo largo de la vida",
+"pregunta": "¿Somos la misma persona a los veinte y a los sesenta?",
+"explicacion": "La estabilidad de rango aumenta desde la infancia a la adultez, como mostraron Roberts y DelVecchio, sin llegar a ser total. A la vez, los promedios cambian: en muchas muestras aumentan responsabilidad, estabilidad emocional y amabilidad al avanzar la adultez, patrón llamado de maduración. Caben trayectorias individuales diversas. Las explicaciones incluyen cambios biológicos, inversión en roles sociales y experiencias. La identidad subjetiva de continuidad es otra cuestión, que no se deduce de esas correlaciones ni de esos promedios.",
+"contexto": "La antigua idea de un carácter fijado hacia los treinta años fue matizada al combinar muchos estudios longitudinales. Los datos mostraron estabilidad que sigue creciendo pasada esa edad.",
+"conceptos": [
+[
+"Estabilidad de rango",
+"Conservación del orden relativo entre personas."
+],
+[
+"Principio de madurez",
+"Aumento medio de rasgos asociados a funcionamiento adulto."
+],
+[
+"Inversión social",
+"Compromiso con roles que exigen nuevas conductas."
+],
+[
+"Cambio individual",
+"Trayectoria propia que puede diferir del promedio."
+]
+],
+"evidencia_favor": "Metaanálisis longitudinales muestran estabilidad creciente y cambios medios graduales compatibles con maduración en la adultez. La estabilidad aumenta además al corregir el error de medida de las escalas.",
+"limites": "La magnitud depende de rasgo, intervalo y medida. Los datos proceden sobre todo de países occidentales y no explican causalmente el cambio. El abandono de participantes puede además sesgar los resultados.",
+"caso": "Ficticio: Rubén era impuntual a los diecinueve. Tras años cuidando y trabajando es más organizado, aunque sigue siendo menos que sus hermanas. Su caso ilustra que mejorar no significa igualar a los demás.",
+"practica": "Dibuja trayectorias ficticias donde suba el promedio y se conserve el orden, y otra donde el orden cambie sin variar el promedio. Explica cuál de las dos gráficas corresponde a cada tipo de estabilidad.",
+"mito": "La gente nunca cambia.",
+"correccion": "Hay continuidad considerable y también cambios graduales, tanto promedio como individuales.",
+"autoevaluacion": [
+[
+"¿Pueden coexistir estabilidad y cambio?",
+"Sí; el orden puede mantenerse mientras todos aumentan."
+],
+[
+"¿Qué es el principio de madurez?",
+"Tendencia media a mayor responsabilidad y estabilidad emocional."
+],
+[
+"¿Cuándo es mayor la estabilidad?",
+"En general en la adultez más que en la niñez."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Sucesos vitales e intervenciones que mueven rasgos",
+"pregunta": "¿Se puede cambiar la personalidad a propósito?",
+"explicacion": "Empleo, pareja, pérdidas o desempleo se asocian con cambios pequeños y heterogéneos; separar causa y selección es difícil. El metaanálisis de Roberts y colaboradores de 2017 halló que distintas intervenciones clínicas se acompañan de cambios en rasgos, sobre todo en estabilidad emocional. Hudson y Fraley estudiaron metas voluntarias de cambio, con avances modestos al practicar conductas concretas. Falta saber cuánto duran los cambios a largo plazo y si reflejan el estado de ánimo.",
+"contexto": "Si los rasgos fueran inmodificables, intentarlo sería inútil; la investigación reciente empezó a poner a prueba ese supuesto. Los resultados aún son jóvenes y necesitan seguimientos más largos.",
+"conceptos": [
+[
+"Efecto de selección",
+"Los rasgos previos influyen en qué sucesos se viven."
+],
+[
+"Efecto de socialización",
+"La experiencia modifica el rasgo."
+],
+[
+"Intención de implementación",
+"Plan concreto de tipo si ocurre, entonces haré."
+],
+[
+"Confusión estado-rasgo",
+"Tomar un cambio momentáneo como disposición estable."
+]
+],
+"evidencia_favor": "Intervenciones y práctica conductual guiada muestran cambios pequeños a moderados en autoinformes, mantenidos en algunos seguimientos. Las mejoras en estabilidad emocional se observan además en seguimientos posteriores al tratamiento.",
+"limites": "Muchos estudios carecen de control aleatorio o informantes. Los efectos de sucesos concretos son inconsistentes entre muestras. Quienes participan además suelen estar muy motivados, lo que limita la generalización.",
+"caso": "Ficticio: Macarena quiere ser más sociable. Saluda a un colega cada día y luego propone un café, ajustando el plan según se siente. Al cabo de dos meses conversa con más soltura y sigue disfrutando estar sola.",
+"practica": "Formula una meta ficticia de cambio con tres conductas si-entonces, registro semanal e informante, y criterio para abandonar el plan. Añade cómo distinguirías un buen día de un cambio sostenido.",
+"mito": "Un suceso intenso transforma por completo la personalidad de cualquiera.",
+"correccion": "Los cambios medios suelen ser modestos y muy variables.",
+"autoevaluacion": [
+[
+"¿Cómo distinguir selección de socialización?",
+"Midiendo rasgos antes y después y usando comparaciones adecuadas."
+],
+[
+"¿Qué rasgo cambió más en terapia?",
+"La estabilidad emocional."
+],
+[
+"¿Desear cambiar basta?",
+"No; se asocia mejor con practicar conductas concretas."
+]
+],
+"nivel": "EMERGENTE"
+},
+{
+"titulo": "Lo que los rasgos predicen en la vida",
+"pregunta": "¿Cuán útiles son los rasgos para anticipar resultados?",
+"explicacion": "Ozer y Benet-Martínez, y Roberts y colaboradores, revisaron asociaciones con salud, longevidad, relaciones, logro y trabajo. La responsabilidad se vincula con desempeño académico y laboral y conductas saludables; el neuroticismo, con malestar e insatisfacción. Las magnitudes son pequeñas o moderadas, comparables a veces con otros predictores sociales. El proyecto de Soto en 2019 replicó la mayoría de las asociaciones examinadas, con efectos algo menores que los originales. El tamaño pequeño puede importar a escala poblacional.",
+"contexto": "Tras la crítica situacionista, la investigación buscó demostrar que las diferencias de rasgos tienen consecuencias relevantes a largo plazo. Las revisiones amplias reunieron seguimientos de muchos países.",
+"conceptos": [
+[
+"Validez predictiva",
+"Capacidad de anticipar un criterio futuro."
+],
+[
+"Criterio",
+"Resultado externo con que se contrasta una medida."
+],
+[
+"Magnitud del efecto",
+"Fuerza de una asociación."
+],
+[
+"Causalidad inversa",
+"El resultado influye en el supuesto predictor."
+]
+],
+"evidencia_favor": "Una replicación preregistrada amplia encontró que la mayor parte de vínculos entre rasgos y resultados vitales se sostenía. La responsabilidad se asocia además con longevidad en varios seguimientos prolongados.",
+"limites": "Correlaciones modestas permiten orientar poblaciones, no decidir destinos individuales. Pobreza, discriminación y oportunidades pesan y pueden confundir. La medición única de rasgos puede además subestimar o exagerar asociaciones.",
+"caso": "Ficticio: un colegio usa responsabilidad para descartar postulantes. La orientadora propone apoyo de organización en vez de excluir por una predicción incierta. Se ofrece tutoría a todos y se evalúa si mejora la entrega de tareas.",
+"practica": "Con un diagrama de dispersión ficticio de correlación modesta, señala excepciones y redacta una conclusión sin promesas individuales. Incluye además una frase sobre factores que la gráfica no muestra.",
+"mito": "El puntaje de responsabilidad dice quién triunfará.",
+"correccion": "Aporta probabilidad limitada; muchos otros factores determinan el resultado.",
+"autoevaluacion": [
+[
+"¿Qué rasgo predice más el rendimiento?",
+"La responsabilidad, entre los cinco grandes."
+],
+[
+"¿Qué halló Soto en 2019?",
+"Alta replicación con efectos algo reducidos."
+],
+[
+"¿Predicción implica causa?",
+"No necesariamente."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Motivos, metas y valores personales",
+"pregunta": "¿Qué añade saber lo que alguien quiere además de cómo suele actuar?",
+"explicacion": "Murray describió necesidades; McClelland estudió motivos de logro, afiliación y poder, distinguiendo implícitos y autoatribuidos. Schwartz propuso un círculo de valores humanos con compatibilidades y tensiones, investigado en muchos países. Las metas personales, estudiadas por Emmons y Little, concretan lo que se intenta lograr. La teoría de la autodeterminación de Deci y Ryan destaca autonomía, competencia y relación. Rasgos, metas y valores se complementan sin reducirse entre sí. Las metas cambian con la etapa vital.",
+"contexto": "La tradición motivacional de la personalidad preguntó por dinámicas y propósitos que las listas de adjetivos no capturan. Hoy integra valores, objetivos y necesidades en estudios longitudinales.",
+"conceptos": [
+[
+"Motivo implícito",
+"Preferencia afectiva no necesariamente declarada."
+],
+[
+"Valor",
+"Meta deseable y transituacional que guía elecciones."
+],
+[
+"Proyecto personal",
+"Conjunto de acciones orientadas a una meta propia."
+],
+[
+"Motivación autónoma",
+"Actuar por interés o valores asumidos."
+]
+],
+"evidencia_favor": "La estructura de valores de Schwartz aparece en muchas muestras, y perseguir metas autoconcordantes se asocia con bienestar. La satisfacción de autonomía, competencia y relación se vincula además con motivación sostenida.",
+"limites": "Las medidas narrativas de motivos tienen problemas de fiabilidad interna y debate. Declarar un valor no garantiza actuar según él. También la deseabilidad social influye en lo declarado.",
+"caso": "Ficticio: dos hermanos igualmente extravertidos buscan cosas distintas: uno organiza para influir y otro para acompañar. Sus motivos explican elecciones diferentes. Cuando comparten una tarea, comprender esa diferencia les ayuda a repartirla.",
+"practica": "Lista tres metas de un personaje ficticio, el valor que sirve cada una y un posible conflicto entre ellas. Propón además una forma de compatibilizar las metas que entran en conflicto.",
+"mito": "Conocer los rasgos de alguien basta para saber qué quiere.",
+"correccion": "Personas con rasgos parecidos pueden perseguir metas y valores muy distintos.",
+"autoevaluacion": [
+[
+"¿Qué tres motivos estudió McClelland?",
+"Logro, afiliación y poder."
+],
+[
+"¿Qué muestra el círculo de Schwartz?",
+"Que algunos valores son afines y otros entran en tensión."
+],
+[
+"¿Qué es un proyecto personal?",
+"Actividad dirigida a una meta significativa."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Rasgos aversivos sin caza de monstruos",
+"pregunta": "¿Qué describe la tríada oscura y cómo evitar su mal uso?",
+"explicacion": "Paulhus y Williams agruparon narcisismo, maquiavelismo y psicopatía subclínica: comparten poca amabilidad y tendencia a explotar, con diferencias propias. Luego se añadió a veces el sadismo, y Moshagen y colaboradores propusieron un factor común. Son dimensiones continuas en población general y no equivalen a diagnósticos de trastorno. Las escalas breves se solapan, de modo que no siempre miden rasgos distintos. Nunca deben usarse para acusar a alguien ni inferir peligrosidad desde conductas sueltas.",
+"contexto": "La etiqueta tríada oscura, de 2002, organizó investigaciones dispersas y alcanzó gran popularidad mediática, a menudo sensacionalista. Conviene distinguir la investigación de sus titulares más llamativos.",
+"conceptos": [
+[
+"Narcisismo",
+"Grandiosidad, búsqueda de admiración o fragilidad de la autoestima."
+],
+[
+"Maquiavelismo",
+"Manipulación estratégica y cinismo."
+],
+[
+"Psicopatía subclínica",
+"Frialdad e impulsividad sin implicar diagnóstico."
+],
+[
+"Núcleo común",
+"Tendencia compartida a priorizar el propio beneficio a costa de otros."
+]
+],
+"evidencia_favor": "Las puntuaciones se asocian con engaño, agresión o explotación en ciertos contextos, normalmente con magnitudes modestas. El rasgo común predice además varias conductas antisociales mejor que algunas escalas aisladas.",
+"limites": "Maquiavelismo y psicopatía apenas se distinguen en varias medidas. El autoinforme y las muestras estudiantiles limitan las conclusiones. Las asociaciones varían además mucho entre contextos y medidas.",
+"caso": "Ficticio: tras una ruptura, Elías llama psicópata a su expareja. Una amiga le propone nombrar las conductas que lo dañaron y protegerse de ellas. Así puede pedir apoyo sin atribuir un diagnóstico que nadie ha realizado.",
+"practica": "Convierte tres etiquetas ficticias en descripciones de conducta, contexto e impacto, y propone un límite apropiado para cada una. Indica además a quién acudir si hubiera amenazas o violencia.",
+"mito": "Se puede reconocer a un psicópata con una lista de señales en internet.",
+"correccion": "La evaluación requiere profesionales, múltiples fuentes e instrumentos específicos; las listas generan falsas acusaciones.",
+"autoevaluacion": [
+[
+"¿Qué comparten los tres rasgos?",
+"Antagonismo y disposición a explotar."
+],
+[
+"¿Son diagnósticos?",
+"No en este uso; son dimensiones de investigación."
+],
+[
+"¿Qué es más útil que etiquetar?",
+"Describir conductas y protegerse de ellas."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Autoconcepto, autoestima y autoconocimiento",
+"pregunta": "¿Qué sabemos de nosotros y cómo nos valoramos?",
+"explicacion": "William James distinguió el yo que conoce del yo conocido. El autoconcepto reúne creencias sobre ámbitos diversos; la autoestima es su valoración global. Markus habló de autoesquemas y posibles yoes. Las personas buscan tanto mejorar su imagen como verificarla, según Swann. El autoconocimiento tiene puntos ciegos. Baumeister y colaboradores concluyeron que elevar la autoestima por sí sola no produce los amplios beneficios que se prometían. En promedio, la autoestima sube durante buena parte de la adultez y baja en la vejez.",
+"contexto": "El movimiento de la autoestima de los años ochenta impulsó programas escolares antes de evaluar si causaban los resultados esperados. El interés reciente se desplazó hacia la claridad y el autocontrol.",
+"conceptos": [
+[
+"Autoesquema",
+"Estructura de conocimiento sobre un aspecto propio."
+],
+[
+"Posible yo",
+"Imagen de lo que se espera o teme llegar a ser."
+],
+[
+"Autoverificación",
+"Buscar información coherente con la imagen propia."
+],
+[
+"Autocompasión",
+"Tratarse con comprensión ante dificultades."
+]
+],
+"evidencia_favor": "La autoestima se asocia con bienestar, y metaanálisis longitudinales sugieren efectos pequeños sobre algunos resultados posteriores. La claridad del autoconcepto se relaciona además con menor malestar emocional.",
+"limites": "Su efecto sobre rendimiento académico es débil y la dirección causal compleja. Elogios indiscriminados no equivalen a apoyar competencias. La medición depende además casi por completo del autoinforme.",
+"caso": "Ficticio: Miguel repite que es malo en matemáticas e ignora sus aciertos. Registrar avances concretos le permite matizar ese autoesquema. No pasa a creerse experto, pero vuelve a intentarlo con menos temor.",
+"practica": "Construye para un personaje ficticio un mapa de yoes por ámbito, un posible yo deseado y la primera acción hacia él. Añade una fuente de información externa que ayude a corregir un punto ciego.",
+"mito": "Subir la autoestima resuelve el fracaso escolar y la violencia.",
+"correccion": "La evidencia no respalda esa promesa; se requieren habilidades, relaciones y condiciones adecuadas.",
+"autoevaluacion": [
+[
+"¿Qué distinguió James?",
+"El yo como sujeto y el yo como objeto conocido."
+],
+[
+"¿Qué es autoverificación?",
+"Preferir información que confirma cómo uno se ve."
+],
+[
+"¿Autoestima y autoconcepto son lo mismo?",
+"No; una es valoración y otro conjunto de creencias."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "La historia que uno cuenta de sí",
+"pregunta": "¿Cómo dan forma a la identidad los relatos de vida?",
+"explicacion": "McAdams propone que desde la adolescencia se construye una identidad narrativa que da unidad y propósito. Se codifican temas de agencia y comunión, secuencias de redención, donde lo malo conduce a algo valioso, y de contaminación, donde lo bueno se estropea. Estas características se asocian con bienestar. El relato se coconstruye con oyentes y modelos culturales, cambia con el tiempo y no es una grabación fiel de los hechos. Suele recogerse con entrevistas que piden escenas clave, como un momento culminante o de inflexión.",
+"contexto": "El giro narrativo, con Bruner y Sarbin en los años ochenta, propuso que las personas organizan su experiencia como historias. Hoy se combina la codificación manual con análisis de texto.",
+"conceptos": [
+[
+"Agencia",
+"Tema de dominio, logro y autodirección."
+],
+[
+"Comunión",
+"Tema de vínculo, cuidado y pertenencia."
+],
+[
+"Redención",
+"Paso narrado de una situación negativa a una positiva."
+],
+[
+"Coherencia",
+"Organización temporal, causal y temática del relato."
+]
+],
+"evidencia_favor": "Estudios longitudinales asocian temas de agencia y redención con bienestar, y algunos cambios narrativos preceden mejoras en psicoterapia. La coherencia del relato se asocia además con mayor claridad sobre uno mismo.",
+"limites": "La codificación exige juicio y las muestras suelen ser pequeñas. Valorar la redención refleja ideales culturales y no debe exigirse a quien sufrió. Muchas asociaciones son además correlacionales.",
+"caso": "Ficticio: Josefa narra un despido como fracaso total. Meses después incluye pérdida real, aprendizajes y la ayuda recibida, sin negar el daño. Su amigo escucha sin apresurarla a encontrar una lección en lo ocurrido.",
+"practica": "Codifica dos relatos ficticios buscando agencia, comunión, redención y contaminación, y explica un caso ambiguo. Indica cómo protegerías la confidencialidad si los relatos fueran reales.",
+"mito": "Para sanar hay que convertir todo dolor en algo positivo.",
+"correccion": "Imponer un final feliz puede invalidar la experiencia; hay relatos coherentes que incluyen pérdida irresuelta.",
+"autoevaluacion": [
+[
+"¿Qué es una secuencia de contaminación?",
+"Algo bueno que se torna malo y tiñe lo anterior."
+],
+[
+"¿El relato es objetivo?",
+"No; es una reconstrucción significativa."
+],
+[
+"¿Quién influye en la historia?",
+"Los oyentes y los guiones culturales."
+]
+],
+"nivel": "EMERGENTE"
+},
+{
+"titulo": "Yo independiente, yo interdependiente y sus matices",
+"pregunta": "¿Cambia la cultura lo que significa ser una persona?",
+"explicacion": "Markus y Kitayama propusieron construcciones del yo independientes, centradas en atributos internos, e interdependientes, centradas en relaciones y roles. Triandis y Hofstede difundieron individualismo y colectivismo. Meta-análisis como el de Oyserman y colaboradores muestran un panorama menos simple que la oposición entre Oriente y Occidente. Vignoles y colaboradores identificaron varias dimensiones de independencia e interdependencia. Dentro de cada país conviven gran diversidad, biculturalidad y cambio histórico. La urbanización y la riqueza también influyen.",
+"contexto": "La constatación de que gran parte de la psicología se basaba en muestras occidentales impulsó la comparación sistemática del yo. Desde entonces la teoría se ha matizado y ampliado.",
+"conceptos": [
+[
+"Yo independiente",
+"Concepción de la persona como distinta y autónoma."
+],
+[
+"Yo interdependiente",
+"Concepción definida en gran parte por vínculos y contexto."
+],
+[
+"WEIRD",
+"Poblaciones occidentales, educadas, industrializadas, ricas y democráticas."
+],
+[
+"Cambio de marco cultural",
+"Personas biculturales que activan esquemas según señales."
+]
+],
+"evidencia_favor": "Se observan diferencias medias en autodescripciones, atribuciones y experiencia emocional entre varios grupos culturales. Las personas biculturales muestran además cambios de énfasis según el idioma y el contexto.",
+"limites": "Los contrastes dicotómicos estereotipan regiones enteras. Algunos experimentos de activación cultural han mostrado replicación irregular. Las muestras de estudiantes además no representan a sociedades enteras.",
+"caso": "Ficticio: Mei decide carrera consultando a su familia. El orientador no lo interpreta como falta de identidad y explora cómo vive esa decisión. Ella valora esa consulta y conserva a la vez preferencias muy propias.",
+"practica": "Escribe veinte autodescripciones ficticias de dos personas, clasifícalas en atributos y vínculos y critica lo que la tarea simplifica. Añade qué pregunta abierta permitiría captar matices que la clasificación pierde.",
+"mito": "En los países asiáticos nadie piensa en sí mismo como individuo.",
+"correccion": "Hay individualidad y relaciones en todas partes, con énfasis y expresiones variables.",
+"autoevaluacion": [
+[
+"¿Qué significa WEIRD?",
+"Muestras de sociedades occidentales, educadas, industrializadas, ricas y democráticas."
+],
+[
+"¿Basta saber el país de alguien?",
+"No; la variación interna es grande."
+],
+[
+"¿Qué mostró Vignoles?",
+"Que hay varias dimensiones y no un solo eje."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Comparar personalidades entre lenguas y países",
+"pregunta": "¿Se puede afirmar que un país es más responsable que otro?",
+"explicacion": "Se distingue enfoque ético, que aplica categorías comunes, y émico, que parte de conceptos locales. Traducir requiere adaptación y pruebas de invarianza configural, métrica y escalar; sin esta última comparar medias es dudoso. Los estudios léxicos en China, Filipinas o Sudáfrica hallan también dimensiones relacionales propias. Gurven y colaboradores no recuperaron claramente los cinco factores entre los tsimane de Bolivia. Los promedios nacionales pueden contradecir indicadores conductuales. La equivalencia se comprueba, no se supone.",
+"contexto": "La exportación de cuestionarios occidentales mostró similitudes notables y también que replicar una estructura no garantiza equivalencia total. Ese aprendizaje impulsó guías internacionales para adaptar pruebas.",
+"conceptos": [
+[
+"Ético",
+"Perspectiva de constructos comparables entre culturas."
+],
+[
+"Émico",
+"Constructos surgidos desde una cultura particular."
+],
+[
+"Invarianza escalar",
+"Igualdad que permite comparar medias con menor sesgo."
+],
+[
+"Falacia ecológica",
+"Atribuir a individuos lo observado en promedios de grupos."
+]
+],
+"evidencia_favor": "Estructuras afines a los cinco grandes aparecen en muchas traducciones, lo que sugiere regularidades extendidas. Los informes de observadores en muchas culturas muestran además patrones de edad parecidos.",
+"limites": "El estilo de respuesta y el grupo de referencia distorsionan medias. Casos como el tsimane ponen en duda una universalidad sin excepciones. También las muestras nacionales suelen ser poco representativas.",
+"caso": "Ficticio: un informe ordena países por pereza. La investigadora muestra que la escala no cumple invarianza y retira el ranking. El informe corregido describe solo lo que los datos permiten comparar.",
+"practica": "Propón los pasos para adaptar una escala ficticia: traducción, entrevistas cognitivas, piloto y análisis de invarianza, con criterio de decisión. Incluye además a hablantes locales desde el diseño de los ítems.",
+"mito": "Traducir bien un test basta para comparar países.",
+"correccion": "Hay que demostrar equivalencia de constructo y medida, además de controlar sesgos de respuesta.",
+"autoevaluacion": [
+[
+"¿Qué permite la invarianza escalar?",
+"Comparar medias latentes con mayor justificación."
+],
+[
+"¿Qué es un enfoque émico?",
+"Partir de categorías propias del grupo."
+],
+[
+"¿Qué es la falacia ecológica?",
+"Inferir rasgos individuales desde promedios."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Género, edad y diferencias entre grupos",
+"pregunta": "¿Cómo leer las diferencias medias sin estereotipar?",
+"explicacion": "Los estudios encuentran en promedio algunas diferencias, por ejemplo mayor neuroticismo y amabilidad autoinformados en mujeres, con distribuciones muy solapadas. Hyde planteó la hipótesis de similitudes de género en la mayoría de variables psicológicas, mientras análisis multivariados defienden diferencias mayores; el método cambia la conclusión. Algunas brechas varían entre países de formas no previstas por explicaciones simples. Biología, normas, roles y sesgos de respuesta pueden contribuir juntos, en proporciones que dependen del contexto.",
+"contexto": "Las diferencias de carácter se usaron históricamente para justificar exclusiones, lo que obliga a extremar el cuidado en su interpretación. Hoy se exige separar descripción, explicación y uso de cada diferencia.",
+"conceptos": [
+[
+"Solapamiento",
+"Zona compartida por las distribuciones de dos grupos."
+],
+[
+"Diferencia estandarizada",
+"Distancia entre medias en unidades de variabilidad."
+],
+[
+"Estereotipo",
+"Creencia generalizada sobre miembros de un grupo."
+],
+[
+"Sesgo de medida",
+"Puntuaciones que difieren por el instrumento y no por el rasgo."
+]
+],
+"evidencia_favor": "Ciertas diferencias medias, pequeñas en la mayoría de los rasgos, aparecen repetidamente en muestras de muchos países usando inventarios comparables. Los tamaños de muestra grandes permiten además estimarlas con precisión aceptable.",
+"limites": "La media no describe individuos. La interpretación causal es incierta y muchas clasificaciones omiten diversidad de género y contexto. También pueden variar según la situación en que se responde.",
+"caso": "Ficticio: un jefe asigna atención emocional solo a mujeres. La comisión evalúa habilidades individuales y corrige la práctica. Desde entonces cualquier persona interesada puede postular y recibir formación. A los seis meses revisan quién se ha formado y quién asume la tarea.",
+"practica": "Dibuja dos distribuciones ficticias solapadas con pequeña diferencia de medias y calcula visualmente por qué no sirven para clasificar. Añade una frase que explique el resultado sin estereotipar a ningún grupo.",
+"mito": "Hombres y mujeres tienen personalidades opuestas.",
+"correccion": "En la mayoría de los rasgos hay gran solapamiento; las diferencias medias no justifican trato desigual.",
+"autoevaluacion": [
+[
+"¿Qué muestra el solapamiento?",
+"Que muchas personas de grupos distintos puntúan parecido."
+],
+[
+"¿Una diferencia media prueba origen biológico?",
+"No; pueden intervenir varias causas."
+],
+[
+"¿Qué planteó Hyde?",
+"Que predominan las similitudes de género."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Laboratorio de perfiles con incertidumbre",
+"pregunta": "¿Cómo se devuelve un resultado sin convertirlo en destino?",
+"explicacion": "Con datos ficticios se calculan puntuaciones, se comparan con normas y se dibujan intervalos usando el error estándar de medida. Se practica distinguir percentil de porcentaje de rasgo, comentar discrepancias con informantes y evitar frases genéricas. La devolución colaborativa, desarrollada por Finn en la evaluación terapéutica, invita a la persona a contrastar interpretaciones con ejemplos. Se acuerdan propósito, acceso y conservación de datos, porque un perfil psicológico es información sensible.",
+"contexto": "Los códigos profesionales reconocen el derecho a recibir explicaciones comprensibles sobre las evaluaciones y a saber quién accederá a ellas. La protección de datos refuerza hoy esas obligaciones.",
+"conceptos": [
+[
+"Percentil",
+"Porcentaje de la muestra de referencia con puntuación igual o inferior."
+],
+[
+"Error estándar de medida",
+"Estimación de imprecisión de una puntuación."
+],
+[
+"Devolución colaborativa",
+"Interpretar conjuntamente con la persona evaluada."
+],
+[
+"Minimización de datos",
+"Recoger solo lo necesario."
+]
+],
+"evidencia_favor": "Presentar ejemplos y márgenes de error ayuda a una comprensión más prudente y permite detectar interpretaciones que no encajan. Contrastar el resultado con conductas concretas ayuda además a revisar puntuaciones dudosas.",
+"limites": "Los intervalos no corrigen normas inadecuadas ni respuestas sesgadas. Los beneficios de la devolución dependen de cómo se realice. Además, exigen tiempo y formación de quien devuelve.",
+"caso": "Ficticio: Celia está en el percentil treinta de extraversión. La evaluadora aclara que no significa treinta por ciento extravertida y pide ejemplos. Juntas anotan situaciones donde participa mucho y otras donde prefiere observar.",
+"practica": "Grafica cinco puntuaciones ficticias con intervalos y redacta tres frases de devolución que incluyan contexto, duda y pregunta abierta. Indica quién podrá acceder al perfil y cuándo se eliminará.",
+"mito": "Un percentil bajo significa que algo anda mal.",
+"correccion": "Indica posición relativa en una referencia; no es por sí mismo un déficit.",
+"autoevaluacion": [
+[
+"¿Qué significa percentil setenta?",
+"Puntuar igual o más que alrededor del setenta por ciento de la referencia."
+],
+[
+"¿Por qué usar intervalos?",
+"Para mostrar la incertidumbre."
+],
+[
+"¿Quién debe saber el propósito?",
+"La persona evaluada, antes de responder."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Evaluar el uso de un test en una selección ficticia",
+"pregunta": "¿Cuándo es justificable medir personalidad para decidir?",
+"explicacion": "Se parte del análisis del puesto, se identifican criterios, se revisa validez predictiva e incremental, adaptación local, fiabilidad, falseamiento, impacto adverso, accesibilidad, consentimiento informado y base legal. Barrick y Mount hallaron que la responsabilidad predice desempeño en diversas ocupaciones, con magnitud modesta. Las puntuaciones no deben ser filtro único ni usar instrumentos clínicos fuera de su finalidad. Las Normas para pruebas educativas y psicológicas exigen evidencia para cada uso propuesto.",
+"contexto": "La selección de personal es uno de los usos más extendidos y controvertidos de los inventarios de personalidad. Exige equilibrar la utilidad para la organización y los derechos.",
+"conceptos": [
+[
+"Análisis de puesto",
+"Descripción sistemática de tareas y requisitos."
+],
+[
+"Validez incremental",
+"Mejora predictiva sobre otros métodos."
+],
+[
+"Impacto adverso",
+"Exclusión desproporcionada de un grupo."
+],
+[
+"Propósito declarado",
+"Uso específico informado y justificado."
+]
+],
+"evidencia_favor": "Metaanálisis muestran cierta validez de la responsabilidad para el desempeño, que puede complementar métodos directamente ligados al trabajo. Las entrevistas estructuradas y las muestras de trabajo aportan además información complementaria.",
+"limites": "La predicción es limitada, el falseamiento posible y la validez de un estudio no se transfiere automáticamente a otro contexto. Además, el acceso desigual a la preparación puede alterar los resultados.",
+"caso": "Ficticio: una empresa quiere descartar a quien supere un puntaje de neuroticismo. El comité lo rechaza por falta de justificación y posible discriminación. Propone evaluar manejo de presión mediante situaciones del propio puesto.",
+"practica": "Redacta una lista de diez requisitos para aprobar el uso de un inventario ficticio y decide aprobar, condicionar o rechazar con razones. Añade cómo podrá una persona postulante solicitar ajustes o revisar su resultado.",
+"mito": "Un test famoso sirve para cualquier puesto.",
+"correccion": "La justificación depende del uso, la población y el criterio concretos.",
+"autoevaluacion": [
+[
+"¿Cuál es el primer paso?",
+"Analizar qué exige el puesto."
+],
+[
+"¿Qué es impacto adverso?",
+"Que el procedimiento excluya desproporcionadamente a un grupo."
+],
+[
+"¿Debe decidir un solo puntaje?",
+"No; se integran métodos válidos."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Rasgos, historia y cultura en una sola persona",
+"pregunta": "¿Cómo integrar lo estable, lo cambiante y lo singular?",
+"explicacion": "La síntesis combina los niveles de rasgos, adaptaciones e identidad narrativa con temperamento, biología, experiencias y cultura. Se comparan la teoría de cinco factores, el sistema cognitivo-afectivo, la teoría de rasgos como distribuciones de estados de Fleeson y los modelos de red. Cada uno concibe distinto qué es un rasgo. Se clasifican afirmaciones según su apoyo y se practica una descripción que prediga con modestia, escuche a la persona y admita revisión.",
+"contexto": "La investigación actual intenta pasar de catalogar diferencias a explicar los procesos cotidianos que las producen y sostienen. Esa ambición requiere medir la conducta repetidamente en la vida diaria.",
+"conceptos": [
+[
+"Distribución de estados",
+"Variedad de conductas momentáneas que caracteriza a alguien."
+],
+[
+"Modelo de red",
+"Rasgos vistos como elementos que se influyen entre sí."
+],
+[
+"Proceso",
+"Secuencia que produce una regularidad."
+],
+[
+"Singularidad",
+"Combinación particular de características e historia."
+]
+],
+"evidencia_favor": "El muestreo de experiencias muestra gran variabilidad diaria junto a promedios individuales muy estables, compatible con ambas ideas. Las descripciones de rasgos predicen además esos promedios de conducta cotidiana.",
+"limites": "Los modelos de proceso aún compiten y las redes estimadas pueden ser inestables. Ninguna integración permite predecir por completo a una persona. También requieren datos intensivos que no siempre pueden recogerse.",
+"caso": "Ficticio: Tobías es en promedio reservado, pero expansivo al enseñar ajedrez. Su meta, historia y cultura ayudan a comprender esa variación. Al leer el retrato, él corrige un detalle y añade un contexto.",
+"practica": "Elabora un retrato ficticio en una página con dos rasgos, variación situacional, una meta, un relato y las dudas pendientes. Pide al personaje ficticio que comente el retrato y revisa según su respuesta.",
+"mito": "La ciencia ya puede decir quién eres a partir de un algoritmo.",
+"correccion": "Las estimaciones desde datos digitales o cuestionarios tienen errores y no agotan la identidad; además plantean riesgos de privacidad.",
+"autoevaluacion": [
+[
+"¿Qué propone Fleeson?",
+"Que un rasgo se ve en la distribución de estados de una persona."
+],
+[
+"¿Variabilidad niega estabilidad?",
+"No; los promedios y patrones pueden ser estables."
+],
+[
+"¿Qué falta en un perfil de rasgos?",
+"Metas, historia, contextos y significado."
+]
+],
+"nivel": "CONSISTENTE"
+}
+]
+}

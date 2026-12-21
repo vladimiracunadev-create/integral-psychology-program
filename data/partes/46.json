@@ -1,0 +1,1032 @@
+{
+ "parte": 46,
+ "nombre": "UX y HCI",
+ "objetivo": "Aplicar la psicología cognitiva, motivacional y social al diseño y la evaluación de sistemas interactivos usables, accesibles y respetuosos con las personas.",
+ "de_que_trata": [
+  "La interacción persona-ordenador estudia cómo las personas usan sistemas digitales y cómo el diseño facilita o dificulta sus metas. Esta parte conecta percepción, atención, memoria, control motor, error y aprendizaje con interfaces concretas. Parte de una idea sencilla: cuando alguien se equivoca con frecuencia, conviene revisar el sistema antes de culpar al usuario, y la forma de saberlo es observar uso real con métodos sistemáticos en lugar de confiar en opiniones del equipo.",
+  "Se estudian el diseño centrado en las personas, las nociones de affordance y significante, las leyes de Fitts y Hick-Hyman, los modelos mentales, la carga cognitiva, las heurísticas de Nielsen, las pruebas de usabilidad, los cuestionarios, la investigación contextual y los experimentos en línea. La accesibilidad se trata como requisito desde el inicio, apoyada en las pautas WCAG y en la participación de personas con discapacidad, no como un arreglo posterior ni como un favor.",
+  "El último eje aborda la influencia del diseño sobre la conducta: tecnología persuasiva, hábitos, notificaciones, gamificación, patrones engañosos, privacidad y confianza. Se discute qué diferencia un apoyo legítimo de una captura de la atención, qué métricas pueden pervertir un producto y qué responsabilidades tiene quien diseña. Se revisan además cifras y reglas populares que se repiten sin respaldo suficiente, para aprender a tratarlas con prudencia."
+ ],
+ "por_que_aqui": "Se apoya en percepción, atención, memoria, aprendizaje, método y consumo. Aporta herramientas para comprender la conducta en línea, la interacción con inteligencia artificial, la salud digital y la ética del diseño. Conecta así la teoría psicológica con decisiones verificables de diseño.",
+ "antes_de_empezar": "Repasa atención, memoria de trabajo, condicionamiento y diseño experimental. Elige una aplicación o trámite cotidiano que te resulte difícil; servirá como material de observación a lo largo de la parte. No se requiere saber programar para realizar las actividades. Basta papel.",
+ "debate_central": "Se discute hasta dónde el diseño debe optimizar la facilidad y la permanencia. Reducir fricción ayuda a completar tareas, pero también facilita gastos, cesiones de datos o uso compulsivo; añadir fricción puede proteger o excluir. Además se debate el rigor de métodos habituales: muestras muy pequeñas, métricas de conveniencia y principios repetidos como leyes pueden guiar iteraciones útiles sin demostrar afirmaciones generales.",
+ "errores_frecuentes": [
+  "Asumir que quien diseña representa a quienes usarán el sistema.",
+  "Creer que cinco participantes detectan siempre la mayoría de los problemas.",
+  "Tratar la accesibilidad como una revisión final o como un asunto de pocos usuarios.",
+  "Confundir preferencia estética declarada con desempeño y comprensión.",
+  "Optimizar clics o tiempo de uso sin preguntar si la persona logra su objetivo."
+ ],
+ "glosario": [
+  {
+   "termino": "Usabilidad",
+   "tecnica": "Grado en que usuarios específicos logran objetivos con eficacia, eficiencia y satisfacción en un contexto determinado.",
+   "simple": "Que se pueda usar bien para lo que se necesita."
+  },
+  {
+   "termino": "Experiencia de usuario",
+   "tecnica": "Percepciones y respuestas derivadas del uso o uso previsto de un producto, sistema o servicio.",
+   "simple": "Cómo se vive usarlo, antes, durante y después."
+  },
+  {
+   "termino": "Affordance",
+   "tecnica": "Posibilidad de acción que existe en la relación entre un objeto y un agente con ciertas capacidades.",
+   "simple": "Lo que se puede hacer con algo."
+  },
+  {
+   "termino": "Significante",
+   "tecnica": "Señal perceptible que comunica dónde y cómo actuar.",
+   "simple": "La pista que te dice que ahí se pulsa."
+  },
+  {
+   "termino": "Modelo mental",
+   "tecnica": "Representación que una persona construye sobre cómo funciona un sistema.",
+   "simple": "La idea que tenemos de cómo funciona."
+  },
+  {
+   "termino": "Carga cognitiva",
+   "tecnica": "Demanda sobre la memoria de trabajo durante una tarea o aprendizaje.",
+   "simple": "Cuánto hay que sostener en la cabeza."
+  },
+  {
+   "termino": "Evaluación heurística",
+   "tecnica": "Inspección por evaluadores que contrastan una interfaz con principios reconocidos de usabilidad.",
+   "simple": "Revisión experta con una lista de buenas prácticas."
+  },
+  {
+   "termino": "Accesibilidad",
+   "tecnica": "Grado en que productos y entornos pueden ser usados por personas con la más amplia diversidad de capacidades.",
+   "simple": "Que nadie quede fuera por cómo está hecho."
+  },
+  {
+   "termino": "Prototipo",
+   "tecnica": "Representación parcial de un diseño construida para explorar o evaluar hipótesis.",
+   "simple": "Versión de prueba antes de construirlo todo."
+  },
+  {
+   "termino": "Tecnología persuasiva",
+   "tecnica": "Sistema interactivo diseñado para cambiar actitudes o conductas sin engaño ni coacción, según la definición de Fogg.",
+   "simple": "Aparatos pensados para animarte a hacer algo."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Prueba de usabilidad y accesibilidad de un trámite",
+  "proposito": "Evaluar un prototipo de reserva de hora en un centro ficticio y priorizar mejoras basadas en observación.",
+  "pasos": [
+   "Definir usuarios, contexto, dos tareas realistas y criterios de éxito observables.",
+   "Construir un prototipo de baja fidelidad sin datos personales reales.",
+   "Realizar una revisión heurística independiente por dos personas y consolidar hallazgos.",
+   "Comprobar teclado, contraste, etiquetas, foco y lectura con un lector de pantalla.",
+   "Observar a voluntarios informados usando pensamiento en voz alta, sin ayudarles de inmediato.",
+   "Registrar éxito, errores, tiempos orientativos y citas breves anonimizadas.",
+   "Priorizar por frecuencia, gravedad y alcance, rediseñar y volver a probar."
+  ],
+  "entregable": "Informe con tareas, hallazgos priorizados, evidencias observadas, prototipo corregido y límites de la muestra."
+ },
+ "caso": {
+  "titulo": "La reserva que nadie logra terminar",
+  "situacion": "FICTICIO. El centro de salud Los Aromos estrena una página para pedir hora. El equipo la probó en pantallas grandes y la consideró clara. Personas mayores abandonan al elegir fecha, una usuaria ciega no oye los mensajes de error y en el teléfono el botón final queda oculto. La jefatura propone publicar un video explicativo y no cambiar nada. Las llamadas al centro aumentan y la recepcionista termina reservando por teléfono casi todas las horas. No se ha observado todavía a ningún usuario.",
+  "analisis": "Los fallos indican barreras del sistema: controles difíciles, errores no anunciados y diseño no adaptado. Un video no los elimina. Conviene observar tareas con usuarios diversos, etiquetar campos, anunciar errores en texto asociado, asegurar manejo por teclado, ampliar objetivos táctiles, conservar lo ya escrito y ofrecer un canal alternativo. Después se vuelve a probar y se mide cuántos completan la reserva. Conviene registrar dónde abandona cada grupo, priorizar las barreras que impiden completar y mantener la atención telefónica y presencial mientras se corrige. Las personas afectadas deberían participar en la revisión.",
+  "contracaso": "Si las pruebas mostraran que los usuarios completan la tarea sin errores graves y solo desconocen un requisito externo, una explicación breve y visible podría bastar sin rediseñar el flujo. Aun así habría que comprobar con usuarios que la explicación se encuentra, se entiende y reduce los abandonos. Se volvería a medir."
+ },
+ "fuentes": [
+  {
+   "autor": "Card, S. K., Moran, T. P. y Newell, A.",
+   "anio": 1983,
+   "titulo": "The Psychology of Human-Computer Interaction",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Norman, D. A.",
+   "anio": 1988,
+   "titulo": "The Psychology of Everyday Things",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Fitts, P. M.",
+   "anio": 1954,
+   "titulo": "The information capacity of the human motor system in controlling the amplitude of movement",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Nielsen, J.",
+   "anio": 1993,
+   "titulo": "Usability Engineering",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Fogg, B. J.",
+   "anio": 2003,
+   "titulo": "Persuasive Technology: Using Computers to Change What We Think and Do",
+   "tipo": "manual"
+  },
+  {
+   "autor": "World Wide Web Consortium",
+   "anio": 2018,
+   "titulo": "Web Content Accessibility Guidelines (WCAG) 2.1",
+   "tipo": "guía"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "De los factores humanos a la experiencia de usuario",
+   "pregunta": "¿Cómo surgió el estudio psicológico de la interacción con máquinas?",
+   "explicacion": "Los factores humanos investigaron cabinas y controles para reducir errores; la interacción persona-ordenador incorporó después ciencia cognitiva, informática y diseño. Card, Moran y Newell modelaron al usuario como procesador de información. Más tarde se amplió la atención al trabajo en grupo, el contexto, la experiencia afectiva y los valores. Usabilidad, experiencia de usuario y ergonomía se solapan, pero destacan aspectos distintos y exigen métodos complementarios. Cada tradición aporta preguntas propias sobre eficiencia, seguridad y sentido.",
+   "contexto": "Fitts y Jones analizaron en los años cuarenta errores de pilotos atribuibles al diseño de controles, un antecedente clave. La aviación militar impulsó así métodos que luego llegaron a la industria.",
+   "conceptos": [
+    [
+     "Factores humanos",
+     "Ajuste de sistemas a capacidades y límites de las personas."
+    ],
+    [
+     "HCI",
+     "Estudio de la interacción entre personas y sistemas computacionales."
+    ],
+    [
+     "Experiencia",
+     "Respuestas cognitivas y afectivas asociadas al uso."
+    ],
+    [
+     "Sistema sociotécnico",
+     "Conjunto de personas, tecnología, tareas y organización."
+    ]
+   ],
+   "evidencia_favor": "Rediseñar controles y pantallas según capacidades humanas ha reducido errores en aviación, salud e informática, como muestran estudios aplicados y experimentales. Los teclados y mandos estandarizados ilustran además beneficios sostenidos para muchos usuarios.",
+   "limites": "Los modelos de procesamiento describen bien tareas expertas y acotadas, pero poco la improvisación, el contexto social o el sentido que las personas dan al uso.",
+   "caso": "Un hospital ficticio culpa a una enfermera por confundir dos botones idénticos. El análisis revisa su forma, posición y la presión del turno. Cambiar la disposición resulta más eficaz que pedirle simplemente prestar más atención.",
+   "practica": "Elegir un aparato cotidiano, describir un error frecuente y separar causas de la persona, la tarea, el diseño y la organización. Terminar proponiendo una modificación de diseño y cómo comprobarla.",
+   "mito": "Un error de uso es simplemente un error humano.",
+   "correccion": "El diseño y el contexto pueden hacerlo probable; identificar esas condiciones permite prevenirlo.",
+   "autoevaluacion": [
+    [
+     "¿Qué aportaron los estudios de cabinas?",
+     "Mostraron que la disposición de controles influye en los errores."
+    ],
+    [
+     "¿Usabilidad y experiencia son idénticas?",
+     "No; la experiencia incluye además emociones, expectativas y significado."
+    ],
+    [
+     "¿Qué es un sistema sociotécnico?",
+     "La combinación de tecnología, personas, tareas y organización."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Diseñar partiendo de las personas y su contexto",
+   "pregunta": "¿Qué significa poner al usuario en el centro?",
+   "explicacion": "El diseño centrado en las personas itera entre comprender el contexto, especificar necesidades, crear soluciones y evaluar. La norma ISO 9241-210 formaliza estos principios. Gould y Lewis propusieron atender pronto a usuarios y tareas, medir empíricamente y rediseñar. El diseño participativo da a los usuarios voz en las decisiones. No consiste en cumplir cualquier petición: se interpretan necesidades, restricciones, efectos sobre terceros y objetivos a veces en conflicto. La iteración termina cuando se cumplen criterios acordados, no solo el calendario.",
+   "contexto": "El diseño participativo escandinavo de los años setenta vinculó la tecnología laboral con el derecho de los trabajadores a influir en ella. Ese enfoque influyó después en normas internacionales y servicios públicos digitales.",
+   "conceptos": [
+    [
+     "Iteración",
+     "Mejorar mediante ciclos de diseño y prueba."
+    ],
+    [
+     "Contexto de uso",
+     "Usuarios, tareas, equipos y entorno."
+    ],
+    [
+     "Diseño participativo",
+     "Implicar a afectados en las decisiones."
+    ],
+    [
+     "Persona",
+     "Arquetipo de usuario basado idealmente en investigación."
+    ]
+   ],
+   "evidencia_favor": "La participación y las pruebas tempranas permiten detectar requisitos ignorados cuando corregirlos resulta más barato, según abundante experiencia en proyectos. Involucrar usuarios también mejora la aceptación de los sistemas que resultan.",
+   "limites": "La evidencia comparativa controlada es limitada y la participación puede ser simbólica. Las personas inventadas sin datos reproducen estereotipos del equipo. Los plazos y presupuestos reducen además a menudo la participación a una consulta.",
+   "caso": "Un equipo ficticio diseña para agricultores con oficina imaginada; al visitar el campo descubre sol intenso, guantes y mala conexión. Rediseñan entonces para funcionar sin señal y con botones grandes y contrastados.",
+   "practica": "Escribir una ficha de contexto de uso basada en una observación consentida, separando datos vistos de suposiciones pendientes de comprobar. Indicar además qué observación haría falta para confirmar cada suposición.",
+   "mito": "Centrarse en el usuario es preguntarle qué quiere y construirlo.",
+   "correccion": "También hay que observar lo que hace, comprender el problema y evaluar soluciones.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los ciclos básicos?",
+     "Comprender, especificar, diseñar y evaluar."
+    ],
+    [
+     "¿Qué riesgo tiene una persona ficticia sin datos?",
+     "Legitimar prejuicios como si fueran conocimiento."
+    ],
+    [
+     "¿Quién debe participar?",
+     "Usuarios diversos y otras personas afectadas por el sistema."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Percepción y jerarquía visual",
+   "pregunta": "¿Cómo organiza el ojo una pantalla?",
+   "explicacion": "Los principios de agrupamiento de la Gestalt, como proximidad, semejanza, región común y continuidad, ayudan a percibir relaciones. La jerarquía se construye con tamaño, contraste, posición y espacio. La visión periférica y los movimientos sacádicos limitan lo que se ve en detalle, y los rasgos distintivos destacan según el modelo de búsqueda visual. El color no debe ser el único portador de información, pues hay diferencias cromáticas y condiciones adversas.",
+   "contexto": "La psicología de la Gestalt, iniciada por Wertheimer, Köhler y Koffka, inspiró principios que el diseño gráfico aplica ampliamente. Sus leyes se formularon estudiando figuras simples y luego se aplicaron ampliamente.",
+   "conceptos": [
+    [
+     "Proximidad",
+     "Elementos cercanos se perciben relacionados."
+    ],
+    [
+     "Jerarquía visual",
+     "Orden de importancia sugerido por la presentación."
+    ],
+    [
+     "Contraste",
+     "Diferencia que permite distinguir figura y fondo."
+    ],
+    [
+     "Búsqueda visual",
+     "Localización de un objetivo entre distractores."
+    ]
+   ],
+   "evidencia_favor": "El agrupamiento perceptivo y la ventaja de rasgos salientes cuentan con amplio respaldo experimental y se observan en tareas de localización en interfaces. El tamaño tipográfico y el contraste afectan además a la legibilidad.",
+   "limites": "Los patrones de mirada en F u otros no son universales: dependen de tarea, contenido e idioma. Destacar muchos elementos anula la jerarquía. Los seguimientos oculares muestran dónde se mira, pero no qué se comprendió.",
+   "caso": "En un formulario ficticio, la etiqueta queda más cerca del campo anterior; los usuarios escriben donde no corresponde. Ajustar el espaciado lo corrige. El equipo comprueba la corrección pidiendo a otros usuarios completar el mismo formulario.",
+   "practica": "Rediseñar una pantalla en blanco y negro usando solo tamaño y espacio, y comprobar si un lector identifica la acción principal. Indicar además qué principio de agrupamiento aplicó cada cambio realizado.",
+   "mito": "Los usuarios siempre leen las pantallas en forma de F.",
+   "correccion": "Es un patrón observado en ciertas páginas de texto, no una ley de toda lectura digital.",
+   "autoevaluacion": [
+    [
+     "¿Qué indica la proximidad?",
+     "Que los elementos pertenecen a un mismo grupo."
+    ],
+    [
+     "¿Por qué no usar solo color?",
+     "Algunas personas o condiciones impiden distinguirlo."
+    ],
+    [
+     "¿Qué pasa si todo destaca?",
+     "No hay prioridad perceptible."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Memoria, reconocimiento y carga",
+   "pregunta": "¿Cómo evitar exigir a la memoria lo que la pantalla puede mostrar?",
+   "explicacion": "La memoria de trabajo tiene capacidad limitada; Cowan estima un núcleo de alrededor de cuatro unidades en ciertas condiciones, frente al famoso siete de Miller, que no es regla para menús. Reconocer suele ser más fácil que recordar. Agrupar, mostrar estado, conservar datos introducidos y evitar cambios de contexto reducen demandas. La teoría de la carga cognitiva de Sweller distingue demandas propias del material y las añadidas por la presentación.",
+   "contexto": "Miller publicó en 1956 su célebre trabajo sobre el número siete, frecuentemente malinterpretado como límite para elementos visibles. Cowan revisó la cuestión en 2001 y propuso una capacidad central menor.",
+   "conceptos": [
+    [
+     "Memoria de trabajo",
+     "Sistema limitado para mantener y manipular información."
+    ],
+    [
+     "Reconocimiento",
+     "Identificar entre opciones visibles."
+    ],
+    [
+     "Agrupación",
+     "Organizar elementos en unidades con sentido."
+    ],
+    [
+     "Carga extrínseca",
+     "Demanda causada por una presentación mejorable."
+    ]
+   ],
+   "evidencia_favor": "Las tareas que obligan a recordar datos entre pantallas producen más errores, y las ayudas visibles mejoran el desempeño en numerosos estudios. Los ejemplos resueltos alivian además la carga de quienes están aprendiendo.",
+   "limites": "Las capacidades dependen de experiencia y material. La carga cognitiva es difícil de medir por separado y sus categorías se han discutido. Las medidas subjetivas de esfuerzo no distinguen bien el origen de la demanda.",
+   "caso": "Una web ficticia muestra un código y exige escribirlo en otra pantalla sin poder volver. Permitir copiarlo y verlo reduce fallos. El rediseño conserva además los datos si la persona vuelve atrás por error.",
+   "practica": "Recorrer un trámite anotando cada dato que hay que recordar y proponer cómo mostrarlo, precargarlo o eliminarlo. Terminar comparando cuántos datos exige la versión original y la propuesta.",
+   "mito": "Un menú nunca debe tener más de siete opciones.",
+   "correccion": "El hallazgo de Miller no trata de opciones visibles; importan organización, etiquetas y tarea.",
+   "autoevaluacion": [
+    [
+     "¿Por qué ayuda el reconocimiento?",
+     "La interfaz aporta claves de recuperación."
+    ],
+    [
+     "¿Qué es agrupar?",
+     "Unir elementos en unidades significativas."
+    ],
+    [
+     "¿Todo esfuerzo es malo?",
+     "No; parte es propio de la tarea o útil para aprender."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Affordances, significantes y correspondencias",
+   "pregunta": "¿Cómo comunica un objeto qué puede hacerse con él?",
+   "explicacion": "Gibson definió las affordances como posibilidades de acción relacionales; Norman popularizó el concepto en diseño y luego destacó los significantes como señales perceptibles. Una buena correspondencia vincula controles y efectos, las restricciones impiden acciones incorrectas y la retroalimentación muestra qué ocurrió. El golfo de ejecución separa intención y acción posible; el de evaluación, estado del sistema y comprensión del resultado. Las convenciones de cada plataforma ayudan además a anticipar el comportamiento.",
+   "contexto": "El libro de Norman de 1988, reeditado como The Design of Everyday Things, hizo famosas las puertas que no indican si empujar o tirar. La obra influyó de forma decisiva en la formación de diseñadores de interacción.",
+   "conceptos": [
+    [
+     "Significante",
+     "Pista que señala la acción disponible."
+    ],
+    [
+     "Correspondencia",
+     "Relación comprensible entre control y efecto."
+    ],
+    [
+     "Retroalimentación",
+     "Respuesta que informa del resultado."
+    ],
+    [
+     "Golfo de evaluación",
+     "Dificultad para interpretar el estado del sistema."
+    ]
+   ],
+   "evidencia_favor": "La compatibilidad estímulo-respuesta, estudiada desde Fitts y Seeger, muestra que correspondencias espaciales naturales producen respuestas más rápidas y con menos errores. La respuesta inmediata del sistema evita además repeticiones y dudas innecesarias.",
+   "limites": "El término affordance se usa con significados distintos. Las convenciones son culturales y aprendidas, de modo que lo natural para unos no lo es para otros.",
+   "caso": "Un texto azul sin subrayado ficticio parece decoración y nadie descubre que abre el comprobante. Añadir forma de botón lo vuelve evidente. Comprueban después si los usuarios encuentran el comprobante sin recibir ayuda alguna.",
+   "practica": "Fotografiar o dibujar tres controles confusos, identificar el golfo implicado y proponer un significante y una respuesta del sistema. Indicar además cómo se comprobaría que la señal nueva se entiende.",
+   "mito": "Un diseño intuitivo no necesita que nadie haya aprendido nada.",
+   "correccion": "La intuición se apoya en experiencias y convenciones previas, que hay que comprobar.",
+   "autoevaluacion": [
+    [
+     "¿Affordance y significante son lo mismo?",
+     "No; una es la posibilidad y el otro la señal que la comunica."
+    ],
+    [
+     "¿Qué aporta una restricción?",
+     "Limita acciones erróneas."
+    ],
+    [
+     "¿Qué es el golfo de ejecución?",
+     "La distancia entre lo que se quiere hacer y cómo lograrlo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Movimiento y decisión: Fitts y Hick-Hyman",
+   "pregunta": "¿Qué predicen los modelos sobre apuntar y elegir?",
+   "explicacion": "La ley de Fitts relaciona el tiempo de movimiento hacia un objetivo con la razón entre distancia y anchura mediante un índice de dificultad logarítmico. Orienta tamaño y ubicación de controles, con matices en pantallas táctiles. Hick y Hyman hallaron que el tiempo de reacción crece con la incertidumbre entre alternativas. Esta segunda relación no justifica sin más reducir menús: buscar, leer etiquetas y la práctica cambian el desempeño. El modelo de pulsaciones permite además comparar secuencias expertas antes de construir.",
+   "contexto": "Ambos modelos nacieron en los años cincuenta, inspirados por la teoría de la información, antes de las interfaces gráficas. Sus fórmulas siguen empleándose hoy al comparar dispositivos y disposiciones de teclado.",
+   "conceptos": [
+    [
+     "Índice de dificultad",
+     "Medida que combina distancia y tamaño del objetivo."
+    ],
+    [
+     "Objetivo táctil",
+     "Área que responde al dedo."
+    ],
+    [
+     "Incertidumbre",
+     "Información necesaria para elegir entre alternativas."
+    ],
+    [
+     "Modelo KLM",
+     "Estimación del tiempo experto sumando operaciones elementales."
+    ]
+   ],
+   "evidencia_favor": "La ley de Fitts es una de las regularidades más replicadas en interacción y ha permitido comparar dispositivos de entrada con precisión. Los bordes de la pantalla facilitan además alcanzar objetivos cuando se usa ratón.",
+   "limites": "Predice movimientos rápidos dirigidos, no comprensión ni preferencia. Hick-Hyman se aplica mal a listas desconocidas que requieren búsqueda visual. El pulgar y la postura añaden además restricciones en teléfonos sostenidos con una mano.",
+   "caso": "Dos botones pequeños y contiguos, borrar y guardar, provocan toques erróneos en una aplicación ficticia. Se agrandan, separan y se permite deshacer. Tras el cambio, los borrados accidentales se registran para verificar la mejora.",
+   "practica": "Medir el tiempo de pulsar objetivos dibujados de dos tamaños y distancias, repetir varias veces y describir la relación sin sobreinterpretar. Repetir el ejercicio con la otra mano y comentar las diferencias observadas.",
+   "mito": "Menos opciones siempre significa decisiones más rápidas y mejores.",
+   "correccion": "Jerarquías profundas pueden costar más; importa la estructura y el conocimiento del usuario.",
+   "autoevaluacion": [
+    [
+     "¿Qué facilita apuntar según Fitts?",
+     "Objetivos más grandes o cercanos."
+    ],
+    [
+     "¿A qué se aplica Hick-Hyman?",
+     "A tiempos de elección según incertidumbre en tareas acotadas."
+    ],
+    [
+     "¿Por qué separar acciones destructivas?",
+     "Para reducir activaciones accidentales."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Modelos mentales y arquitectura de información",
+   "pregunta": "¿Cómo esperan las personas que esté organizado un sistema?",
+   "explicacion": "Los usuarios construyen modelos mentales incompletos a partir de experiencia e indicios. Si difieren del modelo del sistema aparecen errores y desorientación. La arquitectura de información organiza, etiqueta y permite buscar contenidos. La ordenación de tarjetas revela agrupaciones esperadas y la prueba de árbol comprueba si se encuentran. Las metáforas facilitan el inicio, pero pueden inducir inferencias falsas. El lenguaje del usuario suele funcionar mejor que la jerga interna. La búsqueda interna complementa la navegación cuando la estructura no basta.",
+   "contexto": "Johnson-Laird desarrolló la teoría de modelos mentales en razonamiento; Norman aplicó la noción a la comprensión de artefactos. Desde los años noventa la arquitectura de información se consolidó como especialidad.",
+   "conceptos": [
+    [
+     "Modelo del diseñador",
+     "Idea de funcionamiento prevista por quien diseña."
+    ],
+    [
+     "Ordenación de tarjetas",
+     "Agrupar contenidos según criterio del participante."
+    ],
+    [
+     "Prueba de árbol",
+     "Buscar un elemento en una jerarquía sin diseño visual."
+    ],
+    [
+     "Rastro de información",
+     "Pistas que sugieren dónde está lo buscado."
+    ]
+   ],
+   "evidencia_favor": "Las etiquetas claras y categorías coherentes con las expectativas mejoran la localización de contenidos en estudios comparativos de navegación. Las pruebas de árbol permiten además comparar menús antes de diseñar pantallas.",
+   "limites": "No existe un único modelo mental por población. La ordenación de tarjetas refleja juicios de semejanza que no siempre coinciden con las tareas reales. Los grupos con distinta experiencia pueden requerir rutas y etiquetas diferentes.",
+   "caso": "En un portal ficticio, los vecinos buscan permisos en «casa» y el municipio los archivó según su departamento interno. Añaden categorías por situación vital y verifican que los permisos ya se encuentran.",
+   "practica": "Hacer una ordenación con quince tarjetas y tres participantes, comparar grupos y proponer un menú que se verificará con una prueba de árbol. Terminar señalando qué tarjeta quedó peor agrupada y por qué motivo.",
+   "mito": "Si la información está en la web, los usuarios la encontrarán.",
+   "correccion": "La organización y las etiquetas determinan que pueda localizarse.",
+   "autoevaluacion": [
+    [
+     "¿Qué pasa cuando los modelos no coinciden?",
+     "Surgen expectativas erróneas y desorientación."
+    ],
+    [
+     "¿Para qué sirve la prueba de árbol?",
+     "Evaluar la jerarquía aisladamente."
+    ],
+    [
+     "¿Qué riesgo tiene una metáfora?",
+     "Sugerir funciones que el sistema no tiene."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Error humano y diseño tolerante",
+   "pregunta": "¿Cómo prevenir y recuperar equivocaciones?",
+   "explicacion": "Reason y Norman distinguen deslices y lapsus, cuando la intención es correcta pero la ejecución falla, de equivocaciones por un plan inadecuado. El modelo de Rasmussen diferencia conducta basada en habilidades, reglas y conocimiento. El diseño puede prevenir con restricciones y valores adecuados, detectar con retroalimentación y permitir recuperar mediante deshacer. Las confirmaciones repetidas se automatizan y pierden valor. Los mensajes deben explicar problema y solución sin culpar. Registrar incidentes sin castigar permite además aprender de los casi errores.",
+   "contexto": "Los análisis de accidentes industriales y aéreos desplazaron el foco del operador culpable hacia las condiciones latentes del sistema. El modelo del queso suizo de Reason representa estas capas de defensas imperfectas.",
+   "conceptos": [
+    [
+     "Desliz",
+     "Ejecución distinta de la intención."
+    ],
+    [
+     "Equivocación",
+     "Plan erróneo ejecutado como se quiso."
+    ],
+    [
+     "Función de bloqueo",
+     "Restricción que impide avanzar de forma peligrosa."
+    ],
+    [
+     "Deshacer",
+     "Posibilidad de revertir una acción."
+    ]
+   ],
+   "evidencia_favor": "Las barreras físicas y las restricciones bien diseñadas reducen errores graves en entornos como medicación y aviación, según estudios de seguridad. Las listas de verificación bien diseñadas también reducen omisiones en tareas críticas.",
+   "limites": "Añadir alertas produce fatiga e ignorancia de avisos. Eliminar un error puede crear otro, y la automatización puede degradar habilidades de recuperación. La clasificación de un error real puede además ser ambigua y retrospectiva.",
+   "caso": "Un sistema ficticio pide confirmar cada registro; el personal pulsa sí sin leer. Se reservan alertas a riesgos relevantes y se añade deshacer. El equipo revisa mensualmente qué alertas se ignoran y cuáles realmente protegen.",
+   "practica": "Clasificar cinco errores ficticios por tipo y diseñar para cada uno una medida de prevención, detección y recuperación. Indicar además cuál medida sería prioritaria según la gravedad del daño.",
+   "mito": "Con más advertencias habrá menos errores.",
+   "correccion": "El exceso habitúa y oculta las importantes; es preferible rediseñar la acción.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia desliz y equivocación?",
+     "En el primero falla la ejecución; en la segunda el plan."
+    ],
+    [
+     "¿Qué aporta deshacer?",
+     "Recuperación sin interrumpir cada acción."
+    ],
+    [
+     "¿Cómo debe ser un mensaje de error?",
+     "Claro, específico, cercano al problema y sin reproches."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Prototipos e iteración de ideas",
+   "pregunta": "¿Qué conviene construir para aprender antes de programar?",
+   "explicacion": "Los prototipos varían en fidelidad visual, interactividad, amplitud y profundidad. Bocetos y papel permiten explorar flujos y descartar con poco coste; versiones navegables evalúan detalles de interacción. La técnica del mago de Oz simula con una persona funciones aún inexistentes, con consideraciones de transparencia. Cada prototipo responde preguntas concretas. Producir alternativas en paralelo ayuda a evitar la fijación temprana en una sola solución. Antes de construir conviene decidir qué resultado obligaría a cambiar de idea.",
+   "contexto": "El prototipado de papel y las simulaciones ocultas se usan desde los inicios de la investigación en interfaces conversacionales y gráficas. Hoy las herramientas digitales permiten simular flujos sin escribir código.",
+   "conceptos": [
+    [
+     "Fidelidad",
+     "Grado de semejanza con el producto final."
+    ],
+    [
+     "Mago de Oz",
+     "Simulación humana de una función automatizada."
+    ],
+    [
+     "Fijación",
+     "Aferrarse a una idea y no explorar otras."
+    ],
+    [
+     "Hipótesis de diseño",
+     "Suposición contrastable sobre cómo ayudará una solución."
+    ]
+   ],
+   "evidencia_favor": "Estudios de diseño sugieren que explorar alternativas en paralelo y probar pronto favorece soluciones más variadas y mejores que refinar una sola. Los prototipos sencillos invitan además a los usuarios a criticar con libertad.",
+   "limites": "El papel no reproduce tiempos, movimiento ni lectores de pantalla. Un prototipo pulido puede inhibir críticas o hacer creer que el producto ya funciona. Algunas propiedades, como la latencia real, solo aparecen al implementar el sistema.",
+   "caso": "El equipo ficticio dibuja tres calendarios antes de programar uno. La prueba revela que una lista de horas disponibles era más clara. Gracias al bajo coste de los bocetos, cambiar de rumbo resultó sencillo.",
+   "practica": "Crear tres bocetos distintos para una misma tarea, formular qué se quiere aprender de cada uno y seleccionar con criterios explícitos. Terminar anotando qué idea se descartó y qué dato motivó la decisión.",
+   "mito": "Un prototipo debe parecer terminado para obtener datos útiles.",
+   "correccion": "La fidelidad depende de la pregunta; los bocetos bastan para evaluar muchos flujos.",
+   "autoevaluacion": [
+    [
+     "¿Qué define la fidelidad necesaria?",
+     "La pregunta de evaluación."
+    ],
+    [
+     "¿Qué es el mago de Oz?",
+     "Una persona simula la respuesta del sistema."
+    ],
+    [
+     "¿Qué cuidado ético exige?",
+     "Informar apropiadamente y proteger lo que comparte el participante."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Inspección heurística y recorrido cognitivo",
+   "pregunta": "¿Qué puede detectar una revisión experta?",
+   "explicacion": "Nielsen y Molich propusieron evaluar contra heurísticas como visibilidad del estado, correspondencia con el mundo, control y libertad, consistencia, prevención y reconocimiento de errores. Varios evaluadores independientes detectan problemas diferentes. El recorrido cognitivo de Wharton y colaboradores analiza paso a paso si un usuario nuevo sabrá qué hacer y entenderá la respuesta. Ambos son económicos, pero predicen problemas que requieren contraste con usuarios. Los hallazgos se consolidan indicando cuántos revisores detectaron cada problema.",
+   "contexto": "A principios de los noventa se promovieron métodos de inspección rápidos para equipos sin recursos para laboratorios de usabilidad. Las heurísticas de Nielsen, revisadas en 1994, siguen siendo las más difundidas.",
+   "conceptos": [
+    [
+     "Heurística",
+     "Principio general de buen diseño."
+    ],
+    [
+     "Recorrido cognitivo",
+     "Simulación del aprendizaje de una tarea."
+    ],
+    [
+     "Gravedad",
+     "Impacto estimado de un problema."
+    ],
+    [
+     "Falso positivo",
+     "Problema señalado que no afecta a usuarios reales."
+    ]
+   ],
+   "evidencia_favor": "Estudios comparativos muestran que las inspecciones detectan una parte sustancial de problemas y que agregar evaluadores aumenta la cobertura. Su bajo coste permite además repetir la revisión en cada versión.",
+   "limites": "El acuerdo entre evaluadores puede ser bajo, algunos problemas señalados no ocurren y otros importantes pasan inadvertidos, especialmente del dominio. La pericia de quien evalúa influye además mucho en lo que encuentra.",
+   "caso": "Dos revisores ficticios discrepan sobre un icono. Deciden incluir en la prueba una tarea que permita observar si se reconoce. La observación posterior muestra que varias personas lo confunden con otra función.",
+   "practica": "Evaluar individualmente una interfaz con cinco heurísticas, consolidar con otra persona y separar acuerdos, discrepancias y dudas a probar. Indicar además la gravedad estimada y la evidencia que podría modificarla.",
+   "mito": "Una evaluación experta sustituye a las pruebas con usuarios.",
+   "correccion": "Complementa la observación; no muestra con certeza cómo actuarán las personas.",
+   "autoevaluacion": [
+    [
+     "¿Por qué evaluar por separado primero?",
+     "Evita que la opinión de uno contamine la del otro."
+    ],
+    [
+     "¿Qué pregunta el recorrido cognitivo?",
+     "Si el usuario sabrá la acción y comprenderá su resultado."
+    ],
+    [
+     "¿Qué es un falso positivo?",
+     "Un supuesto problema sin efecto real."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Pruebas de usabilidad con usuarios",
+   "pregunta": "¿Cómo observar sin dirigir la conducta?",
+   "explicacion": "Se asignan tareas realistas y se registran éxito, errores, estrategias, tiempo y dificultades. El pensamiento en voz alta, basado en los protocolos de Ericsson y Simon, revela interpretaciones, aunque puede alterar la ejecución. El moderador evita pistas y recuerda que se evalúa el sistema. Las pruebas formativas buscan problemas; las sumativas estiman desempeño y requieren muestras mayores. La regla de cinco usuarios depende de supuestos sobre detección. El análisis se centra en patrones y no en culpar a participantes.",
+   "contexto": "Los laboratorios de usabilidad de los años ochenta se hicieron más ligeros con los métodos de bajo coste promovidos por Nielsen. Hoy también se realizan sesiones remotas, moderadas o sin acompañamiento en directo.",
+   "conceptos": [
+    [
+     "Prueba formativa",
+     "Evaluación para mejorar durante el diseño."
+    ],
+    [
+     "Prueba sumativa",
+     "Medición del resultado frente a criterios."
+    ],
+    [
+     "Pensamiento en voz alta",
+     "Verbalizar mientras se realiza una tarea."
+    ],
+    [
+     "Efecto del moderador",
+     "Influencia de quien conduce la sesión."
+    ]
+   ],
+   "evidencia_favor": "Observar pocos usuarios en ciclos repetidos descubre con rapidez problemas frecuentes y permite corregirlos antes del lanzamiento. Grabar con permiso facilita además revisar momentos que pasaron inadvertidos.",
+   "limites": "Cinco participantes no garantizan cobertura: problemas raros o grupos diversos exigen más. La situación observada puede aumentar persistencia o ansiedad. Las tareas impuestas pueden además no coincidir con las metas reales de usuarios.",
+   "caso": "Cuando una participante ficticia duda, el moderador no señala el botón; pregunta qué espera encontrar y registra la confusión. Solo ofrece ayuda cuando la persona desiste, y anota ese punto como fallo.",
+   "practica": "Preparar guion, consentimiento, dos tareas sin palabras de la interfaz y hoja de registro; ensayarlo y corregir pistas involuntarias. Incluir además cómo se protegerán las grabaciones y cuándo se eliminarán.",
+   "mito": "Cinco usuarios siempre encuentran el ochenta y cinco por ciento de los problemas.",
+   "correccion": "Esa cifra deriva de un modelo con probabilidad media de detección que no siempre se cumple.",
+   "autoevaluacion": [
+    [
+     "¿Qué se evalúa en la sesión?",
+     "El sistema, no la capacidad del participante."
+    ],
+    [
+     "¿Cuándo hace falta más muestra?",
+     "Con poblaciones diversas, problemas raros o estimaciones cuantitativas."
+    ],
+    [
+     "¿Por qué no usar palabras de los botones en la tarea?",
+     "Porque dan la respuesta."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Medición de la experiencia",
+   "pregunta": "¿Qué indicadores representan de verdad el uso?",
+   "explicacion": "Se combinan eficacia, eficiencia y satisfacción. La escala SUS de Brooke resume usabilidad percibida y NASA-TLX de Hart y Staveland valora carga de trabajo, sin necesidad de reproducir sus ítems aquí. El efecto estética-usabilidad muestra que lo atractivo puede percibirse como más usable. Las métricas de registro indican qué ocurrió, no por qué. Toda medida necesita definición, fiabilidad, contexto y vigilancia de usos perversos como objetivo. Comparar contra una versión previa o un criterio permite interpretar las cifras.",
+   "contexto": "Kurosu y Kashimura observaron en 1995 la relación entre belleza aparente y facilidad de uso percibida en interfaces de cajeros. El hallazgo motivó investigaciones sobre cómo la apariencia condiciona los juicios.",
+   "conceptos": [
+    [
+     "Eficacia",
+     "Precisión y completitud en lograr objetivos."
+    ],
+    [
+     "Eficiencia",
+     "Recursos empleados en relación con el logro."
+    ],
+    [
+     "Usabilidad percibida",
+     "Valoración subjetiva de facilidad de uso."
+    ],
+    [
+     "Ley de Goodhart",
+     "Una medida pierde valor cuando se vuelve objetivo."
+    ]
+   ],
+   "evidencia_favor": "Los cuestionarios estandarizados muestran buena consistencia y permiten comparar versiones cuando se administran en condiciones equivalentes. Las tasas de éxito por tarea son además fáciles de entender para equipos.",
+   "limites": "Desempeño y satisfacción pueden divergir. Más tiempo de uso puede significar interés o dificultad, y las puntuaciones carecen de sentido sin referencia. La deseabilidad social puede además inflar las valoraciones dadas ante el moderador.",
+   "caso": "Un equipo ficticio celebra más clics; al observar, los usuarios pulsan repetidamente porque el botón no responde. Corrigen la respuesta visual del botón y los clics repetidos prácticamente desaparecen. La anota sin intervenir.",
+   "practica": "Definir para una tarea un indicador de eficacia, uno de eficiencia, uno subjetivo y un guardarraíl, con cómo podrían engañar. Explicar además qué cambio de conducta invalidaría cada indicador propuesto.",
+   "mito": "Si a los usuarios les gusta, funciona bien.",
+   "correccion": "El agrado puede convivir con errores y abandono; hay que medir desempeño.",
+   "autoevaluacion": [
+    [
+     "¿Qué tres componentes incluye la usabilidad?",
+     "Eficacia, eficiencia y satisfacción."
+    ],
+    [
+     "¿Qué no explica un registro de clics?",
+     "Las razones y la experiencia detrás."
+    ],
+    [
+     "¿Qué es el efecto estética-usabilidad?",
+     "La tendencia a juzgar más usable lo atractivo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Investigación cualitativa del contexto",
+   "pregunta": "¿Cómo descubrir necesidades que nadie declara?",
+   "explicacion": "Entrevistas, observación, estudios de diario e indagación contextual de Beyer y Holtzblatt muestran prácticas, atajos, interrupciones y colaboración. Lo que se dice difiere a veces de lo que se hace. El análisis temático, como el descrito por Braun y Clarke, organiza patrones mediante codificación reflexiva. La muestra se elige para cubrir variación relevante, no para representar porcentajes. El consentimiento, la confidencialidad y la relación de poder requieren atención específica. La reflexividad sobre los propios supuestos forma parte de un análisis riguroso.",
+   "contexto": "Suchman mostró en 1987 que la acción real es situada y no sigue simplemente planes, cuestionando modelos rígidos de usuario. Desde entonces la etnografía ha tenido un papel creciente en el diseño.",
+   "conceptos": [
+    [
+     "Indagación contextual",
+     "Observar y preguntar en el lugar de uso."
+    ],
+    [
+     "Estudio de diario",
+     "Registros del participante a lo largo del tiempo."
+    ],
+    [
+     "Codificación",
+     "Asignar etiquetas a fragmentos para analizar."
+    ],
+    [
+     "Saturación",
+     "Punto en que aportan poco los nuevos datos, criterio discutido."
+    ]
+   ],
+   "evidencia_favor": "La observación en contexto revela adaptaciones y restricciones que encuestas cerradas no anticipan, útiles para generar hipótesis y requisitos. Los relatos de incidentes concretos ofrecen además detalles más fiables que las generalidades.",
+   "limites": "Depende de la interpretación del investigador y no estima prevalencias. La presencia del observador puede modificar lo que se hace. El análisis requiere además tiempo que muchos proyectos no llegan a reservar.",
+   "caso": "Cajeras ficticias anotan precios en papel porque el sistema se cuelga. La nota revela una necesidad que la entrevista a jefatura omitió. El nuevo diseño permite registrar sin conexión y sincronizar más tarde los datos.",
+   "practica": "Observar quince minutos una tarea con permiso, registrar hechos separados de interpretaciones y derivar dos preguntas de investigación. Indicar además qué permiso se pidió y cómo se anonimizaron las notas.",
+   "mito": "Con una encuesta grande se sabe todo lo necesario.",
+   "correccion": "La encuesta mide lo que ya se preguntó; la observación descubre problemas inesperados.",
+   "autoevaluacion": [
+    [
+     "¿Qué separar en las notas?",
+     "Lo observado de lo interpretado."
+    ],
+    [
+     "¿Para qué sirve un diario?",
+     "Captar usos repartidos en el tiempo."
+    ],
+    [
+     "¿Generaliza porcentajes una muestra cualitativa?",
+     "No; busca profundidad y variación."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Accesibilidad y diseño para la diversidad",
+   "pregunta": "¿Cómo asegurar que personas con capacidades distintas puedan usar un sistema?",
+   "explicacion": "Las WCAG se organizan en contenido perceptible, operable, comprensible y robusto. Exigen, entre otras cosas, alternativas textuales, contraste suficiente, manejo por teclado, foco visible, subtítulos y compatibilidad con tecnologías de apoyo. El modelo social de la discapacidad resalta barreras del entorno. Las limitaciones pueden ser permanentes, temporales o situacionales. La conformidad técnica es necesaria pero no garantiza una experiencia buena: hay que probar con usuarios con discapacidad. La participación remunerada y accesible facilita incluir a quienes suelen quedar fuera.",
+   "contexto": "Los movimientos de derechos de las personas con discapacidad y la Convención de la ONU de 2006 convirtieron la accesibilidad en obligación. Las pautas se actualizan periódicamente, y existen versiones posteriores a la citada.",
+   "conceptos": [
+    [
+     "Texto alternativo",
+     "Descripción que sustituye contenido no textual."
+    ],
+    [
+     "Tecnología de apoyo",
+     "Herramientas como lectores de pantalla o conmutadores."
+    ],
+    [
+     "Diseño universal",
+     "Concebir para la mayor diversidad desde el inicio."
+    ],
+    [
+     "Conformidad",
+     "Cumplimiento de criterios comprobables."
+    ]
+   ],
+   "evidencia_favor": "Criterios como contraste, tamaño, teclado y subtítulos responden a necesidades funcionales documentadas y benefician también en condiciones adversas. Los subtítulos ayudan además a quienes aprenden el idioma o ven sin sonido.",
+   "limites": "Las herramientas automáticas detectan solo parte de los fallos. WCAG cubre de forma incompleta necesidades cognitivas y los requisitos legales varían. Algunas necesidades entran en conflicto y requieren opciones configurables por cada persona.",
+   "caso": "Un video ficticio de instrucciones carece de subtítulos; una persona sorda y otra en un bus ruidoso no pueden seguirlo. Se añaden subtítulos, transcripción y un resumen escrito con los mismos pasos.",
+   "practica": "Recorrer una página solo con teclado, revisar contraste, etiquetas e imágenes y documentar cada barrera con criterio y corrección. Terminar indicando qué barrera impediría por completo terminar la tarea principal.",
+   "mito": "La accesibilidad empeora el diseño y sirve a muy pocos.",
+   "correccion": "Puede integrarse con buena estética y beneficia a una población amplia y cambiante.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los cuatro principios de WCAG?",
+     "Perceptible, operable, comprensible y robusto."
+    ],
+    [
+     "¿Basta una herramienta automática?",
+     "No; requiere revisión manual y pruebas con usuarios."
+    ],
+    [
+     "¿Qué es una limitación situacional?",
+     "La causada por las circunstancias, como ruido o sol intenso."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Experimentos controlados en productos digitales",
+   "pregunta": "¿Cuándo un cambio de diseño causa una mejora?",
+   "explicacion": "Las pruebas A/B asignan al azar versiones y comparan métricas definidas. Permiten inferencia causal, pero exigen suficiente muestra, unidad de asignación correcta, comprobación de desequilibrios, control de múltiples comparaciones y prudencia con la parada temprana. Kohavi y colaboradores documentaron que muchas ideas plausibles no mejoran. Los efectos de novedad desaparecen. Experimentar con personas requiere gobernanza: el estudio de contagio emocional en Facebook abrió un debate ético importante. También se informan los resultados nulos para evitar repetir ideas descartadas.",
+   "contexto": "Las grandes plataformas convirtieron el experimento en línea en rutina durante las primeras décadas del siglo XXI. Hoy muchas empresas ejecutan simultáneamente numerosas pruebas sobre partes de sus productos.",
+   "conceptos": [
+    [
+     "Control",
+     "Versión de referencia."
+    ],
+    [
+     "Potencia",
+     "Probabilidad de detectar un efecto de cierto tamaño."
+    ],
+    [
+     "Efecto de novedad",
+     "Cambio temporal por lo nuevo."
+    ],
+    [
+     "Desequilibrio de muestra",
+     "Reparto distinto del planificado que sugiere un fallo."
+    ]
+   ],
+   "evidencia_favor": "La aleatorización a gran escala ha permitido estimar efectos pequeños y corregir intuiciones equivocadas de equipos experimentados. Repetir una prueba importante ayuda además a confirmar que el efecto persiste.",
+   "limites": "Indica cuál funciona según una métrica, no por qué ni si es bueno. Los efectos a largo plazo y entre usuarios conectados son difíciles de captar.",
+   "caso": "Un botón más llamativo ficticio aumenta compras y también devoluciones; el guardarraíl impide aprobarlo sin revisar la confusión. El equipo rehace el texto del botón para informar mejor antes de volver.",
+   "practica": "Redactar un plan A/B con hipótesis, métrica principal, guardarraíl, duración, criterios de parada y revisión ética. Indicar además qué daño obligaría a detener la prueba antes de tiempo.",
+   "mito": "Los datos de una prueba A/B deciden solos.",
+   "correccion": "Las métricas y los límites aceptables reflejan juicios humanos que deben explicitarse.",
+   "autoevaluacion": [
+    [
+     "¿Qué permite la asignación aleatoria?",
+     "Atribuir la diferencia al cambio probado."
+    ],
+    [
+     "¿Qué es el efecto de novedad?",
+     "Una respuesta pasajera a lo distinto."
+    ],
+    [
+     "¿Por qué revisión ética?",
+     "Porque se manipula la experiencia de personas reales."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Tecnología persuasiva, hábitos y notificaciones",
+   "pregunta": "¿Cómo influye un sistema en lo que se hace a diario?",
+   "explicacion": "Fogg estudió la tecnología como herramienta, medio y actor social; su modelo de conducta propone que motivación, capacidad y disparador coincidan. Las recompensas variables, el desplazamiento sin fin y la reproducción automática pueden prolongar el uso. La gamificación añade puntos o rachas; sus efectos son heterogéneos y los incentivos externos pueden desplazar la motivación propia en algunas condiciones. Las interrupciones tienen costes de reanudación. La persona debe poder desactivar estos recursos sin perder la función principal.",
+   "contexto": "El término captología, propuesto por Fogg en los noventa, designó el estudio de ordenadores como tecnologías persuasivas. El debate público posterior puso el foco en la economía de la atención.",
+   "conceptos": [
+    [
+     "Disparador",
+     "Señal que invita a actuar."
+    ],
+    [
+     "Gamificación",
+     "Uso de elementos de juego fuera de juegos."
+    ],
+    [
+     "Racha",
+     "Contador de repeticiones consecutivas."
+    ],
+    [
+     "Punto de parada",
+     "Señal natural para decidir si continuar."
+    ]
+   ],
+   "evidencia_favor": "Recordatorios y autorregistro pueden ayudar a sostener conductas elegidas, y las notificaciones agrupadas han mostrado reducir molestia en algunos estudios. Los planes concretos elegidos por la persona refuerzan además el efecto del recordatorio.",
+   "limites": "El modelo de Fogg es un marco práctico poco contrastado como teoría. Las mejoras de gamificación suelen medirse poco tiempo. Los efectos varían además mucho según población, objetivo y duración del programa.",
+   "caso": "Una aplicación ficticia de idiomas amenaza con perder la racha cada noche. Se añaden pausas sin castigo y horario elegido por el usuario. La retención aparente baja algo, pero los usuarios que vuelven estudian con más gusto.",
+   "practica": "Auditar las notificaciones de una aplicación inventada: a quién sirven, frecuencia, control del usuario y cuáles eliminar. Terminar proponiendo cómo medir si el usuario logra su propio objetivo.",
+   "mito": "La dopamina de cada aviso vuelve adicto a cualquiera.",
+   "correccion": "Esa explicación simplifica en exceso la neurobiología y el uso; no todo hábito es adicción.",
+   "autoevaluacion": [
+    [
+     "¿Qué tres elementos propone Fogg?",
+     "Motivación, capacidad y disparador."
+    ],
+    [
+     "¿Qué riesgo tienen los incentivos externos?",
+     "Pueden desplazar el interés propio en ciertas condiciones."
+    ],
+    [
+     "¿Para qué sirve un punto de parada?",
+     "Permite decidir conscientemente si seguir."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Privacidad, consentimiento y diseños engañosos",
+   "pregunta": "¿Cómo diseñar elecciones que respeten al usuario?",
+   "explicacion": "Las personas rara vez leen políticas extensas, y la llamada paradoja de la privacidad entre preocupación y conducta se explica en parte por fricción, resignación y contexto. Nissenbaum propone la integridad contextual: los flujos deben respetar las normas del ámbito. Los patrones oscuros explotan casillas, jerarquías y cansancio. La privacidad desde el diseño de Cavoukian y normas como el Reglamento General europeo piden minimización, finalidad y opciones protectoras por defecto.",
+   "contexto": "Los avisos de cookies hicieron visible a millones de usuarios cómo el diseño puede vaciar de sentido el consentimiento. Los reguladores han publicado después guías concretas sobre el diseño de estos avisos.",
+   "conceptos": [
+    [
+     "Minimización",
+     "Recoger solo lo necesario."
+    ],
+    [
+     "Integridad contextual",
+     "Adecuación de un flujo de datos a su contexto."
+    ],
+    [
+     "Consentimiento informado",
+     "Acuerdo libre, específico y comprensible."
+    ],
+    [
+     "Privacidad por defecto",
+     "La opción inicial es la más protectora."
+    ]
+   ],
+   "evidencia_favor": "Experimentos sobre avisos de consentimiento muestran que la ubicación y la asimetría de botones cambian de forma marcada las aceptaciones. La configuración inicial suele además mantenerse, lo que refuerza su importancia.",
+   "limites": "La regulación difiere entre países y el consentimiento individual no resuelve inferencias sobre terceros ni desequilibrios de poder. Comprender no basta cuando rechazar significa quedar excluido de un servicio esencial.",
+   "caso": "Una linterna ficticia pide acceso a contactos. No es necesario para su función; se elimina el permiso en lugar de explicar mejor. Publican además qué datos recogían antes y cómo solicitar su eliminación.",
+   "practica": "Dibujar un aviso con aceptar y rechazar simétricos, finalidad concreta y forma de revocar, y probar que se comprende. Indicar además qué patrón engañoso evita cada decisión del diseño propuesto.",
+   "mito": "Si el usuario aceptó, cualquier uso de sus datos es legítimo.",
+   "correccion": "El consentimiento tiene requisitos y límites, y no autoriza usos incompatibles u ocultos.",
+   "autoevaluacion": [
+    [
+     "¿Qué pide la minimización?",
+     "Limitar los datos a la finalidad."
+    ],
+    [
+     "¿Qué es un botón asimétrico?",
+     "Uno que hace una opción mucho más fácil o visible."
+    ],
+    [
+     "¿Por qué es insuficiente el consentimiento?",
+     "Puede no ser libre ni comprensible y no corrige el poder desigual."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Laboratorio de evaluación de una reserva en línea",
+   "pregunta": "¿Cómo pasar de observaciones a mejoras priorizadas?",
+   "explicacion": "El laboratorio combina análisis de tareas, prototipo, inspección heurística, revisión de accesibilidad y prueba con usuarios. Cada hallazgo se redacta como conducta observada, consecuencia, posible causa y propuesta, sin mezclar opinión con dato. Se prioriza por gravedad, frecuencia, alcance y esfuerzo, sin ignorar barreras que excluyen totalmente a pocos. Tras el cambio se prueba de nuevo, porque una solución puede introducir problemas distintos a los corregidos. El informe declara quién participó y qué grupos quedaron sin representar.",
+   "contexto": "La ingeniería de usabilidad formalizó el ciclo de medir, rediseñar y volver a medir como parte del desarrollo. Muchos equipos repiten hoy este ciclo en iteraciones cortas y frecuentes.",
+   "conceptos": [
+    [
+     "Análisis de tareas",
+     "Descomposición de metas y pasos."
+    ],
+    [
+     "Hallazgo",
+     "Problema sustentado en evidencia."
+    ],
+    [
+     "Priorización",
+     "Orden de actuación según impacto."
+    ],
+    [
+     "Regresión",
+     "Fallo introducido al modificar."
+    ]
+   ],
+   "evidencia_favor": "El rediseño iterativo basado en pruebas se ha asociado con mejoras sustanciales de desempeño en numerosos proyectos documentados. Registrar la línea base permite además cuantificar el cambio entre ambas rondas.",
+   "limites": "Con pocos participantes los porcentajes son inestables. No pueden aislarse bien causas cuando se cambian muchos elementos a la vez. La familiaridad con la primera versión puede además inflar la mejora observada.",
+   "caso": "El equipo ficticio quiere ignorar el fallo del lector de pantalla porque solo apareció una vez; se prioriza porque impide completar. Reparan las etiquetas y piden a la persona afectada verificar la solución.",
+   "practica": "Entregar el informe con al menos seis hallazgos, evidencia, prioridad, corrección y resultado de la segunda ronda. Incluir además las tareas utilizadas para que otro equipo pueda repetirlas.",
+   "mito": "La prioridad la marca solo cuántas personas sufrieron el problema.",
+   "correccion": "Un fallo poco frecuente puede ser bloqueante o afectar derechos.",
+   "autoevaluacion": [
+    [
+     "¿Cómo redactar un hallazgo?",
+     "Conducta, consecuencia, causa probable y propuesta."
+    ],
+    [
+     "¿Por qué volver a probar?",
+     "Para verificar la mejora y detectar regresiones."
+    ],
+    [
+     "¿Qué hacer con porcentajes de cinco personas?",
+     "Presentar conteos y no generalizarlos."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Dictamen sobre una aplicación de salud mal diseñada",
+   "pregunta": "¿Cómo evaluar usabilidad, seguridad y ética a la vez?",
+   "explicacion": "Se analiza una aplicación ficticia para registrar tratamientos que premia rachas, envía avisos alarmantes, comparte datos por defecto y falla con texto ampliado. La evaluación identifica tareas críticas, errores con consecuencias, barreras, patrones engañosos y afirmaciones de salud sin sustento. Se determina qué requiere especialistas clínicos, jurídicos o de seguridad. La buena usabilidad no demuestra eficacia terapéutica, y la eficacia no compensa exclusiones o usos indebidos de datos. El dictamen distingue lo observado de lo que todavía es una hipótesis.",
+   "contexto": "La proliferación de aplicaciones de salud con evaluación escasa ha motivado marcos específicos de valoración y regulación. Existen además guías nacionales para evaluar herramientas digitales antes de recomendarlas.",
+   "conceptos": [
+    [
+     "Tarea crítica",
+     "Acción cuyo fallo puede causar daño."
+    ],
+    [
+     "Validez clínica",
+     "Respaldo de que la herramienta logra su fin sanitario."
+    ],
+    [
+     "Riesgo residual",
+     "Riesgo que permanece tras las medidas."
+    ],
+    [
+     "Criterio de bloqueo",
+     "Condición que impide publicar."
+    ]
+   ],
+   "evidencia_favor": "Los análisis de errores de uso y accesibilidad permiten detectar antes del lanzamiento fallos capaces de afectar la adherencia y la seguridad. Probar con pacientes revela además malentendidos que el equipo técnico no anticipa.",
+   "limites": "Sin estudios clínicos no puede afirmarse beneficio. Una evaluación puntual no cubre actualizaciones ni usos imprevistos. La normativa aplicable depende además del país y de la función declarada.",
+   "caso": "En la aplicación ficticia Constante, el aviso de una toma olvidada dice que el usuario está fracasando. Se sustituye por información neutra y contacto profesional. También se desactiva la compartición por defecto y se amplían los textos.",
+   "practica": "Emitir un dictamen de publicar, corregir o detener, con evidencias, criterios de bloqueo, responsables y dudas abiertas. Indicar además quién puede autorizar la publicación y con qué evidencias.",
+   "mito": "Una aplicación fácil y bonita es segura y eficaz.",
+   "correccion": "Usabilidad, seguridad y eficacia son propiedades distintas que requieren pruebas propias.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un criterio de bloqueo?",
+     "Un problema que impide lanzar hasta resolverse."
+    ],
+    [
+     "¿La usabilidad prueba beneficio clínico?",
+     "No."
+    ],
+    [
+     "¿Qué datos compartir por defecto?",
+     "Ninguno que no sea necesario y legítimo para la función."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Diseñar para personas: integración de UX y HCI",
+   "pregunta": "¿Cómo se articulan cognición, métodos, inclusión y responsabilidad?",
+   "explicacion": "La integración recorre percepción, memoria, acción, modelos mentales, error, prototipado, inspección, observación, medición, accesibilidad, experimentos y ética. Un proceso maduro formula la meta de las personas, combina métodos según la pregunta, documenta decisiones y vigila efectos tras el lanzamiento. Las leyes y heurísticas orientan, pero no sustituyen la evaluación en contexto. La responsabilidad alcanza a quienes usan, a terceros afectados y a quienes quedan excluidos. La hoja de ruta se revisa cuando cambian usuarios, tareas o tecnología.",
+   "contexto": "El campo ha pasado de optimizar tareas individuales a examinar ecosistemas, valores y consecuencias sociales de la tecnología. La sostenibilidad y la equidad aparecen hoy entre las preocupaciones emergentes.",
+   "conceptos": [
+    [
+     "Triangulación",
+     "Contrastar métodos y fuentes."
+    ],
+    [
+     "Diseño sensible a valores",
+     "Incorporar valores humanos explícitamente."
+    ],
+    [
+     "Seguimiento",
+     "Observar efectos tras publicar."
+    ],
+    [
+     "Trazabilidad",
+     "Registrar por qué se decidió algo."
+    ]
+   ],
+   "evidencia_favor": "Combinar inspección, pruebas, datos de uso e investigación contextual compensa las debilidades de cada método y mejora las decisiones. Documentar lo aprendido evita además repetir errores cuando cambia el equipo.",
+   "limites": "Los recursos y plazos limitan la aplicación completa, los valores pueden entrar en conflicto y la evidencia general no predice todos los contextos. La responsabilidad se diluye además cuando intervienen muchos proveedores y componentes externos.",
+   "caso": "Un servicio público ficticio mantiene atención presencial mientras mejora su web, registra quién queda fuera y revisa el diseño cada semestre. Las quejas recibidas en ventanilla alimentan la siguiente ronda de mejoras digitales.",
+   "practica": "Elaborar una hoja de ruta con preguntas, métodos, participantes, métricas, salvaguardas y fechas de revisión para un sistema elegido. Incluir además una señal que obligaría a revertir una decisión tomada.",
+   "mito": "El diseño termina cuando el producto se publica.",
+   "correccion": "El uso real revela problemas y cambios de contexto que requieren seguimiento.",
+   "autoevaluacion": [
+    [
+     "¿Qué es triangular?",
+     "Contrastar resultados de varios métodos."
+    ],
+    [
+     "¿A quién debe considerar el diseño?",
+     "Usuarios, excluidos y terceros afectados."
+    ],
+    [
+     "¿Para qué la trazabilidad?",
+     "Para revisar y justificar decisiones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  }
+ ]
+}

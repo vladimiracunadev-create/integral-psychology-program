@@ -1,0 +1,1032 @@
+{
+ "parte": 44,
+ "nombre": "Consumidor y marketing",
+ "objetivo": "Analizar cómo las personas perciben, eligen, usan y abandonan productos y marcas, evaluando con rigor las técnicas de persuasión y sus límites éticos y legales.",
+ "de_que_trata": [
+  "Esta parte estudia la conducta de consumo como un proceso que va desde la detección de una necesidad hasta el uso, la satisfacción, la queja y el abandono. Integra percepción, atención, memoria, emoción, motivación, identidad e influencia social. Frente a la imagen del comprador perfectamente racional o completamente manipulable, propone examinar qué procesos operan, en qué condiciones, con cuánta implicación y con qué calidad de evidencia en el mundo real.",
+  "Se revisan modelos de persuasión como el de probabilidad de elaboración, el conocimiento de marca, las actitudes y la predicción de la conducta, la fijación de precios, el anclaje, las opciones por defecto y la arquitectura de la elección. También se analiza qué puede y qué no puede aportar el llamado neuromarketing, la publicidad digital personalizada, los patrones de diseño engañosos y la publicidad dirigida a la infancia, con atención a afirmaciones populares que no resisten el escrutinio.",
+  "El último eje es metodológico y ético. Se aprende a distinguir correlación de efecto publicitario, a plantear experimentos con grupo de control, a valorar tamaños de muestra y replicaciones, y a respetar consentimiento y privacidad. El objetivo no es enseñar a presionar a nadie, sino comprender, auditar y diseñar comunicaciones veraces que permitan decidir, así como reconocer cuándo una técnica explota vulnerabilidades y debe rechazarse."
+ ],
+ "por_que_aqui": "Aprovecha percepción, atención, memoria, emoción, motivación y psicología social. Prepara la psicología económica, la experiencia de usuario, la ciberpsicología y las discusiones posteriores sobre inteligencia artificial, privacidad y ética. Ayuda además a leer con prudencia promesas comerciales y técnicas muy divulgadas.",
+ "antes_de_empezar": "Repasa actitudes, influencia social, sesgos de decisión y diseño experimental. Trae ejemplos de anuncios o precios que te llamen la atención, sin asumir que funcionan solo porque existen o porque alguien lo afirma. Basta con observar y preguntar qué evidencia tendría cada caso.",
+ "debate_central": "Se discute cuánto influye realmente el marketing y por qué vías. Una visión popular atribuye a estímulos sutiles y sesgos un control casi automático; la investigación muestra efectos a menudo pequeños, dependientes del contexto y difíciles de medir, además de problemas de replicación en varios hallazgos célebres. La cuestión ética añade que un efecto modesto, aplicado a millones de personas o a grupos vulnerables, sigue mereciendo control.",
+ "errores_frecuentes": [
+  "Creer que la publicidad subliminal obliga a comprar, a partir de un experimento cuya fabricación se reconoció.",
+  "Interpretar una correlación entre inversión publicitaria y ventas como prueba de efecto causal.",
+  "Suponer que la intención declarada de compra equivale a la compra posterior.",
+  "Atribuir a una imagen cerebral la capacidad de leer lo que una persona comprará.",
+  "Considerar aceptable cualquier técnica que aumente las ventas si no es claramente ilegal."
+ ],
+ "glosario": [
+  {
+   "termino": "Conducta del consumidor",
+   "tecnica": "Estudio de los procesos de selección, adquisición, uso y disposición de bienes, servicios e ideas.",
+   "simple": "Cómo elegimos, usamos y dejamos cosas."
+  },
+  {
+   "termino": "Implicación",
+   "tecnica": "Grado de relevancia personal percibida de un objeto o decisión, que modula la motivación para procesar información.",
+   "simple": "Cuánto nos importa la compra."
+  },
+  {
+   "termino": "Actitud",
+   "tecnica": "Evaluación global, relativamente estable, de un objeto, persona o idea.",
+   "simple": "Cuánto nos gusta o disgusta algo."
+  },
+  {
+   "termino": "Valor de marca",
+   "tecnica": "Efecto diferencial del conocimiento de una marca sobre la respuesta del consumidor a su marketing.",
+   "simple": "Lo que añade el nombre a un producto."
+  },
+  {
+   "termino": "Anclaje",
+   "tecnica": "Asimilación de una estimación hacia un valor de referencia inicial.",
+   "simple": "El primer número influye en lo que nos parece caro."
+  },
+  {
+   "termino": "Opción por defecto",
+   "tecnica": "Alternativa que se aplica si la persona no elige activamente otra.",
+   "simple": "Lo que pasa si no tocas nada."
+  },
+  {
+   "termino": "Arquitectura de la elección",
+   "tecnica": "Diseño del contexto en que se presentan las alternativas, que puede influir en la decisión.",
+   "simple": "Cómo está ordenado el menú de opciones."
+  },
+  {
+   "termino": "Neuromarketing",
+   "tecnica": "Uso de medidas fisiológicas o neurales para estudiar respuestas relevantes para el marketing.",
+   "simple": "Medir el cuerpo o el cerebro ante anuncios."
+  },
+  {
+   "termino": "Patrón oscuro",
+   "tecnica": "Diseño de interfaz que induce, obstaculiza o engaña para obtener decisiones contrarias al interés del usuario.",
+   "simple": "Trampas de diseño para que hagas lo que no querías."
+  },
+  {
+   "termino": "Alfabetización publicitaria",
+   "tecnica": "Capacidad de reconocer la intención persuasiva y evaluar críticamente los mensajes comerciales.",
+   "simple": "Darse cuenta de que te quieren convencer."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Experimento honesto sobre un mensaje de producto",
+  "proposito": "Diseñar un experimento que compare dos mensajes veraces sobre un producto ficticio y medir comprensión además de preferencia.",
+  "pasos": [
+   "Definir un producto ficticio, la población adulta y una pregunta causal concreta.",
+   "Redactar dos mensajes que difieran en un solo elemento y sean ambos verificables.",
+   "Fijar de antemano la variable principal, una medida de comprensión y el análisis.",
+   "Planificar asignación aleatoria, control de orden y tamaño de muestra justificado.",
+   "Preparar consentimiento, anonimización y explicación posterior.",
+   "Recoger un piloto con datos simulados o de voluntarios adultos informados.",
+   "Informar resultados con incertidumbre, límites y una evaluación ética del mensaje."
+  ],
+  "entregable": "Protocolo prerregistrable de cuatro páginas con materiales, plan de análisis y lista de comprobación ética."
+ },
+ "caso": {
+  "titulo": "La suscripción que no se deja cancelar",
+  "situacion": "FICTICIO. La aplicación de recetas Olla Viva ofrece un mes gratis. El botón para aceptar es grande; el texto sobre el cobro automático, pequeño. Cancelar exige cinco pantallas, mensajes que culpabilizan y una llamada en horario laboral. La dirección celebra que bajaron las bajas y propone añadir un contador falso de «quedan tres plazas» para aumentar las altas. Varias reseñas denuncian cobros inesperados, pero el equipo no las ha revisado ni respondido a quienes las escribieron. Nadie ha preguntado a los usuarios qué entendieron.",
+  "analisis": "Las bajas reducidas no indican satisfacción, sino fricción deliberada. Hay patrones engañosos: información relevante oculta, obstrucción, culpabilización y escasez falsa. El equipo debe mostrar precio y renovación antes del alta, permitir cancelar con la misma facilidad, eliminar el contador y medir comprensión, quejas y reembolsos, además de revisar la normativa de consumo y de datos aplicable. Conviene además responder a las reseñas, devolver cobros que no se informaron con claridad y fijar indicadores que castiguen internamente las retenciones obtenidas mediante obstáculos.",
+  "contracaso": "Un aviso de disponibilidad real y actualizado, precio total visible, recordatorio antes del primer cobro y cancelación en un paso informan la decisión y no constituyen por sí mismos manipulación. La prueba es que la persona pueda entender, comparar y abandonar sin presión ni costes ocultos. La comprensión debe comprobarse con usuarios reales."
+ },
+ "fuentes": [
+  {
+   "autor": "Petty, R. E. y Cacioppo, J. T.",
+   "anio": 1986,
+   "titulo": "Communication and Persuasion: Central and Peripheral Routes to Attitude Change",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Ajzen, I.",
+   "anio": 1991,
+   "titulo": "The theory of planned behavior",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Keller, K. L.",
+   "anio": 1993,
+   "titulo": "Conceptualizing, measuring, and managing customer-based brand equity",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Cialdini, R. B.",
+   "anio": 1984,
+   "titulo": "Influence: The Psychology of Persuasion",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Kahneman, D. y Tversky, A.",
+   "anio": 1979,
+   "titulo": "Prospect theory: An analysis of decision under risk",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Thaler, R. H. y Sunstein, C. R.",
+   "anio": 2008,
+   "titulo": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+   "tipo": "manual"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "El consumo como proceso psicológico",
+   "pregunta": "¿Qué estudia la psicología del consumidor más allá de la compra?",
+   "explicacion": "Se analizan reconocimiento de necesidad, búsqueda de información, evaluación de alternativas, elección, uso, satisfacción y disposición. El modelo clásico de etapas, asociado a Engel, Kollat y Blackwell, sirve de mapa, aunque muchas compras son habituales o impulsivas y saltan fases. Intervienen metas funcionales, hedónicas y simbólicas, además de restricciones de dinero, tiempo y acceso. La unidad de análisis puede ser una persona, un hogar o una organización que decide colectivamente.",
+   "contexto": "La disciplina creció desde la psicología de la publicidad de Scott y Gale a comienzos del siglo XX y se consolidó con la investigación de mercados.",
+   "conceptos": [
+    [
+     "Necesidad",
+     "Discrepancia entre la situación actual y la deseada."
+    ],
+    [
+     "Búsqueda",
+     "Obtención de información de memoria o del entorno."
+    ],
+    [
+     "Satisfacción",
+     "Juicio que compara experiencia y expectativas."
+    ],
+    [
+     "Disposición",
+     "Qué se hace con un producto al terminar de usarlo."
+    ]
+   ],
+   "evidencia_favor": "Los estudios de recorridos de compra muestran que la experiencia previa, la implicación y el contexto modifican cuánto se busca y compara antes de decidir.",
+   "limites": "El modelo lineal es descriptivo y simplifica: las fases se solapan, se repiten o faltan. Reconstrucciones posteriores del consumidor pueden racionalizar decisiones poco deliberadas. Tampoco describe bien las compras conjuntas, donde distintas personas negocian la decisión.",
+   "caso": "Una persona ficticia compara semanas antes de adquirir una bicicleta, pero toma la misma leche de siempre sin mirar. El proceso cambia con la implicación y el hábito. Comprender esa diferencia orienta qué información conviene ofrecer en cada caso.",
+   "practica": "Reconstruir en un diagrama el recorrido de dos compras propias o ficticias, señalando etapas omitidas, información usada y restricciones que pesaron. Indicar además qué dato observable permitiría comprobar cada paso reconstruido.",
+   "mito": "Toda compra sigue una comparación racional completa.",
+   "correccion": "Muchas decisiones se apoyan en hábitos, reglas sencillas o circunstancias, y no por ello son absurdas.",
+   "autoevaluacion": [
+    [
+     "¿Qué ocurre después de la compra?",
+     "Uso, evaluación, posible queja o recompra y disposición, que también son objeto de estudio."
+    ],
+    [
+     "¿Para qué sirve el modelo por etapas?",
+     "Para ordenar preguntas, no para afirmar una secuencia universal."
+    ],
+    [
+     "¿Qué es una meta hedónica?",
+     "Buscar disfrute o experiencia sensorial además de utilidad."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Percepción y atención ante los mensajes comerciales",
+   "pregunta": "¿Qué parte de la publicidad llega a procesarse?",
+   "explicacion": "La exposición no garantiza atención ni comprensión. La atención es limitada y depende de saliencia, metas, novedad y ubicación; en entornos digitales aparece la ceguera a anuncios. La mera exposición, estudiada por Zajonc, puede aumentar el agrado por estímulos repetidos en ciertas condiciones, mientras la repetición excesiva produce desgaste. La publicidad subliminal popular se basa en la afirmación de Vicary, que reconoció no disponer de datos válidos. Medir atención y recuerdo por separado ayuda a no confundir ambos resultados.",
+   "contexto": "En 1957 James Vicary anunció que mensajes ocultos en un cine habían elevado las ventas; el relato se difundió antes de reconocerse su falta de base.",
+   "conceptos": [
+    [
+     "Saliencia",
+     "Propiedad que hace destacar un estímulo frente a su entorno."
+    ],
+    [
+     "Mera exposición",
+     "Aumento del agrado tras repetidos contactos."
+    ],
+    [
+     "Desgaste publicitario",
+     "Pérdida de efecto o rechazo por repetición."
+    ],
+    [
+     "Priming subliminal",
+     "Influencia de estímulos presentados bajo el umbral de conciencia."
+    ]
+   ],
+   "evidencia_favor": "La mera exposición cuenta con respaldo experimental amplio. Algunos estudios hallan efectos subliminales breves cuando coinciden con una necesidad ya activa en la persona. Las metas activas de la persona dirigen además buena parte de la atención.",
+   "limites": "Los efectos subliminales son pequeños, efímeros y dependientes de condiciones estrictas; no crean deseos de la nada. Ver un anuncio en un registro no prueba que se haya mirado.",
+   "caso": "Una marca ficticia repite un anuncio veinte veces por sesión y cree ganar afinidad; las encuestas muestran irritación. Limitar la frecuencia mejora la experiencia. El equipo acuerda medir también el rechazo y no solo el recuerdo.",
+   "practica": "Observar una página web y clasificar anuncios por saliencia, relación con la tarea y probabilidad de ser ignorados; proponer cómo comprobarlo sin suponerlo. Comprobarlo con dos personas y anotar en qué difirieron de la predicción.",
+   "mito": "Los mensajes subliminales obligan a comprar.",
+   "correccion": "No existe evidencia de tal control; el famoso experimento de cine no fue un estudio válido.",
+   "autoevaluacion": [
+    [
+     "¿Exposición equivale a atención?",
+     "No; un mensaje puede estar presente sin ser mirado ni recordado."
+    ],
+    [
+     "¿La mera exposición es ilimitada?",
+     "No; puede saturar y generar rechazo, según el estímulo y el contexto."
+    ],
+    [
+     "¿Qué pasó con Vicary?",
+     "Admitió que no tenía datos que sustentaran su afirmación."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Memoria, asociaciones y recuerdo de marca",
+   "pregunta": "¿Cómo se forman y recuperan los vínculos con una marca?",
+   "explicacion": "La memoria de marca puede entenderse como una red de asociaciones: nombre, categoría, atributos, emociones y ocasiones de uso. Se diferencian reconocimiento y recuerdo; en el estante basta a menudo reconocer, mientras pedir por teléfono exige recuperar. La saliencia mental, defendida por Sharp y colaboradores, subraya estar disponible en muchas situaciones de compra. La repetición espaciada, los elementos distintivos consistentes y la experiencia directa refuerzan las asociaciones, aunque la interferencia compite con ellas.",
+   "contexto": "Los modelos de redes semánticas de la psicología cognitiva se trasladaron al marketing, especialmente a través del trabajo de Keller en los años noventa. Este traslado permitió medir asociaciones con tareas de recuerdo y reconocimiento.",
+   "conceptos": [
+    [
+     "Reconocimiento",
+     "Identificar una marca ya vista."
+    ],
+    [
+     "Recuerdo",
+     "Recuperar una marca sin tenerla delante."
+    ],
+    [
+     "Asociación",
+     "Vínculo en memoria entre la marca y otra idea."
+    ],
+    [
+     "Activo distintivo",
+     "Color, forma o sonido que identifica a la marca."
+    ]
+   ],
+   "evidencia_favor": "Principios generales de memoria como repetición, espaciado e interferencia se observan también con marcas y anuncios, tanto en laboratorio como en estudios de seguimiento. Los elementos visuales constantes facilitan además identificar la marca con poca atención.",
+   "limites": "Recordar un anuncio no implica recordar la marca ni preferirla. Las medidas de recuerdo dependen de la forma de preguntar y los efectos a largo plazo son difíciles de aislar.",
+   "caso": "Los espectadores ficticios recuerdan un perro simpático, pero no qué seguro anunciaba. La creatividad no se enlazó con la marca. La siguiente versión integra la marca en la acción que protagoniza el animal.",
+   "practica": "Mostrar a tres voluntarios adultos un anuncio inventado, medir recuerdo libre y reconocimiento tras diez minutos y comentar las diferencias sin generalizar. Indicar además qué elemento del anuncio se atribuyó mal a otra marca.",
+   "mito": "Si el anuncio se recuerda, ha sido un éxito.",
+   "correccion": "Puede recordarse por razones ajenas o generar rechazo; importan la asociación correcta y la conducta.",
+   "autoevaluacion": [
+    [
+     "¿En qué difieren recuerdo y reconocimiento?",
+     "El recuerdo exige generar la marca y el reconocimiento solo identificarla."
+    ],
+    [
+     "¿Qué es un activo distintivo?",
+     "Un elemento que permite identificar la marca de forma consistente."
+    ],
+    [
+     "¿Por qué medir la asociación?",
+     "Para saber si el mensaje se atribuye a la marca correcta."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Motivación, implicación y metas de compra",
+   "pregunta": "¿Qué hace que una decisión importe más o menos?",
+   "explicacion": "La implicación refleja relevancia personal y riesgo percibido: económico, funcional, social, físico o psicológico. Zaichkowsky propuso medirla como constructo. Las metas pueden ser de logro o de prevención, según la teoría del foco regulatorio de Higgins, y utilitarias o hedónicas. La jerarquía de Maslow se cita con frecuencia, pero su orden estricto tiene escaso apoyo empírico y no debe usarse como regla para segmentar o predecir compras. Las metas pueden además entrar en conflicto, como ahorrar frente a disfrutar ahora.",
+   "contexto": "Los estudios motivacionales de posguerra, con influencia psicoanalítica de Dichter, dieron paso a modelos cognitivos y medidas más contrastables. Buena parte del psicoanálisis motivacional de entonces resultó imposible de contrastar.",
+   "conceptos": [
+    [
+     "Riesgo percibido",
+     "Consecuencias negativas que la persona anticipa."
+    ],
+    [
+     "Foco de promoción",
+     "Orientación a logros y avances."
+    ],
+    [
+     "Foco de prevención",
+     "Orientación a seguridad y evitación de pérdidas."
+    ],
+    [
+     "Implicación situacional",
+     "Interés elevado temporalmente por una ocasión de compra."
+    ]
+   ],
+   "evidencia_favor": "La implicación se relaciona de forma consistente con mayor búsqueda y procesamiento de información, y el riesgo percibido con el uso de garantías y opiniones.",
+   "limites": "Las medidas dependen de autoinformes y la frontera entre alta y baja implicación es continua. El ajuste entre mensaje y foco regulatorio produce efectos variables.",
+   "caso": "Para una madre ficticia, elegir silla de coche implica seguridad y busca pruebas; elegir servilletas apenas exige comparar. No necesitan la misma información. El vendedor útil adapta entonces las pruebas y el detalle a cada decisión.",
+   "practica": "Clasificar seis productos por tipo de riesgo e implicación para dos perfiles ficticios y explicar por qué las posiciones cambian. Indicar además qué información reduciría el riesgo principal en cada caso.",
+   "mito": "La pirámide de Maslow predice qué comprará cada persona.",
+   "correccion": "Las necesidades no siguen un orden rígido demostrado y un producto puede satisfacer varias a la vez.",
+   "autoevaluacion": [
+    [
+     "¿La implicación es propiedad del producto?",
+     "No solo; surge de la relación entre persona, producto y situación."
+    ],
+    [
+     "¿Qué riesgo es la desaprobación de otros?",
+     "Riesgo social."
+    ],
+    [
+     "¿Qué aporta el foco de prevención?",
+     "Ayuda a entender el peso dado a seguridad y pérdidas evitables."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Actitudes y el salto a la conducta",
+   "pregunta": "¿Por qué decir que algo gusta no asegura que se compre?",
+   "explicacion": "Las actitudes combinan información cognitiva, afectiva y conductual. La teoría de la conducta planificada de Ajzen propone que actitud, norma subjetiva y control percibido influyen en la intención, que predice en parte la conducta. La brecha entre intención y acción aumenta con hábitos opuestos, olvidos, precio o falta de disponibilidad. Medir con el mismo grado de especificidad actitud y conducta mejora la correspondencia, según el principio de compatibilidad. Las actitudes surgidas de experiencia directa suelen además guiar mejor la conducta.",
+   "contexto": "LaPiere mostró en 1934 una discrepancia entre respuestas escritas y trato real; décadas después Fishbein y Ajzen formalizaron las condiciones de predicción. Su modelo sigue siendo uno de los más usados en la investigación aplicada.",
+   "conceptos": [
+    [
+     "Norma subjetiva",
+     "Percepción de lo que otros relevantes esperan."
+    ],
+    [
+     "Control percibido",
+     "Creencia sobre la capacidad de realizar la conducta."
+    ],
+    [
+     "Intención",
+     "Disposición declarada a actuar."
+    ],
+    [
+     "Brecha intención-conducta",
+     "Distancia entre lo que se planea y lo que se hace."
+    ]
+   ],
+   "evidencia_favor": "Los metaanálisis encuentran que las intenciones predicen la conducta mejor que el azar y que el modelo explica una parte relevante, aunque incompleta, de la variación.",
+   "limites": "Gran parte de los estudios es correlacional y autoinformada. El modelo atiende poco a hábitos, emoción y contexto, y cambiar la intención no garantiza cambiar la conducta.",
+   "caso": "Muchos clientes ficticios declaran preferir envases recargables, pero compran los desechables porque el punto de recarga está lejos. La barrera es situacional. Acercar el punto de recarga podría cambiar la conducta sin cambiar actitudes.",
+   "practica": "Formular preguntas propias sobre actitud, norma, control e intención para una conducta específica con plazo y lugar, y anotar barreras que podrían romper la predicción.",
+   "mito": "Las encuestas de intención muestran exactamente cuánto se venderá.",
+   "correccion": "Las intenciones suelen sobrestimar o desviarse; deben contrastarse con conducta observada.",
+   "autoevaluacion": [
+    [
+     "¿Qué predice la intención según Ajzen?",
+     "Actitud, norma subjetiva y control percibido."
+    ],
+    [
+     "¿Qué es el principio de compatibilidad?",
+     "Medir actitud y conducta con igual acción, objeto, contexto y tiempo."
+    ],
+    [
+     "¿Por qué se abre la brecha?",
+     "Por barreras, hábitos, olvidos o cambios de circunstancias."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Rutas central y periférica de la persuasión",
+   "pregunta": "¿Cuándo pesan los argumentos y cuándo las señales superficiales?",
+   "explicacion": "El modelo de probabilidad de elaboración de Petty y Cacioppo plantea un continuo: con motivación y capacidad altas se examinan los argumentos; cuando son bajas influyen más señales como atractivo de la fuente, cantidad de razones o música. Un mismo elemento puede actuar de formas distintas según el nivel de elaboración. Las actitudes formadas con elaboración suelen ser más persistentes y resistentes. El modelo heurístico-sistemático de Chaiken propone ideas afines.",
+   "contexto": "Surgió en los años ochenta para ordenar resultados contradictorios sobre credibilidad, argumentos y repetición en el cambio de actitudes. Desde entonces el modelo organiza buena parte de los estudios sobre publicidad.",
+   "conceptos": [
+    [
+     "Elaboración",
+     "Grado de pensamiento dedicado a los argumentos."
+    ],
+    [
+     "Ruta central",
+     "Cambio basado en el examen del contenido."
+    ],
+    [
+     "Ruta periférica",
+     "Cambio apoyado en señales poco analíticas."
+    ],
+    [
+     "Calidad del argumento",
+     "Solidez y pertinencia de las razones."
+    ]
+   ],
+   "evidencia_favor": "Experimentos que manipulan relevancia personal y calidad argumental muestran que esta última pesa más cuando la implicación es alta, en línea con el modelo. La distracción durante el mensaje reduce además la ventaja de los argumentos fuertes.",
+   "limites": "Su flexibilidad permite explicar resultados opuestos a posteriori. La distinción de rutas es un continuo difícil de medir y parte de los efectos clásicos ha mostrado variabilidad al replicarse.",
+   "caso": "Quien ficticiamente busca un ordenador para trabajar lee especificaciones; quien elige un llavero se guía por el color y una cara conocida. Ambos pueden cambiar de estrategia si la compra adquiere más consecuencias.",
+   "practica": "Diseñar dos versiones veraces de un anuncio, una con argumentos verificables y otra con señales contextuales, y predecir para qué audiencia funcionaría cada una. Proponer además cómo medir cuánto pensó cada lector sobre los argumentos.",
+   "mito": "La gente nunca atiende a los argumentos.",
+   "correccion": "Cuando importa y hay capacidad para evaluar, la calidad de las razones influye claramente.",
+   "autoevaluacion": [
+    [
+     "¿Qué dos condiciones elevan la elaboración?",
+     "La motivación y la capacidad para procesar el mensaje."
+    ],
+    [
+     "¿Qué actitud tiende a persistir más?",
+     "La formada mediante elaboración de argumentos."
+    ],
+    [
+     "¿Cuál es una crítica al modelo?",
+     "Puede acomodar resultados diversos si no se fijan predicciones de antemano."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Principios de influencia social",
+   "pregunta": "¿Cómo usan las ofertas la reciprocidad, la escasez y los demás?",
+   "explicacion": "Cialdini sistematizó reciprocidad, compromiso y coherencia, prueba social, autoridad, simpatía y escasez, y añadió después unidad. Describen atajos que pueden ser razonables: seguir a expertos o mirar lo que otros eligen ahorra esfuerzo. También pueden falsearse con reseñas compradas, autoridades inventadas o urgencias ficticias. El análisis ético pregunta si la señal es verdadera, pertinente y transparente, y si la persona conserva margen para rechazarla sin coste injusto. La cultura modula además qué señales resultan más convincentes en cada población.",
+   "contexto": "Cialdini combinó experimentos de psicología social con observación de vendedores y organizaciones, y publicó su síntesis en 1984. La obra se revisó después varias veces y añadió nuevos ejemplos y principios.",
+   "conceptos": [
+    [
+     "Prueba social",
+     "Usar la conducta ajena como indicio de qué hacer."
+    ],
+    [
+     "Reciprocidad",
+     "Tendencia a devolver favores o concesiones."
+    ],
+    [
+     "Escasez",
+     "Mayor atractivo de lo limitado."
+    ],
+    [
+     "Compromiso",
+     "Presión por actuar de forma coherente con un paso previo."
+    ]
+   ],
+   "evidencia_favor": "Varios principios cuentan con estudios de campo, por ejemplo sobre normas descriptivas y pequeños compromisos, aunque la magnitud depende del contexto y la población. Las pruebas con normas descriptivas en hoteles son un ejemplo conocido y discutido.",
+   "limites": "No son leyes universales ni se suman de modo predecible. Algunos hallazgos de campo replican con efectos menores, y una señal evidente puede provocar reactancia.",
+   "caso": "Una tienda ficticia publica reseñas reales, incluidas las negativas. La prueba social informa; si las inventara, engañaría y expondría a sanciones. La tienda además explica cómo verifica que cada opinión viene de un comprador.",
+   "practica": "Auditar tres mensajes ficticios identificando el principio empleado, verificando qué dato lo sustentaría y reescribiendo los que resulten engañosos. Indicar además qué daño podría causar cada mensaje engañoso si no se corrige.",
+   "mito": "Los principios de influencia funcionan como botones automáticos.",
+   "correccion": "Su efecto es probabilístico, depende de condiciones y puede invertirse cuando se percibe manipulación.",
+   "autoevaluacion": [
+    [
+     "¿Cuándo es legítima la prueba social?",
+     "Cuando refleja datos verdaderos, representativos y no ocultos."
+    ],
+    [
+     "¿Qué es la reactancia?",
+     "Resistencia cuando se percibe amenazada la libertad de elegir."
+    ],
+    [
+     "¿Por qué funcionan los atajos?",
+     "Porque a menudo son informativos y reducen esfuerzo, aunque pueden explotarse."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Emoción, humor y apelaciones al miedo",
+   "pregunta": "¿Qué aporta lo afectivo a un mensaje y dónde falla?",
+   "explicacion": "El afecto puede captar atención, transferirse a la evaluación o servir de información para juzgar. El humor atrae, pero puede desplazar el mensaje; la nostalgia evoca identidad y conexión. Las apelaciones al miedo pueden cambiar intenciones cuando se acompañan de una respuesta eficaz y posible, como plantea el modelo de procesamiento paralelo extendido de Witte; sin eficacia favorecen evitación o rechazo. La inducción de vergüenza o culpa requiere especial cautela ética.",
+   "contexto": "Las campañas sanitarias y de seguridad vial alimentaron décadas de investigación sobre cuánto miedo conviene y en qué condiciones. Con los años el foco pasó del miedo intenso a la utilidad de la recomendación.",
+   "conceptos": [
+    [
+     "Transferencia afectiva",
+     "La emoción asociada tiñe la evaluación del objeto."
+    ],
+    [
+     "Efecto vampiro",
+     "El recurso creativo acapara la atención y eclipsa la marca."
+    ],
+    [
+     "Apelación al miedo",
+     "Mensaje que resalta una amenaza para motivar."
+    ],
+    [
+     "Eficacia de respuesta",
+     "Creencia de que la conducta recomendada protege."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis de apelaciones al miedo indican efectos positivos en promedio, mayores cuando se incluyen mensajes de eficacia y conductas recomendadas concretas. El humor relacionado con el producto suele además perjudicar menos el recuerdo de marca.",
+   "limites": "La heterogeneidad es grande y las medidas de intención abundan más que las de conducta. El miedo puede estigmatizar o afectar más a quien ya está angustiado.",
+   "caso": "Una campaña ficticia sobre detectores de humo muestra el riesgo sin imágenes truculentas e indica dónde obtener e instalar uno. Amenaza y eficacia van juntas. La prueba posterior comprueba si los vecinos saben qué hacer y no solo temen.",
+   "practica": "Reescribir un mensaje alarmista ficticio para incluir información veraz, una acción factible y un tono que no culpabilice. Explicar además qué evidencia apoyaría que la nueva versión funciona mejor.",
+   "mito": "Cuanto más miedo, más cambio.",
+   "correccion": "Sin recursos percibidos para actuar, la intensidad puede generar negación o evitación.",
+   "autoevaluacion": [
+    [
+     "¿Qué acompaña a un miedo útil?",
+     "Una acción eficaz y realizable, explicada con claridad."
+    ],
+    [
+     "¿Qué es el efecto vampiro?",
+     "Que el humor o la imagen se recuerden en lugar de la marca o mensaje."
+    ],
+    [
+     "¿Por qué cuidar la vergüenza?",
+     "Puede herir, estigmatizar y provocar rechazo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Valor, significado e identidad de marca",
+   "pregunta": "¿Qué añade una marca a un producto equivalente?",
+   "explicacion": "Keller define el valor de marca desde el cliente como respuesta diferencial debida al conocimiento de marca; Aaker destaca lealtad, notoriedad, calidad percibida y asociaciones. La marca reduce incertidumbre, simplifica y expresa pertenencia o identidad. La personalidad de marca de Jennifer Aaker traslada rasgos a marcas, con validez variable entre culturas. Las comparaciones a ciegas permiten distinguir experiencia sensorial de expectativas asociadas al nombre. Este valor puede además perderse con rapidez tras un incumplimiento o escándalo.",
+   "contexto": "En los años ochenta las marcas empezaron a valorarse como activos financieros, lo que impulsó modelos para explicar y medir su efecto. El interés académico y empresarial por medirlo ha continuado desde entonces.",
+   "conceptos": [
+    [
+     "Calidad percibida",
+     "Juicio del consumidor sobre la excelencia del producto."
+    ],
+    [
+     "Lealtad",
+     "Tendencia a mantener preferencia y recompra."
+    ],
+    [
+     "Personalidad de marca",
+     "Rasgos humanos atribuidos a una marca."
+    ],
+    [
+     "Prueba a ciegas",
+     "Evaluación sin conocer la marca."
+    ]
+   ],
+   "evidencia_favor": "Conocer la marca o el precio altera valoraciones de productos físicamente iguales en diversos experimentos, lo que muestra el papel de las expectativas. Las marcas conocidas reciben además juicios más favorables ante información ambigua del producto.",
+   "limites": "Recompra no equivale a apego: puede deberse a inercia o falta de alternativas. Las escalas de personalidad de marca no replican igual en todos los países.",
+   "caso": "En una cata ficticia, los participantes prefieren el café etiquetado como premium aunque ambas tazas salen de la misma jarra. Después se les explica. La conversación posterior explora qué esperaban encontrar al ver la etiqueta.",
+   "practica": "Planificar una comparación a ciegas y con etiqueta de dos muestras inocuas, con consentimiento, contrabalanceo y explicación posterior. Anticipar además qué resultado haría dudar de que la marca influya.",
+   "mito": "La lealtad de compra demuestra que el cliente ama la marca.",
+   "correccion": "Puede reflejar costumbre, costes de cambio o disponibilidad; hay que medirlo.",
+   "autoevaluacion": [
+    [
+     "¿Cómo define Keller el valor de marca?",
+     "Como el efecto diferencial del conocimiento de marca en la respuesta al marketing."
+    ],
+    [
+     "¿Qué controla una prueba a ciegas?",
+     "La influencia de las expectativas ligadas al nombre."
+    ],
+    [
+     "¿Qué confunde la recompra?",
+     "Preferencia genuina con inercia o falta de opciones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Psicología del precio",
+   "pregunta": "¿Por qué el mismo importe puede parecer caro o barato?",
+   "explicacion": "Los precios se juzgan frente a referencias internas y externas. La teoría prospectiva de Kahneman y Tversky explica que ganancias y pérdidas se valoran respecto a un punto de referencia y que las pérdidas suelen pesar más. Thaler propuso utilidad de transacción y contabilidad mental. El precio puede señalar calidad. Los precios terminados en nueve y los descuentos tienen efectos dependientes del contexto; el precio fragmentado puede ocultar el coste total.",
+   "contexto": "La investigación conductual de finales del siglo XX cuestionó que la demanda respondiera solo al importe objetivo y a preferencias estables. Los reguladores han empleado estos hallazgos para exigir precios completos y visibles.",
+   "conceptos": [
+    [
+     "Precio de referencia",
+     "Valor contra el que se compara una oferta."
+    ],
+    [
+     "Aversión a la pérdida",
+     "Mayor peso subjetivo de perder que de ganar lo equivalente."
+    ],
+    [
+     "Precio por goteo",
+     "Cargos que se revelan gradualmente durante la compra."
+    ],
+    [
+     "Señal de calidad",
+     "Inferencia de excelencia a partir del precio."
+    ]
+   ],
+   "evidencia_favor": "Experimentos y datos de campo muestran que las referencias y la forma de presentar cargos modifican decisiones, y que ocultar costes dificulta comparar. Informar el total desde el principio mejora además la comparación entre ofertas.",
+   "limites": "La aversión a la pérdida varía según magnitud, experiencia y contexto, y se discute su generalidad. Los efectos de terminaciones de precio no son uniformes.",
+   "caso": "Una entrada ficticia anunciada a bajo precio suma tres cargos al final. Mostrar el total desde el inicio permite comparar y reduce la sensación de engaño. La empresa comprueba además si los compradores recuerdan correctamente lo que pagaron.",
+   "practica": "Presentar tres formas de informar un mismo precio total y evaluar con voluntarios cuál permite calcular correctamente el coste anual. Indicar además cuál formato induciría más errores y por qué motivo.",
+   "mito": "Un precio más alto siempre reduce el interés.",
+   "correccion": "Puede interpretarse como calidad o estatus en ciertos contextos, aunque no garantice que sea mejor.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un precio de referencia?",
+     "Un estándar de comparación recordado o mostrado."
+    ],
+    [
+     "¿Qué problema tiene el precio por goteo?",
+     "Dificulta conocer y comparar el coste total."
+    ],
+    [
+     "¿Es universal la magnitud de la aversión a la pérdida?",
+     "No; depende de condiciones y su alcance se debate."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Anclas, señuelos y sobrecarga de opciones",
+   "pregunta": "¿Cómo influye el conjunto de alternativas en la elección?",
+   "explicacion": "El anclaje, descrito por Tversky y Kahneman, desplaza estimaciones hacia un valor inicial. El efecto señuelo de Huber, Payne y Puto añade una opción dominada que vuelve más atractiva otra. También existe la elección de compromiso intermedio. La célebre sobrecarga de opciones de Iyengar y Lepper no es general: un metaanálisis de Scheibehenne y colaboradores halló efecto medio cercano a cero con gran heterogeneidad según condiciones. La familiaridad con la categoría reduce además la influencia de estas manipulaciones contextuales.",
+   "contexto": "El estudio de las mermeladas de 2000 se popularizó como prueba de que menos es siempre más; investigaciones posteriores matizaron esa lectura. El caso ilustra cómo un hallazgo llamativo puede divulgarse más que sus matices.",
+   "conceptos": [
+    [
+     "Ancla",
+     "Valor inicial que condiciona una estimación."
+    ],
+    [
+     "Señuelo",
+     "Alternativa inferior que modifica la comparación."
+    ],
+    [
+     "Efecto compromiso",
+     "Preferencia por la opción intermedia."
+    ],
+    [
+     "Sobrecarga de elección",
+     "Dificultad asociada a demasiadas alternativas complejas."
+    ]
+   ],
+   "evidencia_favor": "El anclaje es uno de los efectos más replicados en juicios numéricos. El señuelo aparece con claridad en tareas con atributos numéricos bien definidos. Ordenar y filtrar las alternativas puede además aliviar la dificultad de comparar.",
+   "limites": "El señuelo se debilita con productos descritos de forma realista o visual, y la sobrecarga depende de complejidad, familiaridad y metas; no hay número ideal universal.",
+   "caso": "Un gimnasio ficticio incluye un plan claramente peor para empujar al caro. El equipo revisa si esa opción sirve a alguien o solo distorsiona la comparación. Observan además qué plan eligen los socios cuando la opción inferior desaparece.",
+   "practica": "Construir un menú de planes, identificar posibles anclas y señuelos y rediseñarlo para que la comparación útil sea transparente. Comprobar además si una persona entiende las diferencias reales entre los planes.",
+   "mito": "Ofrecer muchas opciones siempre reduce las ventas.",
+   "correccion": "El efecto promedio no es claro; a veces la variedad ayuda y otras abruma.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace un señuelo?",
+     "Cambia el atractivo relativo de otra opción que lo domina."
+    ],
+    [
+     "¿Qué concluyó el metaanálisis de sobrecarga?",
+     "Que no hay un efecto general y la variación entre estudios es grande."
+    ],
+    [
+     "¿Cómo reducir complejidad sin ocultar?",
+     "Ordenando, filtrando y mostrando atributos comparables."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Opciones por defecto y empujones",
+   "pregunta": "¿Puede el diseño de la elección ayudar sin quitar libertad?",
+   "explicacion": "Thaler y Sunstein llamaron empujón a cambios del contexto que orientan sin prohibir ni alterar de forma importante los incentivos. Las opciones por defecto influyen por inercia, recomendación implícita y aversión a perder lo asignado. Estudios sobre inscripción en ahorro y donación de órganos ilustran su potencia, aunque consentimiento registrado no siempre equivale a resultado final. Los metaanálisis de empujones muestran efectos heterogéneos y sospecha de sesgo de publicación. La legitimidad depende además de que sea fácil conocer y cambiar la elección.",
+   "contexto": "El libro de 2008 impulsó unidades de ciencias del comportamiento en gobiernos; después se discutió la magnitud real a gran escala. Esas unidades han publicado ensayos con resultados positivos y también nulos.",
+   "conceptos": [
+    [
+     "Empujón",
+     "Modificación del contexto que orienta conservando opciones."
+    ],
+    [
+     "Inercia",
+     "Tendencia a no cambiar lo establecido."
+    ],
+    [
+     "Sesgo de publicación",
+     "Sobrerrepresentación de resultados favorables."
+    ],
+    [
+     "Transparencia",
+     "Posibilidad de conocer la influencia y su propósito."
+    ]
+   ],
+   "evidencia_favor": "Las opciones por defecto figuran entre las intervenciones con efectos más consistentes, especialmente en decisiones administrativas donde cambiar requiere esfuerzo. Los recordatorios oportunos ofrecen además mejoras modestas en algunas conductas concretas.",
+   "limites": "Tras corregir por sesgo de publicación, algunos análisis reducen mucho el efecto medio de los empujones. Un defecto puede perjudicar a quienes tienen necesidades distintas.",
+   "caso": "Una aerolínea ficticia preselecciona un seguro de pago. No es un empujón protector: aprovecha descuidos. Se sustituye por una elección activa. La empresa registra además cuántas personas contratan cuando deben decidirlo de forma expresa.",
+   "practica": "Analizar tres opciones por defecto ficticias con las preguntas: a quién benefician, cuánto cuesta cambiarlas y si se anuncian claramente. Proponer además una alternativa de elección activa para el caso más dudoso.",
+   "mito": "Los empujones cambian cualquier conducta a bajo coste.",
+   "correccion": "Sus efectos varían, a menudo son modestos y no sustituyen cambios estructurales.",
+   "autoevaluacion": [
+    [
+     "¿Por qué funcionan los defectos?",
+     "Por inercia, esfuerzo de cambiar e interpretación como recomendación."
+    ],
+    [
+     "¿Qué problema detectan los metaanálisis?",
+     "Gran heterogeneidad y posible sesgo de publicación."
+    ],
+    [
+     "¿Cuándo es cuestionable un defecto?",
+     "Cuando oculta costes o sirve al vendedor contra el interés del usuario."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Alcance real del neuromarketing",
+   "pregunta": "¿Qué pueden medir el ojo, la piel y el cerebro?",
+   "explicacion": "El seguimiento ocular registra dónde y cuánto se mira; la conductancia cutánea indica activación sin especificar su signo; el electroencefalograma ofrece resolución temporal; la resonancia funcional, localización indirecta mediante señales hemodinámicas. Inferir un estado mental a partir de la activación de una región es inferencia inversa, débil si esa región participa en muchos procesos. Estas medidas complementan conducta y autoinforme, pero no revelan un botón de compra. La validez de cada medida debe demostrarse frente a una conducta externa.",
+   "contexto": "Trabajos como el de McClure y colaboradores sobre bebidas de cola, en 2004, despertaron interés comercial y también advertencias metodológicas. El entusiasmo posterior superó con frecuencia lo que los datos permitían afirmar.",
+   "conceptos": [
+    [
+     "Seguimiento ocular",
+     "Registro de fijaciones y movimientos de la mirada."
+    ],
+    [
+     "Activación",
+     "Intensidad fisiológica sin valencia definida."
+    ],
+    [
+     "Inferencia inversa",
+     "Deducir un proceso mental desde una activación cerebral."
+    ],
+    [
+     "Validez predictiva",
+     "Capacidad de anticipar una conducta externa."
+    ]
+   ],
+   "evidencia_favor": "Algunos estudios muestran que señales neurales de grupos pequeños aportan información sobre respuestas agregadas a anuncios, más allá de encuestas, en contextos específicos. El seguimiento ocular es además útil para detectar elementos que nadie llega a mirar.",
+   "limites": "Muestras pequeñas, métodos propietarios no auditables, múltiples análisis y coste limitan la confianza. Predecir mercados no equivale a predecir a un individuo. La privacidad de registros biométricos añade obligaciones que algunos proveedores minimizan.",
+   "caso": "Un proveedor ficticio asegura medir deseo con un casco de pocos sensores. La empresa exige validación independiente y compara con una prueba conductual sencilla. El resultado de la prueba sencilla resulta igual de informativo y más barato.",
+   "practica": "Redactar cinco preguntas para auditar a un proveedor sobre muestra, preprocesamiento, validación externa, privacidad y afirmaciones que no puede demostrar. Indicar además qué respuesta del proveedor bastaría para descartar la contratación.",
+   "mito": "El escáner revela lo que el consumidor quiere aunque no lo sepa.",
+   "correccion": "Ofrece señales indirectas que requieren diseño e inferencia cuidadosos; no lee decisiones con certeza.",
+   "autoevaluacion": [
+    [
+     "¿Qué no indica la conductancia cutánea?",
+     "Si la emoción activada es agradable o desagradable."
+    ],
+    [
+     "¿Por qué es débil la inferencia inversa?",
+     "Porque una región participa en funciones diversas."
+    ],
+    [
+     "¿Qué pedir a un proveedor?",
+     "Métodos abiertos a revisión y validación fuera de la muestra."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Consumo, identidad y cultura",
+   "pregunta": "¿Qué comunican los objetos sobre quién se es y a qué grupo se pertenece?",
+   "explicacion": "Belk planteó que las posesiones pueden formar parte del yo extendido. La comparación social, el estatus y los grupos de referencia orientan preferencias; Veblen describió el consumo ostentoso. La cultura modifica significados, rituales de regalo y estilos de decisión, sin que una etiqueta nacional describa a cada persona. El materialismo, estudiado por Richins y Dawson, se asocia negativamente con bienestar en metaanálisis, con causalidad posiblemente en ambos sentidos. El significado de un objeto cambia además con la edad y las circunstancias.",
+   "contexto": "Desde Veblen a fines del siglo XIX hasta la investigación cultural del consumo, se ha estudiado el valor simbólico de las mercancías. La investigación cultural amplió después el estudio a experiencias, rituales y comunidades.",
+   "conceptos": [
+    [
+     "Yo extendido",
+     "Posesiones vividas como parte de la identidad."
+    ],
+    [
+     "Grupo de referencia",
+     "Colectivo usado para comparar y orientar la conducta."
+    ],
+    [
+     "Consumo ostentoso",
+     "Gasto visible para señalar posición."
+    ],
+    [
+     "Materialismo",
+     "Centralidad atribuida a adquirir y poseer."
+    ]
+   ],
+   "evidencia_favor": "Las preferencias se desplazan según grupos a los que se quiere pertenecer o de los que se quiere distinguir, y el materialismo correlaciona con menor bienestar.",
+   "limites": "Las asociaciones no prueban causa. Las dimensiones culturales promedian países y pueden alimentar estereotipos; además, el ingreso y la desigualdad confunden comparaciones. La diferencia entre experiencias y objetos depende además de recursos y preferencias personales.",
+   "caso": "Un adolescente ficticio pide unas zapatillas para no quedar fuera del grupo. La familia conversa sobre pertenencia y presupuesto sin ridiculizar el deseo. Acuerdan además formas de participar en el grupo que no dependan del gasto.",
+   "practica": "Entrevistar con consentimiento a una persona adulta sobre un objeto significativo y codificar funciones utilitarias, emocionales y sociales sin datos identificativos. Explicar además qué no puede concluirse a partir de un solo relato.",
+   "mito": "Comprar por identidad es siempre superficial.",
+   "correccion": "Los objetos pueden portar memoria y pertenencia; el problema depende de sus consecuencias y del contexto.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el yo extendido?",
+     "La idea de que ciertas posesiones integran la identidad."
+    ],
+    [
+     "¿El materialismo causa malestar con certeza?",
+     "No; hay asociación y es plausible una relación bidireccional."
+    ],
+    [
+     "¿Qué riesgo tiene generalizar por cultura?",
+     "Estereotipar e ignorar la diversidad interna."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Publicidad digital, personalización y privacidad",
+   "pregunta": "¿Qué cambia cuando el mensaje se adapta con datos personales?",
+   "explicacion": "La segmentación emplea datos demográficos, conductuales o inferidos. La personalización puede aumentar pertinencia o generar sensación de intrusión y reactancia, la llamada paradoja personalización-privacidad. Los efectos de ajustar mensajes a rasgos inferidos existen en algunos estudios, pero suelen ser modestos y discutidos. Los experimentos a gran escala muestran que el impacto causal de anuncios digitales puede ser mucho menor que el sugerido por métricas de atribución observacionales. Las inferencias automáticas deben además poder conocerse, corregirse y rechazarse por el usuario.",
+   "contexto": "El caso Cambridge Analytica en 2018 popularizó el temor a la microsegmentación psicológica, con afirmaciones de eficacia poco demostradas. El caso aceleró debates regulatorios sobre datos personales en muchos países.",
+   "conceptos": [
+    [
+     "Segmentación",
+     "Dividir audiencias según características relevantes."
+    ],
+    [
+     "Microsegmentación",
+     "Dirigir mensajes a grupos muy específicos."
+    ],
+    [
+     "Atribución",
+     "Asignar una venta a una exposición publicitaria."
+    ],
+    [
+     "Incrementalidad",
+     "Resultado adicional causado por el anuncio."
+    ]
+   ],
+   "evidencia_favor": "Ensayos aleatorizados en plataformas permiten estimar efectos incrementales y muestran que la pertinencia puede mejorar la respuesta en ciertas campañas. Los grupos de control sin anuncios son además la referencia para medir incrementalidad.",
+   "limites": "Quien recibe un anuncio suele ser quien ya iba a comprar, lo que infla la atribución. Las inferencias sobre personalidad son imprecisas y pueden discriminar.",
+   "caso": "Una tienda ficticia deduce un posible embarazo por compras y envía ofertas al hogar. Revisa la práctica: no usa inferencias sensibles sin consentimiento explícito. Ofrece además una opción clara para desactivar las recomendaciones basadas en historial.",
+   "practica": "Dibujar el flujo de datos de una campaña ficticia y marcar qué es necesario, qué es sensible, quién accede y cómo se puede rechazar. Proponer además un dato que podría dejar de recogerse sin perder la función.",
+   "mito": "Con suficientes datos se puede controlar la decisión de cada persona.",
+   "correccion": "Las predicciones son probabilísticas y los efectos causales suelen ser limitados, aunque el riesgo de abuso sea real.",
+   "autoevaluacion": [
+    [
+     "¿Qué es incrementalidad?",
+     "Las ventas que no habrían ocurrido sin el anuncio."
+    ],
+    [
+     "¿Por qué engaña la atribución simple?",
+     "No separa a quien ya tenía intención de comprar."
+    ],
+    [
+     "¿Qué datos exigen especial protección?",
+     "Los sensibles, como salud, orientación sexual o creencias, incluso si se infieren."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Infancia y públicos vulnerables",
+   "pregunta": "¿Qué protección necesitan quienes pueden defenderse peor de la persuasión?",
+   "explicacion": "La comprensión de la intención publicitaria se desarrolla gradualmente, y entenderla no basta para resistirla. La publicidad integrada en juegos, videos o recomendaciones de influentes dificulta reconocerla. Las cajas de botín combinan recompensa aleatoria y pago, con preocupación por su asociación con el juego problemático. La vulnerabilidad también puede ser situacional: duelo, deudas, soledad o enfermedad. Las normas de publicidad y consumo varían según jurisdicción y deben consultarse. La protección no debe recaer solo en la habilidad individual para resistir.",
+   "contexto": "Los debates sobre anuncios televisivos infantiles de los años setenta se renovaron con plataformas donde contenido y promoción se confunden. Hoy varios países revisan las normas sobre publicidad en entornos digitales interactivos.",
+   "conceptos": [
+    [
+     "Intención persuasiva",
+     "Propósito de cambiar actitudes o conducta."
+    ],
+    [
+     "Publicidad nativa",
+     "Promoción con apariencia del contenido circundante."
+    ],
+    [
+     "Caja de botín",
+     "Recompensa aleatoria adquirida dentro de un juego."
+    ],
+    [
+     "Vulnerabilidad situacional",
+     "Menor capacidad de defensa por una circunstancia."
+    ]
+   ],
+   "evidencia_favor": "La exposición a publicidad de alimentos poco saludables se asocia en experimentos con mayor consumo inmediato infantil, y las cajas de botín con juego problemático.",
+   "limites": "La relación entre cajas de botín y juego problemático es principalmente correlacional. La edad no determina por sí sola la competencia y las etiquetas de aviso ayudan de modo irregular.",
+   "caso": "Una influente ficticia recomienda un juguete sin decir que le pagan. La marca exige identificación visible y comprensible para la edad de la audiencia. El contrato exige además que no se presione a la audiencia a pedirlo.",
+   "practica": "Diseñar una actividad de alfabetización publicitaria para una edad concreta, con ejemplos inventados y un producto en que identifiquen emisor, intención y omisiones. Incluir además una pregunta que compruebe lo aprendido una semana después.",
+   "mito": "Si un niño sabe que es un anuncio, ya no le afecta.",
+   "correccion": "Reconocer la intención no garantiza autocontrol ni resistencia, sobre todo ante mensajes emocionales o integrados.",
+   "autoevaluacion": [
+    [
+     "¿Por qué es difícil la publicidad nativa?",
+     "Porque se confunde con entretenimiento o información."
+    ],
+    [
+     "¿La vulnerabilidad es solo de edad?",
+     "No; también puede ser temporal o situacional."
+    ],
+    [
+     "¿Qué tipo de evidencia vincula cajas de botín y juego?",
+     "Sobre todo correlacional, que no establece la dirección causal."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Ética, patrones engañosos y protección del consumidor",
+   "pregunta": "¿Dónde termina la persuasión y comienza la manipulación o el engaño?",
+   "explicacion": "Se examinan veracidad, omisiones materiales, respeto de la autonomía, equidad y daño. Los patrones oscuros, término propuesto por Brignull, incluyen costes ocultos, obstrucción, casillas confusas, urgencia falsa y culpabilización. El ecologismo engañoso exagera beneficios ambientales. La regulación de consumo, publicidad y datos aporta mínimos que difieren por país, y los códigos profesionales pueden exigir más. Una buena prueba pregunta si la técnica resistiría ser explicada abiertamente. La intensidad del escrutinio debe crecer con el daño posible y la vulnerabilidad.",
+   "contexto": "La protección del consumidor moderna se desarrolló durante el siglo XX y ha incorporado el diseño digital a sus preocupaciones recientes. Organismos de consumo de varios países han sancionado diseños engañosos en los últimos años.",
+   "conceptos": [
+    [
+     "Manipulación",
+     "Influencia que elude o explota la capacidad de decidir."
+    ],
+    [
+     "Omisión material",
+     "Ocultar un dato que cambiaría razonablemente la decisión."
+    ],
+    [
+     "Lavado verde",
+     "Afirmaciones ambientales engañosas o exageradas."
+    ],
+    [
+     "Autonomía",
+     "Capacidad de decidir de modo informado y libre."
+    ]
+   ],
+   "evidencia_favor": "Experimentos muestran que ciertos diseños engañosos elevan de forma notable las suscripciones o aceptaciones no deseadas en comparación con interfaces neutrales. Las personas suelen además no advertir que fueron dirigidas por la interfaz.",
+   "limites": "La frontera ética no la decide solo un experimento. Las definiciones de manipulación son discutidas y cumplir la ley local no garantiza una práctica justa.",
+   "caso": "Un equipo ficticio debate un botón que dice «no, prefiero malgastar dinero». Lo cambian por «no, gracias», porque avergonzar condiciona la elección. Comprueban además que la tasa de rechazo no dependa del tamaño de la letra.",
+   "practica": "Aplicar una lista de veracidad, visibilidad, simetría de opciones y reversibilidad a un flujo ficticio y priorizar correcciones. Indicar además qué corrección haría primero y cómo verificaría su efecto.",
+   "mito": "Si la información está en la letra pequeña, no hay engaño.",
+   "correccion": "La presentación puede impedir percibir o comprender un dato esencial aunque técnicamente figure.",
+   "autoevaluacion": [
+    [
+     "¿Qué es simetría de opciones?",
+     "Que aceptar y rechazar tengan claridad y esfuerzo comparables."
+    ],
+    [
+     "¿Basta con cumplir la ley?",
+     "No necesariamente; la ética considera además daño, respeto y vulnerabilidad."
+    ],
+    [
+     "¿Cómo probar transparencia?",
+     "Preguntando si el diseño seguiría siendo aceptable al explicar su intención."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Laboratorio de prueba aleatorizada de mensajes",
+   "pregunta": "¿Cómo comprobar que un mensaje causa una diferencia?",
+   "explicacion": "Se diseña una comparación aleatorizada entre dos mensajes veraces, con una hipótesis, variable principal, medida de comprensión y regla de parada definidas antes de recoger datos. Se justifica la muestra, se evita mirar repetidamente sin corrección, se analizan todos los asignados y se informa la incertidumbre. La ética exige consentimiento o base adecuada, ausencia de daño, protección de datos y explicación cuando haya ocultación. Un clic no resume el bienestar.",
+   "contexto": "Las pruebas A/B heredan la lógica del experimento aleatorizado y de los ensayos de respuesta directa utilizados en publicidad desde hace un siglo. Las plataformas digitales multiplicaron la frecuencia y la escala de estas comparaciones.",
+   "conceptos": [
+    [
+     "Aleatorización",
+     "Asignación al azar para hacer comparables los grupos."
+    ],
+    [
+     "Variable principal",
+     "Resultado decidido de antemano."
+    ],
+    [
+     "Parada opcional",
+     "Detener al ver un resultado favorable, inflando falsos positivos."
+    ],
+    [
+     "Guardarraíl",
+     "Indicador que vigila daños mientras se optimiza."
+    ]
+   ],
+   "evidencia_favor": "La aleatorización permite atribuir diferencias al mensaje probado con mayor confianza que comparaciones observacionales, si se ejecuta y analiza correctamente. El registro previo del análisis reduce además las decisiones tomadas tras ver datos.",
+   "limites": "El resultado vale para esa población, canal y momento. Las métricas inmediatas pueden contradecir efectos a largo plazo y muestras pequeñas exageran magnitudes. Interferencias entre usuarios o cambios de temporada pueden además sesgar la comparación.",
+   "caso": "Un equipo ficticio quiere parar al segundo día porque su versión gana. Respeta el plan y después la ventaja se reduce, sin garantía de repetirse. La dirección acepta publicar también el resultado menos favorable en el informe interno.",
+   "practica": "Entregar protocolo con hipótesis, materiales, asignación, muestra, análisis, guardarraíles de quejas y comprensión, y criterios para descartar la versión ganadora. Incluir además cómo se informará un resultado nulo o desfavorable.",
+   "mito": "Una prueba A/B ganadora demuestra que el mensaje es mejor para todos.",
+   "correccion": "Estima un efecto promedio en condiciones concretas y según la métrica elegida.",
+   "autoevaluacion": [
+    [
+     "¿Por qué prefijar la variable principal?",
+     "Para evitar elegir después la que salió favorable."
+    ],
+    [
+     "¿Qué es un guardarraíl?",
+     "Un indicador que impide aceptar mejoras con daño inadmisible."
+    ],
+    [
+     "¿Qué limita la generalización?",
+     "Población, canal, momento y forma de medir."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Auditoría de una campaña de suplementos",
+   "pregunta": "¿Cómo evaluar afirmaciones, evidencia y efectos de una campaña completa?",
+   "explicacion": "La evaluación aplicada revisa una campaña ficticia que promete energía y concentración mediante testimonios, una imagen cerebral y un descuento con cuenta atrás. Se separan opiniones de afirmaciones verificables, se examina quién respalda cada dato, qué grupos son destinatarios, qué se omite y cómo se presenta el precio. La recomendación combina evidencia psicológica, normativa aplicable y criterio ético. La psicología no certifica la eficacia del producto: eso requiere evidencia sanitaria competente.",
+   "contexto": "Las promesas científicas como adorno publicitario son antiguas; la imagen neurocientífica ha añadido una nueva forma de aparentar autoridad. Las autoridades de varios países exigen hoy sustentar las afirmaciones de salud.",
+   "conceptos": [
+    [
+     "Afirmación verificable",
+     "Enunciado cuya veracidad puede contrastarse."
+    ],
+    [
+     "Testimonio",
+     "Experiencia individual que no prueba eficacia general."
+    ],
+    [
+     "Urgencia falsa",
+     "Límite temporal inexistente para presionar."
+    ],
+    [
+     "Sustentación",
+     "Evidencia previa que respalda una afirmación."
+    ]
+   ],
+   "evidencia_favor": "Los marcos de protección al consumidor y la investigación sobre credibilidad ofrecen criterios para detectar afirmaciones sin respaldo y presentaciones que dificultan decidir. Pedir la fuente original permite además comprobar si el estudio citado existe.",
+   "limites": "Algunos estudios sobre el atractivo de imágenes cerebrales no replicaron efectos fuertes. Sin datos de conducta, no puede saberse cuánto influyó cada elemento de la campaña.",
+   "caso": "La marca ficticia Lúcida muestra un cerebro coloreado sin estudio asociado y un reloj que se reinicia. La auditoría exige retirar ambos y sustentar cada promesa. El descuento se mantiene solo con una fecha real, visible y respetada.",
+   "practica": "Producir una tabla de afirmaciones, evidencia exigible, riesgo, veredicto y redacción alternativa, con las dudas que requieren especialistas. Señalar además qué afirmaciones deben eliminarse aunque las ventas disminuyan.",
+   "mito": "Añadir lenguaje neurocientífico vuelve sólida una afirmación.",
+   "correccion": "La apariencia técnica no sustituye estudios pertinentes sobre el producto concreto.",
+   "autoevaluacion": [
+    [
+     "¿Qué prueba un testimonio?",
+     "Solo que alguien relata una experiencia, no un efecto causal."
+    ],
+    [
+     "¿Quién evalúa la eficacia del suplemento?",
+     "La evidencia clínica o nutricional y la autoridad competente."
+    ],
+    [
+     "¿Qué hacer con el contador que se reinicia?",
+     "Eliminarlo, porque comunica una urgencia falsa."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Persuadir sin engañar: síntesis del consumidor",
+   "pregunta": "¿Cómo combinar comprensión, evidencia y ética en decisiones de marketing?",
+   "explicacion": "La síntesis une el recorrido de compra con atención, memoria, motivación, actitudes, persuasión, marca, precio, contexto de elección, cultura y tecnología digital. Cada recomendación debe declarar mecanismo supuesto, población, evidencia, forma de comprobarlo y posible daño. Se priorizan la claridad, la utilidad y la libertad de rechazar. Se reconoce que muchos efectos son pequeños o contextuales, y que las métricas comerciales deben acompañarse de comprensión, confianza y consecuencias posteriores. Cada conclusión debe poder revisarse cuando aparezcan datos o contextos nuevos.",
+   "contexto": "La disciplina oscila entre servir a la gestión comercial y estudiar críticamente el consumo; ambas perspectivas resultan necesarias. Las discusiones sobre sostenibilidad y datos han acercado hoy ambas miradas.",
+   "conceptos": [
+    [
+     "Mecanismo",
+     "Proceso que explicaría por qué una acción tendría efecto."
+    ],
+    [
+     "Condición de contorno",
+     "Circunstancia en que un efecto cambia o desaparece."
+    ],
+    [
+     "Confianza",
+     "Expectativa de que la organización actuará honestamente."
+    ],
+    [
+     "Proporcionalidad",
+     "Equilibrio entre objetivo, intrusión y riesgo."
+    ]
+   ],
+   "evidencia_favor": "Modelos complementarios permiten formular hipótesis más precisas, y los experimentos ayudan a descartar recomendaciones que solo parecían intuitivas. Compartir protocolos y resultados nulos fortalecería además el conocimiento aplicado disponible.",
+   "limites": "No existe una teoría única del consumidor. La literatura sobrerrepresenta muestras occidentales y resultados a corto plazo, y las organizaciones publican poco sus fracasos. Las decisiones reales combinan además restricciones económicas que la psicología no resuelve.",
+   "caso": "Una cooperativa ficticia rediseña su etiqueta: informa origen y precio total, prueba comprensión con socios diversos y revisa reclamaciones seis meses después. También publica qué cambió tras escuchar las dudas sobre la primera versión.",
+   "practica": "Elaborar un expediente de decisión de dos páginas con objetivo, evidencia, experimento, riesgos, población vulnerable y criterio de retirada. Incluir además quién tiene autoridad para detener la campaña.",
+   "mito": "La ética es un freno que se añade al final de la campaña.",
+   "correccion": "Condiciona objetivos, datos, diseño y métricas desde el comienzo.",
+   "autoevaluacion": [
+    [
+     "¿Qué debe declarar una recomendación?",
+     "Mecanismo, evidencia, población, comprobación y riesgos."
+    ],
+    [
+     "¿Por qué medir después de la venta?",
+     "Para detectar arrepentimiento, quejas, abandono o daño."
+    ],
+    [
+     "¿Qué es una condición de contorno?",
+     "La circunstancia que limita cuándo aparece un efecto."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  }
+ ]
+}

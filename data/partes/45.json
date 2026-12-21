@@ -1,0 +1,1032 @@
+{
+ "parte": 45,
+ "nombre": "Psicología económica",
+ "objetivo": "Explicar cómo las personas perciben y gestionan dinero, deuda y riesgo, integrando factores cognitivos, emocionales, sociales y estructurales, sin ofrecer asesoramiento financiero ni culpabilizar la pobreza.",
+ "de_que_trata": [
+  "Esta parte examina la conducta económica cotidiana: ganar, gastar, ahorrar, endeudarse, asegurar, invertir, apostar, donar y pagar impuestos. Parte del modelo de elección racional como referencia y estudia dónde las decisiones observadas se apartan de él, por qué y con qué consecuencias. Las desviaciones no se presentan como simple estupidez: a menudo responden a información limitada, atención escasa, reglas útiles en otros entornos o restricciones reales.",
+  "Se recorren la racionalidad limitada de Simon, la teoría prospectiva, la contabilidad mental, el descuento temporal, el autocontrol, la alfabetización financiera y la psicología de la escasez. También se estudian el riesgo y la probabilidad, el exceso de confianza y la conducta inversora, las burbujas, el juego de azar como problema de salud, y los mecanismos de los fraudes y estafas, tratados exclusivamente desde la detección, la protección y el apoyo a las víctimas.",
+  "El tercer eje es crítico. Varios hallazgos populares tienen efectos menores de lo anunciado o no se han replicado, los estudios de laboratorio no siempre se trasladan al mundo real y la educación financiera por sí sola tiene alcance limitado. Por eso se discute cuándo conviene informar, cuándo rediseñar el entorno y cuándo regular, y cómo la desigualdad, los ingresos inestables y la exclusión condicionan lo que cada persona puede decidir."
+ ],
+ "por_que_aqui": "Requiere cognición, decisiones, motivación, emoción, estadística básica y psicología del consumidor. Prepara el estudio del diseño de interfaces, la conducta en línea, las conductas colectivas y los problemas sociales como pobreza y desempleo. Ofrece además criterios para no confundir limitaciones individuales con condiciones sociales.",
+ "antes_de_empezar": "Repasa probabilidad, sesgos de decisión y diseño experimental. Nada de lo que sigue es recomendación de inversión o de endeudamiento; si atraviesas dificultades financieras o con el juego, busca asesoramiento cualificado e independiente. Los ejemplos usan cifras inventadas. Basta una calculadora.",
+ "debate_central": "La disputa principal es si las desviaciones respecto a la teoría racional son sesgos sistemáticos que justifican intervenir o adaptaciones ecológicas razonables a entornos inciertos. La tradición de Kahneman y Tversky destaca errores previsibles; la de Gigerenzer, la eficacia de heurísticos bien ajustados. A esto se suma la discusión sobre cuánto explican los rasgos individuales frente a la escasez, las instituciones y los productos diseñados para confundir.",
+ "errores_frecuentes": [
+  "Atribuir las dificultades económicas solo a falta de fuerza de voluntad o de inteligencia.",
+  "Presentar los sesgos como leyes fijas que afectan igual a todas las personas y situaciones.",
+  "Creer que tras una racha de pérdidas en un juego de azar la ganancia está próxima.",
+  "Suponer que solo las personas ingenuas caen en fraudes.",
+  "Confundir conocimiento financiero con capacidad efectiva de actuar en la vida real."
+ ],
+ "glosario": [
+  {
+   "termino": "Racionalidad limitada",
+   "tecnica": "Decisión condicionada por límites de información, tiempo y capacidad de cómputo, que lleva a buscar soluciones satisfactorias.",
+   "simple": "Decidimos como podemos, no como una calculadora perfecta."
+  },
+  {
+   "termino": "Utilidad esperada",
+   "tecnica": "Modelo que valora alternativas ponderando la utilidad de sus resultados por sus probabilidades.",
+   "simple": "Promediar lo que vale cada resultado según lo probable que es."
+  },
+  {
+   "termino": "Aversión a la pérdida",
+   "tecnica": "Tendencia a que las pérdidas respecto a una referencia pesen más que ganancias equivalentes.",
+   "simple": "Duele más perder que lo que alegra ganar."
+  },
+  {
+   "termino": "Contabilidad mental",
+   "tecnica": "Clasificación subjetiva del dinero en cuentas que influye en su uso, pese a ser intercambiable.",
+   "simple": "Tratar el dinero distinto según su origen o destino."
+  },
+  {
+   "termino": "Descuento temporal",
+   "tecnica": "Disminución del valor subjetivo de una recompensa conforme se demora.",
+   "simple": "Lo de hoy parece valer más que lo de mañana."
+  },
+  {
+   "termino": "Sesgo del presente",
+   "tecnica": "Preferencia desproporcionada por resultados inmediatos que genera inconsistencia temporal.",
+   "simple": "Planear ahorrar y gastar cuando llega el momento."
+  },
+  {
+   "termino": "Escasez",
+   "tecnica": "Condición de disponer de menos de lo necesario, que captura atención y restringe opciones.",
+   "simple": "Cuando falta algo, cuesta pensar en otra cosa."
+  },
+  {
+   "termino": "Alfabetización financiera",
+   "tecnica": "Conocimientos y habilidades para comprender conceptos financieros y aplicarlos en decisiones.",
+   "simple": "Entender intereses, inflación y riesgo."
+  },
+  {
+   "termino": "Falacia del jugador",
+   "tecnica": "Creencia errónea de que resultados independientes se compensan a corto plazo.",
+   "simple": "Pensar que ya toca."
+  },
+  {
+   "termino": "Ingeniería social",
+   "tecnica": "Explotación de la confianza, la urgencia o la autoridad para obtener información, acceso o dinero mediante engaño.",
+   "simple": "Engañar a las personas en vez de atacar máquinas."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Diario de decisiones y rediseño de una hoja de crédito",
+  "proposito": "Analizar cómo la presentación de un préstamo ficticio afecta la comprensión de su coste y proponer una versión más clara.",
+  "pasos": [
+   "Elaborar una oferta de crédito ficticia con cuota, plazo, comisiones y coste total.",
+   "Crear una versión alternativa con la misma información reorganizada de forma comparable.",
+   "Definir preguntas objetivas de comprensión y una medida de confianza en la respuesta.",
+   "Asignar al azar las versiones a voluntarios adultos informados, sin datos financieros personales.",
+   "Comparar aciertos, errores frecuentes y distancia entre confianza y acierto.",
+   "Revisar qué exige la normativa local sobre información precontractual.",
+   "Redactar recomendaciones y límites, sin aconsejar contratar o no contratar productos."
+  ],
+  "entregable": "Dos versiones de la hoja, tabla de resultados e informe de dos páginas con propuesta de claridad y limitaciones."
+ },
+ "caso": {
+  "titulo": "La cuota que parecía pequeña",
+  "situacion": "FICTICIO. Ramiro, repartidor con ingresos variables, compra a plazos un teléfono y después financia una reparación con un microcrédito rápido. Cada cuota le parece manejable y no suma el total. Cuando baja la demanda, renueva el préstamo para pagar el anterior, evita abrir los avisos y empieza a apostar esperando recuperar el dinero. Siente vergüenza y no lo comenta. Los avisos de cobro llegan a distintas horas y ya no sabe cuánto debe en total. Tampoco sabe qué opciones existen.",
+  "analisis": "Intervienen ingresos inestables, falta de colchón, foco en la cuota, sesgo del presente, evitación de información y un producto de alto coste. La apuesta como vía de recuperación añade riesgo. Lo prudente es apoyo sin juicio, derivación a asesoría de deudas independiente y a ayuda especializada en juego, ordenar obligaciones y valorar malestar emocional, sin reducirlo a irresponsabilidad. El primer paso útil es listar saldos, costes y fechas, proteger el gasto esencial y frenar nuevas renovaciones. También conviene explicar que la vergüenza es común y que pedir ayuda temprano amplía las opciones.",
+  "contracaso": "Financiar un gasto imprevisto con coste total claro, plazo asumible, margen de seguridad y sin necesidad de refinanciar puede ser una decisión razonable; endeudarse no es por sí mismo un problema psicológico. Lo relevante es comprender las condiciones y conservar capacidad de respuesta ante imprevistos. Importa revisar además qué ocurriría si bajan los ingresos."
+ },
+ "fuentes": [
+  {
+   "autor": "Simon, H. A.",
+   "anio": 1955,
+   "titulo": "A behavioral model of rational choice",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Kahneman, D. y Tversky, A.",
+   "anio": 1979,
+   "titulo": "Prospect theory: An analysis of decision under risk",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Thaler, R. H.",
+   "anio": 1999,
+   "titulo": "Mental accounting matters",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Frederick, S., Loewenstein, G. y O'Donoghue, T.",
+   "anio": 2002,
+   "titulo": "Time discounting and time preference: A critical review",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Mullainathan, S. y Shafir, E.",
+   "anio": 2013,
+   "titulo": "Scarcity: Why Having Too Little Means So Much",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Fernandes, D., Lynch, J. G. y Netemeyer, R. G.",
+   "anio": 2014,
+   "titulo": "Financial literacy, financial education, and downstream financial behaviors",
+   "tipo": "metaanálisis"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Homo economicus frente a personas reales",
+   "pregunta": "¿Qué supone el modelo racional y para qué sigue siendo útil?",
+   "explicacion": "La teoría clásica supone preferencias completas y coherentes, información procesada correctamente y elección que maximiza utilidad. La utilidad esperada de von Neumann y Morgenstern formaliza la decisión con riesgo. Es una referencia normativa potente para detectar incoherencias, no necesariamente una descripción. La psicología económica estudia cómo deciden las personas, cómo interpretan su situación y cómo influyen normas, emociones e instituciones; dialoga con la economía conductual sin confundirse enteramente con ella.",
+   "contexto": "Katona impulsó en el siglo XX la medición de expectativas de consumidores, mostrando que la confianza y las actitudes importan para la economía. Su centro de encuestas anticipó cambios en el gasto de los hogares.",
+   "conceptos": [
+    [
+     "Preferencia",
+     "Orden de deseabilidad entre alternativas."
+    ],
+    [
+     "Utilidad",
+     "Representación del valor subjetivo de los resultados."
+    ],
+    [
+     "Modelo normativo",
+     "Cómo se debería decidir según ciertos axiomas."
+    ],
+    [
+     "Modelo descriptivo",
+     "Cómo se decide efectivamente."
+    ]
+   ],
+   "evidencia_favor": "El marco racional predice bien muchas respuestas agregadas a precios e incentivos y permite formular contrastes precisos sobre coherencia de las decisiones. También sirve como base para medir cuánto cuesta apartarse de una regla coherente.",
+   "limites": "Las paradojas de Allais y Ellsberg y numerosos experimentos muestran violaciones sistemáticas. Una desviación depende también de qué objetivos se atribuyan a la persona. Ampliar indefinidamente las preferencias permite además racionalizar casi cualquier conducta observada.",
+   "caso": "Una mujer ficticia mantiene ahorros sin interés mientras paga una deuda cara porque el fondo le da tranquilidad. Entender su meta precede a juzgar el error. Preguntarle qué perdería sin el fondo revela restricciones que los números ocultan.",
+   "practica": "Elegir una decisión cotidiana y describir qué haría un agente del modelo clásico, qué hace una persona ficticia y qué razones podrían explicar la diferencia.",
+   "mito": "La psicología económica demuestra que las personas son irracionales.",
+   "correccion": "Muestra límites y patrones; muchas conductas tienen sentido dadas sus metas, información y restricciones.",
+   "autoevaluacion": [
+    [
+     "¿Normativo y descriptivo son iguales?",
+     "No; uno fija un estándar y el otro describe la conducta."
+    ],
+    [
+     "¿Para qué sirve un modelo simplificado?",
+     "Para hacer predicciones y localizar dónde fallan."
+    ],
+    [
+     "¿Qué aportó Katona?",
+     "El estudio empírico de actitudes y expectativas en la conducta económica."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Racionalidad limitada y heurísticos",
+   "pregunta": "¿Cómo se decide cuando no se puede calcular todo?",
+   "explicacion": "Simon propuso que las personas suelen satisfacer un nivel de aspiración en lugar de optimizar. Tversky y Kahneman describieron representatividad, disponibilidad y anclaje como heurísticos que producen errores previsibles. Gigerenzer subraya la racionalidad ecológica: reglas simples pueden rendir muy bien si se ajustan a la estructura del entorno. Comprender ambas perspectivas evita tratar todo atajo como fallo y ayuda a detectar entornos que inducen equivocaciones. El tiempo disponible y la experiencia modifican además qué regla resulta adecuada.",
+   "contexto": "Entre los años cincuenta y setenta se pasó de criticar la optimización perfecta a estudiar experimentalmente los atajos del juicio. Sus programas de investigación siguen discutiendo cuánto acierta el juicio intuitivo.",
+   "conceptos": [
+    [
+     "Satisfacer",
+     "Aceptar una opción suficientemente buena."
+    ],
+    [
+     "Heurístico",
+     "Regla sencilla que reduce esfuerzo."
+    ],
+    [
+     "Disponibilidad",
+     "Juzgar frecuencia por la facilidad de recordar ejemplos."
+    ],
+    [
+     "Racionalidad ecológica",
+     "Ajuste entre una regla y su entorno."
+    ]
+   ],
+   "evidencia_favor": "Los errores ligados a disponibilidad y representatividad se han observado repetidamente, y modelos simples compiten bien con métodos complejos en algunos problemas inciertos. La retroalimentación clara y repetida permite además afinar algunos juicios expertos.",
+   "limites": "Etiquetar heurísticos después de ver el resultado explica poco. No siempre está claro qué regla usa alguien ni cuál sería la respuesta óptima. Ambas tradiciones usan además tareas distintas, lo que dificulta compararlas directamente.",
+   "caso": "Tras oír de un vecino ficticio que ganó con una moneda digital, alguien la cree inversión segura; los muchos casos de pérdida no le llegaron. Buscar datos de quienes perdieron cambia bastante la impresión inicial de seguridad.",
+   "practica": "Registrar tres juicios sobre frecuencias de gastos o riesgos, estimar primero y contrastar después con una fuente fiable, anotando qué ejemplos pesaron. Explicar además qué regla sencilla habría dado mejor respuesta en cada caso.",
+   "mito": "Los atajos mentales siempre conducen a error.",
+   "correccion": "Ahorran recursos y a menudo aciertan; fallan cuando las claves no corresponden al entorno.",
+   "autoevaluacion": [
+    [
+     "¿Qué es satisfacer según Simon?",
+     "Elegir la primera opción que alcanza un criterio aceptable."
+    ],
+    [
+     "¿Cómo sesga la disponibilidad?",
+     "Lo vívido parece más frecuente de lo que es."
+    ],
+    [
+     "¿Qué pregunta la racionalidad ecológica?",
+     "En qué entornos funciona bien una regla concreta."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Pérdidas, ganancias y puntos de referencia",
+   "pregunta": "¿Cómo se valoran resultados inciertos según su marco?",
+   "explicacion": "La teoría prospectiva propone que los resultados se codifican como ganancias o pérdidas respecto a una referencia, con sensibilidad decreciente y ponderación no lineal de probabilidades. Predice en muchas tareas aversión al riesgo en ganancias probables y búsqueda de riesgo ante pérdidas probables, con patrones distintos para probabilidades pequeñas. El efecto de marco muestra que descripciones equivalentes pueden cambiar elecciones. El efecto dotación y la preferencia por el statu quo se han relacionado con la aversión a la pérdida.",
+   "contexto": "Kahneman y Tversky publicaron la teoría en 1979 y ampliaron en 1992 la versión acumulativa; Kahneman recibió el Nobel de Economía en 2002. La teoría se convirtió en una de las más citadas de las ciencias sociales.",
+   "conceptos": [
+    [
+     "Punto de referencia",
+     "Estado desde el que se juzgan cambios."
+    ],
+    [
+     "Efecto de marco",
+     "Cambio de preferencia por la forma de describir."
+    ],
+    [
+     "Efecto dotación",
+     "Pedir más por un bien poseído de lo que se pagaría por él."
+    ],
+    [
+     "Ponderación de probabilidad",
+     "Peso subjetivo que difiere de la probabilidad objetiva."
+    ]
+   ],
+   "evidencia_favor": "Replicaciones internacionales de gran escala han reproducido en general los patrones principales de elección de la teoría prospectiva, aunque con efectos algo menores. El efecto de marco aparece también en decisiones médicas y económicas hipotéticas.",
+   "limites": "El punto de referencia no siempre está definido y puede elegirse a posteriori. La magnitud de la aversión a la pérdida varía y algunos la consideran contextual.",
+   "caso": "Un comerciante ficticio se niega a vender mercancía por debajo de su coste y acumula más pérdidas; la compra inicial actúa como referencia. Preguntar cuánto pagaría hoy por esa mercancía ayuda a revisar la decisión.",
+   "practica": "Redactar dos descripciones equivalentes de un resultado económico hipotético, mostrar que son numéricamente iguales y predecir cómo podrían cambiar las preferencias. Indicar además cuál es el punto de referencia implícito en cada versión.",
+   "mito": "Las pérdidas pesan exactamente el doble para todo el mundo.",
+   "correccion": "No hay una constante universal; la intensidad depende de magnitud, contexto, persona y medida.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un efecto de marco?",
+     "Una diferencia de elección ante presentaciones equivalentes."
+    ],
+    [
+     "¿Qué define ganancia o pérdida?",
+     "El punto de referencia adoptado."
+    ],
+    [
+     "¿La gente es siempre aversa al riesgo?",
+     "No; puede buscarlo para evitar una pérdida segura."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Cuentas mentales y costes hundidos",
+   "pregunta": "¿Por qué un peso no siempre se trata como otro peso?",
+   "explicacion": "Thaler describió la contabilidad mental: las personas agrupan ingresos y gastos, fijan presupuestos y evalúan transacciones por separado. Puede favorecer control, pero también decisiones contrarias al conjunto, como gastar con ligereza un premio. El coste hundido, estudiado por Arkes y Blumer, lleva a continuar algo por lo ya invertido e irrecuperable. Los métodos de pago menos visibles pueden atenuar la sensación de desembolso, con magnitud variable según estudios. Las transferencias con etiqueta también pueden orientar el gasto hacia ciertos fines.",
+   "contexto": "La fungibilidad del dinero es un supuesto económico básico; la investigación desde los años ochenta documentó cómo las personas la incumplen. Desde entonces las aplicaciones de presupuesto explotan y refuerzan estas categorías.",
+   "conceptos": [
+    [
+     "Fungibilidad",
+     "Intercambiabilidad de unidades de dinero."
+    ],
+    [
+     "Presupuesto mental",
+     "Límite asignado a una categoría."
+    ],
+    [
+     "Coste hundido",
+     "Inversión ya realizada que no puede recuperarse."
+    ],
+    [
+     "Dolor de pagar",
+     "Malestar asociado a percibir un desembolso."
+    ]
+   ],
+   "evidencia_favor": "Los estudios muestran que el origen y la etiqueta del dinero influyen en el gasto y que las inversiones previas pueden aumentar la persistencia. Las ayudas etiquetadas para alimentos se gastan a menudo conforme a la etiqueta.",
+   "limites": "Separar cuentas puede ser una estrategia sensata de autocontrol. El efecto del medio de pago parece haber variado y no es igual en todos los contextos.",
+   "caso": "Una familia ficticia sigue pagando un curso que nadie usa porque ya abonó la matrícula. Revisa solo costes y beneficios futuros. Deciden además qué harían con ese tiempo si abandonaran el curso ahora.",
+   "practica": "Crear un presupuesto ficticio por categorías, identificar una ventaja y un inconveniente de la separación y analizar una decisión con coste hundido. Explicar además cómo cambiaría la decisión sin considerar el pago previo.",
+   "mito": "Persistir siempre protege la inversión ya hecha.",
+   "correccion": "Lo gastado no se recupera por continuar; deben compararse consecuencias futuras.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la fungibilidad?",
+     "Que una unidad monetaria puede sustituir a otra."
+    ],
+    [
+     "¿La contabilidad mental es siempre un error?",
+     "No; puede ayudar a controlar el gasto."
+    ],
+    [
+     "¿Cómo evitar el coste hundido?",
+     "Preguntando qué conviene desde ahora, sin contar lo irrecuperable."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Descuento del futuro",
+   "pregunta": "¿Cuánto pierde valor una recompensa que se demora?",
+   "explicacion": "La utilidad descontada de Samuelson supone una tasa constante. Los datos muestran a menudo descuento más pronunciado en plazos próximos, representado por funciones hiperbólicas o cuasihiperbólicas, lo que produce cambios de preferencia al acercarse el momento. Ainslie y Laibson exploraron sus implicaciones. Las medidas dependen de cantidades, formato, liquidez, inflación y confianza en recibir el pago; preferir hoy puede ser razonable cuando hay necesidades urgentes o promesas poco fiables. Las diferencias entre personas coexisten con grandes variaciones según el dominio evaluado.",
+   "contexto": "Los experimentos con animales de Ainslie y otros sobre elección demorada inspiraron modelos luego aplicados al ahorro y las adicciones. Laibson formalizó un modelo cuasihiperbólico que hoy se usa con frecuencia.",
+   "conceptos": [
+    [
+     "Tasa de descuento",
+     "Rapidez con que disminuye el valor por la demora."
+    ],
+    [
+     "Descuento hiperbólico",
+     "Caída más fuerte en demoras cercanas."
+    ],
+    [
+     "Inconsistencia temporal",
+     "Cambiar la preferencia solo porque pasa el tiempo."
+    ],
+    [
+     "Liquidez",
+     "Disponibilidad inmediata de dinero."
+    ]
+   ],
+   "evidencia_favor": "Tasas elevadas de descuento se asocian con conductas como consumo problemático y juego en muchos estudios, y las inversiones de preferencia se observan experimentalmente. Acercar o alejar ambas opciones permite además observar cambios sistemáticos de elección.",
+   "limites": "La asociación no establece causa y las estimaciones cambian mucho según el procedimiento. No son una medida pura de impulsividad ni deben usarse para diagnosticar.",
+   "caso": "Un jornalero ficticio prefiere cobrar menos hoy porque debe comprar comida. La elección refleja liquidez, no solo impaciencia. Un adelanto sin interés podría cambiar su elección sin cambiar sus preferencias.",
+   "practica": "Comparar preferencias hipotéticas en dos horizontes, identificar una posible inversión y listar factores alternativos a la impulsividad. Indicar además cómo se distinguiría impaciencia de falta de confianza.",
+   "mito": "Elegir lo inmediato demuestra falta de autocontrol.",
+   "correccion": "Puede responder a necesidad, incertidumbre o desconfianza; el contexto es imprescindible.",
+   "autoevaluacion": [
+    [
+     "¿Qué caracteriza la inconsistencia temporal?",
+     "Que la preferencia se invierte al acercarse la recompensa."
+    ],
+    [
+     "¿Qué otros factores afectan la elección?",
+     "Liquidez, inflación, riesgo y confianza."
+    ],
+    [
+     "¿Sirve como diagnóstico individual?",
+     "No; es una medida de investigación con límites claros."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Autocontrol, ahorro y compromisos",
+   "pregunta": "¿Qué ayuda a convertir una intención de ahorro en conducta?",
+   "explicacion": "Los modelos de ciclo vital suponen que se suaviza el consumo a lo largo de la vida; la hipótesis conductual de Shefrin y Thaler incorpora autocontrol y cuentas mentales. Ayudan metas concretas, automatización, inscripción por defecto, aumentos programados y dispositivos de compromiso elegidos voluntariamente. El programa de aumento gradual de Thaler y Benartzi ilustra este enfoque. Los efectos netos pueden reducirse si el ahorro forzado se compensa con deuda o retiros.",
+   "contexto": "Los planes de ahorro para la jubilación se convirtieron en un laboratorio natural para estudiar la inercia y las opciones por defecto. Desde los años noventa varios países incorporaron la inscripción automática a gran escala.",
+   "conceptos": [
+    [
+     "Dispositivo de compromiso",
+     "Restricción voluntaria para respetar un plan."
+    ],
+    [
+     "Automatización",
+     "Ejecutar sin decidir cada vez."
+    ],
+    [
+     "Margen de seguridad",
+     "Reserva para imprevistos."
+    ],
+    [
+     "Efecto desplazamiento",
+     "Compensar un ahorro reduciendo otro o endeudándose."
+    ]
+   ],
+   "evidencia_favor": "La inscripción automática eleva la participación en planes de ahorro de manera notable en estudios de campo, especialmente entre quienes antes no actuaban. Los compromisos voluntarios han aumentado el ahorro en algunos estudios de campo.",
+   "limites": "Participar no garantiza ahorrar lo suficiente ni mejora el patrimonio neto en igual medida. Con ingresos insuficientes, ningún diseño crea dinero disponible. Muchas personas además rechazan atar su dinero porque valoran disponer de él.",
+   "caso": "Una trabajadora ficticia programa una transferencia pequeña tras cobrar y puede suspenderla ante una urgencia. Combina hábito con flexibilidad. Revisa cada tres meses si la cantidad sigue siendo compatible con sus gastos.",
+   "practica": "Diseñar para un perfil ficticio un plan de hábito con disparador, meta, salida de emergencia y revisión, sin recomendar productos. Incluir además cómo retomaría el plan tras una interrupción inevitable.",
+   "mito": "Quien no ahorra es porque no quiere.",
+   "correccion": "Ingresos, imprevistos, deudas y diseño institucional limitan la posibilidad, además de los hábitos.",
+   "autoevaluacion": [
+    [
+     "¿Por qué funciona la automatización?",
+     "Reduce decisiones repetidas y aprovecha la inercia."
+    ],
+    [
+     "¿Qué es el desplazamiento?",
+     "Que el aumento en una vía se compense con menos ahorro o más deuda."
+    ],
+    [
+     "¿Qué debe conservar un compromiso?",
+     "Consentimiento informado y flexibilidad ante urgencias."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "La experiencia de estar endeudado",
+   "pregunta": "¿Cómo se relacionan deuda, decisiones y salud mental?",
+   "explicacion": "La deuda permite adelantar consumo o invertir, pero se vuelve problemática cuando compromete necesidades. Intervienen ingresos, sucesos inesperados, coste del crédito, optimismo sobre pagos futuros y atención a la cuota más que al total. El sobreendeudamiento se asocia con ansiedad, depresión y vergüenza, en una relación probablemente bidireccional. Evitar mirar estados de cuenta, el llamado efecto avestruz, alivia momentáneamente y retrasa soluciones. El apoyo debe coordinar lo financiero y lo psicológico.",
+   "contexto": "La expansión del crédito al consumo en el siglo XX cambió la deuda de excepción estigmatizada a herramienta cotidiana, con nuevos riesgos. Hoy conviven tarjetas, préstamos inmediatos y pagos aplazados integrados en las compras.",
+   "conceptos": [
+    [
+     "Interés compuesto",
+     "Interés calculado también sobre intereses acumulados."
+    ],
+    [
+     "Sobreendeudamiento",
+     "Obligaciones que no pueden afrontarse sin grave sacrificio."
+    ],
+    [
+     "Evitación de información",
+     "Rehuir datos que generan malestar."
+    ],
+    [
+     "Refinanciación",
+     "Sustituir una deuda por otra con nuevas condiciones."
+    ]
+   ],
+   "evidencia_favor": "Revisiones de estudios hallan asociación consistente entre deuda problemática y peor salud mental, también al considerar en algunos casos el nivel de ingresos. Resolver deudas se ha acompañado de mejoras de bienestar en algunos estudios.",
+   "limites": "Gran parte de los datos es observacional. El malestar puede dificultar ingresos y gestión, y no toda deuda ni toda cantidad tiene el mismo significado.",
+   "caso": "Un hombre ficticio deja cartas sin abrir por angustia. Las revisa acompañado de una asesora gratuita y descubre opciones de acuerdo que desconocía. También busca apoyo para la angustia que le impedía afrontar las cartas.",
+   "practica": "Con un estado de deuda inventado, calcular total pagado, ordenar obligaciones por fecha y consecuencia y preparar preguntas para una asesoría independiente. Indicar además qué obligación podría afectar antes a necesidades básicas.",
+   "mito": "Las deudas problemáticas se deben siempre a caprichos.",
+   "correccion": "Desempleo, enfermedad, separación y gastos básicos son causas frecuentes, además del consumo.",
+   "autoevaluacion": [
+    [
+     "¿Por qué engaña mirar solo la cuota?",
+     "Oculta plazo y coste total."
+    ],
+    [
+     "¿En qué dirección va la relación con la salud mental?",
+     "Puede ir en ambas y requiere estudios longitudinales."
+    ],
+    [
+     "¿Qué apoyo conviene?",
+     "Asesoría financiera cualificada junto con atención al malestar cuando haga falta."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Pensar con poco: escasez y atención",
+   "pregunta": "¿Cómo afecta la falta de recursos a las decisiones?",
+   "explicacion": "Mullainathan y Shafir proponen que la escasez captura la atención, facilita concentrarse en lo urgente y deja menos capacidad para lo demás, produciendo un efecto túnel. El estudio de Mani y colaboradores sobre pobreza y función cognitiva fue muy influyente. Investigaciones posteriores muestran resultados mixtos y algunas replicaciones más débiles. En cambio, es claro que la pobreza reduce opciones, añade costes y aumenta las consecuencias de cada error. Las mismas presiones aparecerían probablemente en cualquiera sometido a condiciones semejantes.",
+   "contexto": "La idea de una cultura de la pobreza fue criticada por culpabilizar; el enfoque de escasez desplazó la atención hacia la situación. El nuevo enfoque desató también investigaciones sobre transferencias de dinero y bienestar.",
+   "conceptos": [
+    [
+     "Efecto túnel",
+     "Concentración en la carencia urgente con descuido de otros asuntos."
+    ],
+    [
+     "Ancho de banda",
+     "Metáfora de capacidad atencional disponible."
+    ],
+    [
+     "Volatilidad de ingresos",
+     "Variación imprevisible de lo que se gana."
+    ],
+    [
+     "Penalización por pobreza",
+     "Coste adicional de acceder a bienes con pocos recursos."
+    ]
+   ],
+   "evidencia_favor": "Experimentos y estudios de campo sugieren que las preocupaciones financieras salientes ocupan atención, y la inestabilidad de ingresos se asocia con estrés y decisiones apremiadas.",
+   "limites": "El efecto sobre pruebas cognitivas no se replica de forma uniforme. Hablar de ancho de banda puede sonar a déficit personal si se omite el contexto.",
+   "caso": "Una madre ficticia olvida un vencimiento mientras resuelve comida y transporte del día. Un recordatorio y una fecha alineada con su cobro ayudan. El cambio de fecha no resuelve la falta de ingresos, pero evita recargos.",
+   "practica": "Rediseñar un trámite ficticio para alguien con poco tiempo: reducir pasos, alinear plazos y permitir corregir errores sin sanción desproporcionada. Señalar además qué coste adicional paga hoy esa persona por tener poco.",
+   "mito": "La pobreza se debe a malas decisiones.",
+   "correccion": "Las circunstancias restringen y moldean decisiones; la relación causal no puede reducirse a fallos individuales.",
+   "autoevaluacion": [
+    [
+     "¿Qué propone la teoría de la escasez?",
+     "Que la falta capta atención y deja menos recursos para otras tareas."
+    ],
+    [
+     "¿Qué estado tiene la evidencia?",
+     "Es parcial y debatida en sus efectos cognitivos."
+    ],
+    [
+     "¿Qué diseño ayuda?",
+     "Simplicidad, márgenes de error y plazos adaptados."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Alfabetización y capacidad financiera",
+   "pregunta": "¿Basta con enseñar para que mejoren las decisiones?",
+   "explicacion": "Lusardi y Mitchell popularizaron preguntas sobre interés compuesto, inflación y diversificación, y documentaron lagunas amplias. El metaanálisis de Fernandes, Lynch y Netemeyer encontró efectos pequeños de la educación sobre la conducta, con decaimiento en el tiempo; análisis posteriores de ensayos, como el de Kaiser y colaboradores, sugieren efectos positivos más apreciables. Ayuda enseñar cerca del momento de decidir, practicar y combinar información con acceso a productos adecuados. La confianza en uno mismo influye además en la disposición a buscar ayuda.",
+   "contexto": "Tras la crisis financiera de 2008 muchos países promovieron estrategias de educación financiera, con evaluaciones de calidad desigual. Los organismos internacionales incluyen ahora estas competencias en algunas de sus encuestas.",
+   "conceptos": [
+    [
+     "Inflación",
+     "Aumento general de precios que reduce poder adquisitivo."
+    ],
+    [
+     "Diversificación",
+     "Repartir exposición para no depender de un solo resultado."
+    ],
+    [
+     "Momento de enseñanza",
+     "Formación cercana a la decisión relevante."
+    ],
+    [
+     "Capacidad financiera",
+     "Conocimiento unido a posibilidad real de actuar."
+    ]
+   ],
+   "evidencia_favor": "Los ensayos aleatorizados recientes muestran en promedio mejoras en conocimiento y también en algunas conductas, comparables a las de otros programas educativos. La práctica con decisiones simuladas suele además resultar más útil que memorizar.",
+   "limites": "Los resultados dependen del diseño, la duración y la población. La educación no neutraliza productos abusivos ni ingresos insuficientes. Las mejoras de conocimiento superan además con claridad a los cambios de conducta.",
+   "caso": "Un taller ficticio explica intereses justo cuando los estudiantes comparan créditos educativos simulados; practican con el total a pagar, no solo definiciones. Semanas después revisan si alguno recurrió a ese cálculo al decidir.",
+   "practica": "Planificar una sesión de veinte minutos sobre interés compuesto con ejemplo calculado, evaluación previa y posterior y seguimiento a un mes. Indicar además qué resultado llevaría a rediseñar la sesión completa.",
+   "mito": "Un curso de finanzas resuelve el endeudamiento.",
+   "correccion": "Puede ayudar, pero sus efectos son limitados y no sustituye protección ni recursos.",
+   "autoevaluacion": [
+    [
+     "¿Qué discrepan los metaanálisis?",
+     "La magnitud de los efectos de la educación sobre la conducta."
+    ],
+    [
+     "¿Qué es enseñanza oportuna?",
+     "La que llega cerca de la decisión en que se usará."
+    ],
+    [
+     "¿Conocer equivale a poder?",
+     "No; hacen falta acceso, recursos y entorno favorable."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Percibir el riesgo y la probabilidad",
+   "pregunta": "¿Por qué algunos riesgos asustan más que otros?",
+   "explicacion": "Slovic mostró que la percepción del riesgo depende de temor, desconocimiento, voluntariedad y control, además de frecuencia. El heurístico afectivo vincula agrado con juicios de bajo riesgo y alto beneficio. Las frecuencias naturales y los denominadores constantes facilitan comprender probabilidades, como propone Gigerenzer. Confundir riesgo relativo y absoluto distorsiona. La distinción de Knight separa riesgo con probabilidades estimables de incertidumbre en la que no lo son. La confianza en quien informa condiciona además cómo se reciben los números.",
+   "contexto": "Los conflictos sobre energía nuclear en los años setenta impulsaron el estudio psicométrico de cómo el público valora peligros. El enfoque se extendió luego a salud, medioambiente, tecnología y finanzas.",
+   "conceptos": [
+    [
+     "Riesgo absoluto",
+     "Probabilidad de un resultado en una población y plazo."
+    ],
+    [
+     "Riesgo relativo",
+     "Comparación proporcional entre dos grupos."
+    ],
+    [
+     "Heurístico afectivo",
+     "Usar la sensación de agrado para juzgar riesgos."
+    ],
+    [
+     "Incertidumbre",
+     "Falta de probabilidades fiables."
+    ]
+   ],
+   "evidencia_favor": "Presentar frecuencias naturales y cifras absolutas mejora la comprensión en numerosos estudios con pacientes, profesionales y público. Los gráficos de iconos ayudan además a personas con menos destreza numérica.",
+   "limites": "Comprender números no elimina valores ni desconfianza. Las diferencias de numeracidad y las preferencias de formato impiden una presentación única ideal. La experiencia directa de sucesos raros puede además llevar a subestimarlos.",
+   "caso": "Un anuncio ficticio afirma reducir el riesgo a la mitad; el dato completo muestra que pasa de dos a uno en diez mil. La familia decide entonces si esa reducción justifica el precio y las molestias.",
+   "practica": "Transformar tres riesgos relativos inventados en frecuencias sobre mil, con el mismo plazo, y explicar su significado. Revisar además que cada comparación emplee la misma población de referencia.",
+   "mito": "La gente teme cosas solo por ignorancia.",
+   "correccion": "También valora control, equidad, catástrofe y confianza, que son consideraciones legítimas.",
+   "autoevaluacion": [
+    [
+     "¿Qué falta en un riesgo relativo aislado?",
+     "La frecuencia de base."
+    ],
+    [
+     "¿Qué distingue riesgo e incertidumbre?",
+     "La posibilidad de estimar probabilidades con fundamento."
+    ],
+    [
+     "¿Qué formato suele ayudar?",
+     "Frecuencias naturales con denominador común."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Seguros y protección frente a lo improbable",
+   "pregunta": "¿Por qué se asegura lo pequeño y a veces se descuida lo grave?",
+   "explicacion": "El seguro cambia una pérdida incierta y grande por un pago seguro y menor. La teoría de la utilidad esperada lo explica mediante aversión al riesgo, pero en la práctica muchas personas contratan coberturas de objetos baratos y prescinden de protección ante daños catastróficos. Intervienen ponderación de probabilidades, experiencia reciente, disponibilidad, miopía temporal, coste inmediato, confianza en la aseguradora y expectativa de ayuda pública. Comprender exclusiones y franquicias resulta además difícil.",
+   "contexto": "Kunreuther y colaboradores estudiaron desde los años setenta la escasa contratación de seguros contra inundaciones y terremotos, incluso con primas subvencionadas. Sus trabajos inspiraron después reformas en la divulgación.",
+   "conceptos": [
+    [
+     "Prima",
+     "Precio pagado por transferir un riesgo."
+    ],
+    [
+     "Franquicia",
+     "Parte del daño que asume el asegurado."
+    ],
+    [
+     "Riesgo catastrófico",
+     "Suceso poco frecuente de consecuencias muy graves."
+    ],
+    [
+     "Azar moral",
+     "Cambio de conducta al estar protegido frente a pérdidas."
+    ]
+   ],
+   "evidencia_favor": "Estudios de campo sobre seguros de desastres observan que la demanda sube tras una catástrofe reciente y desciende cuando pasan años sin sucesos, aunque el riesgo objetivo no cambie.",
+   "limites": "No contratar puede reflejar falta de liquidez, primas altas, exclusiones abusivas o desconfianza fundada. Sin conocer precio y condiciones no puede concluirse que exista un error de juicio.",
+   "caso": "Una familia ficticia asegura el teléfono nuevo y deja sin cobertura la vivienda en zona inundable. Al comparar consecuencias máximas y presupuesto, decide consultar condiciones con asesoría independiente. Acuerda revisarlo cada año.",
+   "practica": "Comparar dos pólizas completamente ficticias en una tabla con prima, franquicia, exclusiones y pérdida máxima, y redactar tres preguntas que un comprador debería hacer antes de decidir.",
+   "mito": "Un seguro que no se llega a usar es dinero perdido.",
+   "correccion": "Se paga por transferir el riesgo durante un periodo; no sufrir el daño no vuelve inútil la cobertura.",
+   "autoevaluacion": [
+    [
+     "¿Qué se intercambia al asegurarse?",
+     "Una pérdida incierta por un coste conocido."
+    ],
+    [
+     "¿Qué efecto tiene un desastre reciente?",
+     "Suele elevar la demanda al hacer más accesible el riesgo en la memoria."
+    ],
+    [
+     "¿Qué es el azar moral?",
+     "La posible reducción del cuidado cuando otro asume parte de las pérdidas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Exceso de confianza y conducta inversora",
+   "pregunta": "¿Qué patrones psicológicos aparecen al invertir?",
+   "explicacion": "Se estudian exceso de confianza, ilusión de control, preferencia por lo familiar y efecto disposición: vender antes las posiciones ganadoras que las perdedoras, descrito por Shefrin y Statman y observado por Odean. Barber y Odean asociaron la operación muy frecuente con peores rendimientos netos en cuentas individuales. El objetivo es comprender conductas, no indicar qué comprar. Los mercados son inciertos y un buen resultado aislado no demuestra habilidad. Las comisiones e impuestos modifican además de forma decisiva el resultado final.",
+   "contexto": "Las finanzas conductuales surgieron frente a la hipótesis de mercados eficientes, estudiando inversores reales y anomalías persistentes. Sus hallazgos se han incorporado a la regulación y educación de inversores.",
+   "conceptos": [
+    [
+     "Exceso de confianza",
+     "Sobrestimar la precisión o capacidad propias."
+    ],
+    [
+     "Efecto disposición",
+     "Realizar ganancias antes que pérdidas."
+    ],
+    [
+     "Sesgo de familiaridad",
+     "Preferir lo conocido como si fuera más seguro."
+    ],
+    [
+     "Sesgo de resultado",
+     "Juzgar la decisión solo por cómo salió."
+    ]
+   ],
+   "evidencia_favor": "Datos de cuentas reales en varios países muestran el efecto disposición y que muchos inversores particulares operan de manera costosa para sus resultados. El exceso de confianza se relaciona además con mayor frecuencia de operaciones.",
+   "limites": "Los datos no revelan siempre motivos ni el patrimonio completo. Los sesgos varían con experiencia y no permiten predecir precios ni explotar el mercado con certeza. Parte de las ventas puede además responder a necesidades de liquidez o impuestos.",
+   "caso": "Un aficionado ficticio atribuye su ganancia a su talento y sus pérdidas a la mala suerte; un registro previo de razones muestra otra historia. El registro le permite distinguir las razones previas de las explicaciones posteriores.",
+   "practica": "Con una cartera completamente inventada, escribir antes de cada decisión simulada la razón, la confianza y el criterio de revisión; luego comparar. Incluir además una decisión en la que se habría elegido no actuar.",
+   "mito": "Operar mucho demuestra pericia y mejora resultados.",
+   "correccion": "La actividad añade costes y, en estudios de inversores particulares, se asocia con peor rendimiento neto.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el efecto disposición?",
+     "Vender pronto lo que gana y conservar lo que pierde."
+    ],
+    [
+     "¿Un acierto prueba habilidad?",
+     "No; puede deberse al azar."
+    ],
+    [
+     "¿Este análisis aconseja inversiones?",
+     "No; describe patrones de decisión y sus límites."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Burbujas, contagio y confianza colectiva",
+   "pregunta": "¿Cómo las creencias compartidas mueven mercados?",
+   "explicacion": "Las expectativas sobre lo que otros pagarán pueden separar precios de valores fundamentales. Intervienen imitación informativa, narrativas, atención mediática y miedo a quedarse fuera. Keynes habló de espíritus animales y Shiller estudió exuberancia y narrativas económicas. El comportamiento de rebaño puede ser individualmente razonable si otros parecen saber más, produciendo cascadas informativas. Identificar una burbuja en tiempo real es difícil; el relato retrospectivo parece mucho más evidente. El crédito abundante puede además amplificar tanto las subidas como las caídas.",
+   "contexto": "Episodios como la tulipomanía, la burbuja puntocom o la crisis de 2008 se han usado como ejemplos, a veces simplificados. Comparar episodios exige cautela porque instituciones y contextos cambiaron profundamente.",
+   "conceptos": [
+    [
+     "Valor fundamental",
+     "Estimación basada en los flujos o utilidad esperados."
+    ],
+    [
+     "Cascada informativa",
+     "Seguir a otros ignorando la información propia."
+    ],
+    [
+     "Narrativa económica",
+     "Relato contagioso que orienta expectativas."
+    ],
+    [
+     "Sesgo retrospectivo",
+     "Creer después que el desenlace era obvio."
+    ]
+   ],
+   "evidencia_favor": "Los mercados experimentales de Vernon Smith y colaboradores generan burbujas y caídas aun con valores conocidos, especialmente con participantes sin experiencia. La atención mediática intensa se asocia además con compras de activos llamativos.",
+   "limites": "Los mercados reales carecen de un valor fundamental observable. Atribuir toda subida a irracionalidad ignora cambios de información, tipos de interés y regulación. Las narrativas son además difíciles de medir sin elegir ejemplos a posteriori.",
+   "caso": "En un grupo ficticio todos compran un activo de moda porque los demás lo hacen; nadie sabe explicar qué genera su valor. Cuando los primeros venden, el resto descubre que no tenía criterio propio.",
+   "practica": "Analizar tres titulares inventados, separar datos de relato y anotar qué información haría cambiar la expectativa. Indicar además quién se beneficia de que el relato siga circulando.",
+   "mito": "Las burbujas solo las provocan inversores ignorantes.",
+   "correccion": "También participan profesionales, incentivos institucionales y crédito, además de reacciones colectivas.",
+   "autoevaluacion": [
+    [
+     "¿Qué es una cascada informativa?",
+     "Decidir según la conducta previa de otros por encima de datos propios."
+    ],
+    [
+     "¿Por qué cuesta identificar burbujas?",
+     "El valor fundamental es incierto."
+    ],
+    [
+     "¿Qué muestran los mercados experimentales?",
+     "Que pueden surgir burbujas en condiciones controladas."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Trabajo, ingresos, bienestar y comparación",
+   "pregunta": "¿Cuánto se relaciona el dinero con sentirse bien?",
+   "explicacion": "El ingreso se asocia con evaluación de vida y, de forma más compleja, con bienestar emocional. La paradoja de Easterlin planteó que el crecimiento prolongado no eleva necesariamente la felicidad media; su alcance se discute. Kahneman y Deaton hallaron una meseta emocional que Killingsworth no observó igual, y una colaboración posterior matizó que depende del grupo de bienestar. La comparación social, la seguridad y el desempleo también importan. La pérdida del empleo afecta además identidad, rutinas y relaciones sociales.",
+   "contexto": "Las grandes encuestas internacionales permitieron desde finales del siglo XX comparar ingresos y bienestar entre personas, países y épocas. Las conclusiones dependen de qué pregunta sobre bienestar se formuló en cada encuesta.",
+   "conceptos": [
+    [
+     "Evaluación de vida",
+     "Juicio global sobre la propia vida."
+    ],
+    [
+     "Bienestar experimentado",
+     "Emociones vividas día a día."
+    ],
+    [
+     "Ingreso relativo",
+     "Posición respecto a un grupo de comparación."
+    ],
+    [
+     "Adaptación hedónica",
+     "Retorno parcial tras un cambio de circunstancias."
+    ]
+   ],
+   "evidencia_favor": "A escala transversal, mayores ingresos se relacionan con mejores evaluaciones de vida, y perder el empleo se asocia con descensos notables de bienestar. El dinero también reduce la vulnerabilidad ante imprevistos y amplía opciones reales.",
+   "limites": "Las correlaciones incluyen salud, educación y causalidad inversa. Las conclusiones sobre mesetas dependen de medidas, muestras y análisis. La comparación entre países mezcla además idioma, cultura e instituciones muy distintas.",
+   "caso": "Un ascenso ficticio aumenta el sueldo pero elimina tiempo familiar; el balance subjetivo depende de necesidades, comparación y condiciones de trabajo. Seis meses después revisa si el cambio le compensa y qué podría negociar.",
+   "practica": "Comparar dos preguntas propias de bienestar, global y diaria, y explicar por qué podrían dar respuestas distintas ante un cambio económico. Indicar además cómo influiría el grupo con que la persona se compare.",
+   "mito": "El dinero no influye en la felicidad a partir de una cifra universal.",
+   "correccion": "No existe un umbral único comprobado; la relación depende del tipo de bienestar y del contexto.",
+   "autoevaluacion": [
+    [
+     "¿Qué dos bienestares se distinguen?",
+     "La evaluación global y la experiencia emocional cotidiana."
+    ],
+    [
+     "¿Qué planteó Easterlin?",
+     "Una discrepancia entre relación transversal y evolución temporal."
+    ],
+    [
+     "¿Por qué importa el ingreso relativo?",
+     "La comparación influye en la valoración de lo que se tiene."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Impuestos, cooperación y generosidad",
+   "pregunta": "¿Por qué las personas pagan, donan o cooperan aunque puedan evitarlo?",
+   "explicacion": "El modelo disuasorio de Allingham y Sandmo predice cumplimiento según sanción y probabilidad de detección. La investigación añade justicia percibida, confianza, normas y uso de los fondos; el marco de pendiente resbaladiza de Kirchler une poder y confianza. Juegos de bienes públicos y ultimátum muestran cooperación condicional y rechazo de repartos injustos. Donar puede responder a empatía, identidad, reputación y normas, sin necesidad de decidir que existe un único motivo.",
+   "contexto": "La economía experimental de finales del siglo XX cuestionó que el interés propio inmediato explicara toda la conducta social. Los juegos experimentales se han replicado con diferencias notables entre sociedades.",
+   "conceptos": [
+    [
+     "Cumplimiento voluntario",
+     "Pagar por convicción o confianza."
+    ],
+    [
+     "Bien público",
+     "Beneficio compartido del que es difícil excluir."
+    ],
+    [
+     "Cooperación condicional",
+     "Contribuir si los demás también lo hacen."
+    ],
+    [
+     "Aversión a la inequidad",
+     "Rechazo de diferencias percibidas como injustas."
+    ]
+   ],
+   "evidencia_favor": "Los experimentos repiten cooperación mayor que la prevista por puro interés propio, y la detección y la retención en origen influyen en el cumplimiento fiscal.",
+   "limites": "Los juegos con sumas pequeñas no reproducen toda la vida económica. Los mensajes de normas sobre impuestos tienen efectos modestos y dependientes del país. Separar motivos puros de reputación resulta además difícil fuera del laboratorio.",
+   "caso": "Un municipio ficticio envía recibos que muestran qué obras financia cada contribución y simplifica el pago; mide cumplimiento frente al aviso anterior. También ofrece una vía de reclamo para quienes consideren erróneo su cobro.",
+   "practica": "Diseñar un juego de bienes públicos sin dinero real, registrar contribuciones en tres rondas y debatir el papel de la información sobre otros. Explicar además qué cambiaría si las contribuciones fueran anónimas o visibles.",
+   "mito": "La gente solo coopera cuando teme una multa.",
+   "correccion": "La sanción importa, pero también la justicia, la confianza y las normas.",
+   "autoevaluacion": [
+    [
+     "¿Qué es cooperación condicional?",
+     "Aportar según la expectativa de que otros aporten."
+    ],
+    [
+     "¿Qué añade la confianza fiscal?",
+     "Favorece el cumplimiento voluntario."
+    ],
+    [
+     "¿Qué limita los juegos experimentales?",
+     "Su escala y contexto artificial."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Apuestas y juego problemático",
+   "pregunta": "¿Por qué cuesta detenerse aunque se pierda?",
+   "explicacion": "Los juegos de azar usan programas de reforzamiento variable, casi aciertos, velocidad, fichas o saldo digital y disponibilidad continua. Aparecen ilusión de control y falacia del jugador. El trastorno por juego figura como conducta adictiva en DSM-5 y CIE-11; implica pérdida de control y daño, y requiere evaluación profesional. La salud pública atiende al producto, la publicidad y los límites, no solo al individuo. Existen tratamientos cognitivo-conductuales y apoyos especializados.",
+   "contexto": "El juego pasó de locales limitados a estar disponible en el teléfono, con un aumento del interés regulatorio y sanitario. La investigación actual examina también mecánicas de azar dentro de videojuegos.",
+   "conceptos": [
+    [
+     "Reforzamiento variable",
+     "Premios entregados de forma impredecible."
+    ],
+    [
+     "Casi acierto",
+     "Pérdida que parece cercana a ganar."
+    ],
+    [
+     "Perseguir pérdidas",
+     "Seguir apostando para recuperar lo perdido."
+    ],
+    [
+     "Autoexclusión",
+     "Solicitud voluntaria de bloqueo de acceso."
+    ]
+   ],
+   "evidencia_favor": "Las distorsiones cognitivas y la persecución de pérdidas se asocian con juego problemático, y la terapia cognitivo-conductual muestra beneficios en ensayos, sobre todo a corto plazo.",
+   "limites": "Muchos ensayos tienen abandonos y seguimientos breves. La eficacia de avisos genéricos de juego responsable es limitada si el producto y el acceso no cambian.",
+   "caso": "Un joven ficticio aumenta apuestas deportivas para recuperar dinero y miente a su familia. Se le acompaña a ayuda especializada y a activar bloqueos. La familia recibe además orientación para protegerse sin asumir sus deudas impulsivamente.",
+   "practica": "Analizar una interfaz inventada señalando características que prolongan el juego y proponer protecciones verificables, sin recrear un sistema de apuestas funcional. Indicar además cómo se comprobaría que cada protección reduce el daño.",
+   "mito": "Después de muchas pérdidas está por llegar una ganancia.",
+   "correccion": "En resultados independientes la historia no cambia la probabilidad siguiente, y la casa mantiene ventaja.",
+   "autoevaluacion": [
+    [
+     "¿Qué es perseguir pérdidas?",
+     "Apostar más para recuperar lo perdido, con riesgo de agravarlo."
+    ],
+    [
+     "¿Quién diagnostica?",
+     "Un profesional tras evaluación, no un cuestionario informal."
+    ],
+    [
+     "¿Qué aporta el enfoque de salud pública?",
+     "Actuar sobre acceso, producto y publicidad además del individuo."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Fraudes, estafas y protección",
+   "pregunta": "¿Qué señales ayudan a reconocer un engaño económico?",
+   "explicacion": "Las estafas combinan relato creíble, autoridad, urgencia, secreto, emoción, reciprocidad o promesas improbables. Los esquemas piramidales y de Ponzi dependen de nuevas aportaciones; el fraude afectivo cultiva confianza antes de pedir dinero. La vulnerabilidad cambia según circunstancias y cualquiera puede caer. La protección se apoya en pausar, verificar por un canal independiente, consultar a alguien, no compartir claves y reportar pronto. A las víctimas se las acompaña sin culpa. Las instituciones deben además facilitar la denuncia y bloquear operaciones sospechosas.",
+   "contexto": "Las estafas son antiguas, pero el teléfono y la red han multiplicado el alcance y la personalización de los engaños. Hoy la suplantación de voz e imagen añade nuevas dificultades de verificación.",
+   "conceptos": [
+    [
+     "Urgencia",
+     "Presión para actuar antes de comprobar."
+    ],
+    [
+     "Verificación independiente",
+     "Contactar por una vía que uno mismo localiza."
+    ],
+    [
+     "Esquema Ponzi",
+     "Pagos a antiguos participantes con dinero de nuevos."
+    ],
+    [
+     "Victimización secundaria",
+     "Daño añadido por culpa o mala atención."
+    ]
+   ],
+   "evidencia_favor": "Los estudios sobre víctimas describen patrones repetidos de presión, confianza y aislamiento, y las advertencias específicas y oportunas pueden reducir respuestas a engaños. Involucrar a personal bancario en la detección ha evitado algunas transferencias fraudulentas.",
+   "limites": "La infradenuncia sesga los datos. La formación general decae y los estafadores cambian tácticas, por lo que no garantiza protección. La investigación ética limita además los experimentos que reproduzcan engaños realistas.",
+   "caso": "Una jubilada ficticia recibe una llamada urgente sobre un nieto. Cuelga, marca el número que ya tenía y confirma que está bien. Después avisa al banco y comenta el intento con sus vecinas sin vergüenza.",
+   "practica": "Elaborar una guía de una página para detenerse, verificar y denunciar, con canales locales por completar y lenguaje que no avergüence. Incluir además qué hacer en la primera hora si ya se transfirió dinero.",
+   "mito": "Solo caen personas ingenuas o muy mayores.",
+   "correccion": "Personas de todas las edades y niveles educativos pueden ser engañadas en momentos de presión o confianza.",
+   "autoevaluacion": [
+    [
+     "¿Qué hacer ante una petición urgente?",
+     "Pausar y verificar por un canal independiente."
+    ],
+    [
+     "¿Por qué no culpar a la víctima?",
+     "Aumenta vergüenza e impide denunciar y pedir ayuda."
+    ],
+    [
+     "¿Qué delata un Ponzi?",
+     "Rendimientos sostenidos con dinero de nuevas entradas y explicaciones opacas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio de claridad en una oferta de crédito",
+   "pregunta": "¿Qué presentación permite entender mejor el coste?",
+   "explicacion": "El laboratorio compara dos hojas ficticias con datos idénticos. Se miden comprensión del coste total, identificación de comisiones, comparación entre plazos y confianza. La asignación es aleatoria, las preguntas se fijan antes y no se recogen datos financieros personales. Se analizan errores para mejorar el diseño, no para evaluar la capacidad de los participantes. Una mayor comprensión no determina qué decisión conviene ni demuestra un cambio en compras reales. Los materiales usan cifras inventadas y coherentes, revisadas por otra persona.",
+   "contexto": "Los reguladores de varios países exigen indicadores estandarizados de coste y han recurrido a pruebas de comprensión para diseñarlos. La estandarización busca además impedir que cada entidad destaque solo lo favorable.",
+   "conceptos": [
+    [
+     "Coste total",
+     "Suma de principal, intereses y cargos."
+    ],
+    [
+     "Tasa anual equivalente",
+     "Indicador estandarizado para comparar costes anuales."
+    ],
+    [
+     "Calibración",
+     "Correspondencia entre confianza y acierto."
+    ],
+    [
+     "Validez ecológica",
+     "Parecido entre el estudio y la situación real."
+    ]
+   ],
+   "evidencia_favor": "Estandarizar y destacar información clave suele facilitar comparaciones y reducir errores de cálculo en tareas experimentales. Los ejemplos con importes totales resultan además más comprensibles que porcentajes aislados.",
+   "limites": "Los resultados de una tarea sin consecuencias pueden no sostenerse bajo urgencia real. Añadir demasiados avisos diluye lo importante. La muestra de voluntarios suele además tener más estudios que la población objetivo.",
+   "caso": "En el piloto ficticio, muchos confunden cuota baja con préstamo barato. La nueva tabla sitúa el total junto a cada plazo. En la segunda ronda se comprueba si la confusión disminuyó sin crear otra.",
+   "practica": "Ejecutar el piloto con al menos una revisión por pares del material y entregar resultados, errores y versión corregida. Incluir además una pregunta que detecte si alguien confunde comisión con interés.",
+   "mito": "Informar más siempre significa informar mejor.",
+   "correccion": "El exceso puede ocultar lo relevante; hay que comprobar comprensión.",
+   "autoevaluacion": [
+    [
+     "¿Por qué aleatorizar?",
+     "Para atribuir diferencias a la presentación."
+    ],
+    [
+     "¿Qué es buena calibración?",
+     "Que la confianza refleje los aciertos."
+    ],
+    [
+     "¿Comprender equivale a no endeudarse?",
+     "No; son resultados distintos y la deuda puede ser razonable."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Valoración de un programa contra el sobreendeudamiento",
+   "pregunta": "¿Cómo saber si un apoyo mejora la vida de sus participantes?",
+   "explicacion": "Se evalúa un programa ficticio que combina talleres, asesoría y recordatorios. Deben definirse población, objetivos, acceso, abandono, comparación y resultados: deuda en mora, cumplimiento de acuerdos, estrés, comprensión y efectos adversos. Quienes se inscriben pueden estar más motivados, lo que sesga. Un diseño con lista de espera o asignación aleatoria puede ayudar si resulta ético. La recomendación considera costes, equidad y contexto de ingresos. También se registra cuánto cuesta atender a cada persona y sostener el programa.",
+   "contexto": "La evaluación rigurosa de programas sociales y financieros creció con los ensayos de campo en economía del desarrollo. Hoy se publican registros previos de ensayos sociales para limitar análisis oportunistas.",
+   "conceptos": [
+    [
+     "Sesgo de selección",
+     "Diferencias previas entre participantes y no participantes."
+    ],
+    [
+     "Intención de tratar",
+     "Analizar según la asignación inicial."
+    ],
+    [
+     "Abandono",
+     "Salida antes de completar, a veces no aleatoria."
+    ],
+    [
+     "Equidad",
+     "Distribución justa de acceso y beneficios."
+    ]
+   ],
+   "evidencia_favor": "Comparaciones controladas y seguimientos permiten distinguir cambios debidos al programa de mejoras espontáneas y detectar qué componente no se usa. Los datos administrativos consentidos pueden además reducir los errores de memoria.",
+   "limites": "Mezclar componentes impide saber cuál actúa. Los efectos pueden depender del empleo local y los autoinformes financieros son imprecisos. Los seguimientos breves impiden además saber si las mejoras perduran ante crisis.",
+   "caso": "El programa ficticio presume éxito porque los graduados pagan más; la mitad abandonó y quienes se fueron tenían las deudas mayores. Tampoco informó si quienes permanecieron tenían ingresos más estables desde el principio.",
+   "practica": "Redactar una crítica y un diseño mejorado con indicadores, comparación, manejo de abandonos y salvaguardas de datos. Indicar además qué resultado obligaría a modificar o cerrar el programa.",
+   "mito": "El éxito de quienes terminan demuestra que el programa funciona.",
+   "correccion": "Puede reflejar quién permaneció; hay que considerar a todos los que comenzaron.",
+   "autoevaluacion": [
+    [
+     "¿Qué controla la intención de tratar?",
+     "El sesgo de mirar solo a quienes completaron."
+    ],
+    [
+     "¿Qué daño puede tener un programa?",
+     "Vergüenza, carga de tiempo o falsas soluciones."
+    ],
+    [
+     "¿Qué considerar además del promedio?",
+     "Para quién funciona y quién queda fuera."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Decidir con dinero en contextos reales: síntesis",
+   "pregunta": "¿Cómo integrar mente, entorno y justicia en la conducta económica?",
+   "explicacion": "La síntesis une modelos de elección, heurísticos, referencia, cuentas mentales, tiempo, escasez, riesgo, influencia social, juego y fraude. Ante un problema se preguntan objetivos, información, restricciones, diseño del producto y consecuencias, antes de atribuir sesgos. La respuesta puede ser educar, simplificar, automatizar, acompañar o regular, con evaluación. La psicología aporta comprensión, pero no sustituye análisis financiero, jurídico ni decisiones políticas sobre ingresos y protección. La conclusión debe además declarar qué evidencia falta antes de generalizar.",
+   "contexto": "El diálogo entre psicología, economía y políticas públicas se ha intensificado, con entusiasmo y críticas sobre lo que las intervenciones conductuales logran. Este diálogo ha producido ensayos útiles y también expectativas que debieron moderarse.",
+   "conceptos": [
+    [
+     "Diagnóstico conductual",
+     "Análisis de barreras psicológicas y contextuales."
+    ],
+    [
+     "Protección del usuario",
+     "Normas y diseños que previenen abusos."
+    ],
+    [
+     "Autonomía",
+     "Respeto por metas y decisiones informadas."
+    ],
+    [
+     "Intervención estructural",
+     "Cambio de condiciones, no solo de individuos."
+    ]
+   ],
+   "evidencia_favor": "Combinar información oportuna, diseño sencillo y protección cubre distintos obstáculos y es coherente con la investigación disponible. Escuchar a los afectados permite además detectar barreras que los datos no muestran.",
+   "limites": "Las combinaciones se han probado menos que sus piezas. Los resultados de laboratorio y países de altos ingresos pueden no transferirse. Algunas intervenciones benefician a unos y cargan costes sobre otros grupos.",
+   "caso": "Una cooperativa ficticia ayuda a socios con cosechas estacionales ajustando fechas de pago al ingreso y ofreciendo asesoría, además de talleres. Evalúan además cuántos socios evitan renovar préstamos durante la siguiente temporada.",
+   "practica": "Presentar un diagnóstico de un problema ficticio con al menos tres niveles de causa, una intervención por nivel y su forma de evaluación. Indicar además quién podría resultar perjudicado por cada intervención propuesta.",
+   "mito": "Corregir sesgos individuales solucionará los problemas económicos sociales.",
+   "correccion": "Muchos obstáculos son de ingresos, mercado e instituciones y exigen cambios estructurales.",
+   "autoevaluacion": [
+    [
+     "¿Qué preguntar antes de hablar de sesgo?",
+     "Metas, restricciones, información y diseño."
+    ],
+    [
+     "¿Cuándo regular?",
+     "Cuando productos o asimetrías causan daño que la educación no resuelve."
+    ],
+    [
+     "¿Qué papel tiene la psicología?",
+     "Explicar y evaluar conducta en colaboración con otras disciplinas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  }
+ ]
+}

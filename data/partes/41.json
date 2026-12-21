@@ -1,0 +1,1031 @@
+{
+ "parte": 41,
+ "nombre": "Deporte y rendimiento",
+ "objetivo": "Analizar motivación, activación, atención, equipo y recuperación en contextos de rendimiento, y diseñar apoyos con evidencia que protejan la salud de quienes participan.",
+ "de_que_trata": [
+  "La psicología del deporte estudia cómo pensamientos, emociones, relaciones y entornos influyen en la práctica, el aprendizaje y el rendimiento, y cómo el deporte repercute a su vez en el bienestar. La parte parte por su historia y roles profesionales, y aplica principios de motivación, establecimiento de metas y práctica deliberada. Se evita presentar el talento o la mentalidad como explicaciones únicas de resultados que tienen muchas causas.",
+  "Un segundo bloque aborda la competencia: activación y ansiedad, atención, bloqueo bajo presión, flow, confianza, imaginería y autohabla. Cada técnica se presenta con su evidencia real, que a menudo es moderada, basada en muestras pequeñas o afectada por sesgo de publicación. Se comparan modelos clásicos, como la U invertida, con propuestas que reconocen diferencias individuales y el papel de la interpretación que cada deportista hace de su propia activación.",
+  "El bloque final se ocupa de equipos, liderazgo y clima, y de la salud: recuperación, sueño, sobreentrenamiento, agotamiento, lesiones, conmociones, abuso y retiro. Las mismas herramientas sirven en música, artes escénicas y profesiones de alta exigencia, con adaptaciones. En Chile se considera la Ley del Deporte y la normativa que exige protocolos contra el abuso, el acoso y el maltrato en la actividad deportiva."
+ ],
+ "por_que_aqui": "Requiere aprendizaje, atención, emoción y motivación, psicología social e intervención cognitivo-conductual. Prepara la psicología positiva, el análisis de equipos y las intervenciones de salud basadas en actividad física. Permite además aplicar la evaluación de casos individuales a metas de desempeño.",
+ "antes_de_empezar": "Repasa refuerzo, autoeficacia, atención selectiva, dinámica de grupos y diseños de caso único. El material no sustituye atención médica ante golpes, lesiones, trastornos alimentarios o malestar intenso. Piensa también en una actividad exigente que conozcas y en sus riesgos. Anótalos.",
+ "debate_central": "Se discute cuánto aporta el entrenamiento psicológico al rendimiento y por qué mecanismos. Hay apoyo para metas, imaginería o autohabla, pero muchos estudios son pequeños, con participantes no élite y medidas de laboratorio. También se debate el peso de la práctica deliberada frente a diferencias individuales, y si la búsqueda del resultado puede llegar a oponerse al cuidado de la salud de las personas deportistas.",
+ "errores_frecuentes": [
+  "Suponer que toda ansiedad perjudica el rendimiento y debe eliminarse.",
+  "Atribuir una derrota a falta de actitud sin analizar carga, oponente o condiciones.",
+  "Creer que el descanso es pérdida de entrenamiento.",
+  "Permitir que un deportista con sospecha de conmoción siga compitiendo.",
+  "Fijar solo metas de resultado, que no dependen del todo de quien compite."
+ ],
+ "glosario": [
+  {
+   "termino": "Práctica deliberada",
+   "tecnica": "Actividad estructurada, exigente y orientada a corregir aspectos específicos con retroalimentación.",
+   "simple": "Entrenar a propósito lo que todavía cuesta."
+  },
+  {
+   "termino": "Activación",
+   "tecnica": "Grado de movilización fisiológica y psicológica del organismo.",
+   "simple": "Cuán encendido está alguien."
+  },
+  {
+   "termino": "Ansiedad competitiva",
+   "tecnica": "Respuesta de preocupación y activación ante una competición evaluada como amenazante.",
+   "simple": "Nervios por competir."
+  },
+  {
+   "termino": "Bloqueo bajo presión",
+   "tecnica": "Rendimiento claramente inferior al habitual cuando aumenta la importancia percibida.",
+   "simple": "Fallar lo que normalmente sale, justo cuando importa."
+  },
+  {
+   "termino": "Flow",
+   "tecnica": "Estado de absorción con equilibrio percibido entre desafío y habilidad, metas claras y retroalimentación.",
+   "simple": "Estar tan metido que todo fluye."
+  },
+  {
+   "termino": "Imaginería",
+   "tecnica": "Recreación o creación mental de experiencias sensoriales y motoras.",
+   "simple": "Ensayar en la mente."
+  },
+  {
+   "termino": "Cohesión",
+   "tecnica": "Proceso dinámico por el que un grupo se mantiene unido en torno a metas y vínculos.",
+   "simple": "Lo que hace que un equipo sea equipo."
+  },
+  {
+   "termino": "Clima motivacional",
+   "tecnica": "Criterios de éxito y trato que predominan en un entorno de entrenamiento.",
+   "simple": "Lo que ese lugar premia: mejorar o ganar a otros."
+  },
+  {
+   "termino": "Sobreentrenamiento",
+   "tecnica": "Disminución prolongada del rendimiento por desequilibrio entre carga y recuperación, tras excluir otras causas.",
+   "simple": "Entrenar tanto sin recuperarse que se rinde peor por mucho tiempo."
+  },
+  {
+   "termino": "Burnout deportivo",
+   "tecnica": "Síndrome de agotamiento, menor sensación de logro y devaluación del deporte.",
+   "simple": "Quedar quemado y sin ganas de algo que antes importaba."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Plan de habilidades psicológicas con medición",
+  "proposito": "Analizar la demanda de una disciplina y diseñar con un deportista ficticio un apoyo acotado, seguro y evaluable.",
+  "pasos": [
+   "Describe las demandas de la disciplina y la situación concreta que se quiere mejorar.",
+   "Recoge la perspectiva del deportista, cuerpo técnico y carga de entrenamiento, con consentimiento.",
+   "Define una meta de proceso, una de desempeño y su relación con el resultado.",
+   "Elige una o dos habilidades psicológicas y justifica su evidencia y límites.",
+   "Diseña la práctica integrada al entrenamiento y una línea base con registro repetido.",
+   "Establece criterios de revisión, confidencialidad y derivación."
+  ],
+  "entregable": "Plan de dos páginas con análisis de demandas, metas, técnicas, registro, acuerdos de confidencialidad y señales de alarma."
+ },
+ "caso": {
+  "titulo": "El penal que no sale en el estadio",
+  "situacion": "FICTICIO. Josefa, hockista de 19 años, ejecuta con precisión en entrenamiento y falla en partidos decisivos. El cuerpo técnico le repite que piense en no fallar y la hace lanzar cientos de veces tras la práctica. Ella duerme poco por estudios, siente dolor en la muñeca que no ha contado y teme perder la titularidad. Antes de cada tiro revisa conscientemente la posición de sus manos. El próximo campeonato define además su continuidad en la selección juvenil. Además, evita comentar sus dudas.",
+  "analisis": "Pueden combinarse presión evaluativa, control consciente excesivo de una habilidad automatizada, fatiga y dolor. Aumentar repeticiones puede agravar la lesión y no reproduce la presión. Se deriva la muñeca a evaluación médica, se ajusta carga, se acuerda una rutina previa con foco externo y se entrena con presión graduada. Se cambia la instrucción negativa por una meta de proceso y se revisan resultados sin prometer ausencia de fallos. El plan se acuerda con Josefa y explica quién accederá a cada dato.",
+  "contracaso": "Si Josefa fallara igual en entrenamiento y en partidos, el problema apuntaría más a técnica o aprendizaje que a la presión, y la intervención principal correspondería al entrenamiento motor. Aun así, el dolor de muñeca requeriría evaluación médica antes de aumentar cualquier repetición. Se revisaría la decisión con ella. Quedaría registrada."
+ },
+ "fuentes": [
+  {
+   "autor": "Triplett, Norman",
+   "anio": 1898,
+   "titulo": "The dynamogenic factors in pacemaking and competition",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Csikszentmihalyi, Mihaly",
+   "anio": 1990,
+   "titulo": "Flow: The Psychology of Optimal Experience",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Ericsson, K. Anders, Krampe, Ralf T. y Tesch-Römer, Clemens",
+   "anio": 1993,
+   "titulo": "The role of deliberate practice in the acquisition of expert performance",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Meeusen, Romain et al.",
+   "anio": 2013,
+   "titulo": "Prevention, diagnosis, and treatment of the overtraining syndrome: Joint consensus statement",
+   "tipo": "guía"
+  },
+  {
+   "autor": "Macnamara, Brooke N., Hambrick, David Z. y Oswald, Frederick L.",
+   "anio": 2014,
+   "titulo": "Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis",
+   "tipo": "metaanálisis"
+  },
+  {
+   "autor": "Reardon, Claudia L. et al.",
+   "anio": 2019,
+   "titulo": "Mental health in elite athletes: International Olympic Committee consensus statement",
+   "tipo": "guía"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Origen y roles de la psicología del deporte",
+   "pregunta": "¿Qué hace un psicólogo en un contexto deportivo y para quién trabaja?",
+   "explicacion": "Se revisan el estudio de Triplett sobre presencia de otros y ciclismo, a menudo citado como primer experimento social, el trabajo pionero de Coleman Griffith y la consolidación internacional desde los años sesenta. Se distinguen investigación, docencia, entrenamiento de habilidades y atención clínica. El cliente puede ser deportista, equipo u organización, con intereses no siempre coincidentes. Se establecen competencia, confidencialidad, consentimiento de menores y límites entre optimizar rendimiento y tratar problemas de salud mental.",
+   "contexto": "Griffith dirigió en los años veinte un laboratorio de investigación atlética en la Universidad de Illinois y es considerado pionero del campo. Desde entonces la profesión ha desarrollado sociedades y formación especializada.",
+   "conceptos": [
+    [
+     "Entrenamiento mental",
+     "Práctica sistemática de habilidades psicológicas."
+    ],
+    [
+     "Cliente múltiple",
+     "Situación con varios destinatarios e intereses."
+    ],
+    [
+     "Competencia profesional",
+     "Límite de lo que se está preparado para hacer."
+    ],
+    [
+     "Facilitación social",
+     "Cambio del desempeño por la presencia de otros."
+    ]
+   ],
+   "evidencia_favor": "La facilitación social, revisada por Zajonc, tiende a mejorar tareas dominadas y perjudicar tareas complejas, mostrando influencia contextual en el desempeño. Comprender el contexto social ayuda además a diseñar entrenamientos más pertinentes.",
+   "limites": "El estudio de Triplett admite reanálisis con efectos débiles. La acreditación de quienes ofrecen preparación mental varía y abundan figuras sin formación. Conviene verificar siempre credenciales y supervisión antes de contratar un servicio.",
+   "caso": "FICTICIO. Un presidente de club pide al psicólogo informar quién está «débil de la cabeza». Él explica los acuerdos de confidencialidad y propone informes consentidos y pertinentes. Aclara además que no usará datos sin consentimiento.",
+   "practica": "Redacta un acuerdo inicial para un equipo juvenil ficticio. Entrega objetivos, quién accede a qué información y cuándo se rompe la confidencialidad. Añade además cómo se explicará el acuerdo a las familias.",
+   "mito": "El psicólogo del deporte solo motiva antes de los partidos.",
+   "correccion": "Su trabajo incluye evaluación, habilidades, clima, salud y coordinación a lo largo del proceso.",
+   "autoevaluacion": [
+    [
+     "¿Quién puede ser el cliente?",
+     "Deportistas, equipos u organizaciones, por lo que deben aclararse las lealtades."
+    ],
+    [
+     "¿Cuándo derivar a atención clínica?",
+     "Cuando el problema excede el rendimiento o la competencia del profesional."
+    ],
+    [
+     "¿Qué predice la facilitación social?",
+     "Que la presencia de otros ayuda más en lo dominado que en lo nuevo o complejo."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Motivación autodeterminada y disfrute",
+   "pregunta": "¿Por qué las personas empiezan, persisten o abandonan un deporte?",
+   "explicacion": "La teoría de la autodeterminación de Deci y Ryan diferencia motivación intrínseca, regulaciones extrínsecas más o menos interiorizadas y amotivación, y propone necesidades de autonomía, competencia y relación. Se analiza cómo entrenadores que explican razones, ofrecen opciones y reconocen perspectivas apoyan esas necesidades, frente a estilos controladores con amenazas o afecto condicionado. Se estudia el abandono juvenil, el papel del disfrute y el efecto de recompensas, que depende de cómo se perciben.",
+   "contexto": "Los experimentos sobre recompensas y motivación intrínseca de los años setenta dieron origen a una teoría ampliada después a múltiples ámbitos. Hoy es un marco muy utilizado en educación, salud, trabajo y deporte.",
+   "conceptos": [
+    [
+     "Motivación intrínseca",
+     "Actuar por el interés propio de la actividad."
+    ],
+    [
+     "Regulación identificada",
+     "Actuar porque se valora el beneficio."
+    ],
+    [
+     "Apoyo a la autonomía",
+     "Estilo que explica, escucha y ofrece elección."
+    ],
+    [
+     "Necesidad de competencia",
+     "Sentirse capaz de progresar."
+    ]
+   ],
+   "evidencia_favor": "El apoyo a la autonomía se asocia con mayor persistencia, bienestar y formas más autónomas de motivación en deporte y actividad física. Estos hallazgos aparecen además en distintos niveles competitivos y edades.",
+   "limites": "Buena parte es correlacional y basada en autoinforme. Las motivaciones extrínsecas no son siempre dañinas y conviven con las intrínsecas. Faltan intervenciones largas con medidas objetivas de permanencia en la práctica.",
+   "caso": "FICTICIO. Matías quiere dejar la natación a los trece años. Su entrenadora escucha, ajusta metas con él y permite elegir parte de las series, sin forzar la continuidad. Acuerdan volver a conversar dentro de un mes.",
+   "practica": "Reescribe instrucciones controladoras de un entrenador ficticio en versiones que apoyen la autonomía. Entrega los pares y la necesidad que atienden. Indica además cómo recogerías la opinión del equipo afectado.",
+   "mito": "Los premios destruyen siempre la motivación.",
+   "correccion": "Su efecto depende de si se viven como control o como información sobre la competencia.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son las tres necesidades?",
+     "Autonomía, competencia y relación."
+    ],
+    [
+     "¿Es mala toda motivación extrínseca?",
+     "No; cuando se interioriza puede sostener conductas de forma saludable."
+    ],
+    [
+     "¿Qué es un estilo controlador?",
+     "Uno que presiona con culpa, amenazas o afecto condicionado al resultado."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Metas de logro y clima de entrenamiento",
+   "pregunta": "¿Cómo influye la forma de definir el éxito?",
+   "explicacion": "La teoría de metas de logro, asociada a Nicholls, Duda y Ames, distingue orientación a la tarea, centrada en aprender y mejorar, y al ego, centrada en superar a otros. El clima creado por entrenadores y familias puede enfatizar esfuerzo y progreso o comparación y castigo del error. Se analizan sus asociaciones con disfrute, ansiedad y conductas antideportivas. Ambas orientaciones pueden coexistir en una persona y la competencia no es en sí misma perjudicial.",
+   "contexto": "El modelo surgió de la psicología educacional de los años ochenta y se trasladó pronto al deporte infantil y juvenil. Desde entonces orienta programas de formación de entrenadores en distintos países.",
+   "conceptos": [
+    [
+     "Orientación a la tarea",
+     "Éxito entendido como mejora y dominio."
+    ],
+    [
+     "Orientación al ego",
+     "Éxito entendido como superioridad sobre otros."
+    ],
+    [
+     "Clima de maestría",
+     "Entorno que valora aprendizaje y esfuerzo."
+    ],
+    [
+     "Criterio de éxito",
+     "Referencia usada para juzgar el desempeño."
+    ]
+   ],
+   "evidencia_favor": "Los climas de maestría se asocian con más disfrute y persistencia y menos ansiedad, con algunas intervenciones que muestran cambios favorables. El énfasis en la mejora propia se asocia además con mayor esfuerzo sostenido.",
+   "limites": "Muchos estudios son transversales y las intervenciones heterogéneas. La orientación al ego no es necesariamente nociva si se combina con orientación a la tarea. Los efectos sobre el rendimiento competitivo se han estudiado mucho menos.",
+   "caso": "FICTICIO. En una escuela de fútbol solo juegan quienes aseguran victorias. La coordinadora establece minutos para todos y devuelve avances individuales además del marcador. También explica el cambio a familias y jugadores.",
+   "practica": "Observa un guion inventado de entrenamiento y codifica mensajes de maestría o comparación. Entrega el recuento y tres cambios concretos. Indica además cómo comprobarías que el clima efectivamente cambió.",
+   "mito": "Valorar el progreso significa que no importa ganar.",
+   "correccion": "Se puede competir con ambición usando criterios de mejora que la persona controla.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue las dos orientaciones?",
+     "Si la referencia del éxito es el propio progreso o los demás."
+    ],
+    [
+     "¿Quién crea el clima?",
+     "Entrenadores, pares, familias y reglas de la organización."
+    ],
+    [
+     "¿Pueden coexistir?",
+     "Sí; una persona puede ser alta en ambas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Establecimiento de metas eficaces",
+   "pregunta": "¿Qué metas ayudan a rendir y cuáles estorban?",
+   "explicacion": "La teoría de Locke y Latham sostiene que metas específicas y desafiantes, con compromiso y retroalimentación, superan a consignas vagas como «haz lo mejor». En deporte se distinguen metas de resultado, desempeño y proceso, y su combinación en plazos. Se consideran habilidad actual, complejidad de la tarea, metas de aprendizaje cuando algo es nuevo, y riesgos de metas rígidas que empujan a entrenar lesionado o a conductas de control de peso. Las revisiones deportivas muestran efectos positivos más variables.",
+   "contexto": "La teoría se desarrolló sobre todo en entornos laborales y de laboratorio antes de aplicarse sistemáticamente al deporte en los años ochenta. Desde entonces es una de las técnicas más usadas por entrenadores y psicólogos.",
+   "conceptos": [
+    [
+     "Meta de resultado",
+     "Referida a ganar o a una posición."
+    ],
+    [
+     "Meta de desempeño",
+     "Referida a una marca o estándar propio."
+    ],
+    [
+     "Meta de proceso",
+     "Referida a conductas o técnica durante la acción."
+    ],
+    [
+     "Compromiso",
+     "Aceptación efectiva de la meta."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis en actividad física y deporte, como el de Kyllo y Landers, encuentran que fijar metas mejora el rendimiento en promedio. Combinar plazos cortos y largos con retroalimentación parece además favorecer la constancia.",
+   "limites": "Los efectos dependen del diseño del estudio y de la experiencia. Las metas excesivas o impuestas pueden aumentar ansiedad y conductas de riesgo. Conviene revisar periódicamente que sigan siendo pertinentes para cada persona.",
+   "caso": "FICTICIO. Renata quiere subir al podio. Con su equipo lo acompaña de una marca realista y de una señal técnica que puede ejecutar en cada carrera. Revisan juntas los avances al cabo de cada mes.",
+   "practica": "Convierte un deseo ficticio en metas de resultado, desempeño y proceso con plazos. Entrega cómo se revisarán y qué condición obligaría a ajustarlas. Añade además quién dará retroalimentación y con qué frecuencia.",
+   "mito": "Cuanto más imposible la meta, mayor el rendimiento.",
+   "correccion": "La dificultad ayuda mientras haya capacidad y compromiso; una meta irreal puede desmotivar o dañar.",
+   "autoevaluacion": [
+    [
+     "¿Qué tipo de meta controla más el deportista?",
+     "La de proceso, porque depende principalmente de sus acciones."
+    ],
+    [
+     "¿Por qué metas de aprendizaje en tareas nuevas?",
+     "Exigir un resultado temprano distrae de descubrir estrategias."
+    ],
+    [
+     "¿Qué añade la retroalimentación?",
+     "Permite ajustar el esfuerzo según la distancia a la meta."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Práctica deliberada, talento y aprendizaje motor",
+   "pregunta": "¿Cuánto explica la práctica el nivel experto?",
+   "explicacion": "Ericsson y colaboradores propusieron que la práctica deliberada es central en la pericia. El metaanálisis de Macnamara, Hambrick y Oswald mostró que explica una parte relevante pero limitada de las diferencias, menor en niveles de élite según análisis en deporte. Se integran genética, maduración, edad relativa, oportunidades y diversificación temprana. En aprendizaje motor se revisan práctica variable, interferencia contextual, retroalimentación y la distinción entre rendimiento durante la sesión y aprendizaje retenido.",
+   "contexto": "La popularización de la «regla de las diez mil horas» simplificó un estudio con músicos que no establecía una cifra universal. El debate sobre sus implicaciones para la formación juvenil continúa abierto.",
+   "conceptos": [
+    [
+     "Práctica deliberada",
+     "Entrenamiento orientado a superar limitaciones específicas."
+    ],
+    [
+     "Efecto de edad relativa",
+     "Ventaja de quienes nacen temprano en el año de selección."
+    ],
+    [
+     "Interferencia contextual",
+     "Alternar tareas que dificulta la práctica y puede favorecer retención."
+    ],
+    [
+     "Retención",
+     "Desempeño tras un intervalo, indicador de aprendizaje."
+    ]
+   ],
+   "evidencia_favor": "La acumulación de práctica estructurada se asocia con mayor nivel, y el efecto de edad relativa se observa en muchos deportes juveniles. La retroalimentación experta permite además corregir errores que la repetición consolidaría.",
+   "limites": "Las horas se recuerdan con error y confunden causa con selección. La interferencia contextual funciona menos fuera del laboratorio y con principiantes. Los datos de élite son escasos y difíciles de comparar entre disciplinas.",
+   "caso": "FICTICIO. Un club descarta a niñas pequeñas para su edad. La nueva coordinadora revisa fechas de nacimiento y aplaza la selección definitiva. También ofrece acompañamiento a las excluidas anteriormente. Luego revisan juntos si las fechas influyeron.",
+   "practica": "Diseña una sesión con práctica variable y una prueba de retención para una habilidad inventada. Entrega cómo distinguirás rendimiento momentáneo y aprendizaje. Indica además qué variables mantendrás constantes para comparar ambas medidas.",
+   "mito": "Diez mil horas convierten a cualquiera en experto.",
+   "correccion": "No hay umbral universal y las diferencias individuales y oportunidades también importan.",
+   "autoevaluacion": [
+    [
+     "¿Qué halló el metaanálisis de 2014?",
+     "Que la práctica deliberada importa pero deja mucha variabilidad sin explicar."
+    ],
+    [
+     "¿Qué es el efecto de edad relativa?",
+     "La sobrerrepresentación de nacidos al inicio del periodo de selección."
+    ],
+    [
+     "¿Por qué medir retención?",
+     "El desempeño en la sesión puede no reflejar aprendizaje duradero."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Activación y rendimiento: más allá de la U invertida",
+   "pregunta": "¿Existe un nivel ideal de activación?",
+   "explicacion": "La llamada ley de Yerkes y Dodson, basada en discriminación en ratones, se generalizó como U invertida. Para el deporte resulta imprecisa: la activación tiene componentes distintos y el óptimo varía por persona y tarea. Se revisan la zona individualizada de funcionamiento óptimo de Hanin, el modelo de catástrofe de Hardy y la teoría de inversión de Apter sobre cómo se interpreta la activación. Las técnicas de regulación permiten activar o calmar según la necesidad identificada.",
+   "contexto": "El trabajo de 1908 estudió aprendizaje con descargas y su extrapolación al rendimiento humano ocurrió décadas después. La versión popular conserva el nombre aunque la interpretación original fue distinta.",
+   "conceptos": [
+    [
+     "U invertida",
+     "Hipótesis de mejor rendimiento con activación intermedia."
+    ],
+    [
+     "Zona óptima individual",
+     "Rango de estados asociado al mejor desempeño de cada persona."
+    ],
+    [
+     "Modelo de catástrofe",
+     "Propuesta de caída brusca cuando coinciden preocupación y alta activación."
+    ],
+    [
+     "Regulación",
+     "Ajuste deliberado del nivel de activación."
+    ]
+   ],
+   "evidencia_favor": "Las diferencias individuales en el estado asociado al mejor rendimiento apoyan evaluar a cada deportista en lugar de imponer un nivel común. El registro repetido permite además conocer qué estados favorecen a cada cual.",
+   "limites": "La U invertida es difícil de falsar y descriptiva. Los modelos alternativos tienen apoyo parcial y mediciones complejas. La medición retrospectiva puede además contaminarse con el resultado obtenido.",
+   "caso": "FICTICIO. A Bruno lo «encienden» con gritos antes de tirar al arco. Su registro muestra mejores resultados con calma, así que acuerdan una rutina distinta a la del equipo. Revisan el acuerdo tras varias competiciones.",
+   "practica": "Con un registro inventado de diez competiciones, identifica el patrón de activación asociado a buenos desempeños. Entrega la hipótesis y por qué no prueba causalidad.",
+   "mito": "Todos rinden mejor con una activación media.",
+   "correccion": "El nivel útil depende de la persona, la tarea y el significado que atribuye a lo que siente.",
+   "autoevaluacion": [
+    [
+     "¿De dónde viene la U invertida?",
+     "De una extrapolación de experimentos de aprendizaje en animales."
+    ],
+    [
+     "¿Qué propone Hanin?",
+     "Que cada deportista tiene su propio rango emocional asociado al rendimiento."
+    ],
+    [
+     "¿Puede ser útil activarse más?",
+     "Sí, en algunas personas y tareas, por lo que no siempre se busca relajar."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Ansiedad competitiva y su interpretación",
+   "pregunta": "¿Cuándo los nervios ayudan y cuándo perjudican?",
+   "explicacion": "Se diferencian ansiedad rasgo y estado, componentes cognitivo y somático, según la teoría multidimensional de Martens y colaboradores, y la dirección facilitadora o debilitadora propuesta por Jones. El enfoque de desafío y amenaza relaciona demandas percibidas con recursos. Se revisan fuentes como evaluación, importancia e incertidumbre, y estrategias de reinterpretación, respiración pausada, rutinas y exposición gradual a presión. La ansiedad intensa, persistente o que afecta la vida diaria requiere evaluación clínica especializada.",
+   "contexto": "Desde los años setenta se desarrollaron instrumentos específicos de ansiedad deportiva al constatar que las escalas generales predecían poco. Hoy se estudia además cómo la persona interpreta esas señales corporales.",
+   "conceptos": [
+    [
+     "Ansiedad estado",
+     "Respuesta momentánea ante una situación."
+    ],
+    [
+     "Ansiedad rasgo",
+     "Tendencia estable a percibir amenaza."
+    ],
+    [
+     "Desafío",
+     "Evaluación de recursos suficientes ante una demanda."
+    ],
+    [
+     "Dirección",
+     "Interpretación de los síntomas como ayuda o estorbo."
+    ]
+   ],
+   "evidencia_favor": "La preocupación cognitiva suele relacionarse negativamente con el desempeño y reinterpretar la activación puede mejorar la experiencia y a veces el rendimiento. La confianza y el sentido de control se asocian con interpretaciones más favorables.",
+   "limites": "Las asociaciones ansiedad-rendimiento son pequeñas en promedio. Las predicciones de la teoría multidimensional han recibido apoyo irregular. Las medidas fisiológicas y el autoinforme no siempre coinciden entre sí.",
+   "caso": "FICTICIO. Antonia interpreta su pulso rápido como señal de que fallará. Practica leerlo como preparación y centra su rutina en la primera acción. Registra después cómo resultó la experiencia. Revisan la experiencia después de competir.",
+   "practica": "Construye un registro de situación, señales, interpretación y conducta para un personaje. Entrega dos reinterpretaciones creíbles y cómo evaluarlas. Indica además cuándo una señal requeriría derivación profesional.",
+   "mito": "Los campeones no sienten nervios.",
+   "correccion": "Muchos experimentan activación intensa; lo relevante es cómo la interpretan y manejan.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia rasgo y estado?",
+     "El rasgo es una tendencia estable; el estado ocurre en un momento concreto."
+    ],
+    [
+     "¿Qué caracteriza el estado de desafío?",
+     "Percibir que los recursos alcanzan para las demandas."
+    ],
+    [
+     "¿Cuándo derivar?",
+     "Si la ansiedad es incapacitante o se extiende fuera del deporte."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Atención, foco externo y rutinas previas",
+   "pregunta": "¿Dónde conviene poner la atención al ejecutar?",
+   "explicacion": "El modelo de Nideffer clasifica focos según amplitud y dirección. Las investigaciones de Wulf comparan atención en movimientos propios con atención en sus efectos externos, y la mirada quieta de Vickers estudia la fijación previa en tareas de precisión. Las rutinas organizan conductas y señales antes de ejecutar y ayudan a recuperar el foco tras un error. Se examina cómo varían las demandas entre deportes y experiencia, y las dudas recientes sobre la magnitud de algunos efectos.",
+   "contexto": "El estudio experimental del foco atencional en habilidades motoras creció desde finales de los años noventa. Hoy sigue siendo un área muy activa y también debatida.",
+   "conceptos": [
+    [
+     "Foco externo",
+     "Atención al efecto de la acción en el ambiente."
+    ],
+    [
+     "Foco interno",
+     "Atención a partes y movimientos del cuerpo."
+    ],
+    [
+     "Rutina previa",
+     "Secuencia consistente antes de ejecutar."
+    ],
+    [
+     "Palabra clave",
+     "Señal breve que dirige la atención."
+    ]
+   ],
+   "evidencia_favor": "Numerosos experimentos informan ventajas del foco externo, y las rutinas previas se asocian con desempeño más estable en tareas autorregidas. Las rutinas entrenadas ofrecen además una señal para recuperarse tras los errores.",
+   "limites": "Análisis que corrigen sesgo de publicación sugieren efectos menores de lo reportado. La mirada quieta podría ser en parte consecuencia de la habilidad. La experiencia del deportista puede modificar qué tipo de foco le conviene.",
+   "caso": "FICTICIO. Tras fallar un saque, Ignacio repasa el error durante varios puntos. Acuerda una respiración, mirar la zona objetivo y decir una palabra antes de continuar. Ensayan la rutina primero en los entrenamientos.",
+   "practica": "Diseña una rutina de menos de quince segundos para una acción inventada. Entrega pasos, función de cada uno y cómo la probarás en entrenamiento. Indica además qué medida usarás para compararla con su hábito.",
+   "mito": "Concentrarse es pensar intensamente en cada movimiento.",
+   "correccion": "En habilidades dominadas, vigilar cada gesto puede interferir; conviene una señal simple orientada a la tarea.",
+   "autoevaluacion": [
+    [
+     "¿Qué es foco externo?",
+     "Atender al efecto de la acción, como la trayectoria o el objetivo."
+    ],
+    [
+     "¿Para qué sirve una rutina?",
+     "Ordena la preparación y ayuda a volver al presente."
+    ],
+    [
+     "¿Por qué cautela con la magnitud del efecto?",
+     "La literatura muestra señales de sesgo de publicación y muestras pequeñas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Bloqueo bajo presión",
+   "pregunta": "¿Por qué falla lo que estaba automatizado cuando más importa?",
+   "explicacion": "Se comparan las teorías de distracción, según la cual la preocupación consume recursos, y de monitoreo explícito, según la cual la atención consciente desorganiza habilidades proceduralizadas, investigada por Beilock y Carr y por la hipótesis de reinversión de Masters. Ambas pueden aplicar a distintas tareas. Se revisan presión por audiencia, incentivos y amenaza de estereotipo, así como aprendizaje implícito, entrenamiento con presión y aceptación de sensaciones. Se distingue un fallo puntual de una pérdida persistente de habilidad.",
+   "contexto": "Baumeister definió en los años ochenta el rendimiento paradójico bajo presión y abrió una línea experimental sobre sus causas. La investigación posterior estudió deportes de precisión y situaciones de laboratorio.",
+   "conceptos": [
+    [
+     "Monitoreo explícito",
+     "Control consciente paso a paso de una habilidad automática."
+    ],
+    [
+     "Distracción",
+     "Desvío de recursos hacia preocupaciones."
+    ],
+    [
+     "Reinversión",
+     "Tendencia a usar reglas explícitas bajo presión."
+    ],
+    [
+     "Entrenamiento con presión",
+     "Práctica con consecuencias y evaluación graduadas."
+    ]
+   ],
+   "evidencia_favor": "Experimentos muestran patrones compatibles con ambas teorías y el entrenamiento en condiciones de presión moderada tiende a proteger el desempeño. Las habilidades aprendidas con pocas reglas explícitas parecen además resistir mejor.",
+   "limites": "La presión de laboratorio es leve frente a una final. La amenaza de estereotipo ha mostrado efectos menores y problemas de replicación en algunos dominios.",
+   "caso": "FICTICIO. Francisca falla tiros libres cuando se anuncia que definen el partido. Entrena con público, marcador simulado y una señal externa única. Revisan después cómo respondió en cada ensayo. Después anotan qué ocurrió en cada intento.",
+   "practica": "Diseña tres niveles de presión seguros para un entrenamiento ficticio. Entrega condiciones, indicadores y criterio para no avanzar. Indica además cómo se detendrá la práctica ante malestar.",
+   "mito": "Quien se bloquea carece de carácter.",
+   "correccion": "Es un fenómeno atencional y situacional que puede afectar a expertos muy competentes.",
+   "autoevaluacion": [
+    [
+     "¿Qué propone el monitoreo explícito?",
+     "Que vigilar conscientemente los pasos interrumpe la ejecución automatizada."
+    ],
+    [
+     "¿Cuándo pesa más la distracción?",
+     "En tareas que dependen mucho de la memoria de trabajo."
+    ],
+    [
+     "¿Por qué graduar la presión?",
+     "Para adaptar sin generar miedo ni daño."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Flow y experiencias de ejecución óptima",
+   "pregunta": "¿Puede provocarse el estado de absorción plena?",
+   "explicacion": "Csikszentmihalyi describió el flow como concentración intensa, fusión de acción y conciencia, sensación de control, alteración del tiempo y disfrute, favorecidos por metas claras, retroalimentación inmediata y equilibrio entre desafío y habilidad. Se revisan las dificultades de medirlo mediante cuestionarios retrospectivos o muestreo de experiencias, su diferencia con el rendimiento máximo y la propuesta de estados «clutch» más esforzados. Las condiciones pueden favorecerse, pero no existe una técnica que lo garantice.",
+   "contexto": "El concepto surgió en los años setenta del estudio de personas absorbidas en actividades como ajedrez, escalada o pintura. Desde entonces se ha estudiado en trabajo, educación, arte y deporte.",
+   "conceptos": [
+    [
+     "Flow",
+     "Absorción gratificante en una actividad exigente."
+    ],
+    [
+     "Equilibrio desafío-habilidad",
+     "Exigencia percibida acorde a las capacidades."
+    ],
+    [
+     "Muestreo de experiencias",
+     "Registro en momentos repartidos de la vida diaria."
+    ],
+    [
+     "Autotélico",
+     "Que se disfruta por sí mismo."
+    ]
+   ],
+   "evidencia_favor": "El equilibrio entre desafío y habilidad, las metas claras y la confianza se asocian con informes de flow en deportistas. Los entrevistados describen además que ocurre con preparación y confianza previas.",
+   "limites": "La definición mezcla condiciones y experiencia, el autoinforme es retrospectivo y no está claro que el flow cause mejor rendimiento. La investigación experimental sobre cómo inducirlo sigue siendo bastante limitada.",
+   "caso": "FICTICIO. Una corredora intenta «entrar en flow» y se frustra al vigilarse. Vuelve a centrarse en ritmo y terreno sin exigir un estado particular. El entrenador valora el proceso y no el estado.",
+   "practica": "Analiza tres sesiones inventadas según claridad de meta, desafío y retroalimentación. Entrega un ajuste por sesión y cómo registrar la experiencia. Indica además qué señal mostraría que el desafío es excesivo.",
+   "mito": "Con la técnica correcta se entra en flow cuando uno quiera.",
+   "correccion": "Se pueden favorecer condiciones, pero el estado no se controla directamente.",
+   "autoevaluacion": [
+    [
+     "¿Qué condiciones lo favorecen?",
+     "Metas claras, retroalimentación y un desafío ajustado a la habilidad."
+    ],
+    [
+     "¿Es lo mismo que rendimiento máximo?",
+     "No; pueden coincidir o no."
+    ],
+    [
+     "¿Qué limita su medición?",
+     "Se suele recordar después, con sesgo por el resultado."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Confianza, autoeficacia y autohabla",
+   "pregunta": "¿Cómo influye lo que un deportista cree y se dice?",
+   "explicacion": "La autoeficacia de Bandura se nutre de experiencias de dominio, observación de modelos, persuasión y estados fisiológicos. La confianza deportiva influye en elección, esfuerzo y persistencia, con relaciones recíprocas con el desempeño. La autohabla puede ser instruccional o motivacional; el metaanálisis de Hatzigeorgiadis y colaboradores encontró beneficios, especialmente con entrenamiento previo. Se distinguen afirmaciones creíbles de consignas vacías y se cuestiona la supresión forzada de pensamientos, que puede aumentar su presencia.",
+   "contexto": "La investigación sobre autohabla creció desde los años noventa, integrando técnicas cognitivas originadas en psicoterapia. Hoy suele integrarse con rutinas de ejecución y manejo de la atención.",
+   "conceptos": [
+    [
+     "Experiencia de dominio",
+     "Logro propio que fortalece la eficacia."
+    ],
+    [
+     "Autohabla instruccional",
+     "Frases que guían técnica o foco."
+    ],
+    [
+     "Autohabla motivacional",
+     "Frases para sostener esfuerzo o confianza."
+    ],
+    [
+     "Efecto irónico",
+     "Aumento de lo que se intenta no pensar."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis respaldan efectos positivos de la autohabla planificada y una asociación moderada entre autoeficacia y rendimiento deportivo. Las frases ajustadas a la tarea y practicadas parecen especialmente útiles.",
+   "limites": "El rendimiento previo explica parte de la confianza. Muchos estudios usan tareas simples y participantes novatos. La utilidad individual debe comprobarse con la persona en su propia disciplina.",
+   "caso": "FICTICIO. Cada vez que Lucas piensa «no la pierdas» se tensa. Ensaya sustituirlo por «mira y suelta» y registra si le resulta natural. Ajustan la frase según lo que observen.",
+   "practica": "Crea tres frases instruccionales y motivacionales para una habilidad ficticia. Entrega cuándo usarlas y cómo comprobar su utilidad. Indica además cómo adaptarlas si suenan artificiales.",
+   "mito": "Repetirse que uno es invencible garantiza ganar.",
+   "correccion": "La confianza útil se apoya en preparación y experiencias; las frases increíbles pueden no ayudar.",
+   "autoevaluacion": [
+    [
+     "¿Cuál es la fuente más potente de autoeficacia?",
+     "Las experiencias de logro propias."
+    ],
+    [
+     "¿Para qué sirve la autohabla instruccional?",
+     "Para dirigir atención y ejecución en tareas técnicas."
+    ],
+    [
+     "¿Por qué evitar «no pienses en fallar»?",
+     "Puede activar justamente el contenido que se quiere evitar."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Imaginería y práctica mental",
+   "pregunta": "¿Sirve ensayar movimientos sin ejecutarlos?",
+   "explicacion": "La imaginería recrea experiencias visuales, cinestésicas y emocionales. El metaanálisis de Driskell, Copper y Moran concluyó que la práctica mental mejora el desempeño, menos que la práctica física y con influencia del tipo de tarea y tiempo. El modelo PETTLEP de Holmes y Collins aconseja acercar el ensayo a lo real en postura, entorno, ritmo y emoción. Se revisan capacidad de imaginar, perspectiva interna o externa, uso en lesiones y riesgo de ensayar errores.",
+   "contexto": "La práctica mental se estudia desde los años treinta; la neurociencia mostró solapamientos entre imaginar y ejecutar acciones. Hoy es una de las habilidades más utilizadas en preparación psicológica.",
+   "conceptos": [
+    [
+     "Imaginería cinestésica",
+     "Evocación de las sensaciones del movimiento."
+    ],
+    [
+     "Equivalencia funcional",
+     "Solapamiento parcial entre imaginar y actuar."
+    ],
+    [
+     "PETTLEP",
+     "Guía de elementos para un ensayo realista."
+    ],
+    [
+     "Viveza",
+     "Claridad subjetiva de la imagen."
+    ]
+   ],
+   "evidencia_favor": "Combinar práctica física e imaginería suele ser útil, especialmente cuando no puede aumentarse la carga corporal. La regularidad y la experiencia en la tarea parecen favorecer sus beneficios.",
+   "limites": "Los efectos son menores que los de la práctica real y varían. La equivalencia funcional es parcial y los estudios de PETTLEP suelen ser pequeños.",
+   "caso": "FICTICIO. Durante una lesión, Isidora ensaya mentalmente su rutina con música y ritmo real, mientras sigue la rehabilitación indicada. Comenta con su fisioterapeuta qué ensayos son adecuados. Luego valora si le resultó útil.",
+   "practica": "Escribe un guion de imaginería de un minuto con claves sensoriales. Entrégalo adaptado a un personaje y una escala propia de viveza y control. Indica además cuándo se practicará durante la semana.",
+   "mito": "Visualizar el triunfo basta para conseguirlo.",
+   "correccion": "Ensayar acciones complementa la práctica; imaginar solo el premio no entrena la ejecución.",
+   "autoevaluacion": [
+    [
+     "¿Reemplaza a la práctica física?",
+     "No; la complementa."
+    ],
+    [
+     "¿Qué recomienda PETTLEP?",
+     "Aproximar la imagen a las condiciones reales de ejecución."
+    ],
+    [
+     "¿Qué hacer si aparecen imágenes de error?",
+     "Detener, ajustar el guion y practicar una respuesta correcta o de recuperación."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Cohesión y dinámica de equipos",
+   "pregunta": "¿Qué hace que un grupo rinda como equipo?",
+   "explicacion": "El modelo de Carron distingue cohesión de tarea y social, percibida como integración grupal y atracción individual. Metaanálisis muestran relación recíproca entre cohesión y rendimiento, por lo que ganar también une. Se estudian roles, normas, eficacia colectiva, comunicación y la holgazanería social, asociada al efecto Ringelmann. Se examina la construcción de equipo mediante metas compartidas y claridad de roles, y los riesgos de cohesión excesiva que silencia discrepancias o sostiene novatadas.",
+   "contexto": "Ringelmann observó a comienzos del siglo XX que el esfuerzo individual en tracción disminuía al aumentar el número de participantes. Desde entonces la dinámica de grupos se aplica ampliamente al deporte.",
+   "conceptos": [
+    [
+     "Cohesión de tarea",
+     "Unión en torno a objetivos compartidos."
+    ],
+    [
+     "Cohesión social",
+     "Vínculos afectivos entre integrantes."
+    ],
+    [
+     "Eficacia colectiva",
+     "Creencia compartida en la capacidad del grupo."
+    ],
+    [
+     "Holgazanería social",
+     "Menor esfuerzo cuando la contribución se diluye."
+    ]
+   ],
+   "evidencia_favor": "La cohesión, sobre todo ligada a la tarea, y la eficacia colectiva se asocian positivamente con el rendimiento del equipo. La claridad y aceptación de roles se asocian además con mejor funcionamiento.",
+   "limites": "La dirección causal es doble y muchos programas de construcción de equipo tienen efectos pequeños sobre resultados. Los equipos pequeños y las temporadas cortas dificultan estudiar estos procesos.",
+   "caso": "FICTICIO. En un equipo de vóleibol nadie sabe quién cubre una zona. En lugar de una jornada recreativa, aclaran roles y acuerdan señales. Revisan el acuerdo tras el siguiente partido.",
+   "practica": "Diagnostica un equipo inventado en roles, metas, normas y comunicación. Entrega una intervención breve y un indicador de proceso. Indica además cómo consultarás a cada integrante sin exponerlo.",
+   "mito": "Un equipo unido siempre gana.",
+   "correccion": "La cohesión es uno de muchos factores y también puede surgir del éxito.",
+   "autoevaluacion": [
+    [
+     "¿Qué cohesión se vincula más a la meta?",
+     "La de tarea."
+    ],
+    [
+     "¿Cómo reducir la holgazanería social?",
+     "Haciendo visible y significativa la contribución individual."
+    ],
+    [
+     "¿Puede ser dañina la cohesión?",
+     "Sí, si impide disentir o mantiene prácticas abusivas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Liderazgo, entrenadores y familias",
+   "pregunta": "¿Cómo influyen los adultos y líderes en la experiencia deportiva?",
+   "explicacion": "Se revisan el modelo multidimensional de liderazgo de Chelladurai, que compara conducta requerida, preferida y real, los estudios de Smith y Smoll sobre capacitación de entrenadores juveniles con refuerzo y corrección positiva, la relación entrenador-deportista de Jowett y el liderazgo entre pares. Las familias aportan apoyo material y emocional, pero la presión y los comentarios desde la grada pueden dañar. La disciplina exigente no justifica humillación, castigo físico ni ejercicio usado como sanción.",
+   "contexto": "En los años setenta se observó sistemáticamente la conducta de entrenadores de béisbol infantil, base de programas de formación. Esos trabajos mostraron que la conducta de entrenar puede observarse y enseñarse.",
+   "conceptos": [
+    [
+     "Refuerzo positivo",
+     "Reconocimiento contingente que aumenta una conducta."
+    ],
+    [
+     "Instrucción correctiva",
+     "Indicación específica sobre cómo mejorar."
+    ],
+    [
+     "Liderazgo de pares",
+     "Influencia ejercida por integrantes del equipo."
+    ],
+    [
+     "Ajuste de liderazgo",
+     "Correspondencia entre estilo, preferencias y situación."
+    ]
+   ],
+   "evidencia_favor": "Ensayos de capacitación de entrenadores mostraron mejoras en disfrute, autoestima o ansiedad y menor abandono en deportistas jóvenes. Una relación cercana, comprometida y complementaria se asocia además con mayor bienestar.",
+   "limites": "Los efectos sobre rendimiento son menos claros, se concentran en contextos juveniles y la transferencia requiere refuerzo continuo. Las preferencias de liderazgo varían además con la edad, el nivel y la cultura.",
+   "caso": "FICTICIO. Un padre grita instrucciones contrarias al entrenador. El club acuerda normas de grada y un momento privado para preguntas. También escucha las inquietudes del niño afectado. Vuelven a revisar la pauta tras dos semanas.",
+   "practica": "Diseña una pauta de retroalimentación para un entrenador ficticio: elogio específico, corrección y ánimo. Entrega tres ejemplos y una forma de autoobservación. Indica además cómo consultarás a los deportistas sobre esos cambios.",
+   "mito": "Gritar y humillar forja campeones.",
+   "correccion": "El maltrato daña la salud y la relación, y el éxito de algunos pese a él no demuestra que ayude.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace útil una corrección?",
+     "Ser específica, oportuna y centrada en la conducta a mejorar."
+    ],
+    [
+     "¿Qué compara Chelladurai?",
+     "La conducta del líder exigida, preferida y observada."
+    ],
+    [
+     "¿Cómo apoyar desde la familia?",
+     "Facilitando participación y valorando esfuerzo sin condicionar el afecto."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Recuperación, sueño y sobreentrenamiento",
+   "pregunta": "¿Cómo se equilibra la carga con la recuperación?",
+   "explicacion": "El consenso de Meeusen y colaboradores distingue sobrecarga funcional, no funcional y síndrome de sobreentrenamiento, cuyo diagnóstico exige excluir otras causas y carece de un marcador único. Se consideran estrés de estudio o trabajo, sueño, viajes, alimentación y apoyo social como parte de la carga total. Se revisan registros de bienestar y esfuerzo percibido, desconexión psicológica y deficiencia energética relativa en el deporte, descrita por el Comité Olímpico Internacional, que requiere atención médica y nutricional.",
+   "contexto": "La planificación del entrenamiento incorporó la periodización de cargas y, más recientemente, el monitoreo sistemático de la recuperación. El seguimiento actual combina datos objetivos con la percepción de cada deportista.",
+   "conceptos": [
+    [
+     "Carga total",
+     "Suma de demandas físicas y psicosociales."
+    ],
+    [
+     "Sobrecarga funcional",
+     "Fatiga transitoria seguida de mejora."
+    ],
+    [
+     "Esfuerzo percibido",
+     "Valoración subjetiva de la intensidad."
+    ],
+    [
+     "Desconexión",
+     "Distanciamiento mental de la actividad durante el descanso."
+    ]
+   ],
+   "evidencia_favor": "Las medidas subjetivas de bienestar son sensibles a cambios de carga y el sueño insuficiente se asocia con peor desempeño cognitivo y de ánimo. Proteger días de descanso y horas de sueño forma parte de un buen plan.",
+   "limites": "No existe un biomarcador diagnóstico. Los modelos que relacionan proporciones de carga con lesiones han sido criticados metodológicamente. La individualización es necesaria porque la tolerancia a la carga varía mucho.",
+   "caso": "FICTICIO. Dominga rinde menos, duerme mal y suma exámenes. El equipo reduce carga y deriva para descartar causas médicas en vez de exigir más. Revisan juntos el calendario académico y deportivo.",
+   "practica": "Diseña un registro semanal breve de carga, sueño, ánimo y molestias. Entrega reglas de revisión y quién puede ver los datos. Indica además cómo protegerás la confidencialidad de cada registro.",
+   "mito": "Más entrenamiento siempre produce más rendimiento.",
+   "correccion": "La adaptación ocurre con recuperación suficiente; el exceso puede deteriorar rendimiento y salud.",
+   "autoevaluacion": [
+    [
+     "¿Qué se exige para diagnosticar sobreentrenamiento?",
+     "Descenso prolongado y exclusión de otras explicaciones."
+    ],
+    [
+     "¿Cuenta el estrés no deportivo?",
+     "Sí; forma parte de la carga total."
+    ],
+    [
+     "¿Qué hacer ante signos de déficit energético?",
+     "Derivar a medicina y nutrición, sin indicar dietas por cuenta propia."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Lesiones, conmociones y regreso a competir",
+   "pregunta": "¿Cómo influyen los factores psicológicos en la lesión y la recuperación?",
+   "explicacion": "El modelo de Williams y Andersen propone que el estrés y ciertos factores personales modifican el riesgo de lesión, y los modelos de evaluación cognitiva como el de Brewer y Wiese-Bjornstal explican respuestas tras ella. Se revisan identidad deportiva, miedo a relesionarse, adherencia a rehabilitación y apoyo del equipo. Ante sospecha de conmoción se retira de la actividad y se evalúa médicamente; el regreso es gradual y autorizado. La preparación psicológica complementa, nunca reemplaza, el alta médica.",
+   "contexto": "Los consensos internacionales sobre conmoción en el deporte, iniciados en 2001, se han actualizado periódicamente hacia mayor cautela. Las recomendaciones actuales exigen retirar ante cualquier sospecha razonable de conmoción.",
+   "conceptos": [
+    [
+     "Conmoción",
+     "Lesión cerebral traumática leve con síntomas variados."
+    ],
+    [
+     "Miedo a la relesión",
+     "Temor que puede alterar movimiento y participación."
+    ],
+    [
+     "Preparación para volver",
+     "Disposición física y psicológica al retorno."
+    ],
+    [
+     "Identidad deportiva",
+     "Grado en que la persona se define por el deporte."
+    ]
+   ],
+   "evidencia_favor": "El estrés vital se asocia con mayor riesgo de lesión y algunas intervenciones de manejo del estrés muestran reducciones en ensayos pequeños. El apoyo social y las metas graduales acompañan además una mejor rehabilitación.",
+   "limites": "La predicción individual de lesiones es débil. Los estudios de prevención psicológica son escasos y de calidad variable. Las decisiones de retorno nunca deben depender solo de cuestionarios psicológicos.",
+   "caso": "FICTICIO. Tras un choque, Tomás dice estar bien pero parece desorientado. El cuerpo técnico lo retira del partido y activa evaluación médica sin negociar. Después lo acompañan sin presionarlo para volver.",
+   "practica": "Diseña un flujo de apoyo para una lesión ficticia con comunicación, metas, registro de temor y coordinación. Entrega criterios que dependen solo de personal médico.",
+   "mito": "Sin pérdida de conocimiento no hay conmoción.",
+   "correccion": "La mayoría ocurre sin desmayo; cualquier sospecha exige retiro y evaluación.",
+   "autoevaluacion": [
+    [
+     "¿Quién autoriza el regreso tras una conmoción?",
+     "El profesional médico, con un retorno gradual."
+    ],
+    [
+     "¿Por qué atender el miedo?",
+     "Puede limitar la ejecución y la adherencia aun con recuperación física."
+    ],
+    [
+     "¿Qué riesgo tiene una identidad muy exclusiva?",
+     "La lesión puede vivirse como pérdida de identidad y agravar el malestar."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Salud mental, abuso y retiro deportivo",
+   "pregunta": "¿Cómo proteger a la persona más allá de sus resultados?",
+   "explicacion": "El consenso del Comité Olímpico Internacional de 2019 señala que deportistas de élite pueden presentar depresión, ansiedad, trastornos alimentarios y consumo problemático. Se revisan agotamiento según Raedeke, estigma, abuso psicológico, físico y sexual, asimetrías de poder, control de peso y transición al retiro. En Chile la Ley 21.197 exige protocolos contra abuso sexual, acoso y maltrato en la actividad deportiva, en el marco de la Ley del Deporte. Toda sospecha activa canales de protección.",
+   "contexto": "Testimonios públicos de deportistas de distintas disciplinas impulsaron en la última década políticas de protección y atención en salud mental. Desde entonces muchas federaciones han creado canales y protocolos de protección.",
+   "conceptos": [
+    [
+     "Burnout",
+     "Agotamiento, menor logro y devaluación del deporte."
+    ],
+    [
+     "Salvaguarda",
+     "Medidas para prevenir y responder a abusos."
+    ],
+    [
+     "Transición de retiro",
+     "Cambio de rol, rutina e identidad al dejar de competir."
+    ],
+    [
+     "Estigma",
+     "Descrédito que desincentiva pedir ayuda."
+    ]
+   ],
+   "evidencia_favor": "El retiro voluntario, planificado y con otras identidades y apoyos se asocia con mejor ajuste. Los entornos que normalizan pedir ayuda facilitan además consultar a tiempo.",
+   "limites": "Las prevalencias varían mucho según instrumento y muestra. Los protocolos escritos no garantizan cultura segura ni denuncias protegidas. La investigación sobre qué salvaguardas funcionan es todavía incipiente.",
+   "caso": "FICTICIO. Una gimnasta cuenta que la pesan en público y la insultan. La psicóloga registra, activa el protocolo y prioriza su seguridad antes que el calendario. También informa a su familia según corresponda.",
+   "practica": "Revisa el protocolo de un club ficticio. Entrega vacíos en prevención, canales independientes, respuesta, apoyo y protección frente a represalias. Indica además quién revisará el protocolo y con qué periodicidad.",
+   "mito": "El deporte de alto nivel inmuniza contra los problemas de salud mental.",
+   "correccion": "La actividad física aporta beneficios, pero la élite añade presiones y riesgos propios.",
+   "autoevaluacion": [
+    [
+     "¿Qué dimensiones tiene el burnout deportivo?",
+     "Agotamiento, reducción del logro percibido y devaluación."
+    ],
+    [
+     "¿Qué hace más difícil denunciar?",
+     "La dependencia del entrenador o la dirigencia para seguir compitiendo."
+    ],
+    [
+     "¿Cuándo preparar el retiro?",
+     "Durante la carrera, desarrollando otros intereses y apoyos."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Laboratorio de entrenamiento de habilidades psicológicas",
+   "pregunta": "¿Cómo integrar y medir un apoyo individualizado?",
+   "explicacion": "El laboratorio sigue las fases de educación, adquisición y práctica descritas en programas de habilidades psicológicas. Se analiza la demanda, se acuerdan metas, se registra una línea base, se introducen técnicas de forma escalonada dentro del entrenamiento y se valora el cambio con diseños de caso único, desempeño objetivo cuando exista y validez social. Se anticipan adherencia, factores externos y efectos indeseados. El informe distingue percepción de utilidad de evidencia de mejora y protege la privacidad.",
+   "contexto": "Los diseños de caso único se han usado en psicología del deporte para evaluar intervenciones con atletas concretos, difíciles de agrupar. Hoy permiten valorar apoyos personalizados en equipos con pocos participantes.",
+   "conceptos": [
+    [
+     "Línea base",
+     "Mediciones repetidas antes de intervenir."
+    ],
+    [
+     "Diseño múltiple",
+     "Introducción escalonada en conductas o personas para evaluar efectos."
+    ],
+    [
+     "Validez social",
+     "Utilidad y aceptabilidad para los involucrados."
+    ],
+    [
+     "Adherencia",
+     "Grado de práctica efectiva de lo acordado."
+    ]
+   ],
+   "evidencia_favor": "El registro repetido y la introducción escalonada permiten valorar cambios individuales con más control que un antes y después. Las medidas de la propia disciplina aportan además información más pertinente que el autoinforme.",
+   "limites": "La variabilidad competitiva dificulta atribuir mejoras y los resultados de un caso no generalizan automáticamente. Se necesitan réplicas en distintas personas para confiar en un efecto.",
+   "caso": "FICTICIO. La mejora de un arquero coincide con un cambio de entrenador. El informe reconoce la confusión y no atribuye todo a la rutina psicológica. Propone mantener la medición durante más semanas.",
+   "practica": "Diseña el plan y simula ocho semanas de datos. Entrega gráfico, análisis visual, explicaciones alternativas y decisión de continuar o ajustar. Indica además qué acordarás sobre el uso de los datos.",
+   "mito": "Una charla basta para instalar una habilidad mental.",
+   "correccion": "Las habilidades requieren práctica repetida y ajuste en contexto.",
+   "autoevaluacion": [
+    [
+     "¿Para qué la línea base?",
+     "Para conocer el nivel y la variabilidad previos."
+    ],
+    [
+     "¿Qué es validez social?",
+     "Que los cambios y métodos sean valiosos para quienes participan."
+    ],
+    [
+     "¿Por qué escalonar las técnicas?",
+     "Ayuda a relacionar cada cambio con lo introducido."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada de una oferta de coaching mental",
+   "pregunta": "¿Cómo juzgar promesas de rendimiento sin caer en el escepticismo total?",
+   "explicacion": "Se examina una propuesta ficticia que ofrece «reprogramar la mente ganadora» con programación neurolingüística, un test de colores y testimonios. Se revisan formación del proveedor, plausibilidad, evidencia de cada componente, medidas, comparación, costos, confidencialidad y conducta ante problemas clínicos. Se separan elementos útiles, como metas o rutinas, de afirmaciones sin apoyo. La respuesta propone requisitos de contratación, un piloto con indicadores y una alternativa proporcional a las necesidades reales del equipo.",
+   "contexto": "El mercado de la preparación mental mezcla profesionales formados con ofertas motivacionales que usan lenguaje científico sin sustento. La falta de regulación en muchos lugares facilita esas promesas.",
+   "conceptos": [
+    [
+     "Testimonio",
+     "Relato de experiencia que no controla explicaciones alternativas."
+    ],
+    [
+     "Plausibilidad",
+     "Compatibilidad de un mecanismo con el conocimiento."
+    ],
+    [
+     "Conflicto de interés",
+     "Beneficio que puede sesgar afirmaciones."
+    ],
+    [
+     "Piloto evaluable",
+     "Prueba limitada con criterios previos."
+    ]
+   ],
+   "evidencia_favor": "Algunas técnicas incluidas en paquetes comerciales, como metas o imaginería, tienen apoyo cuando se aplican de forma específica. Exigir indicadores previos permite además detectar pronto si la oferta no aporta.",
+   "limites": "La programación neurolingüística y las tipologías de colores carecen de evidencia sólida para mejorar rendimiento o seleccionar deportistas. Faltan además estudios independientes sobre la mayoría de los paquetes comerciales.",
+   "caso": "FICTICIO. Un dirigente quiere excluir jugadores según su color de personalidad. La evaluadora rechaza ese uso y pide criterios vinculados al desempeño. También explica los riesgos de etiquetar a las personas.",
+   "practica": "Redacta un informe de compra sobre la oferta inventada. Entrega componentes aceptables, rechazados, riesgos y cinco preguntas al proveedor. Indica además con qué comparación evaluarías el piloto propuesto.",
+   "mito": "Si un campeón lo usa, está demostrado que funciona.",
+   "correccion": "El éxito de alguien tiene muchas causas y no prueba el valor del método.",
+   "autoevaluacion": [
+    [
+     "¿Por qué no bastan testimonios?",
+     "No permiten descartar expectativas, maduración, azar o selección."
+    ],
+    [
+     "¿Qué pedir antes de contratar?",
+     "Formación, evidencia, límites, confidencialidad y forma de evaluar."
+    ],
+    [
+     "¿Debe descartarse todo el paquete?",
+     "No necesariamente; se valoran por separado los componentes."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Integración: rendir y permanecer sano",
+   "pregunta": "¿Cómo conciliar excelencia, bienestar y desarrollo personal?",
+   "explicacion": "La síntesis vincula motivación, metas, práctica, activación, atención, técnicas mentales, equipo, recuperación y protección. Se construye una formulación que incluye demandas técnicas y físicas, persona, relaciones e institución, priorizando seguridad. Se discute la transferencia a música, artes escénicas, cirugía o emergencias, donde los principios deben validarse de nuevo. El producto integrador establece objetivos, responsables, indicadores de rendimiento y salud, límites de confidencialidad y condiciones para detener la intervención.",
+   "contexto": "El enfoque holístico de la carrera deportiva, desarrollado por Wylleman y colaboradores, integra transiciones deportivas, personales, educativas y laborales. Hoy se entiende que la carrera incluye etapas y transiciones previsibles.",
+   "conceptos": [
+    [
+     "Formulación multinivel",
+     "Explicación que integra persona y contexto."
+    ],
+    [
+     "Carrera dual",
+     "Combinación de deporte con estudios o trabajo."
+    ],
+    [
+     "Transferencia",
+     "Aplicación de principios a otro dominio."
+    ],
+    [
+     "Indicador de salud",
+     "Señal de bienestar que acompaña al rendimiento."
+    ]
+   ],
+   "evidencia_favor": "Metas, práctica estructurada y rutinas se han estudiado en varios dominios de desempeño, lo que sugiere principios compartidos. Cuidar el sueño, los vínculos y la recuperación sostiene además la práctica.",
+   "limites": "La transferencia no es automática y cada dominio tiene riesgos propios. Rendimiento y bienestar pueden entrar en tensión sin solución técnica. Las decisiones deben considerar los valores y la voz de cada persona.",
+   "caso": "FICTICIO. Una violinista con dolor y miedo escénico recibe un plan que combina derivación médica, ajuste de ensayo y exposición gradual a público. Acuerdan revisar el plan cada dos semanas.",
+   "practica": "Elabora un plan integrador para una persona de alto desempeño inventada. Entrega mapa de factores, prioridades, indicadores y un criterio de detención. Indica además quién tendrá acceso a la información registrada.",
+   "mito": "Para llegar alto hay que sacrificar la salud.",
+   "correccion": "La exigencia requiere esfuerzo, pero el daño no es un requisito ni una estrategia sostenible.",
+   "autoevaluacion": [
+    [
+     "¿Qué se prioriza ante conflicto?",
+     "La seguridad y la salud de la persona."
+    ],
+    [
+     "¿Se transfieren sin más las técnicas?",
+     "No; deben adaptarse y evaluarse en el nuevo contexto."
+    ],
+    [
+     "¿Qué aporta la carrera dual?",
+     "Otras competencias e identidades útiles para el futuro."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

@@ -1,0 +1,1031 @@
+{
+"parte": 14,
+"nombre": "Desarrollo II",
+"objetivo": "Analizar los cambios y las continuidades desde la adolescencia hasta el final de la vida, incluidos la muerte y el duelo, integrando biología, cognición, relaciones, historia y cultura con una lectura crítica de estereotipos sobre la edad.",
+"de_que_trata": [
+"Esta parte continúa el ciclo vital a partir de la pubertad. Examina la maduración cerebral adolescente, la identidad, los pares, la autonomía y la conducta de riesgo; después, la transición a la adultez, el trabajo, la pareja, la crianza y la mediana edad. El foco está en cómo las personas reorganizan metas y relaciones ante demandas nuevas, y en por qué las trayectorias adultas se diversifican tanto según oportunidades, salud y época histórica.",
+"La segunda mitad aborda el envejecimiento. Se distinguen cambios normativos, variación individual y enfermedad; capacidades que tienden a declinar y otras que se mantienen o crecen; y modelos como la selección, optimización y compensación o la selectividad socioemocional. Se revisan demencia, depresión y delirium a nivel conceptual, el edadismo, la jubilación y el cuidado, evitando tanto la imagen de decadencia inevitable como la exigencia de envejecer siempre con éxito.",
+"Finalmente se estudian la comprensión de la muerte, los cuidados paliativos y el duelo. Se cuestionan esquemas populares, como las etapas obligatorias de Kübler-Ross, y se presentan modelos con mejor apoyo empírico o mayor utilidad. Durante todo el recorrido se practica separar edad, cohorte y período, comunicar incertidumbre y reconocer la autonomía de adolescentes y personas mayores, sin infantilizar a nadie ni convertir diferencias normales en problemas clínicos."
+],
+"por_que_aqui": "Continúa Desarrollo I y usa método, neurociencia, memoria, emoción y motivación. Prepara el estudio del apego y las relaciones, la personalidad, la psicopatología, la neuropsicología, la psicología de la salud y el trabajo con crisis y duelo. También ofrece la base evolutiva para interpretar síntomas según la edad.",
+"antes_de_empezar": "Repasa los diseños longitudinales, los efectos de cohorte, las funciones ejecutivas y la heredabilidad. La parte trata temas sensibles como riesgo adolescente, demencia, muerte y pérdidas; puedes pausar y buscar apoyo si algún contenido te afecta personalmente. Anota qué imágenes de la vejez das hoy por ciertas.",
+"debate_central": "La controversia principal es cuánto explican la edad y la maduración biológica los cambios adolescentes y adultos, frente a oportunidades, historia y decisiones. El modelo de desequilibrio entre sistemas de recompensa y control orienta mucha investigación, pero se critica por simplificar. La adultez emergente puede ser una etapa o un patrón propio de ciertas sociedades y clases. En la vejez se discute cuánto del declive es evitable. La evidencia favorece trayectorias múltiples sobre relatos universales.",
+"errores_frecuentes": [
+"Explicar toda conducta adolescente diciendo que su corteza prefrontal no ha madurado.",
+"Presentar las etapas de Erikson o del duelo como secuencias obligatorias para todas las personas.",
+"Confundir diferencias entre generaciones en un corte transversal con declive causado por envejecer.",
+"Considerar la demencia o la depresión partes normales de la vejez.",
+"Hablar a las personas mayores de forma infantil o decidir por ellas sin consultarlas."
+],
+"glosario": [
+{
+"termino": "Pubertad",
+"tecnica": "Proceso neuroendocrino que conduce a la maduración sexual y al estirón del crecimiento.",
+"simple": "Los cambios del cuerpo hacia la adultez."
+},
+{
+"termino": "Identidad",
+"tecnica": "Organización relativamente coherente de compromisos, valores y sentido de continuidad personal.",
+"simple": "La respuesta propia a quién soy."
+},
+{
+"termino": "Adultez emergente",
+"tecnica": "Período propuesto por Arnett entre la adolescencia y los roles adultos estables en ciertas sociedades.",
+"simple": "Los años de exploración después de los dieciocho."
+},
+{
+"termino": "Cohorte",
+"tecnica": "Personas nacidas en un mismo período que comparten exposiciones históricas.",
+"simple": "Una generación con experiencias comunes."
+},
+{
+"termino": "Reserva cognitiva",
+"tecnica": "Capacidad que permite tolerar daño cerebral con menor repercusión funcional, asociada a educación y actividad.",
+"simple": "Un colchón que ayuda a la mente a resistir."
+},
+{
+"termino": "Edadismo",
+"tecnica": "Estereotipos, prejuicio y discriminación basados en la edad.",
+"simple": "Tratar mal o distinto a alguien por sus años."
+},
+{
+"termino": "Delirium",
+"tecnica": "Alteración aguda y fluctuante de la atención y la conciencia de causa médica.",
+"simple": "Confusión repentina que requiere atención urgente."
+},
+{
+"termino": "Cuidados paliativos",
+"tecnica": "Atención integral orientada a aliviar sufrimiento y mejorar la calidad de vida ante enfermedad grave.",
+"simple": "Cuidar el bienestar cuando la enfermedad es seria."
+},
+{
+"termino": "Duelo",
+"tecnica": "Proceso de respuesta emocional, cognitiva, corporal y social ante una pérdida significativa.",
+"simple": "Lo que se vive al perder a alguien o algo importante."
+},
+{
+"termino": "Compensación",
+"tecnica": "Uso de medios alternativos para sostener el funcionamiento cuando disminuyen recursos.",
+"simple": "Buscar otra manera de lograr lo mismo."
+}
+],
+"laboratorio": {
+"titulo": "Línea de vida de un personaje ficticio",
+"proposito": "Integrar transiciones normativas, sucesos inesperados y contexto histórico sin reducir una vida a etapas.",
+"pasos": [
+"Crea un personaje ficticio de setenta y cinco años con fecha de nacimiento y lugar.",
+"Sitúa en una línea de tiempo diez transiciones personales y cinco sucesos históricos.",
+"Clasifica cada influencia como ligada a la edad, a la historia o no normativa.",
+"Elige dos momentos y describe metas, recursos, pérdidas y compensaciones.",
+"Aplica dos teorías distintas al mismo momento y compara lo que cada una deja fuera.",
+"Revisa el texto buscando estereotipos de edad y corrígelos."
+],
+"entregable": "Línea de vida visual y un comentario de dos páginas con clasificación de influencias, comparación teórica y límites."
+},
+"caso": {
+"titulo": "Don Ernesto deja de conducir",
+"situacion": "Caso ficticio. Ernesto, de setenta y ocho años, viudo, ha tenido dos pequeños choques en un estacionamiento. Su hija le esconde las llaves y le dice que a su edad ya no puede decidir. Él se enfada, deja de asistir al club de ajedrez, al que iba en automóvil, y duerme peor. Recuerda bien sus compromisos, administra sus cuentas y reconoce que de noche ve con dificultad. No ha revisado su visión ni su medicación hace tiempo. La hija teme un accidente grave.",
+"analisis": "La edad por sí sola no determina la aptitud para conducir. Conviene una evaluación de visión, salud, medicación y conducción, con criterios claros. La decisión debe incluir a Ernesto y ofrecer alternativas de transporte, porque dejar de conducir puede reducir participación y afectar el ánimo. Esconder las llaves lesiona su autonomía y la confianza, aunque la preocupación por la seguridad propia y ajena sea legítima. Una solución gradual, como evitar la conducción nocturna mientras se evalúa, puede proteger sin anular. También conviene acompañar a la hija y explorar su miedo.",
+"contracaso": "Si Ernesto presentara desorientación súbita, lenguaje incoherente y atención fluctuante desde la mañana, no se trataría de discutir permisos: habría que buscar atención médica urgente por posible delirium u otro problema agudo. El equipo médico revisaría causas como infecciones o fármacos, y la conversación sobre el automóvil quedaría para cuando recupere su estado habitual, con su participación."
+},
+"fuentes": [
+{
+"autor": "Erikson, E. H.",
+"anio": 1968,
+"titulo": "Identity: Youth and Crisis",
+"tipo": "primaria"
+},
+{
+"autor": "Arnett, J. J.",
+"anio": 2000,
+"titulo": "Emerging adulthood: A theory of development from the late teens through the twenties",
+"tipo": "primaria"
+},
+{
+"autor": "Baltes, P. B. y Baltes, M. M. (eds.)",
+"anio": 1990,
+"titulo": "Successful Aging: Perspectives from the Behavioral Sciences",
+"tipo": "revisión"
+},
+{
+"autor": "Kübler-Ross, E.",
+"anio": 1969,
+"titulo": "On Death and Dying",
+"tipo": "primaria"
+},
+{
+"autor": "Stroebe, M. y Schut, H.",
+"anio": 1999,
+"titulo": "The dual process model of coping with bereavement",
+"tipo": "primaria"
+},
+{
+"autor": "Organización Mundial de la Salud",
+"anio": 2015,
+"titulo": "World Report on Ageing and Health",
+"tipo": "guía"
+}
+],
+"clases": [
+{
+"titulo": "La pubertad como transición del cuerpo y del mundo social",
+"pregunta": "¿Por qué el momento de la pubertad puede importar para el bienestar?",
+"explicacion": "La pubertad se activa mediante el eje hipotálamo-hipófisis-gónadas y produce caracteres sexuales, estirón y cambios en sueño y motivación. Su inicio varía ampliamente por genética, nutrición y salud. Una maduración muy temprana o muy tardía respecto de los pares se asocia con riesgos distintos según sexo y contexto. Las explicaciones combinan hormonas, imagen corporal, expectativas de adultos y afiliación con jóvenes mayores. La experiencia puede diferir para adolescentes trans o intersexuales.",
+"contexto": "A lo largo de los siglos diecinueve y veinte la edad de la primera menstruación descendió en varios países, ligada a cambios de nutrición y salud.",
+"conceptos": [
+[
+"Menarquia",
+"Primera menstruación."
+],
+[
+"Maduración temprana",
+"Cambios puberales antes que la mayoría de los pares."
+],
+[
+"Imagen corporal",
+"Percepciones, pensamientos y emociones sobre el propio cuerpo."
+],
+[
+"Eje hormonal",
+"Circuito que coordina cerebro y gónadas."
+]
+],
+"evidencia_favor": "Estudios longitudinales asocian la maduración temprana, sobre todo en chicas, con más malestar emocional y exposición a conductas de riesgo. El momento puberal se asocia además con cambios en el sueño y en las amistades.",
+"limites": "Las asociaciones son promedios modestos y dependen de familia, pares y cultura, con pocos datos fuera de países occidentales. La edad puberal no permite predecir el ajuste de una persona concreta.",
+"caso": "Ficticio: Antonia, de diez años, desarrolla antes que sus amigas y recibe comentarios. Sus adultos frenan las burlas, explican los cambios y no la tratan como mayor. La escuela revisa también cómo se habla de los cuerpos en clases de educación física.",
+"practica": "Diseña una charla breve sobre cambios puberales para familias, con tres mensajes de normalidad, dos señales de consulta y lenguaje respetuoso con la diversidad. Incluye una frase para responder preguntas cuya respuesta no conozcas.",
+"mito": "La adolescencia difícil es solo cuestión de hormonas.",
+"correccion": "Las hormonas influyen, pero sus efectos interactúan con sueño, relaciones, expectativas y circunstancias.",
+"autoevaluacion": [
+[
+"¿Qué significa maduración fuera de tiempo?",
+"Ocurrir notoriamente antes o después que la mayoría de los pares."
+],
+[
+"¿Las hormonas determinan la conducta?",
+"No; modulan motivación y sensibilidad en interacción con el contexto."
+],
+[
+"¿Por qué cuidar los comentarios sobre el cuerpo?",
+"Porque pueden afectar la imagen corporal en un período sensible."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "El cerebro adolescente sin caricaturas",
+"pregunta": "¿Qué explica y qué no explica la maduración cerebral?",
+"explicacion": "Durante la adolescencia cambian la materia gris, la mielinización y la conectividad, con maduración prolongada de regiones de asociación. Steinberg y Casey propusieron modelos de desarrollo desigual: la sensibilidad a la recompensa aumenta pronto y el control cognitivo mejora de forma más gradual. En contextos emocionales o con pares, algunos adolescentes asumen más riesgos. En situaciones tranquilas pueden razonar de manera semejante a adultos. La plasticidad abre tanto vulnerabilidades como oportunidades de aprendizaje.",
+"contexto": "Los seguimientos con resonancia magnética desde fines de los noventa popularizaron la idea de un cerebro en obras, a menudo simplificada en medios. Los modelos actuales matizan aquella metáfora con datos sobre variación individual.",
+"conceptos": [
+[
+"Desarrollo desigual",
+"Ritmos distintos de maduración entre sistemas."
+],
+[
+"Sensibilidad a la recompensa",
+"Intensidad con que incentivos motivan la conducta."
+],
+[
+"Control cognitivo",
+"Regulación de pensamientos y acciones según metas."
+],
+[
+"Cognición caliente",
+"Decisiones tomadas bajo activación emocional o social."
+]
+],
+"evidencia_favor": "La neuroimagen longitudinal muestra cambios estructurales prolongados, y experimentos hallan que la presencia de pares puede aumentar la toma de riesgos adolescente. Los resultados se observan en varios países, con diferencias en magnitud según contexto.",
+"limites": "Las imágenes promedio no predicen conductas individuales. Los modelos de dos sistemas simplifican redes complejas y no explican por qué muchos adolescentes actúan con prudencia.",
+"caso": "Ficticio: Joaquín sabe que es peligroso ir sin casco, pero con amigos lo omite. Acordar antes reglas claras resulta más útil que repetirle información. También planean juntos cómo volver a casa si alguien olvida el casco.",
+"practica": "Analiza una noticia ficticia que culpa al cerebro inmaduro y reescríbela incluyendo contexto, variabilidad y el límite de la neuroimagen. Termina con una pregunta que la noticia no puede responder con sus datos.",
+"mito": "Los adolescentes no pueden razonar porque les falta la corteza prefrontal.",
+"correccion": "La tienen y la usan; lo que continúa madurando es la eficiencia y coordinación, con efectos que dependen de la situación.",
+"autoevaluacion": [
+[
+"¿Cuándo se nota más la diferencia con adultos?",
+"En decisiones emocionales, rápidas o con presencia de pares."
+],
+[
+"¿Una imagen cerebral predice el riesgo de alguien?",
+"No con utilidad individual; refleja promedios grupales."
+],
+[
+"¿Plasticidad es solo vulnerabilidad?",
+"No; también facilita aprender y cambiar."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Pensar lo posible y discutir lo justo",
+"pregunta": "¿Cómo cambia el razonamiento abstracto y moral en la adolescencia?",
+"explicacion": "Piaget e Inhelder describieron las operaciones formales: razonar sobre hipótesis y combinar variables sistemáticamente. No todos las usan de forma uniforme, y el conocimiento del dominio pesa mucho. Kohlberg propuso niveles de razonamiento moral mediante dilemas; Gilligan cuestionó que privilegiara la justicia sobre el cuidado, y Turiel distinguió los dominios moral, convencional y personal. También mejora la metacognición, aunque el razonamiento motivado sigue presente en todas las edades. El egocentrismo adolescente es otro concepto discutido.",
+"contexto": "Las entrevistas de Kohlberg desde los años cincuenta siguieron a varones estadounidenses, un muestreo que marcó tanto sus aportes como las críticas posteriores. Hoy se estudia también con medidas de intuición y emoción.",
+"conceptos": [
+[
+"Pensamiento hipotético",
+"Razonar sobre posibilidades no presentes."
+],
+[
+"Convención social",
+"Norma acordada cuya validez depende del grupo."
+],
+[
+"Ética del cuidado",
+"Énfasis en responsabilidades y relaciones."
+],
+[
+"Metacognición",
+"Supervisar y evaluar el propio pensamiento."
+]
+],
+"evidencia_favor": "La capacidad de razonar con hipótesis y considerar varias perspectivas aumenta en promedio, y la distinción entre normas morales y convencionales aparece en diversas culturas.",
+"limites": "Las etapas de Kohlberg se apoyan en juicios verbales y no predicen bien la conducta. La diferencia general por sexo que sugeriría Gilligan no ha recibido respaldo fuerte.",
+"caso": "Ficticio: Florencia discute la norma escolar sobre uniforme. Su profesora le pide separar argumentos de daño, convención y libertad personal y buscar objeciones. Al final reconoce un argumento contrario que no había considerado y ajusta su propuesta.",
+"practica": "Toma un dilema escolar ficticio y escribe argumentos desde justicia, cuidado y convención; indica qué dato cambiaría tu posición. Termina escribiendo qué objeción te parece más fuerte.",
+"mito": "Quien razona moralmente mejor siempre actúa mejor.",
+"correccion": "El juicio es solo un factor; la conducta depende también de emociones, identidad, costos y presión social.",
+"autoevaluacion": [
+[
+"¿Qué son operaciones formales?",
+"Razonamiento sistemático sobre hipótesis y relaciones abstractas."
+],
+[
+"¿Qué distinguió Turiel?",
+"Asuntos morales, convencionales y de elección personal."
+],
+[
+"¿Qué criticó Gilligan?",
+"Que el modelo infravalorara el razonamiento centrado en el cuidado."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Construir una identidad entre exploración y compromiso",
+"pregunta": "¿Cómo se llega a sentir que la propia vida es coherente?",
+"explicacion": "Erikson situó en la adolescencia la tensión entre identidad y confusión de roles. Marcia la operacionalizó cruzando exploración y compromiso: difusión, exclusión, moratoria y logro. Modelos posteriores, como el de Meeus y Crocetti, describen ciclos de compromiso, exploración y reconsideración. La identidad abarca vocación, valores, género, sexualidad, pertenencia étnica y otras esferas que avanzan a ritmos distintos. McAdams destacó la construcción de una historia de vida con los materiales que cada contexto ofrece o niega.",
+"contexto": "Erikson escribió tras observar migraciones, guerras y movimientos juveniles, atento a cómo cada sociedad ofrece o niega espacios para explorar. Marcia convirtió después esas ideas en entrevistas que podían codificarse.",
+"conceptos": [
+[
+"Moratoria",
+"Exploración activa sin compromiso firme."
+],
+[
+"Exclusión",
+"Compromiso asumido sin exploración propia."
+],
+[
+"Identidad étnica",
+"Sentido y significado de pertenecer a un grupo cultural."
+],
+[
+"Identidad narrativa",
+"Relato que integra pasado, presente y futuro."
+]
+],
+"evidencia_favor": "Seguimientos muestran una tendencia media hacia compromisos más maduros con la edad, y la claridad de identidad se asocia con bienestar. La construcción de una historia personal coherente acompaña también a ese proceso.",
+"limites": "Muchas personas permanecen estables o retroceden; los estatus no son etapas fijas. Explorar requiere seguridad y recursos que no todos tienen, y la asociación con bienestar es recíproca.",
+"caso": "Ficticio: Cristóbal dice que será ingeniero como su padre sin haber considerado otra cosa. Un taller le permite explorar sin exigirle cambiar de elección. Meses después sigue interesado en ingeniería, ahora con razones que reconoce como propias.",
+"practica": "Para un personaje ficticio, completa una matriz de exploración y compromiso en tres ámbitos distintos y describe qué podría moverlo en cada uno. Cierra con una frase sobre lo que la matriz no permite saber de la persona.",
+"mito": "La identidad se resuelve en la adolescencia y ya no cambia.",
+"correccion": "Los compromisos pueden revisarse en la adultez ante trabajo, relaciones, pérdidas o nuevos contextos.",
+"autoevaluacion": [
+[
+"¿Qué define la exclusión?",
+"Comprometerse sin haber explorado alternativas."
+],
+[
+"¿La moratoria es patológica?",
+"No; es una exploración que puede generar dudas útiles."
+],
+[
+"¿Por qué hablar de dominios?",
+"Porque alguien puede estar seguro en valores y explorando en vocación."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Pares, pertenencia y vida en línea",
+"pregunta": "¿De qué maneras influyen los amigos y las redes digitales?",
+"explicacion": "La amistad adolescente gana intimidad y lealtad, y las pandillas o multitudes ofrecen identidad. La similitud entre amigos surge por selección de quienes se parecen y por socialización mutua. Dishion describió el entrenamiento en desviación en ciertos grupos. La comunicación digital amplía apoyo y también comparación, exclusión, acoso y pérdida de sueño. Los efectos dependen del tipo de uso, contenido, vulnerabilidad y momento, por lo que las horas totales explican poco.",
+"contexto": "Cada medio nuevo ha despertado alarma sobre la juventud; la conectividad permanente plantea preguntas reales que exigen datos mejores que la intuición. Por eso se estudian hoy actividades concretas y no solo horas.",
+"conceptos": [
+[
+"Selección",
+"Elegir amigos parecidos."
+],
+[
+"Socialización",
+"Volverse parecido por la influencia mutua."
+],
+[
+"Entrenamiento en desviación",
+"Refuerzo entre pares de relatos y conductas antisociales."
+],
+[
+"Comparación social",
+"Evaluarse tomando a otros como referencia."
+]
+],
+"evidencia_favor": "Los estudios de redes sociales muestran que selección e influencia operan juntas, y que agrupar solo a jóvenes con problemas de conducta puede a veces empeorarlos.",
+"limites": "La relación media entre uso de redes y salud mental suele ser pequeña y su causalidad se discute. Los promedios pueden ocultar efectos importantes en algunos jóvenes.",
+"caso": "Ficticio: Emilia se compara durante horas y duerme poco. Junto a su familia acuerda dejar el teléfono fuera del dormitorio y revisar qué cuentas la hacen sentir mal. También se apoya en dos amigas con quienes conversa en persona cada semana.",
+"practica": "Diseña un diario ficticio de una semana que registre tipo de uso, emoción y sueño, y explica qué no podría demostrar. Añade cómo protegerías la privacidad de la persona que lleva el diario.",
+"mito": "La presión de grupo es siempre negativa y explícita.",
+"correccion": "Los pares también promueven conductas saludables, y gran parte de la influencia opera sin órdenes directas.",
+"autoevaluacion": [
+[
+"¿Cómo distinguir selección de influencia?",
+"Con datos repetidos sobre vínculos y conducta antes y después de la amistad."
+],
+[
+"¿Por qué las horas de pantalla informan poco?",
+"Porque mezclan actividades con efectos muy distintos."
+],
+[
+"¿Qué riesgo tienen algunos grupos de intervención?",
+"Reforzar mutuamente la conducta que se quiere reducir."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Riesgo, salud mental y oportunidades de prevención adolescente",
+"pregunta": "¿Cómo prevenir sin alarmar ni estigmatizar?",
+"explicacion": "Varios trastornos emocionales, alimentarios y de consumo suelen iniciarse en la adolescencia o juventud. Moffitt distinguió una conducta antisocial limitada a la adolescencia de otra persistente desde la niñez. La prevención puede ser universal, selectiva o indicada. El sueño, la conexión escolar y adultos de confianza actúan como protectores. Las campañas de miedo aisladas suelen ser poco eficaces. Toda preocupación por autolesión o riesgo vital exige escucha y ayuda profesional inmediata.",
+"contexto": "La salud adolescente pasó de ignorarse, por ser una edad de baja mortalidad por enfermedad, a considerarse una ventana preventiva de gran valor. Eso llevó la prevención a escuelas y servicios pensados para jóvenes.",
+"conceptos": [
+[
+"Prevención universal",
+"Acción dirigida a toda una población."
+],
+[
+"Prevención indicada",
+"Apoyo a quienes ya muestran señales."
+],
+[
+"Conexión escolar",
+"Sentirse aceptado y apoyado en la escuela."
+],
+[
+"Trayectoria persistente",
+"Problemas de conducta desde temprano que continúan."
+]
+],
+"evidencia_favor": "Programas que enseñan habilidades y mejoran el clima escolar muestran beneficios, mientras varios enfoques basados solo en información o miedo han fracasado. La detección temprana y el acceso a ayuda se asocian también con mejores trayectorias.",
+"limites": "Los efectos preventivos suelen ser pequeños y dependen de la implementación. Algunos programas universales escolares recientes no hallaron beneficio e incluso señalaron posibles efectos adversos.",
+"caso": "Ficticio: Trinidad se aísla y dice que nada importa. Su profesor la escucha en privado, explica que debe pedir ayuda y activa el protocolo del colegio. Informa a la familia junto con ella y acuerda un seguimiento la semana siguiente.",
+"practica": "Traza una ruta ficticia de ayuda escolar con quién escucha, quién deriva, contactos de emergencia genéricos y seguimiento, sin detallar métodos de daño. Incluye cómo cuidar a la persona que acompaña y sus límites de responsabilidad.",
+"mito": "Preguntar a un joven si piensa en hacerse daño le mete la idea.",
+"correccion": "Preguntar con cuidado no aumenta el riesgo según la evidencia disponible y puede abrir la puerta a recibir ayuda.",
+"autoevaluacion": [
+[
+"¿Qué distinguió Moffitt?",
+"Una conducta antisocial circunscrita a la adolescencia y otra persistente."
+],
+[
+"¿Basta informar sobre peligros?",
+"No suele bastar; importan habilidades, contexto y apoyo."
+],
+[
+"¿Qué hacer ante riesgo vital?",
+"No guardar el secreto, acompañar y buscar ayuda inmediata."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "La adultez emergente y sus fronteras difusas",
+"pregunta": "¿Es una etapa universal o un producto de ciertas condiciones?",
+"explicacion": "Arnett propuso que en sociedades industrializadas hay un período de exploración identitaria, inestabilidad, foco en sí mismo, sentirse en medio y ver posibilidades. La prolongación de estudios y la demora de empleo estable, pareja y parentalidad la hacen visible. Críticos como Hendry y Kloep, y también Côté, señalan que jóvenes con menos recursos pueden asumir responsabilidades antes o vivir incertidumbre sin libertad para explorar. Ser adulto se define además por autonomía y responsabilidad.",
+"contexto": "La propuesta apareció en 2000, cuando en varios países ricos las transiciones adultas tradicionales ocurrían cada vez más tarde y en orden variable. Su alcance fuera de esos países sigue en discusión.",
+"conceptos": [
+[
+"Transición de rol",
+"Paso a una nueva posición social con expectativas."
+],
+[
+"Desestandarización",
+"Menor uniformidad en el orden y edad de las transiciones."
+],
+[
+"Moratoria social",
+"Margen que una sociedad concede para explorar."
+],
+[
+"Autoeficacia",
+"Creencia en la propia capacidad de actuar."
+]
+],
+"evidencia_favor": "Las estadísticas de muchos países muestran edades más tardías de matrimonio y primer hijo, y bastantes jóvenes declaran sentirse solo en parte adultos. Los estudios longitudinales europeos registran también rutas cada vez más variadas hacia la adultez.",
+"limites": "Describir una tendencia demográfica no demuestra una etapa psicológica universal. Las diferencias por clase, género, país y época, incluidas las crisis económicas, son grandes, y gran parte de los datos procede de países ricos.",
+"caso": "Ficticio: Ignacio, de veintitrés años, estudia y vive con sus padres; Yasna, de la misma edad, mantiene a un hijo. Sus experiencias de adultez difieren mucho. Ninguno de los dos es más adulto en todos los sentidos posibles.",
+"practica": "Compara dos biografías ficticias de veinticinco años y evalúa en una tabla cuáles de los cinco rasgos de Arnett aparecen y por qué. Explica además qué recursos económicos cambiarían el resultado de cada biografía.",
+"mito": "Los jóvenes de hoy no quieren madurar.",
+"correccion": "Los cambios en educación, empleo y vivienda alteran los plazos; juzgar actitudes sin contexto confunde causas.",
+"autoevaluacion": [
+[
+"¿Quién propuso la adultez emergente?",
+"Jeffrey Arnett, en el año 2000."
+],
+[
+"¿Cuál es la principal crítica?",
+"Que no es universal y depende de recursos y cultura."
+],
+[
+"¿Qué es desestandarización?",
+"Que las transiciones ocurren en órdenes y edades diversas."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Intimidad, amistad y pareja en la vida adulta",
+"pregunta": "¿Qué transforma los vínculos adultos a lo largo del tiempo?",
+"explicacion": "Erikson situó en la adultez temprana la tensión entre intimidad y aislamiento. La formación de vínculos se asocia con proximidad, similitud, reciprocidad y oportunidades. Las formas de convivencia son diversas: pareja casada o no, soltería, separación y familias reconstituidas. La calidad de la relación importa más para el bienestar que el estado civil por sí solo. El convoy social de Kahn y Antonucci describe una red protectora que acompaña y cambia.",
+"contexto": "Las transformaciones legales y culturales del último siglo ampliaron las trayectorias de pareja y obligaron a estudiar más que el matrimonio convencional. Hoy se estudian también parejas del mismo sexo y uniones consensuales.",
+"conceptos": [
+[
+"Intimidad",
+"Cercanía con apertura, apoyo y compromiso mutuos."
+],
+[
+"Convoy social",
+"Red de relaciones que acompaña a lo largo de la vida."
+],
+[
+"Homogamia",
+"Tendencia a emparejarse con personas similares."
+],
+[
+"Calidad relacional",
+"Grado de apoyo, satisfacción y conflicto."
+]
+],
+"evidencia_favor": "Estudios prospectivos asocian relaciones de apoyo con mejor salud y supervivencia, y las parejas suelen parecerse en educación y valores. Las relaciones de calidad se vinculan también con menor malestar emocional durante la adultez.",
+"limites": "La salud también influye en quién forma y mantiene relaciones. Estar soltero no equivale a aislamiento, y una relación conflictiva puede dañar. Además, gran parte de los datos procede de autoinformes.",
+"caso": "Ficticio: Valeria, soltera a los treinta y ocho, tiene amistades estrechas y participa en su barrio. No presenta aislamiento, aunque su familia insista. Ella describe su vida como satisfactoria y elige cuándo hablar del tema.",
+"practica": "Dibuja el convoy social ficticio de una persona a los veinte y a los cincuenta años, y señala entradas, salidas y funciones de apoyo. Añade una acción concreta para sostener un vínculo que se esté debilitando.",
+"mito": "Casarse hace feliz a cualquiera.",
+"correccion": "Las diferencias medias reflejan en parte selección, y el bienestar depende mucho de la calidad del vínculo.",
+"autoevaluacion": [
+[
+"¿Qué describe el convoy social?",
+"La red que rodea a la persona y cambia con los años."
+],
+[
+"¿Qué importa más que el estado civil?",
+"La calidad de las relaciones."
+],
+[
+"¿Qué es homogamia?",
+"Emparejarse con quien comparte características."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Convertirse en cuidador: la transición a la parentalidad",
+"pregunta": "¿Cómo reorganiza un hijo la vida adulta?",
+"explicacion": "Tener o adoptar hijos cambia sueño, tiempo, identidad, economía y pareja. Cowan y Cowan describieron tensiones frecuentes en la transición y el valor de apoyarse. El modelo de Belsky sitúa la crianza en la interacción de historia y recursos del cuidador, características del niño y contexto de apoyo y estrés. La depresión perinatal puede afectar a madres y también a padres u otros cuidadores, y requiere atención. No tener hijos es una trayectoria legítima.",
+"contexto": "La investigación se centró durante décadas en madres; después incorporó padres, parejas del mismo sexo, adopción, crianza por abuelos y familias monoparentales. La diversidad familiar obligó a revisar supuestos sobre quién cuida.",
+"conceptos": [
+[
+"Coparentalidad",
+"Coordinación y apoyo entre quienes crían."
+],
+[
+"Depresión perinatal",
+"Episodio depresivo durante el embarazo o tras el parto."
+],
+[
+"Sobrecarga de rol",
+"Demandas que superan tiempo y recursos."
+],
+[
+"Red de apoyo",
+"Personas e instituciones que ayudan a cuidar."
+]
+],
+"evidencia_favor": "Seguimientos de parejas observan en promedio una baja modesta de satisfacción tras el primer hijo, con amplias diferencias y amortiguación por apoyo mutuo. Los programas de preparación para parejas muestran además beneficios pequeños en algunos ensayos.",
+"limites": "La satisfacción también tiende a disminuir en parejas sin hijos. Los promedios no captan el sentido que muchas personas atribuyen a criar. Además, muchos estudios se basan en parejas con empleo estable.",
+"caso": "Ficticio: tras el nacimiento de su hija, Hernán está irritable y sin interés desde hace semanas. Su pareja lo acompaña a consultar en lugar de atribuirlo al cansancio. El profesional evalúa su ánimo, el sueño y la seguridad, y coordina seguimiento.",
+"practica": "Elabora un plan ficticio de reparto de cuidados de una semana, con descansos, apoyos externos y señales acordadas para pedir ayuda. Revisa al final quién queda con más carga y propón un ajuste.",
+"mito": "El instinto hace que toda madre sepa criar y disfrutar desde el primer momento.",
+"correccion": "Cuidar se aprende; la ambivalencia es común y el malestar persistente merece apoyo sin culpa.",
+"autoevaluacion": [
+[
+"¿Qué determinantes señala Belsky?",
+"Recursos del cuidador, características del niño y contexto."
+],
+[
+"¿Solo las madres pueden deprimirse en este período?",
+"No; también otros cuidadores."
+],
+[
+"¿Qué es coparentalidad?",
+"La forma en que los cuidadores cooperan en la crianza."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Trabajo y trayectoria vocacional",
+"pregunta": "¿Cómo se construye y se rehace una vida laboral?",
+"explicacion": "Super concibió la carrera como desarrollo del autoconcepto a través de roles, y Holland describió la congruencia entre intereses y ambientes mediante seis tipos. La teoría sociocognitiva de la carrera, de Lent, Brown y Hackett, destaca autoeficacia, expectativas y barreras. Las trayectorias actuales incluyen cambios, informalidad y pausas de cuidado. El trabajo aporta ingresos, estructura y contacto social; el desempleo se asocia con deterioro del bienestar, en parte de manera causal según estudios longitudinales.",
+"contexto": "La orientación vocacional nació con Frank Parsons a inicios del siglo veinte, buscando emparejar personas y oficios en economías industriales. Hoy incluye transiciones y reconversiones a lo largo de toda la vida.",
+"conceptos": [
+[
+"Autoconcepto vocacional",
+"Imagen de sí mismo relacionada con el trabajo."
+],
+[
+"Congruencia",
+"Ajuste entre intereses y ambiente laboral."
+],
+[
+"Expectativas de resultado",
+"Lo que se cree que ocurrirá al actuar."
+],
+[
+"Adaptabilidad de carrera",
+"Recursos para afrontar cambios laborales."
+]
+],
+"evidencia_favor": "Los intereses muestran estabilidad considerable desde la juventud, y los seguimientos indican que perder el empleo deteriora el bienestar, con recuperación a veces incompleta. Los apoyos para reinserción laboral muestran además efectos favorables sobre el ánimo.",
+"limites": "La congruencia predice la satisfacción solo modestamente. Los modelos de elección presuponen opciones que la pobreza o la discriminación restringen. Muchos modelos se probaron además con estudiantes universitarios.",
+"caso": "Ficticio: tras un despido a los cuarenta y cinco, Mónica duda de sí misma. Una orientadora revisa logros transferibles, formación posible y apoyo económico. En tres meses inicia un curso corto y retoma contactos de su antiguo rubro.",
+"practica": "Construye para un personaje ficticio un mapa de intereses, competencias, barreras y tres rutas posibles con un primer paso verificable. Incluye una señal que indicaría la necesidad de revisar el plan elegido.",
+"mito": "Existe una única vocación que hay que descubrir a los dieciocho años.",
+"correccion": "Las personas pueden encajar en varias ocupaciones y sus intereses y circunstancias evolucionan.",
+"autoevaluacion": [
+[
+"¿Qué propone Holland?",
+"Que importa el ajuste entre tipo de intereses y ambiente."
+],
+[
+"¿Qué añade la teoría sociocognitiva?",
+"El papel de autoeficacia, expectativas y barreras."
+],
+[
+"¿Por qué el desempleo afecta más allá del dinero?",
+"Porque altera estructura, identidad y contacto social."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "La mediana edad más allá de la crisis",
+"pregunta": "¿Qué hay de cierto en la crisis de los cuarenta?",
+"explicacion": "La mediana edad combina responsabilidades hacia hijos, mayores y trabajo, con cambios de salud y revisión de metas. Erikson destacó la generatividad: contribuir a las siguientes generaciones. La menopausia implica cambios hormonales de experiencia muy variable. Estudios como MIDUS no encuentran una crisis universal. Lachman describe un período de ganancias y pérdidas, con alta competencia práctica para muchos. La curva en U del bienestar es objeto de debate según datos y método.",
+"contexto": "La expresión crisis de la mediana edad, asociada a Elliott Jaques en los años sesenta, se popularizó mucho más de lo que justificaban los datos.",
+"conceptos": [
+[
+"Generatividad",
+"Interés activo por guiar y aportar a otros."
+],
+[
+"Generación sándwich",
+"Quienes cuidan a la vez a hijos y padres."
+],
+[
+"Menopausia",
+"Cese permanente de la menstruación."
+],
+[
+"Punto de inflexión",
+"Suceso o decisión que reorienta una trayectoria."
+]
+],
+"evidencia_favor": "Grandes encuestas muestran que solo una minoría informa una crisis atribuida a la edad, y muchas dificultades se ligan a sucesos concretos. La competencia para resolver problemas cotidianos suele además mantenerse alta durante estos años.",
+"limites": "Las curvas de bienestar varían por país, cohorte y control estadístico. Los autoinformes retrospectivos sobre crisis son vulnerables a la interpretación cultural. El término además se usa con significados muy distintos.",
+"caso": "Ficticio: Patricio, de cuarenta y siete años, cambia de rumbo tras la enfermedad de su padre. Su terapeuta explora el suceso sin asumir una crisis por edad. Juntos identifican qué valores quiere atender y qué cambios puede sostener.",
+"practica": "Escribe dos explicaciones de un cambio brusco a los cuarenta y cinco, una por edad y otra por sucesos, y los datos que las diferenciarían.",
+"mito": "Todos pasan por una crisis al llegar a los cuarenta.",
+"correccion": "No es universal; las transiciones difíciles pueden ocurrir a cualquier edad y muchas personas viven bien este período.",
+"autoevaluacion": [
+[
+"¿Qué es generatividad?",
+"Preocuparse por contribuir y cuidar a las generaciones siguientes."
+],
+[
+"¿Qué muestran las encuestas sobre la crisis?",
+"Que no es universal."
+],
+[
+"¿Por qué debatir la curva en U?",
+"Porque su forma cambia según muestra y análisis."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Cognición que envejece: pérdidas, reservas y compensaciones",
+"pregunta": "¿Qué capacidades cambian con la edad y cuáles se sostienen?",
+"explicacion": "En promedio disminuyen la velocidad de procesamiento y aspectos de la memoria episódica y de trabajo, mientras vocabulario y conocimiento suelen mantenerse hasta edades avanzadas. Horn y Cattell distinguieron capacidad fluida y cristalizada. Salthouse destacó la lentificación. El Estudio Longitudinal de Seattle de Schaie mostró que los cortes transversales tienden a exagerar el declive temprano. La reserva cognitiva, la salud vascular, la audición y la actividad ayudan a explicar diferencias.",
+"contexto": "Las primeras pruebas masivas sugerían decadencia desde la juventud; los seguimientos revelaron que la escolaridad de cada generación confundía la comparación. Los diseños secuenciales permitieron separar mejor edad y generación.",
+"conceptos": [
+[
+"Inteligencia fluida",
+"Resolver problemas nuevos."
+],
+[
+"Inteligencia cristalizada",
+"Conocimiento y habilidades acumuladas."
+],
+[
+"Memoria prospectiva",
+"Recordar realizar una acción futura."
+],
+[
+"Entrenamiento cognitivo",
+"Práctica estructurada de tareas mentales."
+]
+],
+"evidencia_favor": "Datos longitudinales confirman descensos medios más marcados en velocidad y mantenimiento relativo del conocimiento, con grandes diferencias entre personas. La educación y la actividad a lo largo de la vida se asocian con mejor desempeño.",
+"limites": "Los juegos de entrenamiento mejoran sobre todo lo entrenado y no está demostrado que prevengan demencia. La relación entre actividad y cognición puede ser bidireccional.",
+"caso": "Ficticio: Rosa, de setenta, olvida dónde dejó las llaves pero maneja su negocio. Usa un lugar fijo y agenda, y consulta si los fallos aumentan. Su familia evita corregirla en público y observa si afectan sus actividades.",
+"practica": "Diseña tres estrategias de compensación para una persona ficticia y define cómo comprobar en dos semanas si ayudan en la vida diaria. Incluye una estrategia externa, como un calendario visible o una alarma.",
+"mito": "Loro viejo no aprende a hablar: los mayores ya no pueden aprender.",
+"correccion": "Las personas mayores aprenden; pueden necesitar más tiempo y se benefician de práctica y materiales con sentido.",
+"autoevaluacion": [
+[
+"¿Qué capacidad declina más en promedio?",
+"La velocidad de procesamiento y habilidades fluidas."
+],
+[
+"¿Por qué un corte transversal puede exagerar?",
+"Porque las cohortes difieren en educación y salud."
+],
+[
+"¿El entrenamiento generaliza mucho?",
+"Generalmente poco fuera de las tareas practicadas."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Elegir, optimizar y compensar al envejecer",
+"pregunta": "¿Cómo se mantiene una vida significativa con recursos cambiantes?",
+"explicacion": "El modelo de Baltes y Baltes propone seleccionar metas, optimizar medios y compensar pérdidas. La teoría de la selectividad socioemocional de Carstensen sostiene que al percibir el tiempo como limitado se priorizan vínculos y metas emocionalmente significativas. Se observa en promedio un efecto de positividad en atención y memoria. Rowe y Kahn popularizaron el envejecimiento exitoso, criticado por excluir a quienes viven con enfermedad o discapacidad y sin embargo valoran su vida.",
+"contexto": "Desde los años ochenta la gerontología psicológica pasó de estudiar solo déficits a preguntarse por adaptación, agencia y bienestar en la vejez. Ambos modelos inspiraron intervenciones centradas en lo que la persona valora.",
+"conceptos": [
+[
+"Selección",
+"Concentrar recursos en metas prioritarias."
+],
+[
+"Optimización",
+"Practicar y mejorar los medios para lograrlas."
+],
+[
+"Perspectiva temporal",
+"Percepción del tiempo que queda."
+],
+[
+"Efecto de positividad",
+"Preferencia relativa por información positiva en mayores."
+]
+],
+"evidencia_favor": "Experimentos muestran que cambiar la perspectiva temporal modifica preferencias sociales en jóvenes y mayores, en línea con la selectividad socioemocional. Las estrategias de selección y compensación se asocian además con bienestar en encuestas.",
+"limites": "El efecto de positividad depende de recursos cognitivos, tarea y cultura. No todos los mayores reducen su red por elección; a veces hay pérdidas y aislamiento forzado.",
+"caso": "Ficticio: un pianista de ochenta años toca menos obras, ensaya más las elegidas y reduce el tempo previo a un pasaje rápido para mantener contraste. El público escucha un contraste convincente y él sigue disfrutando de tocar.",
+"practica": "Aplica selección, optimización y compensación a una meta ficticia de jardinería con movilidad reducida y define un indicador de satisfacción. Señala además qué apoyo social o material haría falta para lograrlo.",
+"mito": "Envejecer bien significa no tener enfermedades ni limitaciones.",
+"correccion": "Muchas personas con condiciones crónicas mantienen bienestar, participación y sentido mediante adaptación y apoyos.",
+"autoevaluacion": [
+[
+"¿Qué significa compensar?",
+"Usar otros recursos o ayudas para sostener una meta."
+],
+[
+"¿Qué activa la selectividad socioemocional?",
+"La percepción de tiempo limitado, no solo la edad."
+],
+[
+"¿Qué se critica a Rowe y Kahn?",
+"Que el ideal de éxito excluye a muchas personas."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Edadismo, jubilación y participación social",
+"pregunta": "¿Cómo afectan las creencias sobre la edad a quienes envejecen?",
+"explicacion": "El edadismo opera en instituciones, relaciones y en la propia mirada. Levy propuso que los estereotipos interiorizados a lo largo de la vida afectan conducta y salud. El habla condescendiente y la sobreprotección reducen autonomía. La jubilación es una transición cuyo efecto depende de si es voluntaria, ingresos, salud e identidad laboral. La soledad es una experiencia subjetiva y el aislamiento una condición objetiva; ambos importan y requieren respuestas distintas.",
+"contexto": "Robert Butler acuñó el término ageism en 1969, comparándolo con otras formas de discriminación que se aceptaban sin cuestionarlas. Hoy la Organización Mundial de la Salud promueve campañas para combatirlo.",
+"conceptos": [
+[
+"Autoedadismo",
+"Aplicarse a sí mismo estereotipos sobre la edad."
+],
+[
+"Habla condescendiente",
+"Trato verbal simplificado o infantilizante."
+],
+[
+"Aislamiento social",
+"Escasez objetiva de contactos."
+],
+[
+"Soledad",
+"Sentir que las relaciones no satisfacen lo deseado."
+]
+],
+"evidencia_favor": "Estudios longitudinales asocian percepciones negativas del envejecimiento con peores resultados de salud, y experimentos muestran que activar estereotipos puede afectar el desempeño. Las intervenciones que combinan información y contacto entre generaciones reducen actitudes edadistas.",
+"limites": "Algunos efectos de activación de estereotipos han sido difíciles de replicar. En los estudios longitudinales la salud previa puede influir en las actitudes. Además, las medidas de edadismo difieren entre estudios.",
+"caso": "Ficticio: en una consulta, el médico habla solo con el hijo de Olga. La psicóloga sugiere dirigirse a ella y preguntar qué desea que él escuche. Olga toma la palabra, pregunta por alternativas y decide qué tratamiento prefiere.",
+"practica": "Audita un folleto ficticio para mayores y reescribe tres frases paternalistas conservando la información útil y el respeto. Comprueba el resultado pidiendo opinión a una persona mayor ficticia y ajusta.",
+"mito": "La jubilación enferma a todo el mundo.",
+"correccion": "Los efectos son diversos; algunas personas mejoran, especialmente si la salida es elegida y hay recursos.",
+"autoevaluacion": [
+[
+"¿Diferencia entre soledad y aislamiento?",
+"La primera es subjetiva y el segundo objetivo."
+],
+[
+"¿Qué es autoedadismo?",
+"Interiorizar estereotipos sobre la propia edad."
+],
+[
+"¿De qué depende el efecto de jubilarse?",
+"De voluntariedad, recursos, salud e identidad."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Cambio neurocognitivo, ánimo y confusión en la vejez",
+"pregunta": "¿Cuándo un olvido deja de ser esperable?",
+"explicacion": "Se distinguen cambio normal, deterioro cognitivo leve y trastorno neurocognitivo mayor, donde la autonomía se ve afectada. La enfermedad de Alzheimer es una causa frecuente, junto a la vascular y otras. La depresión puede presentarse con quejas de memoria, y el delirium aparece de forma aguda y fluctuante y constituye una urgencia. La evaluación requiere historia, funcionamiento, informante, examen médico y pruebas. Kitwood defendió una atención centrada en la persona.",
+"contexto": "Durante mucho tiempo se habló de senilidad como destino; la investigación clínica y patológica separó enfermedades específicas del envejecimiento habitual. Hoy los manuales diagnósticos hablan de trastornos neurocognitivos según su intensidad.",
+"conceptos": [
+[
+"Deterioro cognitivo leve",
+"Declive objetivable con autonomía en gran parte conservada."
+],
+[
+"Funcionalidad",
+"Capacidad para realizar actividades cotidianas."
+],
+[
+"Delirium",
+"Alteración aguda de atención de causa médica."
+],
+[
+"Atención centrada en la persona",
+"Cuidado que preserva identidad, preferencias y dignidad."
+]
+],
+"evidencia_favor": "La distinción por inicio, curso y función es clínicamente útil, y una comisión de Lancet ha identificado factores potencialmente modificables asociados a demencia. Los criterios ordenan además la derivación y ayudan a buscar causas tratables.",
+"limites": "No todo deterioro leve progresa. Los factores modificables son en parte observacionales y controlarlos no garantiza evitar la demencia en una persona. Los límites entre categorías no siempre son nítidos.",
+"caso": "Ficticio: Amelia, hasta ayer lúcida, hoy no logra seguir una conversación y ve cosas. Su familia acude a urgencias en vez de esperar. El equipo encuentra una infección y, al tratarla, la atención mejora gradualmente.",
+"practica": "Construye una tabla que compare olvido normal, demencia, depresión y delirium por inicio, curso y función, aclarando que no sirve para diagnosticar. Añade para cada columna qué profesional debería intervenir y con qué urgencia.",
+"mito": "Perder la memoria es simplemente parte de hacerse viejo.",
+"correccion": "Los olvidos leves son frecuentes, pero un deterioro que afecta la vida diaria debe evaluarse.",
+"autoevaluacion": [
+[
+"¿Qué define al delirium?",
+"Inicio agudo, curso fluctuante y alteración de la atención."
+],
+[
+"¿Por qué considerar depresión?",
+"Porque puede producir quejas cognitivas y es tratable."
+],
+[
+"¿Qué marca la demencia frente al deterioro leve?",
+"La pérdida de autonomía en actividades cotidianas."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Morir, decidir y acompañar al final de la vida",
+"pregunta": "¿Qué ayuda a una muerte acorde con los valores de la persona?",
+"explicacion": "La comprensión madura de la muerte incluye universalidad, irreversibilidad, no funcionalidad y causalidad, y se adquiere en la niñez. Cerca del final importan alivio del sufrimiento, el lugar de cuidado, información según deseo, vínculos, sentido y decisiones anticipadas. Cicely Saunders impulsó el movimiento hospice y la noción de dolor total. La planificación anticipada de cuidados es una conversación revisable, no solo un documento. Las normas legales y culturales sobre decisiones varían entre países.",
+"contexto": "El movimiento hospice moderno surgió en el Reino Unido en los años sesenta como respuesta a una medicina que ocultaba la muerte. Hoy forma parte de los sistemas de salud de muchos países.",
+"conceptos": [
+[
+"Dolor total",
+"Sufrimiento físico, emocional, social y espiritual entrelazado."
+],
+[
+"Planificación anticipada",
+"Expresar preferencias para futuros cuidados."
+],
+[
+"Representante",
+"Persona designada para apoyar o tomar decisiones según la ley."
+],
+[
+"Irreversibilidad",
+"Comprensión de que la muerte no se revierte."
+]
+],
+"evidencia_favor": "Los cuidados paliativos integrados tempranamente han mostrado mejorar la calidad de vida y el control de síntomas en varios ensayos en enfermedad avanzada. La atención domiciliaria paliativa facilita además que algunas personas permanezcan en su hogar.",
+"limites": "La planificación anticipada no siempre cambia la atención recibida, y las preferencias evolucionan. No todos quieren la misma información ni decidir del mismo modo. El acceso a cuidados paliativos es además muy desigual entre países.",
+"caso": "Ficticio: Don Abel quiere pasar sus últimos meses en casa. El equipo conversa con él y su familia sobre apoyos, escenarios y cuándo revisar el plan. Dos semanas después revisan el plan porque él ha cambiado una preferencia.",
+"practica": "Prepara cinco preguntas abiertas para una conversación ficticia de planificación anticipada, con permiso para detenerse y revisar después. Anota cómo responderías si la persona no quiere seguir conversando.",
+"mito": "Recibir cuidados paliativos significa rendirse y dejar de tratar.",
+"correccion": "Pueden acompañar tratamientos de la enfermedad y buscan calidad de vida desde etapas tempranas.",
+"autoevaluacion": [
+[
+"¿Qué es el dolor total?",
+"Un sufrimiento con dimensiones físicas, psicológicas, sociales y espirituales."
+],
+[
+"¿Un documento anticipado basta?",
+"No; conviene conversar y actualizar las preferencias."
+],
+[
+"¿Qué componentes tiene el concepto maduro de muerte?",
+"Universalidad, irreversibilidad, cese de funciones y causalidad."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Duelo sin etapas obligatorias",
+"pregunta": "¿Cómo se adaptan las personas a una pérdida?",
+"explicacion": "Las etapas de Kübler-Ross surgieron de entrevistas con personas que afrontaban su propia muerte y no constituyen una secuencia demostrada del duelo. Stroebe y Schut propusieron un proceso dual que oscila entre afrontar la pérdida y atender la restauración de la vida. Klass y colaboradores describieron vínculos continuos. Bonanno documentó que la resiliencia es frecuente. Una minoría presenta duelo prolongado e incapacitante, reconocido en clasificaciones recientes, que requiere evaluación cuidadosa.",
+"contexto": "La teoría freudiana del trabajo de duelo sugería desligarse del fallecido; la investigación posterior cuestionó que ese desapego sea necesario para todos. Las culturas difieren además en rituales y tiempos esperados de duelo.",
+"conceptos": [
+[
+"Proceso dual",
+"Oscilación entre orientación a la pérdida y a la restauración."
+],
+[
+"Vínculos continuos",
+"Relación simbólica que persiste con quien murió."
+],
+[
+"Duelo prolongado",
+"Malestar intenso y persistente con deterioro, más allá de lo culturalmente esperado."
+],
+[
+"Pérdida ambigua",
+"Pérdida sin cierre claro, como una desaparición."
+]
+],
+"evidencia_favor": "Seguimientos prospectivos muestran trayectorias diversas, con muchas personas que mantienen funcionamiento estable, y no un orden uniforme de emociones. Muchas personas refieren además emociones positivas y negativas entremezcladas desde las primeras semanas.",
+"limites": "El diagnóstico de duelo prolongado genera debate por el riesgo de patologizar. Intervenir de rutina a todo doliente no ha mostrado beneficios claros. Los criterios e instrumentos tampoco coinciden entre estudios.",
+"caso": "Ficticio: semanas después de enviudar, Irma ríe con sus nietos y luego llora. Su familia entiende que ambas cosas forman parte de adaptarse. Aceptan que algunos días prefiera estar sola y otros pida compañía.",
+"practica": "Aplica el proceso dual a un caso ficticio: lista cuatro actividades de cada orientación y propone un apoyo concreto sin fijar plazos. Indica también qué señales sugerirían ofrecer una evaluación profesional.",
+"mito": "El duelo pasa por negación, ira, negociación, depresión y aceptación, en ese orden.",
+"correccion": "No hay evidencia de una secuencia obligatoria; las reacciones varían y pueden alternar o no aparecer.",
+"autoevaluacion": [
+[
+"¿A quiénes entrevistó Kübler-Ross?",
+"Sobre todo a personas con enfermedades terminales."
+],
+[
+"¿Qué oscila en el proceso dual?",
+"La atención a la pérdida y a la reorganización de la vida."
+],
+[
+"¿No llorar indica un problema?",
+"No necesariamente; la expresión varía entre personas y culturas."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Laboratorio de biografías y cohortes",
+"pregunta": "¿Cómo separar edad, historia y azar en una vida?",
+"explicacion": "El laboratorio construye una biografía ficticia con la tripartición de Baltes: influencias normativas por edad, normativas por historia y no normativas. Elder mostró, con niños de la Gran Depresión, que el momento vital en que ocurre una crisis altera sus efectos. Se practican líneas de vida, puntos de inflexión y vidas enlazadas. También se examinan los sesgos de cada método, como los errores de la memoria autobiográfica y los relatos que imponen coherencia retrospectiva.",
+"contexto": "La perspectiva del curso de vida unió sociología y psicología al seguir cohortes a través de guerras, recesiones y transformaciones sociales. Sus métodos combinan archivos, entrevistas repetidas y estadísticas de población.",
+"conceptos": [
+[
+"Influencia no normativa",
+"Suceso poco común o impredecible para la mayoría."
+],
+[
+"Vidas enlazadas",
+"Trayectorias que se afectan entre personas cercanas."
+],
+[
+"Momento vital",
+"Edad en que ocurre un suceso, que modula su efecto."
+],
+[
+"Sesgo retrospectivo",
+"Reinterpretar el pasado según lo que ocurrió después."
+]
+],
+"evidencia_favor": "Los trabajos de Elder mostraron que la privación económica afectó de modo distinto según la edad y las circunstancias familiares de cada niño. El enfoque de curso de vida integra además instituciones, cohortes y relaciones cercanas.",
+"limites": "Una biografía ilustra, no prueba. Las clasificaciones se solapan y los relatos retrospectivos omiten datos o exageran la importancia de ciertos episodios. Los archivos, además, suelen dejar fuera las voces poco documentadas.",
+"caso": "Ficticio: dos hermanas viven una crisis económica a los ocho y a los dieciocho años. Una pierde rutinas escolares; la otra posterga estudios para trabajar. Décadas después recuerdan la misma crisis de formas bastante distintas.",
+"practica": "Crea una línea de vida ficticia con doce sucesos codificados por tipo de influencia y justifica dos casos dudosos. Marca además qué recuerdos confirmarías con documentos o con otra persona.",
+"mito": "Las personas de la misma generación piensan y viven igual.",
+"correccion": "Comparten un contexto histórico, pero difieren por clase, lugar, género y experiencias propias.",
+"autoevaluacion": [
+[
+"Da un ejemplo de influencia por historia.",
+"Una pandemia vivida por toda una cohorte."
+],
+[
+"¿Qué son vidas enlazadas?",
+"Que lo que ocurre a uno repercute en sus cercanos."
+],
+[
+"¿Por qué cuidar la memoria retrospectiva?",
+"Porque se reconstruye y tiende a ordenar los hechos."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Evaluar capacidad y apoyo con una persona mayor ficticia",
+"pregunta": "¿Cómo equilibrar autonomía y protección?",
+"explicacion": "La capacidad para decidir es específica de cada decisión y momento, no se deduce de la edad ni de un diagnóstico. Suele explorarse si la persona comprende información, aprecia cómo le afecta, razona y expresa una elección, criterios descritos por Appelbaum y Grisso. Antes de concluir se mejoran audición, lenguaje y condiciones. La Convención sobre los Derechos de las Personas con Discapacidad impulsa apoyos para decidir. La sospecha de maltrato obliga a activar rutas legales.",
+"contexto": "Los modelos de tutela total han sido cuestionados por derechos humanos a favor de apoyos proporcionales, revisables y respetuosos de la voluntad. Ese giro exige formación específica para quienes evalúan.",
+"conceptos": [
+[
+"Capacidad específica",
+"Aptitud referida a una decisión concreta."
+],
+[
+"Apoyo para decidir",
+"Ayuda que permite a la persona ejercer su voluntad."
+],
+[
+"Proporcionalidad",
+"Restringir lo mínimo necesario ante un riesgo real."
+],
+[
+"Maltrato financiero",
+"Uso indebido de recursos de una persona mayor."
+]
+],
+"evidencia_favor": "Explicar de forma accesible y repetir la información puede mejorar la comprensión de decisiones médicas en personas con dificultades cognitivas leves. Los apoyos visuales y el tiempo adicional facilitan también que la persona exprese preferencias.",
+"limites": "La evaluación contiene juicio profesional y los acuerdos entre evaluadores no son perfectos, menos aún cuando hay poco tiempo. La definición jurídica y los procedimientos dependen de cada país.",
+"caso": "Ficticio: Nora, con deterioro leve, quiere seguir viviendo sola. Comprende riesgos, acepta alarma y visitas, y acuerda revisar la decisión en tres meses. Su familia respeta el acuerdo y avisa si observa cambios relevantes.",
+"practica": "Escribe una nota ficticia que documente comprensión, apreciación, razonamiento y elección, los apoyos usados y la fecha de revisión. Añade qué cambio en la situación obligaría a evaluar antes de esa fecha.",
+"mito": "Un diagnóstico de demencia quita automáticamente toda capacidad de decidir.",
+"correccion": "La capacidad puede conservarse para muchas decisiones, sobre todo en fases iniciales y con apoyos.",
+"autoevaluacion": [
+[
+"¿La capacidad es global?",
+"No; se valora para una decisión y momento determinados."
+],
+[
+"¿Una decisión imprudente prueba incapacidad?",
+"No; importa el proceso, no coincidir con el evaluador."
+],
+[
+"¿Qué hacer antes de concluir?",
+"Optimizar comunicación, salud y apoyos."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Del estirón al legado: síntesis del curso de la vida",
+"pregunta": "¿Qué permanece y qué se transforma entre la adolescencia y la muerte?",
+"explicacion": "La síntesis compara las principales teorías del ciclo vital: tensiones de Erikson, ganancias y pérdidas de Baltes, selectividad de Carstensen y curso de vida de Elder. Se integran identidad, relaciones, trabajo, cognición, salud y pérdidas en una formulación que distingue lo frecuente, lo posible y lo preocupante. Se revisan plasticidad, contexto y agencia, y se examina qué afirmaciones descansan en seguimientos, cuáles en cortes transversales y cuáles en propuestas teóricas.",
+"contexto": "La idea de un desarrollo que dura toda la vida desplazó la antigua secuencia de crecimiento, meseta y declive hacia una visión multidireccional. Esa visión orienta hoy políticas de aprendizaje y participación a toda edad.",
+"conceptos": [
+[
+"Multidireccionalidad",
+"Capacidades que siguen direcciones distintas a la vez."
+],
+[
+"Agencia",
+"Acción de la persona sobre su propia trayectoria."
+],
+[
+"Heterogeneidad",
+"Diferencias crecientes entre personas de la misma edad."
+],
+[
+"Legado",
+"Contribuciones y significados que se transmiten a otros."
+]
+],
+"evidencia_favor": "Los seguimientos largos muestran continuidad de diferencias individuales junto a cambios medios y gran variedad de rutas hacia el bienestar. Las intervenciones en la vida adulta y mayor muestran además que persiste capacidad de cambio.",
+"limites": "Las teorías abarcadoras son difíciles de poner a prueba completas. Gran parte de los datos proviene de cohortes y países específicos que quizá no anticipen el futuro.",
+"caso": "Ficticio: a los ochenta, Humberto revisa su vida con orgullo y pesar. Enseña carpintería a un vecino joven y repara una relación distanciada. Siente que aún tiene tiempo para aportar y para decir lo pendiente.",
+"practica": "Elabora un mapa del curso de vida ficticio con una ganancia, una pérdida, un apoyo y una decisión en cada gran período. Distingue con colores lo normativo, lo histórico y lo imprevisible en el mapa.",
+"mito": "Después de la juventud todo es declive.",
+"correccion": "Coexisten pérdidas con conocimiento, regulación emocional y nuevas contribuciones, con amplias diferencias individuales.",
+"autoevaluacion": [
+[
+"¿Qué es multidireccionalidad?",
+"Que unas capacidades crecen mientras otras disminuyen."
+],
+[
+"¿Por qué la heterogeneidad importa?",
+"Porque la edad cronológica describe poco a cada persona."
+],
+[
+"¿Qué aporta la agencia?",
+"Reconoce que las personas eligen y adaptan dentro de sus límites."
+]
+],
+"nivel": "CONSISTENTE"
+}
+]
+}

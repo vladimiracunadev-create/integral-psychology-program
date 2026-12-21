@@ -1,0 +1,1032 @@
+{
+ "parte": 51,
+ "nombre": "Psicología positiva",
+ "objetivo": "Examinar el bienestar, las fortalezas y la resiliencia con sus teorías, medidas e intervenciones, valorando la magnitud real de la evidencia y las críticas conceptuales, culturales y éticas.",
+ "de_que_trata": [
+  "La psicología positiva se propuso hacia el año 2000 estudiar aquello que hace que la vida valga la pena, además del sufrimiento y el trastorno. No inventó esos temas: la filosofía, la psicología humanista y la investigación sobre bienestar ya los trataban. Esta parte reconstruye esos antecedentes, distingue bienestar hedónico y eudaimónico y analiza modelos como el bienestar subjetivo de Diener, las seis dimensiones de Ryff y la propuesta PERMA de Seligman.",
+  "Se estudian después constructos frecuentes como emociones positivas, fluir, gratitud, optimismo, esperanza, autocompasión, sentido, fortalezas de carácter y resiliencia. Para cada uno se pregunta cómo se mide, qué predice, si las intervenciones lo modifican y qué alternativas explican los resultados. Se revisan las síntesis de ensayos, que sugieren beneficios promedio pequeños o moderados, menores cuando se corrigen sesgos, y episodios como la refutación de la llamada ratio crítica de positividad.",
+  "La parte concede peso a las críticas: el riesgo de convertir la felicidad en obligación, responsabilizar al individuo de condiciones sociales injustas, exportar valores de ciertas culturas o vender programas más allá de sus datos. El cierre incluye un laboratorio de autoobservación voluntaria, la evaluación de un programa ficticio de bienestar en el trabajo y una síntesis sobre cómo promover una vida buena sin negar el dolor ni prometer resultados garantizados."
+ ],
+ "por_que_aqui": "Aprovecha emoción y motivación, personalidad, desarrollo, psicología social, psicometría y clínica. Complementa la psicopatología y prepara los temas de relaciones, cultura y problemas sociales. Ofrece además un terreno útil para ejercitar la lectura crítica de promesas comerciales y de evidencia sobre intervenciones psicológicas.",
+ "antes_de_empezar": "Repase ensayo controlado, tamaño del efecto, regresión a la media y sesgo de publicación. Los ejercicios son voluntarios y reflexivos; no tratan problemas de salud mental ni sustituyen ayuda profesional. Puede omitir cualquier actividad que le incomode sin dar explicaciones.",
+ "debate_central": "¿Es la psicología positiva un campo con aportes propios y sólidos o una reetiquetación de ideas previas acompañada de promesas comerciales? Hay investigación seria sobre bienestar y resiliencia, pero también medidas solapadas, muestras poco diversas, efectos inflados por estudios pequeños y aplicaciones masivas con resultados decepcionantes. Se discute además quién define la vida buena y qué se invisibiliza al centrarse en el individuo.",
+ "errores_frecuentes": [
+  "Creer que pensar en positivo cura enfermedades o garantiza el éxito.",
+  "Confundir emociones agradables momentáneas con una vida plena.",
+  "Suponer que la resiliencia es un rasgo que se tiene o no se tiene.",
+  "Aplicar la misma intervención de bienestar a todos sin considerar preferencias, cultura o situación.",
+  "Interpretar una mejora antes y después, sin grupo de comparación, como prueba de eficacia."
+ ],
+ "glosario": [
+  {
+   "termino": "Bienestar subjetivo",
+   "tecnica": "Evaluación cognitiva y afectiva que una persona hace de su vida: satisfacción y balance de afectos.",
+   "simple": "Cuán bien siente y juzga alguien que le va."
+  },
+  {
+   "termino": "Eudaimonía",
+   "tecnica": "Concepción del bienestar como funcionamiento pleno, sentido y realización de capacidades.",
+   "simple": "Vivir de una forma que se considera valiosa, no solo placentera."
+  },
+  {
+   "termino": "Hedonia",
+   "tecnica": "Bienestar entendido como presencia de placer y ausencia de malestar.",
+   "simple": "Sentirse bien."
+  },
+  {
+   "termino": "Fortaleza de carácter",
+   "tecnica": "Disposición moralmente valorada que se manifiesta en pensamiento, sentimiento y conducta.",
+   "simple": "Una cualidad buena que alguien suele poner en práctica."
+  },
+  {
+   "termino": "Resiliencia",
+   "tecnica": "Trayectoria o proceso de adaptación positiva frente a adversidad significativa.",
+   "simple": "Seguir funcionando o recuperarse tras algo difícil."
+  },
+  {
+   "termino": "Fluir",
+   "tecnica": "Estado de absorción intensa en una actividad con metas claras, retroalimentación y equilibrio entre reto y habilidad.",
+   "simple": "Estar tan metido en algo que se pierde la noción del tiempo."
+  },
+  {
+   "termino": "Adaptación hedónica",
+   "tecnica": "Atenuación de la respuesta afectiva ante cambios sostenidos.",
+   "simple": "Uno se acostumbra a lo bueno y en parte a lo malo."
+  },
+  {
+   "termino": "Autocompasión",
+   "tecnica": "Trato amable hacia uno mismo ante el sufrimiento, con reconocimiento de la humanidad compartida y atención equilibrada.",
+   "simple": "Tratarse como a un buen amigo cuando algo sale mal."
+  },
+  {
+   "termino": "Sesgo de publicación",
+   "tecnica": "Publicación preferente de resultados favorables que distorsiona las síntesis.",
+   "simple": "Se ven más los estudios que salieron bien."
+  },
+  {
+   "termino": "Positividad tóxica",
+   "tecnica": "Expresión divulgativa para la imposición de emociones positivas que invalida el malestar.",
+   "simple": "Exigir buen ánimo aunque haya motivos para estar mal."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Una intervención de bienestar puesta a prueba en uno mismo",
+  "proposito": "Diseñar y registrar un ejercicio breve y voluntario comprendiendo por qué un caso único no demuestra eficacia general.",
+  "pasos": [
+   "Elegir una actividad inocua, como anotar tres cosas que salieron bien o realizar un gesto de ayuda.",
+   "Definir dos indicadores diarios simples y registrar una semana de línea base.",
+   "Aplicar la actividad durante dos semanas y registrar adherencia e incidencias.",
+   "Anotar acontecimientos que puedan explicar cambios, como exámenes o descanso.",
+   "Graficar la serie completa sin eliminar días desfavorables.",
+   "Detener el ejercicio si genera malestar y registrar ese resultado.",
+   "Redactar conclusiones con las explicaciones alternativas."
+  ],
+  "entregable": "Gráfico de tres semanas, registro de contexto y un texto de una página sobre lo que puede y no puede concluirse."
+ },
+ "caso": {
+  "titulo": "El taller de optimismo en una empresa que despide",
+  "situacion": "FICTICIO. Una empresa anuncia recortes y, al mismo tiempo, inscribe obligatoriamente a su personal en un taller de optimismo y gratitud. Claudia Herrera, psicóloga organizacional, recibe el encargo de medir el éxito con una encuesta de ánimo al terminar. Varias personas dicen sentirse presionadas a sonreír y temen que expresar preocupación afecte su permanencia. La dirección quiere presentar el programa como su respuesta al malestar. El informe debe entregarse en un mes, y el equipo de recursos humanos ya redactó las conclusiones que espera recibir.",
+  "analisis": "La intervención no aborda la incertidumbre laboral, la obligatoriedad compromete la voluntariedad y la encuesta invita a respuestas complacientes. Claudia debe proponer información clara sobre los cambios, participación voluntaria, anonimato real, recursos de apoyo y acciones sobre cargas y procedimientos. Un taller puede ser complemento, nunca sustituto ni filtro, y sus resultados no deben vincularse con decisiones de despido. También debe explicar a la dirección que una encuesta aplicada al salir del taller no permite saber si algo cambió, si el cambio dura ni si se debe al programa.",
+  "contracaso": "Un grupo voluntario, solicitado por el equipo, con objetivos modestos, confidencialidad, alternativa de no participar y mejoras simultáneas en condiciones de trabajo sería un uso defendible y evaluable. Incluso así convendría prever un grupo de comparación, medir posibles molestias y publicar internamente los resultados, sean favorables o no para quienes lo impulsaron."
+ },
+ "fuentes": [
+  {
+   "autor": "Diener, E.",
+   "anio": 1984,
+   "titulo": "Subjective well-being",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Ryff, C. D.",
+   "anio": 1989,
+   "titulo": "Happiness is everything, or is it? Explorations on the meaning of psychological well-being",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Seligman, M. E. P. y Csikszentmihalyi, M.",
+   "anio": 2000,
+   "titulo": "Positive psychology: An introduction",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Peterson, C. y Seligman, M. E. P.",
+   "anio": 2004,
+   "titulo": "Character Strengths and Virtues: A Handbook and Classification",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Bolier, L., Haverman, M., Westerhof, G. J., Riper, H., Smit, F. y Bohlmeijer, E.",
+   "anio": 2013,
+   "titulo": "Positive psychology interventions: a meta-analysis of randomized controlled studies",
+   "tipo": "metaanálisis"
+  },
+  {
+   "autor": "White, C. A., Uttl, B. y Holder, M. D.",
+   "anio": 2019,
+   "titulo": "Meta-analyses of positive psychology interventions: The effects are much smaller than previously reported",
+   "tipo": "metaanálisis"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Orígenes y antecedentes de un movimiento",
+   "pregunta": "¿Qué propuso la psicología positiva y qué ya existía?",
+   "explicacion": "Seligman y Csikszentmihalyi presentaron en 2000 un programa para estudiar experiencias, rasgos e instituciones positivas, argumentando que la disciplina se había concentrado en reparar daños. Se examinan antecedentes: la ética aristotélica, Jahoda y su salud mental positiva, Maslow y Rogers, y la investigación sobre calidad de vida y bienestar. Se valora qué aportó el movimiento en visibilidad, financiación y métodos, y por qué se le reprochó ignorar o caricaturizar a sus predecesores.",
+   "contexto": "El impulso coincidió con la presidencia de Seligman en la American Psychological Association a finales de los años noventa. Desde allí se extendió a universidades, revistas especializadas y programas de formación.",
+   "conceptos": [
+    [
+     "Psicología positiva",
+     "Estudio científico del funcionamiento óptimo y el bienestar."
+    ],
+    [
+     "Salud mental positiva",
+     "Rasgos de funcionamiento sano más allá de la ausencia de enfermedad."
+    ],
+    [
+     "Psicología humanista",
+     "Corriente centrada en crecimiento y experiencia personal."
+    ],
+    [
+     "Modelo de déficit",
+     "Enfoque focalizado en problemas y carencias."
+    ]
+   ],
+   "evidencia_favor": "El movimiento multiplicó la investigación sobre bienestar y fomentó ensayos, medidas y colaboraciones antes dispersas. También dio un marco común a investigadores que antes trabajaban sin apenas relacionarse.",
+   "limites": "Muchas ideas tenían larga historia. La distinción tajante entre psicología positiva y «negativa» ha sido criticada como artificial. Además, el nombre puede sugerir que el resto de la psicología no busca el bienestar.",
+   "caso": "Mateo afirma que antes de 2000 nadie estudiaba la felicidad. Una revisión de Diener de 1984 le muestra que ya existía una literatura amplia. Desde entonces presenta el campo como continuidad de una tradición y no como ruptura.",
+   "practica": "Construya una línea de tiempo con seis antecedentes y marque para cada uno qué idea retoma la psicología positiva. Indique además qué aspecto consideraría realmente novedoso y por qué.",
+   "mito": "La psicología positiva descubrió el estudio de la felicidad.",
+   "correccion": "Lo organizó y promovió; el interés científico y filosófico era muy anterior.",
+   "autoevaluacion": [
+    [
+     "¿Qué carencia señaló el programa de 2000?",
+     "La atención predominante a patología frente a fortalezas y florecimiento."
+    ],
+    [
+     "Cite un antecedente psicológico.",
+     "Jahoda, con su concepto de salud mental positiva de 1958."
+    ],
+    [
+     "¿Qué crítica recibió?",
+     "Presentarse como nuevo y separarse en exceso de tradiciones previas."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Bienestar subjetivo: satisfacción y afectos",
+   "pregunta": "¿Qué significa que a alguien le vaya bien según sí mismo?",
+   "explicacion": "Diener propuso estudiar el bienestar subjetivo como satisfacción vital, afecto positivo frecuente y afecto negativo poco frecuente. Son componentes relacionados pero distinguibles: se puede valorar positivamente la vida y pasar una época tensa. Se revisan escalas globales, muestreo de experiencias y reconstrucción del día, y las influencias del momento, el orden de las preguntas y el recuerdo. El autoinforme es central porque interesa la perspectiva de la persona, aunque imperfecta.",
+   "contexto": "La investigación por encuestas sobre calidad de vida creció desde los años sesenta; Diener la integró en 1984. Su esquema de tres componentes sigue organizando buena parte de las encuestas actuales.",
+   "conceptos": [
+    [
+     "Satisfacción vital",
+     "Juicio global sobre la propia vida."
+    ],
+    [
+     "Afecto positivo",
+     "Frecuencia de emociones agradables."
+    ],
+    [
+     "Afecto negativo",
+     "Frecuencia de emociones desagradables."
+    ],
+    [
+     "Yo que recuerda",
+     "Evaluación retrospectiva, distinta de la experiencia momentánea."
+    ]
+   ],
+   "evidencia_favor": "Las medidas muestran fiabilidad aceptable, convergen con informes de cercanos y responden a acontecimientos vitales relevantes. Además, permiten comparar grupos grandes y seguir cambios a lo largo de los años.",
+   "limites": "Estilos de respuesta, lengua y deseabilidad influyen. Efectos contextuales famosos, como el del clima, parecen menores de lo que se afirmó. Tampoco un promedio nacional informa cómo vive cada persona o cada grupo.",
+   "caso": "Ana califica su vida como buena y a la vez registra semanas de preocupación por su padre enfermo. No es incoherente: mide componentes distintos. Informar solo una cifra de felicidad habría ocultado esa diferencia relevante para acompañarla.",
+   "practica": "Valore su satisfacción global y luego registre afectos tres veces al día durante tres días; compare ambos tipos de información. Comente qué aporta cada fuente y en qué no coinciden.",
+   "mito": "Felicidad es sentirse alegre casi todo el tiempo.",
+   "correccion": "El bienestar incluye juicios de vida y admite emociones desagradables apropiadas a las circunstancias.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los componentes?",
+     "Satisfacción vital, afecto positivo y bajo afecto negativo."
+    ],
+    [
+     "¿Qué diferencia recuerdo y experiencia?",
+     "El recuerdo pondera picos y finales; la experiencia se mide en el momento."
+    ],
+    [
+     "¿Por qué usar autoinforme?",
+     "Porque el constructo incluye la valoración propia, aunque conviene complementarlo."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Eudaimonía y bienestar psicológico",
+   "pregunta": "¿Puede haber bienestar más allá del placer?",
+   "explicacion": "Ryff propuso seis dimensiones: autoaceptación, relaciones positivas, autonomía, dominio del entorno, propósito y crecimiento personal. La teoría de la autodeterminación de Deci y Ryan destaca necesidades de autonomía, competencia y relación. Seligman formuló PERMA: emoción positiva, compromiso, relaciones, sentido y logro. Se comparan sus bases y la discusión sobre si hedonia y eudaimonía son constructos empíricamente distintos, dado que sus medidas correlacionan muy alto. Cada propuesta tiene sus propias medidas y supuestos.",
+   "contexto": "La distinción remite a Aristóteles y a Aristipo; Ryan y Deci la sistematizaron en una revisión de 2001. Ambas tradiciones siguen dialogando hoy en la investigación sobre bienestar psicológico.",
+   "conceptos": [
+    [
+     "Propósito",
+     "Dirección y metas que dan sentido."
+    ],
+    [
+     "Autonomía",
+     "Actuar desde valores propios."
+    ],
+    [
+     "PERMA",
+     "Modelo de cinco elementos del bienestar."
+    ],
+    [
+     "Necesidades psicológicas básicas",
+     "Autonomía, competencia y relación."
+    ]
+   ],
+   "evidencia_favor": "La satisfacción de necesidades básicas se asocia consistentemente con bienestar en muestras de muchos países. Además, distinguir dimensiones permite detectar áreas descuidadas que una puntuación global de satisfacción no mostraría.",
+   "limites": "La estructura de seis factores no siempre se replica y las medidas eudaimónicas se solapan mucho entre sí y con satisfacción vital. Además, elegir qué dimensiones incluir refleja también supuestos culturales sobre la vida buena.",
+   "caso": "Luis cuida a su abuelo. Siente cansancio y poco placer, pero considera esa etapa llena de sentido; una sola escala de agrado lo perdería. Una evaluación útil preguntaría por ambas cosas y por sus apoyos disponibles.",
+   "practica": "Compare las seis dimensiones de Ryff con PERMA en una tabla e identifique solapamientos y ausencias, como salud o justicia. Explique qué modelo preferiría para un caso concreto y por qué.",
+   "mito": "La eudaimonía es la felicidad verdadera y el placer es superficial.",
+   "correccion": "Son aspectos complementarios; jerarquizarlos es una postura filosófica, no un resultado empírico.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa PERMA?",
+     "Emoción positiva, compromiso, relaciones, sentido y logro."
+    ],
+    [
+     "¿Qué necesidades propone la autodeterminación?",
+     "Autonomía, competencia y relación."
+    ],
+    [
+     "¿Por qué se discute la distinción?",
+     "Porque las medidas de ambos bienestares se correlacionan fuertemente."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Qué se asocia con el bienestar",
+   "pregunta": "¿Cuánto pesan genes, ingresos, relaciones y circunstancias?",
+   "explicacion": "Se revisan estudios de gemelos sobre heredabilidad, que es una proporción de varianza en una población y no una parte fija de cada persona. El ingreso se asocia con la evaluación vital de forma aproximadamente logarítmica; la relación con el afecto es más debatida. Relaciones, salud, empleo y libertad importan. La adaptación hedónica existe, pero es incompleta: desempleo o discapacidad grave pueden tener efectos duraderos. Se rechaza la popular división en porcentajes fijos.",
+   "contexto": "Easterlin planteó en 1974 una paradoja entre crecimiento económico nacional y felicidad promedio que sigue discutiéndose. Desde entonces se discute si el crecimiento sostenido eleva el bienestar promedio a largo plazo.",
+   "conceptos": [
+    [
+     "Heredabilidad",
+     "Proporción de diferencias en una población asociada a diferencias genéticas."
+    ],
+    [
+     "Escala logarítmica",
+     "Incrementos proporcionales iguales se asocian a cambios semejantes."
+    ],
+    [
+     "Adaptación incompleta",
+     "Recuperación parcial tras un cambio vital."
+    ],
+    [
+     "Correlación gen-ambiente",
+     "Los genes influyen en los ambientes a los que se accede."
+    ]
+   ],
+   "evidencia_favor": "Datos longitudinales y transnacionales muestran asociaciones robustas de relaciones, empleo e ingresos con la evaluación de la vida. Los diseños longitudinales ayudan además a estudiar qué cambia antes y qué después.",
+   "limites": "La conocida tarta de 50, 10 y 40 % no sostiene que un 40 % esté bajo control voluntario; sus propios autores revisaron esa lectura.",
+   "caso": "Gloria lee que casi la mitad de su felicidad está fijada por genes. Se le explica que la cifra describe diferencias entre personas, no su límite individual. También se le aclara que las circunstancias y las relaciones siguen importando mucho.",
+   "practica": "Reescriba tres titulares sobre «la fórmula de la felicidad» para expresar correctamente asociación, población e incertidumbre. Señale en cada caso qué dato faltaría para afirmar causalidad y a quién se aplica.",
+   "mito": "El 40 % de la felicidad depende solo de lo que uno haga.",
+   "correccion": "Ese reparto no es válido: los factores interactúan y la heredabilidad no divide la felicidad individual.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa una heredabilidad?",
+     "Cuánta variación poblacional se asocia a variación genética en ciertas condiciones."
+    ],
+    [
+     "¿Cómo se relaciona el ingreso?",
+     "Con la evaluación vital, de forma aproximadamente logarítmica."
+    ],
+    [
+     "¿La adaptación anula todo cambio?",
+     "No; algunos acontecimientos dejan efectos persistentes."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Emociones positivas y ampliación de recursos",
+   "pregunta": "¿Para qué sirven las emociones agradables?",
+   "explicacion": "La teoría de ampliación y construcción de Fredrickson propone que alegría, interés o serenidad amplían momentáneamente el repertorio de pensamiento y acción y ayudan a construir recursos duraderos. Se revisan evidencias de atención y relaciones y sus replicaciones desiguales. Se analiza el caso de la ratio crítica de positividad, un umbral numérico derivado de ecuaciones mal aplicadas que Brown, Sokal y Friedman desmontaron en 2013, tras lo cual se retiró el componente matemático.",
+   "contexto": "Fredrickson formuló la teoría a fines de los años noventa para explicar la función de emociones poco estudiadas. Antes la investigación emocional se había concentrado sobre todo en el miedo y la ira.",
+   "conceptos": [
+    [
+     "Ampliación",
+     "Mayor variedad de pensamientos y conductas disponibles."
+    ],
+    [
+     "Construcción de recursos",
+     "Acumulación de apoyos y habilidades."
+    ],
+    [
+     "Ratio de positividad",
+     "Proporción de emociones agradables frente a desagradables."
+    ],
+    [
+     "Emoción funcional",
+     "Respuesta útil según la situación."
+    ]
+   ],
+   "evidencia_favor": "Las emociones positivas se asocian con exploración y vinculación social, y algunos experimentos apoyan cambios momentáneos de repertorio. Además, ofrece una explicación funcional de estados que antes se trataban como simples premios.",
+   "limites": "No todos los efectos atencionales replican. No existe un umbral matemático universal que separe florecer de decaer. Además, gran parte de los estudios usa inducciones breves en laboratorio cuyo alcance cotidiano se desconoce.",
+   "caso": "Un coach exige a Rubén tres momentos positivos por cada uno negativo. Él aprende que esa cifra no tiene base válida. Deja de contar sus emociones y atiende a qué le informa cada una de ellas.",
+   "practica": "Busque una afirmación divulgativa con un número exacto de felicidad y rastree qué tipo de estudio la sostendría. Anote qué diseño, muestra y medida permitirían defender o rechazar esa cifra concreta.",
+   "mito": "Hay que vivir tres emociones positivas por cada negativa para florecer.",
+   "correccion": "El cálculo que sostenía ese umbral fue refutado; importa el contexto y la función de cada emoción.",
+   "autoevaluacion": [
+    [
+     "¿Qué propone la teoría?",
+     "Que emociones positivas amplían repertorios y construyen recursos."
+    ],
+    [
+     "¿Qué se refutó en 2013?",
+     "La base matemática de la ratio crítica de positividad."
+    ],
+    [
+     "¿Las emociones negativas son inútiles?",
+     "No; informan de problemas y movilizan respuestas."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Fluir y compromiso con la actividad",
+   "pregunta": "¿Cuándo una actividad absorbe por completo?",
+   "explicacion": "Csikszentmihalyi describió el fluir a partir de entrevistas y muestreo de experiencias: concentración intensa, pérdida de autoconciencia, sensación de control y alteración del tiempo, favorecidas por metas claras, retroalimentación inmediata y equilibrio entre reto y habilidad. Puede ocurrir en el arte, el deporte, el estudio o el trabajo, y también en juegos diseñados para retener. No es necesariamente placer durante la actividad ni garantiza que lo hecho sea valioso. No es igual que estar entretenido.",
+   "contexto": "Las primeras investigaciones, en los años setenta, estudiaron artistas, ajedrecistas y escaladores absortos en tareas sin recompensa externa evidente. El concepto pasó pronto a la educación, el deporte, el trabajo y el diseño de juegos.",
+   "conceptos": [
+    [
+     "Equilibrio reto-habilidad",
+     "Dificultad ajustada a la capacidad."
+    ],
+    [
+     "Retroalimentación inmediata",
+     "Información continua sobre el progreso."
+    ],
+    [
+     "Actividad autotélica",
+     "Valiosa por sí misma."
+    ],
+    [
+     "Muestreo de experiencias",
+     "Registro en momentos señalados del día."
+    ]
+   ],
+   "evidencia_favor": "El ajuste entre reto y habilidad se asocia con mayor absorción en estudios de estudio, deporte y juego. Además, el muestreo de experiencias permite estudiarlo mientras las actividades ocurren.",
+   "limites": "La dirección causal con el rendimiento no está clara, las medidas varían y las bases neurales propuestas siguen siendo tentativas. Además, quienes ya son hábiles pueden disfrutar más, lo que confunde la relación.",
+   "caso": "Camila pierde tres horas en un juego móvil. Hay absorción, pero después siente que desplazó el sueño: fluir no equivale a beneficio. Decide fijar un límite de horario y buscar retos que además valore al terminar.",
+   "practica": "Elija una actividad, ajuste una vez su dificultad y registre concentración antes y después, anotando otras explicaciones. Describa también qué dejó de hacer mientras estaba absorto en la actividad.",
+   "mito": "Entrar en flujo garantiza hacerlo mejor.",
+   "correccion": "La sensación subjetiva puede acompañar al buen desempeño sin causarlo, y puede darse en actividades poco provechosas.",
+   "autoevaluacion": [
+    [
+     "¿Qué condiciones lo favorecen?",
+     "Metas claras, retroalimentación y equilibrio entre reto y habilidad."
+    ],
+    [
+     "¿Qué pasa si el reto es muy bajo?",
+     "Suele aparecer aburrimiento."
+    ],
+    [
+     "¿Es siempre saludable?",
+     "No; depende de la actividad y de lo que desplaza."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Gratitud y conductas de ayuda",
+   "pregunta": "¿Mejoran el bienestar los ejercicios de gratitud y amabilidad?",
+   "explicacion": "Emmons y McCullough compararon en 2003 registrar motivos de gratitud con registrar molestias o hechos neutros. Otras intervenciones incluyen cartas de agradecimiento, actos de amabilidad y gasto en otros. Las síntesis indican beneficios promedio modestos, que se reducen cuando el control es una actividad igualmente creíble. Importan la frecuencia, la variedad, la voluntariedad y el contexto. Agradecer no exige tolerar abusos ni sentirse en deuda con quien daña. Los efectos deben juzgarse con cautela.",
+   "contexto": "La gratitud tiene largo tratamiento filosófico y religioso; su estudio experimental se expandió a comienzos de los años 2000. Los primeros ensayos abrieron una línea amplia de ejercicios breves de autoaplicación.",
+   "conceptos": [
+    [
+     "Gratitud disposicional",
+     "Tendencia habitual a apreciar beneficios recibidos."
+    ],
+    [
+     "Control activo",
+     "Actividad comparable en tiempo y expectativa."
+    ],
+    [
+     "Conducta prosocial",
+     "Acción que beneficia a otros."
+    ],
+    [
+     "Ajuste persona-actividad",
+     "Adecuación del ejercicio a preferencias y situación."
+    ]
+   ],
+   "evidencia_favor": "Ensayos y síntesis hallan pequeñas mejoras de ánimo o satisfacción con ejercicios de gratitud y amabilidad. Además, son actividades sencillas, de bajo costo y aceptables para muchas personas que las eligen.",
+   "limites": "El efecto es menor frente a controles activos, suele medirse a corto plazo y puede provocar culpa o rechazo en algunas personas. Tampoco está claro qué ingrediente produce el cambio observado.",
+   "caso": "A Esteban le piden agradecer su empleo mientras sufre maltrato. El ejercicio se suspende y se abordan el maltrato y las vías de denuncia. Se le ofrece además apoyo para proteger sus derechos y cuidar su salud.",
+   "practica": "Escriba un agradecimiento concreto, decida libremente si entregarlo y registre cómo se sintió, incluida la incomodidad. Si decide no entregarlo, anote los motivos sin considerarlo un fracaso del ejercicio.",
+   "mito": "Un diario de gratitud diario transforma la vida de cualquiera.",
+   "correccion": "Los efectos promedio son modestos y variables; no resuelve problemas materiales ni trastornos.",
+   "autoevaluacion": [
+    [
+     "¿Por qué usar control activo?",
+     "Para separar el efecto específico de expectativas y atención."
+    ],
+    [
+     "¿Cuándo no conviene insistir?",
+     "Cuando genera culpa, invalida un daño o la persona no lo desea."
+    ],
+    [
+     "¿Qué mide la gratitud disposicional?",
+     "La tendencia habitual, distinta de la emoción de un momento."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Optimismo, esperanza y expectativas",
+   "pregunta": "¿Conviene esperar lo mejor?",
+   "explicacion": "Se distinguen optimismo disposicional de Scheier y Carver, estilo explicativo de Seligman y la teoría de la esperanza de Snyder, que une metas, rutas y agencia. El optimismo se asocia con afrontamiento activo y mejores resultados de salud autoinformados y algunos objetivos, pero la causalidad es compleja. El sesgo optimista puede llevar a subestimar riesgos. El contraste mental de Oettingen sugiere que imaginar obstáculos, además del logro, favorece planes realistas.",
+   "contexto": "La investigación creció en los años ochenta, en parte desde la reformulación de la indefensión aprendida. Hoy se estudia además cómo se combinan expectativas generales y planes concretos de acción.",
+   "conceptos": [
+    [
+     "Optimismo disposicional",
+     "Expectativa general de resultados favorables."
+    ],
+    [
+     "Estilo explicativo",
+     "Manera habitual de atribuir causas a sucesos."
+    ],
+    [
+     "Esperanza",
+     "Creer que se pueden hallar rutas y recorrerlas."
+    ],
+    [
+     "Contraste mental",
+     "Comparar el futuro deseado con los obstáculos presentes."
+    ]
+   ],
+   "evidencia_favor": "Estudios longitudinales asocian optimismo con persistencia y algunos indicadores de salud, y el contraste mental ha ayudado en metas concretas. Además, las expectativas favorables se asocian con buscar información y sostener el esfuerzo ante dificultades.",
+   "limites": "No prueba que el optimismo cure. La enfermedad también reduce el optimismo, y esperar sin planear puede disminuir el esfuerzo. Además, las medidas de estos constructos se solapan bastante entre sí.",
+   "caso": "Mónica, convencida de que aprobará, no estudia. Al anotar obstáculos concretos arma un plan y revisa su expectativa. Comprende que confiar en sus posibilidades no reemplaza las horas de preparación que todavía necesita.",
+   "practica": "Aplique el contraste mental a una meta pequeña: resultado, mejor beneficio, obstáculo principal y plan «si ocurre, entonces». Revise al cabo de una semana si el plan se cumplió y qué habría que ajustar.",
+   "mito": "La actitud positiva vence al cáncer.",
+   "correccion": "No hay base para afirmar que el ánimo determine la curación, y esa idea puede culpar a quien enferma.",
+   "autoevaluacion": [
+    [
+     "¿Qué incluye la esperanza según Snyder?",
+     "Metas, rutas y agencia."
+    ],
+    [
+     "¿Qué riesgo tiene fantasear con el éxito?",
+     "Reducir la preparación al sentirlo ya alcanzado."
+    ],
+    [
+     "¿Por qué la asociación con salud no es causal sin más?",
+     "La salud y los recursos también influyen en el optimismo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Sentido y propósito vital",
+   "pregunta": "¿Qué hace que la vida se perciba significativa?",
+   "explicacion": "Se distingue coherencia, propósito e importancia, y la presencia de sentido frente a su búsqueda. Frankl destacó la orientación al sentido desde la logoterapia, con una obra testimonial que no constituye evidencia experimental. Las relaciones, la contribución, la religión, el trabajo y la narrativa personal son fuentes frecuentes. El propósito se asocia longitudinalmente con conductas de salud y bienestar. El sentido no es obligatorio ni debe imponerse como lección tras una desgracia.",
+   "contexto": "El interés psicológico creció desde la posguerra con la psicología existencial; después surgieron cuestionarios específicos. Hoy se estudia en la salud, la vejez, el trabajo y el duelo, con medidas diversas.",
+   "conceptos": [
+    [
+     "Coherencia",
+     "Percibir que la vida es comprensible."
+    ],
+    [
+     "Propósito",
+     "Metas amplias que orientan."
+    ],
+    [
+     "Significancia",
+     "Sentir que la propia existencia importa."
+    ],
+    [
+     "Identidad narrativa",
+     "Relato que integra pasado y futuro."
+    ]
+   ],
+   "evidencia_favor": "Quienes informan más propósito tienden a informar mayor bienestar y a mostrar trayectorias de salud algo mejores. Además, el propósito puede cultivarse mediante actividades que la persona valora y sostiene en el tiempo.",
+   "limites": "Son sobre todo asociaciones autoinformadas; salud y depresión influyen en el sentido percibido, y las medidas se solapan con ánimo. Además, los significados cambian con la edad, la cultura y las circunstancias.",
+   "caso": "Tras jubilarse, Alberto siente vacío. Explora actividades de tutoría que conecten con lo que valora, sin exigirse una misión grandiosa. Prueba una durante un mes y luego revisa si le importa seguir, sin obligarse a continuar.",
+   "practica": "Haga un mapa de cinco fuentes de sentido, una acción pequeña para dos de ellas y los obstáculos previsibles. Elija solo pasos que dependan razonablemente de usted y sean fáciles de abandonar.",
+   "mito": "Todo sufrimiento tiene un sentido que hay que descubrir.",
+   "correccion": "Algunas personas construyen significado y otras no; exigirlo puede herir.",
+   "autoevaluacion": [
+    [
+     "¿Qué tres facetas suelen distinguirse?",
+     "Coherencia, propósito y significancia."
+    ],
+    [
+     "¿Buscar sentido es igual a tenerlo?",
+     "No; la búsqueda puede acompañar malestar o exploración."
+    ],
+    [
+     "¿Qué valor tiene la obra de Frankl?",
+     "Testimonial y teórico, no una prueba experimental."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Fortalezas de carácter y virtudes",
+   "pregunta": "¿Se pueden clasificar y medir las cualidades humanas?",
+   "explicacion": "Peterson y Seligman propusieron en 2004 veinticuatro fortalezas agrupadas en seis virtudes: sabiduría, coraje, humanidad, justicia, templanza y trascendencia. Se examina el instrumento VIA sin reproducir sus ítems, su estructura factorial, que a menudo no coincide con las seis virtudes, y las intervenciones que invitan a usar fortalezas de forma nueva. También el posible exceso o uso inadecuado de una cualidad, y que valorar es una decisión moral además de descriptiva.",
+   "contexto": "La clasificación se planteó como contraparte de los manuales diagnósticos, revisando tradiciones filosóficas y religiosas. Desde entonces se ha traducido y usado en muchos países con resultados estructurales diversos.",
+   "conceptos": [
+    [
+     "Virtud",
+     "Cualidad moral amplia."
+    ],
+    [
+     "Fortaleza distintiva",
+     "La que alguien siente como más propia."
+    ],
+    [
+     "Estructura factorial",
+     "Agrupación estadística observada entre medidas."
+    ],
+    [
+     "Sobreuso",
+     "Aplicar una cualidad en exceso o fuera de lugar."
+    ]
+   ],
+   "evidencia_favor": "Varias fortalezas como esperanza, gratitud y vitalidad se asocian con satisfacción vital en distintas muestras. Además, el vocabulario de fortalezas puede ayudar a algunas personas a reconocer recursos que pasaban por alto.",
+   "limites": "La taxonomía teórica no se reproduce limpiamente, los autoinformes son favorables a uno mismo y no sirven para seleccionar o excluir sin validación. Además, la selección de virtudes refleja valores que no todos comparten.",
+   "caso": "La honestidad de Renata la lleva a criticar en público a un colega. Aprende a combinarla con prudencia y amabilidad. También aprende a preguntar antes si la otra persona quiere escuchar su opinión en ese momento.",
+   "practica": "Describa tres episodios en que usó una cualidad, sus efectos y una situación donde usarla en exceso habría perjudicado. Indique qué otra cualidad habría equilibrado ese exceso en la situación descrita.",
+   "mito": "Un test de fortalezas revela tu esencia permanente.",
+   "correccion": "Refleja autopercepciones en un momento; las disposiciones varían con contexto y tiempo.",
+   "autoevaluacion": [
+    [
+     "¿Cuántas fortalezas y virtudes propone la clasificación?",
+     "Veinticuatro fortalezas en seis virtudes."
+    ],
+    [
+     "¿Qué problema tiene su estructura?",
+     "Los análisis suelen hallar agrupaciones distintas."
+    ],
+    [
+     "¿Puede usarse para contratar?",
+     "No sin evidencia de validez y equidad para ese propósito."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Resiliencia como trayectoria y proceso",
+   "pregunta": "¿Cómo se adaptan las personas a la adversidad?",
+   "explicacion": "Masten llamó magia ordinaria a que la resiliencia suele depender de sistemas adaptativos comunes: cuidado, regulación, vínculos, escuela y comunidad. Bonanno describió que, tras pérdidas o sucesos potencialmente traumáticos, una trayectoria estable de funcionamiento es frecuente, junto a recuperación gradual, deterioro crónico o aparición tardía. La resiliencia varía por dominio y momento. No implica ausencia de dolor ni mérito moral, y depende mucho de recursos disponibles. No se trata de una cualidad fija.",
+   "contexto": "Los estudios de Werner y Smith en Kauai, iniciados en los años cincuenta, siguieron a niños en riesgo hasta la adultez. Ese estudio mostró que muchos llegaban a ser adultos competentes pese a condiciones adversas.",
+   "conceptos": [
+    [
+     "Adversidad",
+     "Condición que amenaza el desarrollo o funcionamiento."
+    ],
+    [
+     "Factor protector",
+     "Elemento que reduce el efecto del riesgo."
+    ],
+    [
+     "Trayectoria",
+     "Curso del funcionamiento a lo largo del tiempo."
+    ],
+    [
+     "Ecología social",
+     "Sistemas que rodean y sostienen a la persona."
+    ]
+   ],
+   "evidencia_favor": "Estudios longitudinales muestran diversidad de trayectorias y el valor de relaciones estables y recursos comunitarios. Además, orienta intervenciones hacia fortalecer cuidados, escuelas y redes, no solo a individuos.",
+   "limites": "La proporción resiliente depende de cómo se defina y modele; predecir quién lo será sigue siendo difícil. También el término puede usarse para normalizar adversidades que deberían prevenirse.",
+   "caso": "Tras un incendio, Javiera vuelve a clases y duerme mal unas semanas. Con familia y vecinos recupera rutinas; no se le exige estar «fuerte». Las rutinas vuelven gradualmente y se vigila si el malestar persiste o aumenta con el tiempo.",
+   "practica": "Dibuje un mapa de recursos personales, familiares y comunitarios ante una adversidad ficticia e identifique lo que requiere acción pública. Explique qué parte del mapa cambiaría al pasar el tiempo.",
+   "mito": "Las personas resilientes no sufren y los demás son débiles.",
+   "correccion": "La resiliencia admite dolor y depende de recursos y circunstancias, no de valer más.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa magia ordinaria?",
+     "Que la adaptación suele surgir de sistemas humanos comunes."
+    ],
+    [
+     "¿Puede alguien ser resiliente en un área y no en otra?",
+     "Sí; varía por dominio y momento."
+    ],
+    [
+     "¿Qué trayectorias describe Bonanno?",
+     "Resiliencia, recuperación, cronicidad y aparición demorada, entre otras."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Crecimiento postraumático a examen",
+   "pregunta": "¿Sale la gente fortalecida de la adversidad?",
+   "explicacion": "Tedeschi y Calhoun llamaron crecimiento postraumático a cambios positivos percibidos tras crisis: relaciones, prioridades, fortaleza, posibilidades y espiritualidad. La investigación prospectiva muestra que el crecimiento que se recuerda no siempre coincide con cambios medidos antes y después, como observaron Frazier y colaboradores en 2009. Puede reflejar afrontamiento, narrativa o cambio real. Coexiste con sufrimiento y nunca justifica el daño ni debe convertirse en expectativa impuesta. El concepto sigue en plena discusión empírica.",
+   "contexto": "El concepto se difundió a mediados de los años noventa, recogiendo ideas antiguas sobre transformación por el sufrimiento. Desde entonces se desarrollaron cuestionarios y numerosos estudios en distintos tipos de crisis.",
+   "conceptos": [
+    [
+     "Crecimiento percibido",
+     "Informe retrospectivo de haber mejorado."
+    ],
+    [
+     "Cambio observado",
+     "Diferencia entre mediciones antes y después."
+    ],
+    [
+     "Afrontamiento",
+     "Esfuerzos para manejar la situación."
+    ],
+    [
+     "Ilusión de cambio",
+     "Creer haber mejorado al devaluar el yo anterior."
+    ]
+   ],
+   "evidencia_favor": "Muchas personas describen cambios valiosos tras crisis y algunos estudios prospectivos detectan mejoras en ciertos aspectos. Además, reconocer esos cambios, cuando la persona los nombra, puede formar parte del acompañamiento.",
+   "limites": "Los autoinformes retrospectivos pueden no reflejar cambio real, y la relación con el malestar es compleja. Además, pocos estudios cuentan con mediciones anteriores al suceso, que rara vez se puede prever.",
+   "caso": "Un amigo dice a Cristina que su enfermedad la hará crecer. Ella se siente presionada; después él solo pregunta qué necesita. El amigo aprende que acompañar no exige encontrar algo bueno en lo que ocurrió, sino estar disponible.",
+   "practica": "Diseñe un estudio prospectivo que compare crecimiento percibido y cambio medido, con sus limitaciones éticas. Indique además cómo protegería a participantes que revivan malestar y cómo podrían retirarse sin consecuencias.",
+   "mito": "Lo que no te destruye te hace más fuerte.",
+   "correccion": "La adversidad puede dejar daño duradero; el crecimiento, cuando ocurre, no es automático.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia percibido y observado?",
+     "El primero se informa después; el segundo compara mediciones."
+    ],
+    [
+     "¿Excluye el crecimiento al sufrimiento?",
+     "No; pueden coexistir."
+    ],
+    [
+     "¿Qué evitar al acompañar?",
+     "Imponer significados o exigir aprendizajes."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Autocompasión y autoestima",
+   "pregunta": "¿Es mejor tratarse con amabilidad que evaluarse bien?",
+   "explicacion": "Neff definió la autocompasión como amabilidad consigo, humanidad compartida y atención equilibrada, frente a autocrítica, aislamiento y sobreidentificación. Se compara con la autoestima, evaluación del propio valor, cuya promoción indiscriminada mostró beneficios menores de lo prometido según la revisión de Baumeister y colaboradores de 2003. Las intervenciones compasivas reducen autocrítica en varios ensayos. La autocompasión no es indulgencia ni evasión de responsabilidad, aunque algunas personas sienten temor ante la amabilidad.",
+   "contexto": "Neff publicó su formulación en 2003, inspirada en tradiciones budistas; Gilbert desarrolló la terapia centrada en la compasión. Ambas propuestas impulsaron programas breves que hoy se evalúan en clínica y educación.",
+   "conceptos": [
+    [
+     "Autocompasión",
+     "Cuidado hacia uno mismo ante el dolor."
+    ],
+    [
+     "Humanidad compartida",
+     "Reconocer que fallar y sufrir es común."
+    ],
+    [
+     "Autoestima contingente",
+     "Valía que depende de logros o aprobación."
+    ],
+    [
+     "Miedo a la compasión",
+     "Aprensión ante el trato amable."
+    ]
+   ],
+   "evidencia_favor": "Ensayos muestran mejoras en autocrítica y malestar, generalmente de magnitud pequeña a moderada. Además, se ha asociado con mayor disposición a reparar errores y pedir ayuda cuando hace falta.",
+   "limites": "Se debate si la escala mide dos cosas distintas, muchas comparaciones son débiles y la práctica puede incomodar a algunas personas. Además, los efectos a largo plazo se han estudiado poco.",
+   "caso": "Vicente reprueba y se llama inútil. Ensaya lo que diría a un amigo y, después, planifica cómo preparar la recuperación. Así combina un trato amable con un compromiso concreto para la próxima oportunidad de examen.",
+   "practica": "Reescriba tres frases autocríticas ficticias en lenguaje compasivo que incluya responsabilidad y un siguiente paso. Señale qué frase le resultó menos creíble y ajústela hasta que suene sincera.",
+   "mito": "Ser compasivo consigo mismo vuelve a la gente floja.",
+   "correccion": "Puede favorecer reconocer errores y volver a intentar porque reduce la amenaza.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son sus tres componentes?",
+     "Amabilidad, humanidad compartida y atención equilibrada."
+    ],
+    [
+     "¿Qué mostró la revisión de 2003 sobre autoestima?",
+     "Que elevarla no produce por sí sola muchos de los beneficios anunciados."
+    ],
+    [
+     "¿Es indulgencia?",
+     "No; cuida sin negar la responsabilidad."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Cuánto funcionan las intervenciones positivas",
+   "pregunta": "¿Qué muestran las síntesis al corregir sesgos?",
+   "explicacion": "Sin y Lyubomirsky en 2009 y Bolier y colaboradores en 2013 informaron mejoras en bienestar y síntomas depresivos, menores en la segunda síntesis. White y colaboradores reanalizaron en 2019 y concluyeron que, al considerar muestras pequeñas, los efectos se reducían aún más. Se enseña a leer heterogeneidad, riesgo de sesgo, gráficos de embudo, comparadores y seguimiento. «Intervención positiva» agrupa actividades muy distintas, por lo que un promedio dice poco sobre una en particular.",
+   "contexto": "La crisis de replicación de la década de 2010 impulsó a reexaminar efectos obtenidos con muestras reducidas. Desde entonces las síntesis han incorporado controles más estrictos de calidad y sesgo.",
+   "conceptos": [
+    [
+     "Heterogeneidad",
+     "Variación real entre resultados de estudios."
+    ],
+    [
+     "Efecto de estudios pequeños",
+     "Los estudios chicos muestran efectos mayores."
+    ],
+    [
+     "Preregistro",
+     "Declaración previa del plan."
+    ],
+    [
+     "Gráfico de embudo",
+     "Representación para detectar asimetrías."
+    ]
+   ],
+   "evidencia_favor": "Las síntesis coinciden en que, en promedio, hay beneficios superiores a cero. Además, algunas actividades concretas, aplicadas con apoyo, muestran resultados algo mayores que la autoaplicación sin guía.",
+   "limites": "La magnitud es pequeña y sensible a calidad y muestra; abundan seguimientos breves y participantes autoseleccionados. Además, se conocen poco los efectos adversos, rara vez registrados en los ensayos incluidos en las síntesis.",
+   "caso": "Daniel anuncia un programa citando la síntesis más favorable. Su colega Irma pide incluir las posteriores y ajustar la promesa. Acuerdan anunciar beneficios modestos, describir a quién se estudió y medir los resultados propios.",
+   "practica": "Con seis estudios ficticios, dibuje efecto contra tamaño de muestra y describa qué patrón sugeriría sesgo. Explique también qué cambiaría si solo se publicaran los estudios favorables.",
+   "mito": "Un metaanálisis favorable cierra la discusión.",
+   "correccion": "Depende de la calidad de sus estudios y de cómo trata sesgos y heterogeneidad.",
+   "autoevaluacion": [
+    [
+     "¿Qué halló el reanálisis de 2019?",
+     "Efectos considerablemente menores al corregir por tamaño de muestra."
+    ],
+    [
+     "¿Asimetría implica siempre sesgo de publicación?",
+     "No; puede deberse a diferencias reales o de calidad."
+    ],
+    [
+     "¿Por qué importa el seguimiento?",
+     "Para saber si el beneficio dura."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Programas en escuelas, trabajo y ejércitos",
+   "pregunta": "¿Funciona llevar el bienestar a instituciones enteras?",
+   "explicacion": "Se analizan programas universales de resiliencia y bienestar. El Penn Resiliency Program muestra resultados modestos y variables; el programa de entrenamiento de resiliencia del ejército estadounidense fue criticado por evaluación insuficiente. Ensayos grandes recientes de programas escolares de atención plena no hallaron beneficios generales, y estudios de bienestar laboral individual han informado efectos escasos. Se examinan implementación, obligatoriedad, dosis, efectos adversos y la alternativa de modificar condiciones de la institución.",
+   "contexto": "Desde los años 2000 la educación positiva y el bienestar corporativo se convirtieron en mercados extensos. La expansión fue a menudo más rápida que la evaluación rigurosa de sus resultados.",
+   "conceptos": [
+    [
+     "Programa universal",
+     "Dirigido a todos, sin selección por riesgo."
+    ],
+    [
+     "Fidelidad",
+     "Grado en que se aplica como se diseñó."
+    ],
+    [
+     "Efecto iatrogénico",
+     "Daño producido por la intervención."
+    ],
+    [
+     "Cambio organizacional",
+     "Modificación de condiciones y procesos."
+    ]
+   ],
+   "evidencia_favor": "Algunos programas bien implementados muestran mejoras pequeñas en habilidades o síntomas en ciertos grupos. Además, pueden crear espacios y lenguaje comunes para hablar de dificultades cuando la participación es voluntaria.",
+   "limites": "Varios ensayos amplios son nulos; la obligatoriedad y la falta de seguimiento pueden desperdiciar recursos o incomodar. Además, los resultados de un contexto y una edad no se trasladan sin más a otros distintos.",
+   "caso": "Un colegio quiere meditación obligatoria para el estrés. La orientadora revisa además carga de tareas y acoso, y ofrece participación voluntaria. También propone preguntar al alumnado qué le genera presión antes de decidir las medidas.",
+   "practica": "Elabore un plan de evaluación con grupo de comparación, resultado principal preregistrado, medición de daños y criterio de suspensión. Fije además quién revisará los datos y cuándo se decidirá continuar.",
+   "mito": "Un programa de bienestar para todos no puede hacer daño.",
+   "correccion": "Puede consumir recursos, incomodar, empeorar a algunos o desviar la atención de causas estructurales.",
+   "autoevaluacion": [
+    [
+     "¿Por qué un efecto universal suele ser pequeño?",
+     "Porque muchas personas no presentan el problema que podría mejorar."
+    ],
+    [
+     "¿Qué es fidelidad?",
+     "La adherencia a lo diseñado."
+    ],
+    [
+     "¿Qué alternativa comparar?",
+     "Cambios en condiciones o apoyo dirigido a quien lo necesita."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Críticas culturales, éticas y políticas",
+   "pregunta": "¿A quién sirve cierta idea de felicidad?",
+   "explicacion": "Se discute la felicidad como mandato, la individualización de problemas sociales, los valores implícitos sobre autonomía y éxito, el comercio de soluciones y la medición pensada en muestras de países ricos. En algunas culturas se valora el equilibrio o la calma más que la euforia, y hay temores sobre la felicidad. Desde la llamada segunda ola se propone integrar lo luminoso y lo oscuro. Buscar intensamente ser feliz puede, en ciertos contextos, asociarse con menor bienestar.",
+   "contexto": "Autores como Barbara Held criticaron desde temprano la tiranía de la actitud positiva; luego Cabanas e Illouz ampliaron la crítica social. Hoy esas críticas forman parte del debate interno y han modificado algunos programas.",
+   "conceptos": [
+    [
+     "Individualización",
+     "Atribuir a la persona lo que depende también de estructuras."
+    ],
+    [
+     "Ideal afectivo",
+     "Emociones que una cultura considera deseables."
+    ],
+    [
+     "Segunda ola",
+     "Enfoque que integra aspectos positivos y negativos."
+    ],
+    [
+     "Mercantilización",
+     "Convertir el bienestar en producto."
+    ]
+   ],
+   "evidencia_favor": "Estudios transculturales muestran variación en los afectos ideales y en el significado de la felicidad. Además, han impulsado medidas y estudios que preguntan qué entiende cada grupo por bienestar.",
+   "limites": "Algunas críticas generalizan sobre un campo diverso y no toda intervención ignora el contexto. Además, rechazar toda intervención individual dejaría sin apoyo a quien podría beneficiarse mientras cambian las condiciones estructurales.",
+   "caso": "A Elisa, que vive precariedad, le ofrecen visualizar abundancia. Una mejor respuesta conecta con apoyo social y laboral, sin negar sus recursos. Reconocer las causas externas reduce la culpa y abre opciones colectivas de acción.",
+   "practica": "Analice un anuncio ficticio de felicidad: promesa, responsable del problema, valores supuestos, costo y evidencia faltante. Termine reescribiendo el anuncio con una promesa que la evidencia disponible sí permita sostener.",
+   "mito": "Si no eres feliz, es porque no lo intentas lo suficiente.",
+   "correccion": "El bienestar depende también de condiciones, salud, pérdidas y azar; culpar agrava el malestar.",
+   "autoevaluacion": [
+    [
+     "¿Qué es individualizar un problema?",
+     "Tratar como falla personal algo con causas sociales."
+    ],
+    [
+     "¿Todas las culturas idealizan la alegría intensa?",
+     "No; algunas prefieren calma o equilibrio."
+    ],
+    [
+     "¿Qué plantea la segunda ola?",
+     "Que emociones y experiencias difíciles también participan del florecimiento."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Motivación autónoma y entornos que la apoyan",
+   "pregunta": "¿Qué hace que un cambio orientado al bienestar se sostenga?",
+   "explicacion": "La teoría de la autodeterminación distingue motivación autónoma, cuando la actividad interesa o expresa valores propios, de motivación controlada por premios, culpa o presión. Los entornos que ofrecen opciones, explican razones, reconocen perspectivas y dan retroalimentación útil apoyan autonomía y competencia. Se revisa el efecto de las recompensas externas sobre el interés, documentado en el metaanálisis de Deci, Koestner y Ryan de 1999 y discutido por otros autores, y su aplicación a educación, salud, deporte y trabajo sin reducirlo a consejos de fuerza de voluntad.",
+   "contexto": "Los experimentos de Deci en los años setenta sobre recompensas e interés dieron origen a una teoría amplia de la motivación humana, desarrollada junto con Ryan.",
+   "conceptos": [
+    [
+     "Motivación intrínseca",
+     "Hacer algo por el interés de la actividad misma."
+    ],
+    [
+     "Regulación identificada",
+     "Actuar porque se reconoce el valor de la conducta."
+    ],
+    [
+     "Motivación controlada",
+     "Actuar por presión externa o interna."
+    ],
+    [
+     "Apoyo a la autonomía",
+     "Trato que ofrece opciones, razones y escucha."
+    ]
+   ],
+   "evidencia_favor": "Estudios en varios ámbitos asocian el apoyo a la autonomía con mayor persistencia y bienestar, y algunas formaciones a docentes y profesionales muestran mejoras. Favorece la continuidad.",
+   "limites": "Muchas pruebas son correlacionales, el efecto de las recompensas depende de cómo se usan y apoyar autonomía no compensa sueldos injustos ni falta de recursos.",
+   "caso": "A Florencia le exigen registrar sus caminatas para ganar puntos y las abandona. Al elegir ruta y compañía según lo que valora, vuelve a salir con más gusto. Recupera el gusto.",
+   "practica": "Reescriba cinco instrucciones controladoras ficticias como mensajes que apoyen autonomía, con razón, opciones y reconocimiento de la dificultad, y explique cada cambio. Compare ambas versiones.",
+   "mito": "Cualquier recompensa destruye la motivación.",
+   "correccion": "El efecto depende del tipo de premio, de su carácter controlador y del interés previo en la actividad.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue motivación autónoma de controlada?",
+     "La primera nace del interés o los valores propios; la segunda de presiones."
+    ],
+    [
+     "¿Qué hace un entorno que apoya la autonomía?",
+     "Ofrece opciones, explica razones y toma en cuenta la perspectiva de la persona."
+    ],
+    [
+     "¿Autonomía significa actuar sin ayuda?",
+     "No; es actuar con aprobación propia, y es compatible con pedir apoyo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio de autoobservación del bienestar",
+   "pregunta": "¿Qué puede concluirse de un experimento con un solo caso?",
+   "explicacion": "Cada participante diseña una línea base y una fase con una actividad voluntaria, registra dos indicadores, adherencia y contexto, y grafica todo. Se discuten regresión a la media, expectativas, reactividad de la medición, tendencias previas y acontecimientos simultáneos. Los diseños de caso único rigurosos usan fases repetidas o inicios escalonados; un antes y después simple no basta. La privacidad es personal: nadie está obligado a compartir sus datos ni emociones.",
+   "contexto": "Los diseños de caso único se desarrollaron ampliamente en el análisis experimental de la conducta. Su lógica de medir repetidamente antes y después sigue siendo valiosa para aprender.",
+   "conceptos": [
+    [
+     "Línea base",
+     "Registro previo a la intervención."
+    ],
+    [
+     "Reactividad",
+     "Cambio causado por observarse."
+    ],
+    [
+     "Regresión a la media",
+     "Valores extremos tienden a acercarse al habitual."
+    ],
+    [
+     "Adherencia",
+     "Grado de cumplimiento del plan."
+    ]
+   ],
+   "evidencia_favor": "El registro repetido ofrece información personal útil y enseña a considerar explicaciones alternativas. Además, registrar de antemano qué se medirá reduce la tentación de elegir después los datos favorables a la propia expectativa.",
+   "limites": "No permite generalizar ni aislar causas sin controles adicionales, y el participante sabe qué espera obtener. Además, anotar el ánimo a diario puede modificarlo por sí mismo y confundir los resultados obtenidos.",
+   "caso": "Franco mejora justo al terminar los exámenes. Aunque su diario coincide con la mejora, no puede atribuírsela. Para saber más tendría que repetir la actividad en otro periodo sin ese cambio de contexto y comparar.",
+   "practica": "Ejecute el laboratorio de la parte o use datos inventados; entregue gráfico, registro de contexto y tres explicaciones rivales. Comparta solo lo que desee compartir.",
+   "mito": "Si a mí me funcionó, está demostrado que funciona.",
+   "correccion": "Una experiencia personal puede tener muchas causas y no predice el efecto en otros.",
+   "autoevaluacion": [
+    [
+     "¿Para qué sirve la línea base?",
+     "Conocer el nivel y la tendencia previos."
+    ],
+    [
+     "¿Qué diseño reforzaría la inferencia?",
+     "Inicios escalonados o fases repetidas, cuando sea apropiado."
+    ],
+    [
+     "¿Qué hacer si aumenta el malestar?",
+     "Detener, registrar y buscar ayuda si persiste."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada de un programa de bienestar laboral",
+   "pregunta": "¿Recomendaría este programa a una organización?",
+   "explicacion": "Se recibe una propuesta ficticia con aplicación móvil, charlas y un índice de felicidad por empleado. Hay que valorar problema que pretende resolver, evidencia, diseño de evaluación, voluntariedad, confidencialidad, agregación de datos, incentivos, costos y alternativas organizacionales. El informe debe separar lo que puede ofrecerse de lo que no puede prometerse, impedir que las puntuaciones individuales lleguen a jefaturas y prever cómo actuar ante malestar significativo. El informe distingue siempre entre promesa y evidencia.",
+   "contexto": "Muchas organizaciones miden clima y bienestar, a veces con instrumentos propios sin validación conocida. Esa práctica creció junto con la oferta comercial de plataformas y consultorías de bienestar.",
+   "conceptos": [
+    [
+     "Agregación mínima",
+     "Informar solo grupos suficientemente grandes."
+    ],
+    [
+     "Resultado principal",
+     "Variable decidida de antemano para juzgar el programa."
+    ],
+    [
+     "Diseño escalonado",
+     "Implementar por turnos para comparar."
+    ],
+    [
+     "Voluntariedad",
+     "Poder declinar sin consecuencias."
+    ]
+   ],
+   "evidencia_favor": "Combinar recursos opcionales con mejoras de cargas, apoyo y justicia permite actuar en más de un nivel y evaluarlo. Además, evaluar con un resultado decidido de antemano permite saber si conviene continuar, modificar o retirar el programa.",
+   "limites": "La evidencia sobre aplicaciones individuales en el trabajo es débil y la participación voluntaria puede sesgar resultados. Además, los indicadores de productividad pueden moverse por razones ajenas al programa evaluado.",
+   "caso": "La gerencia pide ver quién puntúa bajo en felicidad. Paz rechaza entregarlo y propone informes agregados con derivación confidencial a solicitud. Explica a la gerencia que sin confidencialidad las respuestas dejarían de ser sinceras y el personal podría resultar dañado.",
+   "practica": "Redacte un dictamen de 500 palabras con recomendación, tres salvaguardas, diseño de evaluación y una mejora estructural. Señale además qué dato nunca debería recogerse y por qué motivo.",
+   "mito": "Medir la felicidad de cada empleado permite cuidarlo mejor.",
+   "correccion": "Sin confidencialidad y finalidad clara puede convertirse en vigilancia y presión.",
+   "autoevaluacion": [
+    [
+     "¿Por qué agregar resultados?",
+     "Para impedir identificar a personas."
+    ],
+    [
+     "¿Qué ventaja tiene el diseño escalonado?",
+     "Permite comparación mientras todos acceden después."
+    ],
+    [
+     "¿Qué no puede prometer el proveedor?",
+     "Que eliminará el agotamiento o elevará la productividad sin evidencia."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: una vida buena sin negar el dolor",
+   "pregunta": "¿Cómo promover bienestar con rigor y respeto?",
+   "explicacion": "La síntesis integra niveles: experiencia momentánea, evaluación vital, sentido, relaciones, capacidades y condiciones sociales. Propone preguntar qué valora cada persona, atender primero sufrimiento y necesidades, ofrecer opciones modestas, evaluar beneficios y daños, y abogar por entornos justos. La psicología positiva aporta cuando complementa la clínica, la comunitaria y las políticas públicas. No es una terapia de trastornos por sí misma ni una doctrina sobre cómo deben sentirse todos. Se trata de sumar miradas.",
+   "contexto": "Organismos internacionales incorporaron medidas de bienestar subjetivo como complemento de indicadores económicos desde la década de 2010. Esos usos han reavivado el debate sobre qué medir y para qué decisiones públicas.",
+   "conceptos": [
+    [
+     "Florecimiento",
+     "Funcionamiento pleno en varios ámbitos."
+    ],
+    [
+     "Pluralismo",
+     "Aceptar distintas concepciones de vida buena."
+    ],
+    [
+     "Proporcionalidad de promesas",
+     "Ajustar lo afirmado a la evidencia."
+    ],
+    [
+     "Nivel múltiple",
+     "Actuar sobre persona, relaciones y entorno."
+    ]
+   ],
+   "evidencia_favor": "Relaciones de apoyo, actividad significativa y condiciones seguras aparecen repetidamente vinculadas con mayor bienestar. Además, muchas de esas condiciones pueden mejorarse mediante decisiones colectivas y no solo individuales.",
+   "limites": "No hay una receta universal, y muchas relaciones son bidireccionales o proceden de datos correlacionales. Además, los grupos con menos recursos suelen estar poco representados en los estudios disponibles.",
+   "caso": "Un centro comunitario ficticio combina grupos de interés, ayuda con trámites y escucha del duelo, sin imponer consignas de optimismo. Las propias participantes deciden en qué actividades tomar parte y revisan el plan cada cierto tiempo.",
+   "practica": "Diseñe un plan de bienestar para un grupo ficticio en tres niveles, con indicadores, voz de participantes y límites explícitos. Explique además cómo detectaría que alguna acción está causando presión o exclusión.",
+   "mito": "Promover bienestar consiste en eliminar las emociones negativas.",
+   "correccion": "Una vida valiosa incluye duelo, miedo o indignación cuando corresponden.",
+   "autoevaluacion": [
+    [
+     "¿Qué se atiende primero?",
+     "El sufrimiento y las necesidades básicas, sin desatender lo que la persona valora."
+    ],
+    [
+     "¿Qué significa actuar en varios niveles?",
+     "Intervenir sobre habilidades, vínculos y condiciones."
+    ],
+    [
+     "¿Sustituye a la psicoterapia?",
+     "No; puede complementar la atención cuando corresponde."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

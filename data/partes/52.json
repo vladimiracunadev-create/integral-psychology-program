@@ -1,0 +1,1026 @@
+{
+ "parte": 52,
+ "nombre": "Sexualidad y relaciones",
+ "objetivo": "Comprender la sexualidad humana y sus relaciones desde la evidencia y los derechos: consentimiento, intimidad, diversidad, salud sexual, desarrollo, prevención de la violencia y práctica profesional respetuosa.",
+ "de_que_trata": [
+  "La sexualidad integra cuerpo, deseo, identidad, vínculos, valores y normas culturales. Esta parte la estudia de manera educativa y sin contenido explícito, centrada en personas adultas, salvo cuando se aborda el desarrollo infantil y adolescente o la prevención del abuso. Recorre la historia de la investigación, desde Kinsey y Masters y Johnson hasta modelos actuales de respuesta sexual, y muestra cómo las categorías sobre lo normal han cambiado con la ciencia y la sociedad.",
+  "El consentimiento, la comunicación y la intimidad ocupan un lugar central. Se analizan la capacidad para consentir, la coerción, el poder, los acuerdos de pareja, la satisfacción y el conflicto. Se distinguen orientación sexual, identidad de género, expresión y características sexuales, y se estudia el estrés de minoría. También se abordan dificultades sexuales, salud reproductiva, envejecimiento, discapacidad, enfermedad, tecnología y pornografía, señalando qué se sabe y qué sigue siendo incierto.",
+  "La parte finaliza con prevención de la violencia sexual y de pareja, educación sexual integral y competencias profesionales: escuchar sin juzgar, conocer los límites de la propia formación, derivar y proteger. El laboratorio diseña un material educativo, la evaluación aplica los criterios a un caso de pareja adulta y la síntesis integra salud, autonomía y respeto. Ningún contenido sirve para autodiagnosticarse ni para presionar o manipular a otra persona."
+ ],
+ "por_que_aqui": "Se apoya en desarrollo, apego, psicología social, personalidad, psicopatología y salud. Prepara cultura, conducta colectiva y ética profesional, donde reaparecen diversidad, poder y consentimiento. Entrega además bases para atender consultas sobre relaciones con respeto, rigor y claridad sobre los límites profesionales.",
+ "antes_de_empezar": "Puede tratarse de un tema sensible. Nadie necesita revelar experiencias propias; los ejercicios usan casos ficticios. Si algún contenido remite a una vivencia de violencia, busque apoyo de confianza o un servicio especializado local. Participar en los ejercicios nunca exige hablar de uno mismo.",
+ "debate_central": "¿Dónde termina la variación sexual y comienza un problema clínico? La respuesta combina malestar, deterioro, daño y ausencia de consentimiento, pero el malestar puede originarse en el estigma, y las normas culturales cambian. Las disputas sobre deseo bajo, conducta sexual compulsiva o las categorías relativas al género muestran que la clasificación reúne evidencia, acceso a la atención y valores que conviene hacer explícitos.",
+ "errores_frecuentes": [
+  "Creer que el silencio o la falta de resistencia equivalen a consentimiento.",
+  "Suponer que existe una frecuencia normal de actividad sexual válida para todos.",
+  "Confundir orientación sexual con identidad o expresión de género.",
+  "Pensar que la educación sexual adelanta el inicio de las relaciones.",
+  "Atribuir cualquier dificultad sexual solo a causas psicológicas sin considerar salud física, medicamentos y contexto."
+ ],
+ "glosario": [
+  {
+   "termino": "Salud sexual",
+   "tecnica": "Estado de bienestar físico, emocional, mental y social relacionado con la sexualidad, según la definición de trabajo de la OMS.",
+   "simple": "Vivir la sexualidad con bienestar, respeto y seguridad."
+  },
+  {
+   "termino": "Consentimiento",
+   "tecnica": "Acuerdo libre, informado, específico y revocable de una persona con capacidad para darlo.",
+   "simple": "Un sí verdadero, que puede retirarse en cualquier momento."
+  },
+  {
+   "termino": "Coerción sexual",
+   "tecnica": "Obtención de actividad sexual mediante presión, amenaza, manipulación, abuso de poder o fuerza.",
+   "simple": "Forzar o presionar a alguien."
+  },
+  {
+   "termino": "Orientación sexual",
+   "tecnica": "Patrón de atracción afectiva o sexual hacia personas según sexo o género.",
+   "simple": "Por quién se siente atracción."
+  },
+  {
+   "termino": "Identidad de género",
+   "tecnica": "Vivencia interna del propio género, que puede coincidir o no con el sexo asignado al nacer.",
+   "simple": "Cómo se siente y se reconoce alguien."
+  },
+  {
+   "termino": "Estrés de minoría",
+   "tecnica": "Estrés adicional derivado de prejuicio, discriminación, expectativa de rechazo y ocultamiento.",
+   "simple": "La carga extra de vivir bajo estigma."
+  },
+  {
+   "termino": "Modelo de control dual",
+   "tecnica": "Modelo según el cual la respuesta sexual depende del equilibrio entre sistemas de excitación e inhibición.",
+   "simple": "Hay un acelerador y un freno."
+  },
+  {
+   "termino": "Deseo responsivo",
+   "tecnica": "Deseo que aparece como respuesta a la estimulación o intimidad más que de forma espontánea.",
+   "simple": "Ganas que surgen una vez que hay cercanía."
+  },
+  {
+   "termino": "Educación sexual integral",
+   "tecnica": "Proceso curricular basado en evidencia y derechos, adecuado a la edad, sobre aspectos cognitivos, emocionales, físicos y sociales de la sexualidad.",
+   "simple": "Enseñar, según la edad, a cuidarse y respetar."
+  },
+  {
+   "termino": "Control coercitivo",
+   "tecnica": "Patrón de dominación en la pareja mediante aislamiento, vigilancia, intimidación y restricción de la autonomía.",
+   "simple": "Controlar la vida de la otra persona."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Material educativo sobre consentimiento y comunicación para adultos",
+  "proposito": "Diseñar y evaluar un recurso breve, inclusivo y basado en evidencia sobre consentimiento en relaciones adultas.",
+  "pasos": [
+   "Definir la audiencia adulta, el contexto y tres objetivos de aprendizaje observables.",
+   "Revisar el marco legal local vigente y una guía reconocida.",
+   "Redactar escenas cotidianas no explícitas sobre preguntar, escuchar, negarse y cambiar de opinión.",
+   "Incluir situaciones de desigualdad de poder, intoxicación y presión insistente.",
+   "Revisar lenguaje, accesibilidad e inclusión de diversas parejas y capacidades.",
+   "Diseñar una evaluación anónima de comprensión antes y después.",
+   "Añadir recursos de ayuda y un plan para responder a revelaciones."
+  ],
+  "entregable": "Folleto o guion de cuatro páginas, instrumento de comprensión y protocolo de apoyo."
+ },
+ "caso": {
+  "titulo": "Cuando el desacuerdo sobre el deseo se vuelve presión",
+  "situacion": "FICTICIO. Carla y Martín, adultos, consultan porque desean relaciones íntimas con distinta frecuencia. Él interpreta las negativas como falta de amor; ella, agotada por turnos y cuidados, ha empezado a acceder para evitar discusiones. Ambos preguntan cuál es la frecuencia normal y piden que la psicóloga convenza a la persona que «tiene el problema». No han hablado antes de cómo se sienten al ser rechazados o insistidos. Llegan juntos a la primera cita y piden una solución rápida antes de sus vacaciones.",
+  "analisis": "No hay una cifra correcta ni una persona defectuosa. La discrepancia es relacional, pero acceder para evitar conflicto exige evaluar en privado presión, temor y seguridad. Luego, si es apropiado, se trabaja el derecho a negarse, la comunicación del rechazo y del interés, la carga de cuidados, el descanso, la salud y formas de intimidad acordadas, sin convertir el objetivo en que ella ceda más. También hay que explicar cómo se manejará la información contada a solas y derivar a atención médica si aparecen dolor, cambios de salud u otros factores físicos.",
+  "contracaso": "Si ambos expresaran libremente curiosidad y malestar, sin temor ni insistencia, podría trabajarse de forma conjunta desde el inicio, negociando tiempos y expectativas como una diferencia habitual. En ese escenario convendría igualmente revisar de vez en cuando los acuerdos, porque los horarios, la salud y las ganas cambian, y cualquiera puede pedir detener o modificar lo pactado."
+ },
+ "fuentes": [
+  {
+   "autor": "Kinsey, A. C., Pomeroy, W. B. y Martin, C. E.",
+   "anio": 1948,
+   "titulo": "Sexual Behavior in the Human Male",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Masters, W. H. y Johnson, V. E.",
+   "anio": 1966,
+   "titulo": "Human Sexual Response",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Meyer, I. H.",
+   "anio": 2003,
+   "titulo": "Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Organización Mundial de la Salud",
+   "anio": 2006,
+   "titulo": "Defining sexual health: Report of a technical consultation on sexual health",
+   "tipo": "guía"
+  },
+  {
+   "autor": "UNESCO y otros organismos de las Naciones Unidas",
+   "anio": 2018,
+   "titulo": "International technical guidance on sexuality education (edición revisada)",
+   "tipo": "guía"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Estudiar la sexualidad: historia y métodos",
+   "pregunta": "¿Cómo se convirtió la sexualidad en objeto de investigación?",
+   "explicacion": "Se recorre la sexología desde Havelock Ellis y Hirschfeld hasta las encuestas de Kinsey, las observaciones de laboratorio de Masters y Johnson y las encuestas poblacionales probabilísticas posteriores. Cada método ilumina y distorsiona: voluntarios que difieren de la población, recuerdo, deseabilidad social, lenguaje de las preguntas y condiciones artificiales. Se discuten además los dilemas éticos de estudiar intimidad, la confidencialidad y el peso de las normas de cada época en las preguntas formuladas.",
+   "contexto": "Los informes de Kinsey, de 1948 y 1953, causaron gran impacto público al mostrar variedad de conductas entre adultos estadounidenses. Sus limitaciones impulsaron después encuestas nacionales con muestreo probabilístico en varios países.",
+   "conceptos": [
+    [
+     "Muestra probabilística",
+     "Cada miembro de la población tiene probabilidad conocida de ser incluido."
+    ],
+    [
+     "Sesgo de voluntariado",
+     "Quienes participan difieren de quienes no."
+    ],
+    [
+     "Deseabilidad social",
+     "Responder según lo que se considera aceptable."
+    ],
+    [
+     "Sexología",
+     "Estudio interdisciplinario de la sexualidad."
+    ]
+   ],
+   "evidencia_favor": "Encuestas anónimas y autoadministradas tienden a obtener más reportes de conductas sensibles que entrevistas cara a cara. Las garantías de confidencialidad claramente explicadas también favorecen respuestas más francas.",
+   "limites": "Las muestras de Kinsey no eran representativas y todo autoinforme conserva errores de recuerdo y franqueza. Además, las categorías usadas en cada época pueden dejar fuera experiencias relevantes para muchas personas.",
+   "caso": "Laura lee un porcentaje de una encuesta en una revista digital. Descubre que respondieron solo lectores voluntarios y no puede generalizarse. Antes de repetir la cifra, busca quién respondió, cómo fue reclutado y qué preguntas se hicieron.",
+   "practica": "Compare tres diseños para estimar un comportamiento sexual en adultos, con sus sesgos y salvaguardas de anonimato. Recomiende uno de ellos según la pregunta, justificando costos y posibles daños a los participantes.",
+   "mito": "Las cifras de Kinsey describen a toda la población.",
+   "correccion": "Fueron pioneras, pero se basaron en muestras no probabilísticas.",
+   "autoevaluacion": [
+    [
+     "¿Qué aporta una muestra probabilística?",
+     "Permite estimar parámetros poblacionales con error conocido."
+    ],
+    [
+     "¿Por qué usar cuestionarios autoadministrados?",
+     "Reducen la vergüenza ante un entrevistador."
+    ],
+    [
+     "¿Qué limita el laboratorio?",
+     "Condiciones artificiales y participantes seleccionados."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Salud y derechos sexuales",
+   "pregunta": "¿Qué significa estar sexualmente sano?",
+   "explicacion": "La definición de trabajo de la OMS entiende la salud sexual como bienestar y no solo ausencia de enfermedad o disfunción; exige un enfoque positivo y respetuoso, y la posibilidad de experiencias placenteras y seguras, libres de coacción, discriminación y violencia. Se vincula con derechos a información, privacidad, igualdad y atención. El modelo biopsicosocial integra factores corporales, psicológicos, relacionales y culturales, evitando imponer un único ideal de vida sexual. El concepto es amplio y positivo.",
+   "contexto": "La consulta técnica convocada por la OMS en 2002 dio origen al informe publicado en 2006. Desde entonces la definición ha orientado políticas, programas educativos y servicios de atención.",
+   "conceptos": [
+    [
+     "Bienestar sexual",
+     "Experiencia positiva y segura de la sexualidad."
+    ],
+    [
+     "Derechos sexuales",
+     "Derechos humanos aplicados a la sexualidad."
+    ],
+    [
+     "Modelo biopsicosocial",
+     "Integra biología, psicología y entorno."
+    ],
+    [
+     "Autonomía",
+     "Capacidad de decidir sobre el propio cuerpo."
+    ]
+   ],
+   "evidencia_favor": "El enfoque integral permite relacionar prevención, atención y condiciones sociales que afectan la salud sexual. Además, ofrece una base común para que salud, educación y justicia coordinen acciones de prevención y cuidado.",
+   "limites": "La definición es normativa y amplia; su aplicación depende de leyes, servicios y disputas culturales. Además, medir bienestar sexual es difícil y existen pocos indicadores comparables entre países.",
+   "caso": "Rosa, de 68 años, pregunta por cambios en su intimidad. Recibe información y evaluación respetuosa, sin suponer que a su edad no importa. La profesional revisa también su salud, sus medicamentos y lo que ella misma desea cambiar.",
+   "practica": "Aplique el modelo biopsicosocial a una consulta ficticia adulta, con dos factores por dimensión y a quién derivar. Explique además qué preguntaría primero y cómo pediría permiso para hacerlo.",
+   "mito": "Salud sexual es no tener infecciones.",
+   "correccion": "Incluye bienestar, seguridad, consentimiento, información y ausencia de discriminación.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade el enfoque positivo?",
+     "Considera el bienestar y el placer seguro, no solo riesgos."
+    ],
+    [
+     "¿Incluye el derecho a no tener actividad sexual?",
+     "Sí; la autonomía protege también esa decisión."
+    ],
+    [
+     "¿Por qué es biopsicosocial?",
+     "Porque cuerpo, mente, relación y contexto interactúan."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Modelos de la respuesta sexual",
+   "pregunta": "¿Sigue la respuesta sexual una secuencia única?",
+   "explicacion": "Masters y Johnson describieron fases fisiológicas; Kaplan destacó el deseo como etapa. Basson propuso en 2000 un modelo circular donde la intimidad y la estimulación pueden preceder al deseo, especialmente en relaciones prolongadas. El modelo de control dual de Bancroft y Janssen plantea sistemas de excitación e inhibición con diferencias individuales. Se compara además excitación fisiológica y subjetiva, que no siempre coinciden, dato crucial para rechazar que una respuesta corporal indique consentimiento.",
+   "contexto": "Los modelos lineales de los años sesenta y setenta fueron revisados desde la clínica y la investigación sobre diferencias individuales. Hoy se prefiere hablar de varias vías posibles y no de una secuencia obligatoria.",
+   "conceptos": [
+    [
+     "Deseo espontáneo",
+     "Interés que surge sin estímulo previo evidente."
+    ],
+    [
+     "Deseo responsivo",
+     "Interés que emerge en respuesta a la cercanía."
+    ],
+    [
+     "Inhibición sexual",
+     "Sistema que frena la respuesta ante amenaza o distracción."
+    ],
+    [
+     "Concordancia",
+     "Acuerdo entre respuesta corporal y experiencia subjetiva."
+    ]
+   ],
+   "evidencia_favor": "Las diferencias en propensión a excitación e inhibición se han medido y relacionan con dificultades y conductas de riesgo. Además, permiten explicar por qué un mismo contexto resulta estimulante para una persona e inhibidor para otra.",
+   "limites": "Ningún modelo describe a todas las personas, y gran parte de la investigación proviene de muestras occidentales y voluntarias. Además, las medidas fisiológicas de laboratorio captan solo una parte de la experiencia.",
+   "caso": "Claudia cree estar averiada porque rara vez siente ganas de improviso. Aprende que en muchas personas el deseo aparece ya en la cercanía deseada. Saberlo reduce su alarma, sin que eso la obligue a aceptar ningún encuentro.",
+   "practica": "Dibuje un modelo lineal y uno circular, y liste cinco «frenos» y cinco facilitadores no explícitos en una pareja adulta ficticia. Indique qué modelo describe mejor cada situación ficticia.",
+   "mito": "Si el cuerpo responde, la persona quería.",
+   "correccion": "Las respuestas fisiológicas pueden ocurrir sin deseo; solo el acuerdo libre es consentimiento.",
+   "autoevaluacion": [
+    [
+     "¿Qué aporta el modelo de Basson?",
+     "Que el deseo puede surgir después de iniciada la intimidad consentida."
+    ],
+    [
+     "¿Qué es control dual?",
+     "El equilibrio entre excitación e inhibición."
+    ],
+    [
+     "¿Qué implica la baja concordancia?",
+     "Que el cuerpo no informa fiablemente lo que la persona desea."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Consentimiento libre, específico y revocable",
+   "pregunta": "¿Cuándo hay verdadero acuerdo?",
+   "explicacion": "El consentimiento requiere libertad, capacidad y comprensión de lo que se acepta; es específico para cada acto y momento, y puede retirarse. El silencio, la inmovilidad, una relación previa o la vestimenta no lo constituyen. La inconsciencia o una intoxicación grave lo impiden. Las desigualdades de poder, amenazas o dependencia lo invalidan o comprometen. Los modelos de consentimiento afirmativo ponen la responsabilidad en asegurarse del acuerdo; la definición legal varía según el país.",
+   "contexto": "Los debates jurídicos pasaron progresivamente de exigir resistencia física a centrarse en la falta de consentimiento. El cambio desplazó la atención desde la conducta de la víctima hacia la de quien actúa.",
+   "conceptos": [
+    [
+     "Capacidad",
+     "Aptitud para comprender y decidir en ese momento."
+    ],
+    [
+     "Revocabilidad",
+     "Poder detener o cambiar de opinión."
+    ],
+    [
+     "Especificidad",
+     "Aceptar algo no autoriza otra cosa."
+    ],
+    [
+     "Consentimiento afirmativo",
+     "Acuerdo manifestado activamente."
+    ]
+   ],
+   "evidencia_favor": "La investigación muestra que las personas suelen usar señales indirectas que pueden malinterpretarse, lo que apoya preguntar y confirmar. Además, los programas que enseñan a pedir y escuchar acuerdos mejoran conocimientos y actitudes declaradas.",
+   "limites": "Saber la definición no basta para prevenir agresiones; muchas no son malentendidos sino conductas deliberadas. Además, las normas sobre edad y capacidad difieren entre jurisdicciones y deben consultarse en la fuente vigente.",
+   "caso": "Sergio y Diana habían acordado verse en intimidad. Ella dice que prefiere parar; él se detiene de inmediato y pregunta si está bien. Ninguno queda en deuda por haber cambiado de opinión, y conversan más tarde si ambos quieren.",
+   "practica": "Analice cuatro escenas no explícitas entre adultos e indique qué condición del consentimiento se cumple o falla. Justifique cada respuesta señalando qué se sabe y qué habría que preguntar.",
+   "mito": "Haber consentido una vez significa consentir siempre.",
+   "correccion": "Cada ocasión y cada acto requieren acuerdo, que puede retirarse en cualquier momento.",
+   "autoevaluacion": [
+    [
+     "¿El silencio es consentimiento?",
+     "No; puede deberse a miedo, bloqueo o incapacidad."
+    ],
+    [
+     "¿Puede consentir alguien inconsciente?",
+     "No."
+    ],
+    [
+     "¿Quién debe asegurarse del acuerdo?",
+     "Quien inicia o propone cada actividad, y ambos durante ella."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Comunicación sexual en la pareja adulta",
+   "pregunta": "¿Cómo se habla de deseos y límites?",
+   "explicacion": "La comunicación abierta sobre preferencias, límites y protección se asocia con satisfacción sexual y relacional. Los guiones sexuales, descritos por Gagnon y Simon, son expectativas aprendidas sobre quién inicia y qué ocurre, que pueden obstaculizar expresar necesidades. Se practican peticiones concretas, escucha, formas respetuosas de rechazar y de recibir un no, y conversaciones fuera del momento íntimo. La asertividad no debe cargarse solo en quien está en desventaja. Los guiones pueden revisarse y cambiarse.",
+   "contexto": "Gagnon y Simon propusieron en 1973 que la conducta sexual se organiza mediante guiones sociales aprendidos. Su enfoque mostró que incluso lo más íntimo se organiza según aprendizajes compartidos.",
+   "conceptos": [
+    [
+     "Guion sexual",
+     "Esquema cultural sobre cómo transcurre la sexualidad."
+    ],
+    [
+     "Autorrevelación",
+     "Compartir información personal."
+    ],
+    [
+     "Asertividad",
+     "Expresar necesidades y límites respetando al otro."
+    ],
+    [
+     "Recepción del rechazo",
+     "Aceptar un no sin castigo."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis encuentran asociación positiva entre comunicación sexual y satisfacción. Además, algunas intervenciones de pareja que entrenan habilidades de conversación muestran mejoras en satisfacción durante el seguimiento de corto plazo.",
+   "limites": "La asociación es en gran parte correlacional y hablar puede ser inseguro cuando existe violencia o control. Además, buena parte de las muestras son parejas heterosexuales jóvenes de países occidentales.",
+   "caso": "Inés y Álvaro nunca hablaron de lo que les incomoda. Acuerdan conversar con calma y sin obligación de decidir nada esa noche. Cada uno expresa una preferencia y un límite, y acuerdan retomar el tema otro día si lo desean.",
+   "practica": "Reescriba cinco reproches como peticiones concretas y respuestas que acepten un no con respeto. Compruebe que cada petición sea concreta, respetuosa y admita una negativa sin consecuencias ni reproches posteriores.",
+   "mito": "Si hay amor, la pareja adivina lo que se quiere.",
+   "correccion": "Nadie puede leer la mente; las expectativas implícitas generan malentendidos.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un guion sexual?",
+     "Una expectativa aprendida sobre roles y secuencia."
+    ],
+    [
+     "¿Cuándo conviene conversar temas delicados?",
+     "En un momento tranquilo y sin presión."
+    ],
+    [
+     "¿Cuándo no recomendar confrontación?",
+     "Cuando hay riesgo de violencia o control."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Intimidad, satisfacción y relaciones duraderas",
+   "pregunta": "¿Qué sostiene la intimidad en el tiempo?",
+   "explicacion": "Reis y Shaver describen la intimidad como un proceso: una persona se revela y percibe que la otra responde con comprensión, validación y cuidado. La satisfacción sexual y relacional se influyen mutuamente. La teoría triangular de Sternberg distingue intimidad, pasión y compromiso, aunque sus medidas se solapan. La inversión y las alternativas explican permanencia según Rusbult, y permanecer no equivale necesariamente a estar bien. Se evita idealizar un solo tipo de relación.",
+   "contexto": "El modelo interpersonal del proceso de intimidad se formuló en 1988 y ha orientado estudios diarios de parejas. Se ha examinado desde entonces con registros diarios que siguen a ambos miembros.",
+   "conceptos": [
+    [
+     "Capacidad de respuesta percibida",
+     "Sentir comprensión y cuidado de la pareja."
+    ],
+    [
+     "Compromiso",
+     "Intención de mantener la relación."
+    ],
+    [
+     "Inversión",
+     "Recursos que se perderían al terminar."
+    ],
+    [
+     "Satisfacción",
+     "Evaluación favorable de la relación."
+    ]
+   ],
+   "evidencia_favor": "Estudios diarios asocian percibir respuesta de la pareja con mayor cercanía, y el modelo de inversión predice permanencia. Además, expresar aprecio y responder a buenas noticias con interés se asocia también con mayor satisfacción.",
+   "limites": "Predominan datos de autoinforme y parejas de países ricos; no se puede pronosticar con certeza qué pareja durará. Además, las trayectorias de una pareja dependen de estresores externos como la economía o la salud.",
+   "caso": "Pablo cuenta un fracaso laboral y Sandra responde minimizándolo. Ensayan preguntar primero qué necesita antes de aconsejar. Con la práctica, él se anima a contar más y ella nota que escuchar sin resolver también ayuda a sentirse cerca.",
+   "practica": "Registre tres intercambios ficticios de autorrevelación y puntúe comprensión, validación y cuidado, justificando. Proponga además una respuesta alternativa para el intercambio peor puntuado y explique qué cambiaría en la percepción de quien habla.",
+   "mito": "Una buena relación no tiene conflictos.",
+   "correccion": "Los desacuerdos son habituales; importa cómo se manejan y si hay respeto y seguridad.",
+   "autoevaluacion": [
+    [
+     "¿Cuál es el núcleo del modelo de intimidad?",
+     "Revelarse y percibir respuesta comprensiva."
+    ],
+    [
+     "¿Qué componentes propone Sternberg?",
+     "Intimidad, pasión y compromiso."
+    ],
+    [
+     "¿Permanecer juntos indica satisfacción?",
+     "No; influyen inversión y falta de alternativas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Acuerdos de relación, celos y ruptura",
+   "pregunta": "¿Cómo se negocian exclusividad, confianza y final?",
+   "explicacion": "Las relaciones adoptan distintos acuerdos: monogamia, no monogamia consensuada u otros, que se diferencian de la infidelidad por el conocimiento y consentimiento de las partes. Los celos pueden señalar inseguridad o amenaza percibida, pero no justifican vigilar ni agredir. La investigación no muestra un formato universalmente superior. La ruptura activa duelo y reorganización; la mayoría se recupera con tiempo y apoyo, y algunas situaciones, sobre todo con violencia, requieren planificación de seguridad.",
+   "contexto": "La diversidad de acuerdos ha existido en muchas sociedades; su estudio psicológico sistemático en contextos occidentales es reciente. Los cambios legales y sociales recientes han ampliado los acuerdos que las personas declaran abiertamente.",
+   "conceptos": [
+    [
+     "Acuerdo relacional",
+     "Normas negociadas por la pareja."
+    ],
+    [
+     "No monogamia consensuada",
+     "Relaciones múltiples con conocimiento y acuerdo."
+    ],
+    [
+     "Celos",
+     "Respuesta ante una amenaza percibida al vínculo."
+    ],
+    [
+     "Duelo por ruptura",
+     "Proceso de adaptación a la pérdida."
+    ]
+   ],
+   "evidencia_favor": "Estudios comparativos encuentran niveles de satisfacción similares entre relaciones monógamas y no monógamas consensuadas en las muestras evaluadas. Además, explicitar expectativas sobre exclusividad y uso de redes reduce malentendidos en cualquier formato de relación.",
+   "limites": "Son muestras autoseleccionadas y heterogéneas; no permiten afirmar que un acuerdo convenga a cualquiera. Además, la definición de infidelidad varía entre personas y debe conversarse en lugar de suponerse conocida.",
+   "caso": "Diego exige la contraseña de Andrea «por confianza». Se distingue hablar de inseguridades de vigilar su intimidad. Acuerdan hablar de lo que teme cada uno sin revisar teléfonos, y ella puede negarse sin explicaciones.",
+   "practica": "Redacte para una pareja adulta ficticia cinco preguntas sobre límites digitales, exclusividad y cómo revisar acuerdos sin coacción. Indique además qué respuesta mostraría que existe coerción y no negociación.",
+   "mito": "Los celos intensos son una prueba de amor.",
+   "correccion": "Pueden asociarse a control y violencia; el cuidado no requiere vigilar.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue no monogamia consensuada de infidelidad?",
+     "El conocimiento y acuerdo de los implicados."
+    ],
+    [
+     "¿Los celos justifican revisar el teléfono?",
+     "No; vulneran la privacidad y pueden ser control."
+    ],
+    [
+     "¿Qué atender en una ruptura con violencia?",
+     "La seguridad, porque el riesgo puede aumentar al separarse."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Orientación sexual: conceptos y evidencia",
+   "pregunta": "¿Qué sabemos sobre la diversidad de la atracción?",
+   "explicacion": "La orientación abarca atracción, conducta e identidad, que no siempre coinciden. Incluye heterosexualidad, homosexualidad, bisexualidad, asexualidad y otras formas. Sus orígenes parecen multifactoriales; estudios genómicos como el de Ganna y colaboradores de 2019 muestran influencia poligénica que no permite predecir a individuos. No es un trastorno: la American Psychiatric Association retiró la homosexualidad en 1973. Las llamadas terapias de conversión carecen de eficacia demostrada, pueden dañar y son rechazadas por organizaciones profesionales.",
+   "contexto": "Los estudios de Evelyn Hooker en los años cincuenta cuestionaron la supuesta patología de hombres homosexuales. Desde entonces la investigación abandonó en gran medida el enfoque de patología.",
+   "conceptos": [
+    [
+     "Atracción, conducta e identidad",
+     "Tres dimensiones distinguibles de la orientación."
+    ],
+    [
+     "Bisexualidad",
+     "Atracción por más de un género."
+    ],
+    [
+     "Asexualidad",
+     "Poca o nula atracción sexual."
+    ],
+    [
+     "Influencia poligénica",
+     "Muchos genes de efecto pequeño."
+    ]
+   ],
+   "evidencia_favor": "Décadas de investigación muestran que las orientaciones diversas no implican por sí mismas deterioro psicológico. Además, los entornos de aceptación se asocian con menor malestar y con mayor búsqueda de ayuda cuando se necesita.",
+   "limites": "Las causas no se comprenden del todo, las categorías varían culturalmente y la fluidez difiere entre personas. Además, muchas encuestas clasifican con pocas categorías que no recogen cómo se nombran las personas.",
+   "caso": "Un padre pide «corregir» a su hijo adulto. La psicóloga rechaza la conversión, explica su daño y ofrece apoyo a la familia. También les conecta con información fiable y recuerda que la consulta es, ante todo, del hijo adulto.",
+   "practica": "Clasifique seis descripciones ficticias en atracción, conducta o identidad sin asignar etiquetas que la persona no usa. Explique qué pregunta abierta haría para conocer los términos que cada persona prefiere.",
+   "mito": "La orientación puede cambiarse con terapia y fuerza de voluntad.",
+   "correccion": "No hay evidencia de eficacia y sí de riesgo de daño.",
+   "autoevaluacion": [
+    [
+     "¿Coinciden siempre atracción, conducta e identidad?",
+     "No."
+    ],
+    [
+     "¿Existe un gen que la determine?",
+     "No; la influencia es compleja y poligénica."
+    ],
+    [
+     "¿Qué ofrecer ante malestar por la orientación?",
+     "Exploración y apoyo afirmativo, atendiendo estigma y contexto."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Identidad de género y atención respetuosa",
+   "pregunta": "¿Cómo acompañar la diversidad de género con rigor?",
+   "explicacion": "Se distinguen sexo asignado, características sexuales, identidad y expresión de género. Ser trans o no binario no es en sí un trastorno. La CIE-11 trasladó la incongruencia de género a las afecciones relativas a la salud sexual, fuera de los trastornos mentales, mientras el DSM-5 describe disforia de género cuando hay malestar. La atención en adultos se basa en información y consentimiento; en menores existe un debate activo sobre la calidad de la evidencia de intervenciones médicas, con políticas distintas entre países.",
+   "contexto": "La CIE-11 fue aprobada por la Asamblea Mundial de la Salud en 2019 y entró en vigor en 2022. Antes figuraba entre los trastornos mentales, lo que contribuía al estigma de las personas.",
+   "conceptos": [
+    [
+     "Identidad de género",
+     "Vivencia del propio género."
+    ],
+    [
+     "Expresión de género",
+     "Manera de presentarse."
+    ],
+    [
+     "Disforia de género",
+     "Malestar clínicamente significativo por la incongruencia."
+    ],
+    [
+     "Transición social",
+     "Cambios de nombre, pronombres o presentación."
+    ]
+   ],
+   "evidencia_favor": "El apoyo familiar, el trato respetuoso y la reducción de discriminación se asocian con mejor salud mental. Además, usar el nombre y los pronombres elegidos es una práctica de bajo costo y respetuosa.",
+   "limites": "La evidencia sobre intervenciones médicas en adolescentes se califica en varias revisiones como de baja certeza; requiere evaluación individual, especializada y legal. Las leyes además difieren mucho.",
+   "caso": "Alex, persona adulta, pide que usen su nombre elegido en consulta. El equipo lo registra correctamente y no convierte su identidad en el motivo si consulta por duelo. Alex se siente escuchado.",
+   "practica": "Revise un formulario ficticio y modifíquelo para registrar nombre, pronombres y datos clínicos necesarios con privacidad. Explique también quién podrá ver cada dato, para qué se usará y cómo se corrige si la persona lo pide.",
+   "mito": "La identidad de género y la orientación sexual son lo mismo.",
+   "correccion": "Una se refiere a quién se es y la otra a la atracción hacia otras personas.",
+   "autoevaluacion": [
+    [
+     "¿Dónde ubica la CIE-11 la incongruencia de género?",
+     "En las afecciones relacionadas con la salud sexual."
+    ],
+    [
+     "¿Toda persona trans tiene disforia?",
+     "No necesariamente."
+    ],
+    [
+     "¿Cómo tratar el debate sobre menores?",
+     "Con transparencia sobre la certeza, evaluación especializada y respeto."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Estrés de minoría y afrontamiento",
+   "pregunta": "¿Por qué aparecen desigualdades de salud mental en minorías sexuales y de género?",
+   "explicacion": "Meyer integró estresores distales, como discriminación y violencia, y proximales, como expectativa de rechazo, ocultamiento y estigma interiorizado. Hatzenbuehler añadió cómo estos estresores afectan procesos psicológicos generales y destacó el estigma estructural en leyes y normas. El apoyo comunitario y familiar puede proteger. Las desigualdades no se explican por la identidad misma, y no toda persona de una minoría presenta malestar ni debe ser tratada como caso de riesgo. Ambos planos se combinan en la práctica.",
+   "contexto": "El modelo de Meyer, publicado en 2003, retomó la sociología del estigma y la investigación sobre estrés. Se ha extendido después a otros grupos estigmatizados con ajustes a cada contexto.",
+   "conceptos": [
+    [
+     "Estresor distal",
+     "Suceso externo de prejuicio."
+    ],
+    [
+     "Estresor proximal",
+     "Proceso interno derivado del estigma."
+    ],
+    [
+     "Estigma estructural",
+     "Normas e instituciones que desfavorecen."
+    ],
+    [
+     "Ocultamiento",
+     "Esconder una característica para evitar daño."
+    ]
+   ],
+   "evidencia_favor": "Numerosos estudios asocian discriminación y estigma con mayor malestar, y contextos más inclusivos con menores disparidades. Además, el modelo permite intervenir tanto sobre el afrontamiento individual como sobre normas e instituciones concretas.",
+   "limites": "Gran parte es correlacional y con muestras no probabilísticas; separar causas exige diseños longitudinales. Además, los estresores se acumulan con otras desigualdades como la pobreza o el racismo, difíciles de separar.",
+   "caso": "Marcos vigila cada palabra en su trabajo por temor a burlas. Explora costos del ocultamiento y decide por sí mismo dónde es seguro contar. Trabajan también cómo responder a comentarios y qué apoyos tiene fuera de la oficina.",
+   "practica": "Mapee estresores distales y proximales y recursos de una persona adulta ficticia, con una acción institucional. Señale además cómo mediría si la acción institucional propuesta reduce el problema sin exponer a nadie.",
+   "mito": "El mayor malestar se debe a la orientación en sí.",
+   "correccion": "La evidencia apunta en gran medida al estigma y la discriminación.",
+   "autoevaluacion": [
+    [
+     "Dé un ejemplo de estresor proximal.",
+     "Anticipar rechazo antes de que ocurra."
+    ],
+    [
+     "¿Debe animarse siempre a revelar la identidad?",
+     "No; la decisión depende de la seguridad y de la persona."
+    ],
+    [
+     "¿Qué es estigma estructural?",
+     "El que opera mediante leyes, políticas y normas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Desarrollo sexual en infancia y adolescencia",
+   "pregunta": "¿Qué es esperable según la edad y cómo cuidar?",
+   "explicacion": "La infancia incluye curiosidad por el cuerpo y aprendizaje de privacidad, nombres correctos y límites; la adolescencia trae cambios puberales, identidad, primeros vínculos y decisiones de salud. Se orienta a adultos responsables a responder con calma y según la edad. Conductas con coerción, grandes diferencias de edad o desarrollo, persistencia pese a redirigir o conocimientos impropios justifican consultar, sin que una sola señal pruebe abuso. Toda intervención prioriza la protección y la dignidad.",
+   "contexto": "Las teorías psicosexuales tempranas fueron reemplazadas en gran parte por investigación evolutiva y enfoques de protección infantil. Hoy se distingue con cuidado entre curiosidad esperable y señales que requieren evaluación profesional.",
+   "conceptos": [
+    [
+     "Pubertad",
+     "Cambios biológicos hacia la madurez reproductiva."
+    ],
+    [
+     "Privacidad corporal",
+     "Saber que hay partes y momentos privados."
+    ],
+    [
+     "Curiosidad esperable",
+     "Interés exploratorio acorde a la edad, sin coerción."
+    ],
+    [
+     "Deber de protección",
+     "Obligación adulta de resguardar a menores."
+    ]
+   ],
+   "evidencia_favor": "Enseñar nombres correctos, límites y a quién acudir mejora conocimientos y habilidades de autoprotección. Además, los programas con participación de familias y escuelas facilitan que niñas y niños sepan pedir ayuda a tiempo.",
+   "limites": "Mejorar conocimientos no demuestra por sí solo reducción de abusos, y la responsabilidad nunca recae en el menor. Además, lo considerado privado o apropiado varía culturalmente, sin que ello relaje el deber de protección.",
+   "caso": "Una niña de cinco años pregunta de dónde vienen los bebés. Su cuidadora responde con palabras sencillas y veraces, sin avergonzarla. Le pregunta qué había escuchado, responde solo lo que necesita saber y deja abierta la conversación.",
+   "practica": "Prepare tres respuestas adecuadas a la edad para preguntas infantiles y una guía de cuándo consultar a un profesional. Indique también qué hacer si un menor revela algo preocupante, sin interrogarlo.",
+   "mito": "Hablar de cuerpo y límites con niños les quita la inocencia.",
+   "correccion": "La información adecuada a la edad favorece el cuidado y la posibilidad de pedir ayuda.",
+   "autoevaluacion": [
+    [
+     "¿Por qué usar nombres correctos?",
+     "Facilita comunicar y comprender cuando algo ocurre."
+    ],
+    [
+     "¿Una conducta aislada prueba abuso?",
+     "No; requiere evaluación prudente por profesionales."
+    ],
+    [
+     "¿Quién es responsable de prevenir?",
+     "Las personas adultas y las instituciones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Dificultades sexuales en personas adultas",
+   "pregunta": "¿Cuándo una dificultad requiere atención y cuál?",
+   "explicacion": "Los sistemas diagnósticos describen dificultades persistentes de deseo, excitación, orgasmo o dolor con malestar significativo. La evaluación considera salud física, fármacos, ánimo, ansiedad, relación, historia y cultura, y descarta que se deba a violencia o a falta de estimulación deseada. La ansiedad de desempeño y la autoobservación pueden mantener el problema. La terapia sexual, derivada de Masters y Johnson, y enfoques cognitivo-conductuales y de atención plena tienen apoyo variable, junto a tratamiento médico.",
+   "contexto": "Masters y Johnson publicaron en 1970 un programa breve de terapia centrado en la pareja. Su trabajo dio origen a la terapia sexual como especialidad clínica y abrió nuevas líneas.",
+   "conceptos": [
+    [
+     "Malestar clínicamente significativo",
+     "Sufrimiento relevante para la persona."
+    ],
+    [
+     "Ansiedad de desempeño",
+     "Temor a fallar que interfiere."
+    ],
+    [
+     "Focalización sensorial",
+     "Ejercicios graduados sin exigencia de rendimiento."
+    ],
+    [
+     "Evaluación médica",
+     "Revisión de causas y factores físicos."
+    ]
+   ],
+   "evidencia_favor": "Intervenciones psicológicas muestran beneficios en varias dificultades, especialmente cuando se combinan con abordaje médico pertinente. Además, la información y la comunicación en la pareja suelen aliviar parte de la preocupación que mantiene la dificultad.",
+   "limites": "Muchos ensayos son pequeños, con medidas heterogéneas y poca diversidad. Además, los criterios de duración y malestar dejan zonas grises, y las categorías han cambiado entre ediciones de los manuales usados.",
+   "caso": "Hernán, de 55 años, nota cambios tras iniciar un medicamento. Se le deriva a su médico y se trabaja la preocupación; no debe suspenderlo por su cuenta. Acuerdan también que su pareja participe solo si ambos lo desean.",
+   "practica": "Elabore una lista de preguntas de evaluación respetuosa para un caso adulto ficticio, con criterios de derivación. Indique además qué información no corresponde pedir y cómo explicaría la finalidad de cada pregunta.",
+   "mito": "Toda dificultad sexual está en la cabeza.",
+   "correccion": "Factores físicos, farmacológicos, psicológicos y relacionales suelen combinarse.",
+   "autoevaluacion": [
+    [
+     "¿Basta con una baja frecuencia para diagnosticar?",
+     "No; se requieren persistencia y malestar, y considerar el contexto."
+    ],
+    [
+     "¿Qué descartar antes?",
+     "Causas médicas, fármacos y violencia."
+    ],
+    [
+     "¿Qué busca la focalización sensorial?",
+     "Reducir presión de rendimiento y recuperar atención a sensaciones deseadas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Salud reproductiva y decisiones informadas",
+   "pregunta": "¿Qué dimensiones psicológicas tienen las decisiones reproductivas?",
+   "explicacion": "Se abordan prevención de infecciones de transmisión sexual y embarazos no planificados, comunicación sobre protección, infertilidad, pérdida gestacional y periodo perinatal. Los modelos de creencias en salud y de información, motivación y habilidades ayudan a explicar el uso de preservativo, sin reducirlo al conocimiento. La coerción reproductiva, como sabotear anticonceptivos, es violencia. El profesional informa sin imponer valores y conoce la normativa local sobre confidencialidad y acceso, además de sus objeciones y deberes de derivación.",
+   "contexto": "Fisher y Fisher formularon en 1992 el modelo de información, motivación y habilidades conductuales. El modelo se ha aplicado con adaptaciones a varias conductas de salud y poblaciones distintas.",
+   "conceptos": [
+    [
+     "Prevención combinada",
+     "Varias estrategias complementarias."
+    ],
+    [
+     "Autoeficacia",
+     "Confianza en poder realizar una conducta."
+    ],
+    [
+     "Coerción reproductiva",
+     "Controlar por la fuerza o engaño las decisiones reproductivas."
+    ],
+    [
+     "Duelo perinatal",
+     "Duelo por una pérdida en torno al embarazo."
+    ]
+   ],
+   "evidencia_favor": "Intervenciones que combinan información, motivación y práctica de habilidades mejoran conductas protectoras en diversos estudios. Además, ofrecer acceso real a métodos y pruebas, junto con orientación sin juicios, facilita que las intenciones se conviertan en conducta.",
+   "limites": "Los efectos suelen atenuarse y el acceso, la pobreza y el poder limitan las decisiones individuales. Además, buena parte de las medidas depende del autoinforme de conductas sensibles.",
+   "caso": "Tras una pérdida gestacional, a Verónica le dicen que ya tendrá otro. La psicóloga valida su duelo y no apresura planes. Exploran qué apoyo quiere, cómo lo vive su pareja y cuándo consultar si el malestar se intensifica.",
+   "practica": "Diseñe un guion no explícito para que una persona adulta proponga protección, con respuestas ante presión. Cuide que el guion permita detener todo si la otra persona no acepta usar protección.",
+   "mito": "Saber los riesgos basta para protegerse.",
+   "correccion": "Influyen habilidades, motivación, acceso y relaciones de poder.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade el modelo IMB?",
+     "Motivación y habilidades además de información."
+    ],
+    [
+     "¿Sabotear un anticonceptivo es violencia?",
+     "Sí, es coerción reproductiva."
+    ],
+    [
+     "¿Qué evitar tras una pérdida?",
+     "Minimizar o imponer plazos al duelo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Sexualidad, envejecimiento, discapacidad y enfermedad",
+   "pregunta": "¿Cómo evitar que se niegue la sexualidad a ciertos grupos?",
+   "explicacion": "La sexualidad puede seguir siendo relevante en la vejez, con discapacidad o enfermedad crónica, aunque cambien las formas, los tiempos y las necesidades; también es legítimo que pierda importancia. Las barreras incluyen estereotipos, falta de privacidad, profesionales que no preguntan y efectos de tratamientos. En residencias y demencia surgen dilemas de capacidad y protección que se evalúan caso a caso, respetando preferencias y evitando tanto la infantilización como el abuso.",
+   "contexto": "Los movimientos de derechos de las personas con discapacidad reivindicaron la vida afectiva y sexual como parte de la autonomía. Desde entonces se reclama que servicios y residencias incorporen privacidad, información y apoyos accesibles.",
+   "conceptos": [
+    [
+     "Edadismo",
+     "Prejuicio por la edad."
+    ],
+    [
+     "Accesibilidad",
+     "Información y atención utilizables por todos."
+    ],
+    [
+     "Capacidad específica",
+     "Capacidad evaluada para una decisión concreta."
+    ],
+    [
+     "Infantilización",
+     "Tratar a una persona adulta como niño."
+    ]
+   ],
+   "evidencia_favor": "Encuestas en población mayor muestran que una parte considerable mantiene interés y actividad, asociados a salud y pareja disponible. Además, preguntar con naturalidad permite detectar efectos de tratamientos que tienen alternativas o apoyos posibles.",
+   "limites": "Hay gran variación y pocas investigaciones inclusivas; en deterioro cognitivo no existen reglas simples. Además, las familias y las instituciones pueden decidir por las personas sin consultarlas, con escasa regulación clara.",
+   "caso": "En una residencia ficticia, dos personas adultas buscan compañía. El equipo evalúa capacidad y deseo de cada una y protege su privacidad. Se revisa la decisión con el tiempo y se interviene si alguna deja de querer o poder decidir.",
+   "practica": "Revise una sala de atención ficticia e identifique cinco barreras de accesibilidad y privacidad, con soluciones. Priorice las tres más urgentes y explique cómo consultaría a las propias personas usuarias.",
+   "mito": "Las personas mayores o con discapacidad son asexuales.",
+   "correccion": "Tienen deseos y decisiones diversos, como cualquier adulto.",
+   "autoevaluacion": [
+    [
+     "¿Cómo se evalúa la capacidad?",
+     "Para la decisión concreta y en el momento, con apoyos."
+    ],
+    [
+     "¿Un diagnóstico de demencia anula toda capacidad?",
+     "No automáticamente."
+    ],
+    [
+     "¿Qué puede hacer el profesional?",
+     "Preguntar con respeto, informar y derivar."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Tecnología, intimidad y pornografía",
+   "pregunta": "¿Qué cambia cuando la intimidad pasa por pantallas?",
+   "explicacion": "Las aplicaciones de citas, mensajes íntimos entre adultos y pornografía forman parte de muchos contextos. Difundir imágenes íntimas sin consentimiento, o fabricarlas sintéticamente, es una forma de violencia sexual. Sobre pornografía, las asociaciones con actitudes o malestar son heterogéneas y dependen de contenido, motivos y causalidad inversa. La CIE-11 reconoce el trastorno por comportamiento sexual compulsivo, pero la angustia moral por sí sola no basta. El concepto de adicción a la pornografía sigue debatido.",
+   "contexto": "La expansión de internet y del teléfono con cámara transformó desde los años 2000 las formas de encuentro y de daño. Con ello surgieron también nuevas preguntas legales sobre privacidad, prueba y protección de víctimas.",
+   "conceptos": [
+    [
+     "Difusión no consentida",
+     "Compartir material íntimo sin permiso."
+    ],
+    [
+     "Alfabetización mediática",
+     "Analizar críticamente lo que se consume."
+    ],
+    [
+     "Incongruencia moral",
+     "Malestar porque la conducta contradice los propios valores."
+    ],
+    [
+     "Control de impulsos",
+     "Capacidad de regular conductas reiteradas."
+    ]
+   ],
+   "evidencia_favor": "Algunos estudios muestran que la incongruencia moral predice percibirse adicto más allá de la frecuencia de uso. Además, la educación en medios ayuda a adultos y jóvenes a distinguir representaciones producidas de relaciones reales.",
+   "limites": "Predominan diseños correlacionales; no permiten afirmar efectos uniformes de la pornografía en adultos. Además, las tecnologías cambian más rápido que los estudios capaces de evaluarlas y las leyes varían.",
+   "caso": "Un expareja amenaza con difundir fotos de Nadia. Ella guarda pruebas, busca apoyo legal y no es culpada por haberlas compartido en confianza. Solicita también la retirada del material en las plataformas y recibe acompañamiento emocional durante el proceso.",
+   "practica": "Redacte un protocolo de primeros pasos ante difusión no consentida entre adultos, con conservación de pruebas y apoyo. Incluya a quién acudir y qué evitar, como reenviar el material o responder a amenazas sin apoyo.",
+   "mito": "Quien envía una imagen íntima acepta que circule.",
+   "correccion": "El consentimiento para una persona no autoriza difusión a otras.",
+   "autoevaluacion": [
+    [
+     "¿Las imágenes sintéticas sin permiso dañan?",
+     "Sí; vulneran dignidad y pueden usarse para coaccionar."
+    ],
+    [
+     "¿Uso frecuente equivale a trastorno?",
+     "No; se requiere pérdida de control persistente y deterioro o malestar relevante."
+    ],
+    [
+     "¿A quién se responsabiliza de la difusión?",
+     "A quien difunde sin consentimiento."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Violencia sexual y de pareja: prevención y apoyo",
+   "pregunta": "¿Cómo reconocer, prevenir y responder?",
+   "explicacion": "Se estudian violencia sexual, física, psicológica y control coercitivo, concepto desarrollado por Evan Stark. La mayoría de las agresiones sexuales las cometen personas conocidas. Los mitos que culpan a la víctima dificultan denunciar. Las reacciones como bloqueo, demora en contar o recuerdos fragmentarios no indican falsedad. La primera respuesta escucha, cree sin interrogar, prioriza seguridad y ofrece opciones. La prevención eficaz actúa en varios niveles y la educación de espectadores muestra resultados prometedores.",
+   "contexto": "Los movimientos feministas desde los años setenta impulsaron servicios de apoyo y reformas legales. La investigación posterior amplió la mirada a hombres, parejas del mismo género y violencia digital.",
+   "conceptos": [
+    [
+     "Control coercitivo",
+     "Patrón de dominación sobre la vida de la pareja."
+    ],
+    [
+     "Mito de violación",
+     "Creencia falsa que justifica o niega la agresión."
+    ],
+    [
+     "Intervención de espectadores",
+     "Actuar de forma segura al presenciar riesgo."
+    ],
+    [
+     "Plan de seguridad",
+     "Medidas anticipadas para protegerse."
+    ]
+   ],
+   "evidencia_favor": "Algunos programas, como los de resistencia para mujeres universitarias y de espectadores, han mostrado reducciones o mejoras en evaluaciones controladas. Además, una primera respuesta de apoyo se asocia con menor malestar y mayor búsqueda de ayuda posterior.",
+   "limites": "Muchos cambian actitudes sin demostrar menor violencia; la responsabilidad siempre es de quien agrede. Además, los datos oficiales subestiman la frecuencia porque muchos hechos nunca se denuncian ante ninguna institución.",
+   "caso": "Una amiga cuenta a Rodrigo que fue agredida. Él escucha, no pide detalles, pregunta qué necesita y le ofrece acompañarla a un servicio especializado. Respeta que ella decida sobre denunciar, se informa sobre opciones médicas y vuelve a contactarla después.",
+   "practica": "Escriba frases de apoyo y frases que conviene evitar ante una revelación, y liste cómo encontrar recursos locales. Señale además cómo cuidaría su propio bienestar al acompañar y cuándo pedir ayuda especializada.",
+   "mito": "Si no denunció de inmediato, no ocurrió.",
+   "correccion": "La demora es frecuente por miedo, vergüenza, dependencia o confusión.",
+   "autoevaluacion": [
+    [
+     "¿Qué priorizar en la primera respuesta?",
+     "Seguridad, escucha y respeto de sus decisiones dentro de los deberes legales."
+    ],
+    [
+     "¿Qué es control coercitivo?",
+     "Un patrón que restringe la autonomía mediante vigilancia, aislamiento e intimidación."
+    ],
+    [
+     "¿Conviene terapia de pareja ante violencia con control?",
+     "En general no de entrada, porque puede aumentar el riesgo."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Cultura, religión y normas en la vida sexual",
+   "pregunta": "¿Cómo influyen las normas sociales en lo que se desea, se calla o se permite?",
+   "explicacion": "Las sociedades difieren en lo que consideran apropiado sobre cortejo, unión, placer y roles de género, y esas normas cambian entre generaciones. Se estudian el doble estándar, que juzga de forma distinta conductas iguales según el género, la culpa y la vergüenza, y el papel de la religión, que puede dar sentido y apoyo o generar conflicto. El profesional explora los valores de cada persona sin imponerlos ni asumirlos por su origen, y mantiene la protección frente a la coacción y el daño.",
+   "contexto": "Los estudios antropológicos y las encuestas comparativas mostraron que las reglas sexuales varían ampliamente, cuestionando que las costumbres de un grupo representen una naturaleza universal.",
+   "conceptos": [
+    [
+     "Norma sexual",
+     "Expectativa social sobre conductas y expresiones."
+    ],
+    [
+     "Doble estándar",
+     "Juicio desigual según el género de quien actúa."
+    ],
+    [
+     "Culpa sexual",
+     "Malestar por creer haber transgredido valores propios."
+    ],
+    [
+     "Negociación de valores",
+     "Conciliar convicciones, deseos y acuerdos sin coacción."
+    ]
+   ],
+   "evidencia_favor": "Comparaciones entre países muestran asociaciones entre igualdad de género, actitudes sexuales y posibilidad de expresar deseos y límites. Estas asociaciones ayudan a orientar programas. Siguen siendo orientativas.",
+   "limites": "El doble estándar no aparece igual en todos los estudios, las muestras son desiguales y comparar países puede ocultar la diversidad interna de creencias. Son datos correlacionales.",
+   "caso": "Ximena, adulta, siente culpa al hablar de intimidad por la educación que recibió. Explora qué valores quiere conservar y cuáles no, sin que la terapeuta decida por ella. Avanza a su ritmo.",
+   "practica": "Liste cuatro mensajes sobre sexualidad presentes en un entorno ficticio, su posible función, sus costos y una pregunta abierta para explorarlos sin juzgar. Evite juzgar.",
+   "mito": "Las personas religiosas viven necesariamente una sexualidad reprimida.",
+   "correccion": "La relación es diversa: la fe puede aportar sentido y satisfacción o conflicto, según la persona y el contexto.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el doble estándar?",
+     "Valorar de modo distinto la misma conducta según el género."
+    ],
+    [
+     "¿Puede el profesional cambiar los valores del consultante?",
+     "No le corresponde; ayuda a examinarlos y a decidir con libertad."
+    ],
+    [
+     "¿Justifica la cultura una coacción?",
+     "No; el respeto cultural no elimina el derecho a consentir y a no sufrir daño."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio: educación sexual basada en evidencia",
+   "pregunta": "¿Cómo diseñar un recurso que informe y proteja?",
+   "explicacion": "Se aplica la orientación de la UNESCO: currículo adecuado a la edad, basado en derechos, igualdad y evidencia, con objetivos claros, participación y docentes formados. Las revisiones indican que la educación sexual no adelanta el inicio ni aumenta la actividad, y puede mejorar conocimientos y conductas protectoras; los programas solo de abstinencia no muestran resultados equivalentes. En este laboratorio el producto se dirige a personas adultas e incluye consentimiento, comunicación, accesibilidad y apoyo ante revelaciones.",
+   "contexto": "La primera orientación técnica internacional de la UNESCO se publicó en 2009 y se revisó en 2018. La revisión incorporó más evidencia y un énfasis mayor en derechos e igualdad de género.",
+   "conceptos": [
+    [
+     "Objetivo de aprendizaje",
+     "Logro observable esperado."
+    ],
+    [
+     "Enfoque de derechos",
+     "Autonomía, igualdad y protección como base."
+    ],
+    [
+     "Participación",
+     "Involucrar a la audiencia en el diseño."
+    ],
+    [
+     "Evaluación formativa",
+     "Probar y mejorar antes de difundir."
+    ]
+   ],
+   "evidencia_favor": "Programas completos y bien implementados mejoran conocimientos, y algunos, conductas de protección, sin adelantar el inicio sexual. Además, los programas que abordan poder y género tienden a mostrar mejores resultados en varias revisiones.",
+   "limites": "Los efectos sobre indicadores biológicos son menos consistentes y dependen de la implementación y los servicios. Además, la evidencia se concentra en población escolar y no puede trasladarse sin más a personas adultas.",
+   "caso": "El grupo de Tamara prueba su folleto y descubre que todas las parejas retratadas son iguales; revisa ejemplos y lectura fácil. Añaden situaciones de parejas diversas y prueban de nuevo la comprensión con otras lectoras y lectores.",
+   "practica": "Complete el laboratorio de la parte con objetivos, escenas no explícitas, evaluación de comprensión y protocolo de apoyo. Entregue además el registro de cambios surgidos de la prueba piloto y sus razones.",
+   "mito": "La educación sexual incentiva a tener relaciones antes.",
+   "correccion": "Las revisiones no encuentran ese efecto.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa adecuada a la edad?",
+     "Contenidos y lenguaje ajustados al desarrollo."
+    ],
+    [
+     "¿Por qué probar el material?",
+     "Para detectar incomprensiones, exclusiones o posibles daños."
+    ],
+    [
+     "¿Qué prever ante revelaciones?",
+     "Persona responsable, privacidad, derivación y deberes legales."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada: discrepancia de deseo en una pareja",
+   "pregunta": "¿Cómo formular y actuar sin imponer una norma?",
+   "explicacion": "Se analiza una pareja adulta ficticia con diferencias de deseo. La evaluación debe distinguir discrepancia, dificultad individual, problema médico, carga vital, conflicto y coerción. Se incluyen entrevistas individuales para valorar seguridad, objetivos acordados, manejo de la confidencialidad entre miembros, derivación y límites de competencia. El éxito no se mide por aumentar la frecuencia a cualquier costo, sino por comunicación, libertad para aceptar o rechazar, bienestar de ambos y acuerdos revisables.",
+   "contexto": "La discrepancia de deseo es un motivo habitual en terapia de pareja y terapia sexual. Su abordaje ha pasado de buscar una cifra normal a atender el bienestar de ambos.",
+   "conceptos": [
+    [
+     "Formulación",
+     "Hipótesis sobre factores que originan y mantienen el problema."
+    ],
+    [
+     "Entrevista individual",
+     "Espacio privado para explorar seguridad."
+    ],
+    [
+     "Política de secretos",
+     "Acuerdo sobre información revelada a solas."
+    ],
+    [
+     "Objetivo compartido",
+     "Meta aceptada libremente."
+    ]
+   ],
+   "evidencia_favor": "Formular factores individuales, relacionales y contextuales permite intervenir en varios puntos sin culpar a uno. Además, trabajar la comunicación y la carga cotidiana puede mejorar la satisfacción aunque la frecuencia apenas cambie.",
+   "limites": "La evidencia específica sobre discrepancia es limitada y no hay frecuencia ideal que sirva como criterio. Además, casi todos los estudios son transversales y no aclaran si la discrepancia causa el malestar o resulta de él.",
+   "caso": "En privado, Nicolás admite que también teme el rechazo y Elena que a veces accede sin ganas. La prioridad pasa a ser que negarse sea seguro. Se detiene el trabajo conjunto sobre frecuencia hasta que ambos puedan decir que no sin temor.",
+   "practica": "Redacte una formulación de una página y un plan de tres pasos con criterios para detener el trabajo conjunto. Señale también qué información de las entrevistas individuales podría compartirse y con qué permiso previo.",
+   "mito": "El miembro con menos deseo es quien debe tratarse.",
+   "correccion": "La discrepancia es una relación entre dos; ninguno es por definición el problema.",
+   "autoevaluacion": [
+    [
+     "¿Por qué entrevistar por separado?",
+     "Para detectar temor o coerción."
+    ],
+    [
+     "¿Qué indicador de éxito es inadecuado?",
+     "Solo aumentar la frecuencia."
+    ],
+    [
+     "¿Cuándo derivar?",
+     "Ante factores médicos, violencia o falta de competencia específica."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: sexualidad, autonomía y cuidado",
+   "pregunta": "¿Qué principios orientan una práctica competente?",
+   "explicacion": "La síntesis une salud, desarrollo, diversidad y relaciones en principios: consentimiento, no discriminación, confidencialidad con límites explicados, información veraz, evaluación integral y humildad ante la diversidad. El profesional examina sus propios valores para no imponerlos, reconoce cuándo derivar y evita relaciones sexuales con consultantes, prohibidas por los códigos éticos. Los modelos escalonados de consejería sexual, como PLISSIT de Annon, recuerdan que muchas consultas se benefician de permiso para hablar e información.",
+   "contexto": "Jack Annon propuso en 1976 el modelo PLISSIT para graduar la intervención en problemas sexuales. Sigue usándose para decidir qué puede abordar cada profesional y cuándo derivar a otro.",
+   "conceptos": [
+    [
+     "PLISSIT",
+     "Permiso, información limitada, sugerencias específicas y terapia intensiva."
+    ],
+    [
+     "Humildad cultural",
+     "Apertura a aprender sin presumir."
+    ],
+    [
+     "Límite profesional",
+     "Frontera que protege al consultante."
+    ],
+    [
+     "Derivación",
+     "Conectar con quien tiene la competencia necesaria."
+    ]
+   ],
+   "evidencia_favor": "Preguntar de manera abierta y respetuosa permite detectar necesidades que las personas rara vez plantean espontáneamente. Además, contar con rutas de derivación claras permite atender necesidades sin exceder la propia formación profesional.",
+   "limites": "PLISSIT es una guía clínica con evaluación limitada, y las normas legales y culturales cambian. Además, la formación en sexualidad de muchos programas profesionales es escasa y desigual entre instituciones.",
+   "caso": "Un psicólogo ficticio nota incomodidad ante un estilo de vida distinto. Lo lleva a supervisión y deriva sin juzgar si no puede atender bien. Antes explica al consultante la derivación y se asegura de que no la viva como un rechazo.",
+   "practica": "Elabore un decálogo de práctica con un ejemplo por principio y una ruta de derivación y supervisión. Añada qué límite de confidencialidad explicaría en la primera sesión y con qué palabras.",
+   "mito": "Si el consultante no menciona la sexualidad, no es asunto del psicólogo.",
+   "correccion": "Puede preguntarse con respeto y consentimiento cuando es pertinente, sin forzar.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa la P de PLISSIT?",
+     "Permiso para hablar del tema."
+    ],
+    [
+     "¿Es aceptable una relación sexual con un consultante?",
+     "No; es una grave falta ética."
+    ],
+    [
+     "¿Qué hacer ante un conflicto con los propios valores?",
+     "Supervisión, no imponer y derivar cuidando la continuidad."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

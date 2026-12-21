@@ -1,0 +1,440 @@
+"""Construye el currículo, las figuras y los documentos derivados desde data/.
+
+Uso: python3 scripts/construir.py
+"""
+import collections
+import csv
+import io
+import re
+
+import comun as c
+import figuras as f
+from docs_figuras import FIGURAS
+from rutas_def import RUTAS
+
+NIVEL_ICONO = {"ROBUSTA": "🟢", "CONSISTENTE": "🔵", "EMERGENTE": "🟡", "EN-DEBATE": "🟠", "HISTÓRICA": "🟤",
+               "PSEUDOCIENCIA": "🔴", "PRÁCTICA-PROFESIONAL": "🟣", "MARCO-NORMATIVO": "⚫"}
+FUERA = {"data/ESPECIFICACION.md"}
+MARCA_I, MARCA_F = "<!-- cabecera:inicio -->", "<!-- cabecera:fin -->"
+
+
+def cabecera(ruta, titulo):
+    r = lambda d: c.rel(d, ruta)
+    chip = lambda a, b, col, d: f"[![{a}](https://img.shields.io/badge/{a}-{b}-{col}?style=flat-square)]({r(d)})"
+    return "\n".join([
+        MARCA_I, '<div align="center">', "", f"# {titulo}", "",
+        f"**{c.NOMBRE} · 60 partes · 1.200 clases**", "",
+        " ".join([chip("versión", c.VERSION, "e67e22", "CHANGELOG.md"), chip("clases", "1.200", "1d4ed8", "curriculum/INDEX.md"),
+                  chip("partes", "60", "7c3aed", "curriculum/INDEX.md"), chip("contenido", "CC%20BY--NC--SA%204.0", "3fb950", "LICENSE-CONTENT.md")]), "",
+        " · ".join(f"[{t}]({r(d)})" for t, d in [("🏠 Inicio", "README.md"), ("📋 Clases", "curriculum/INDEX.md"), ("🧭 Rutas", "rutas/README.md"),
+                                               ("📖 Docs", "docs/README.md"), ("📚 Glosario", "glosario/README.md"), ("❓ FAQ", "docs/PREGUNTAS_FRECUENTES.md")]),
+        "", "</div>", "", "---", MARCA_F, ""])
+
+
+def pie(ruta):
+    r = lambda d: c.rel(d, ruta)
+    return ("\n---\n\n<sub>Material educativo. No reemplaza una carrera, habilitación profesional, supervisión ni atención clínica. "
+            f"[Seguridad y ayuda]({r('docs/SEGURIDAD_Y_LIMITES.md')}) · [Política de fuentes]({r('fuentes/POLITICA_DE_FUENTES.md')})</sub>\n")
+
+
+def pagina(ruta, titulo, cuerpo):
+    c.escribir(ruta, cabecera(ruta, titulo) + "\n" + cuerpo.strip() + "\n" + pie(ruta))
+
+
+def lista(items):
+    return "\n".join(f"- {i}" for i in items)
+
+
+def clase(p, cl, todas):
+    ruta, n = cl["ruta"], cl["num"]
+    r = lambda d: c.rel(d, ruta)
+    ant = todas[n - 2] if n > 1 else None
+    sig = todas[n] if n < len(todas) else None
+    letra, bn, *_ = c.bloque_de(p["parte"])
+    nav = " · ".join(x for x in [
+        f"[← {ant['id']}]({r(ant['ruta'])})" if ant else "",
+        f"[⬆ Parte {p['parte']:02d}]({r(p['dir'] + '/README.md')})", f"[📘 Bloque {letra}]({r(f'curriculum/bloques/{letra}.md')})",
+        f"[{sig['id']} →]({r(sig['ruta'])})" if sig else ""] if x)
+    k = [t for t, _ in cl["conceptos"]]
+    ficha = f"assets/clases/{cl['id']}.svg"
+    c.escribir(ficha, f.mapa_clase(p, cl))
+    preg = "\n\n".join(f"**{i}. {q}**" for i, (q, _) in enumerate(cl["autoevaluacion"], 1))
+    resp = "\n".join(f"{i}. {a}" for i, (_, a) in enumerate(cl["autoevaluacion"], 1))
+    fuentes = lambda tipos: lista(f"{x['autor']} ({x['anio']}). *{x['titulo']}*." for x in p["fuentes"] if x["tipo"].split()[0] in tipos)
+    prim = fuentes({"primaria"}) or "- Sin fuente primaria asignada a esta parte: pendiente de verificación."
+    otras = fuentes({"revisión", "metaanálisis", "manual", "guía"}) or "- Pendiente de verificación."
+    cuerpo = f"""
+**Parte {p['parte']:02d} · {p['nombre']}** · clase {(n - 1) % 20 + 1}/20 · {NIVEL_ICONO[cl['nivel']]} `{cl['nivel']}`
+
+{nav}
+
+![Mapa conceptual de la clase {cl['id']}]({r(ficha)})
+
+## ❓ Pregunta central
+
+> {cl['pregunta']}
+
+## 🎯 Objetivos de aprendizaje
+
+Al terminar la clase podrás:
+
+1. Explicar con tus palabras *{k[0]}* y *{k[1]}*.
+2. Distinguir *{k[2]}* de *{k[3]}* en un ejemplo nuevo.
+3. Valorar qué apoya y qué limita lo que se afirma sobre este tema.
+4. Aplicarlo en el ejercicio de la clase y justificar tu decisión.
+
+**Prerrequisitos:** {f"[clase {ant['id']} · {ant['titulo']}]({r(ant['ruta'])})" if ant else "ninguno: es el punto de partida del programa."}
+
+## 📖 Desarrollo
+
+{cl['explicacion']}
+
+## 🕰️ Contexto histórico
+
+{cl['contexto']}
+
+## 🧩 Conceptos y definiciones
+
+| Concepto | Definición |
+|---|---|
+""" + "\n".join(f"| **{c.celda(t)}** | {c.celda(d)} |" for t, d in cl["conceptos"]) + f"""
+
+## 🔬 Evidencia
+
+| ✅ A favor | ⚠️ Límites y controversia |
+|---|---|
+| {c.celda(cl['evidencia_favor'])} | {c.celda(cl['limites'])} |
+
+**Debate de fondo de la parte:** {p['debate_central']}
+
+## 🗂️ Caso desarrollado
+
+> **FICTICIO.** {cl['caso']}
+
+## 🛠️ Práctica guiada y ejercicio autónomo
+
+1. Escribe en una frase tu respuesta inicial a la pregunta central.
+2. Marca en el caso dónde aparecen *{k[0]}* y *{k[2]}*.
+3. Busca una explicación alternativa y qué dato la distinguiría.
+4. **Ejercicio:** {cl['practica']}
+5. Vuelve a tu respuesta inicial y anota qué cambió y por qué.
+
+## 🚫 Mito frecuente
+
+> **Se dice:** {cl['mito']}
+>
+> **En realidad:** {cl['correccion']}
+
+## 📝 Autoevaluación
+
+{preg}
+
+<details>
+<summary><b>Ver solución razonada</b></summary>
+
+{resp}
+
+</details>
+
+## 📊 Evaluación aplicada
+
+| Criterio | Peso | Logrado cuando… |
+|---|---:|---|
+| Comprensión | 25% | defines los conceptos sin copiar la tabla |
+| Evidencia | 25% | separas lo que está respaldado de lo que sigue en debate |
+| Aplicación | 30% | el ejercicio produce el entregable pedido |
+| Límites | 20% | indicas qué no puede concluirse y qué requiere un profesional |
+
+## 📚 Fuentes de la parte
+
+**Primarias**
+
+{prim}
+
+**Revisiones, manuales y guías**
+
+{otras}
+
+> Referencias de partida **por verificar** según la [política de fuentes]({r('fuentes/POLITICA_DE_FUENTES.md')}). Estado de la clase: guía de estudio desarrollada; faltan el análisis de estudio clásico e investigación contemporánea con cita verificada y la revisión experta.
+
+## 🔗 Conexiones
+
+- **Anterior:** {f"[{ant['id']} · {ant['titulo']}]({r(ant['ruta'])})" if ant else "—"}
+- **Siguiente:** {f"[{sig['id']} · {sig['titulo']}]({r(sig['ruta'])})" if sig else "—"}
+- **Parte:** [{p['nombre']}]({r(p['dir'] + '/README.md')})
+
+## 🛡️ Límites profesionales y seguridad
+
+Este contenido sirve para estudiar. No permite diagnosticar, tratar ni evaluar a nadie. Si tú u otra persona están en riesgo, consulta [ayuda inmediata]({r('docs/SEGURIDAD_Y_LIMITES.md')}).
+
+{nav}
+"""
+    pagina(ruta, f"Clase {cl['id']} — {cl['titulo']}", cuerpo)
+
+
+def parte(p, ps):
+    n, ruta = p["parte"], p["dir"] + "/README.md"
+    r = lambda d: c.rel(d, ruta)
+    letra, bn, *_ = c.bloque_de(n)
+    c.escribir(f"assets/partes/{n:02d}.svg", f.cabecera_parte(p))
+    c.escribir(f"assets/partes/{n:02d}-recorrido.svg", f.recorrido(p))
+    nav = " · ".join(x for x in [
+        f"[← Parte {n - 1:02d}]({r(ps[n - 2]['dir'] + '/README.md')})" if n > 1 else "",
+        f"[📘 Bloque {letra}]({r(f'curriculum/bloques/{letra}.md')})", f"[📋 Índice]({r('curriculum/INDEX.md')})",
+        f"[Parte {n + 1:02d} →]({r(ps[n]['dir'] + '/README.md')})" if n < 60 else ""] if x)
+    lab, caso = p["laboratorio"], p["caso"]
+    clases = "\n".join(
+        f"- **[{cl['id']} · {cl['titulo']}]({cl['id']}.md)** {NIVEL_ICONO[cl['nivel']]} — {cl['pregunta']}" for cl in p["clases"])
+    glos = "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} |" for g in p["glosario"])
+    fuentes = "\n".join(f"| {c.celda(x['autor'])} | {x['anio']} | *{c.celda(x['titulo'])}* | {x['tipo']} |" for x in p["fuentes"])
+    pagina(ruta, f"Parte {n:02d} · {p['nombre']}", f"""
+![Parte {n:02d}]({r(f'assets/partes/{n:02d}.svg')})
+
+**Bloque {letra} · {bn}** · 20 clases · {p['clases'][0]['id']}–{p['clases'][-1]['id']}
+
+{nav}
+
+## 🎯 Objetivo
+
+{p['objetivo']}
+
+## 📖 De qué trata
+
+""" + "\n\n".join(p["de_que_trata"]) + f"""
+
+![Recorrido de las clases]({r(f'assets/partes/{n:02d}-recorrido.svg')})
+
+## 🧭 Por qué está en ese lugar
+
+{p['por_que_aqui']}
+
+## 🧰 Antes de empezar
+
+{p['antes_de_empezar']}
+
+## 🔎 Clase por clase
+
+{clases}
+
+## ⚖️ Debate central
+
+{p['debate_central']}
+
+## ⚠️ Errores frecuentes
+
+{lista(p['errores_frecuentes'])}
+
+## 🧪 Laboratorio: {lab['titulo']}
+
+{lab['proposito']}
+
+""" + "\n".join(f"{i}. {s}" for i, s in enumerate(lab["pasos"], 1)) + f"""
+
+**Entregable:** {lab['entregable']}
+
+## 🗂️ Caso de la parte: {caso['titulo']}
+
+> **FICTICIO.** {caso['situacion']}
+
+**Análisis.** {caso['analisis']}
+
+**Contracaso.** {caso['contracaso']}
+
+## 📚 Glosario de la parte
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+{glos}
+
+## 🏛️ Fuentes de partida (por verificar)
+
+| Autor | Año | Obra | Tipo |
+|---|---:|---|---|
+{fuentes}
+
+{nav}
+""")
+
+
+def bloques(ps):
+    filas = []
+    for letra, nombre, rango, _, desc in c.BLOQUES:
+        ruta = f"curriculum/bloques/{letra}.md"
+        sub = [ps[n - 1] for n in rango]
+        c.escribir(f"assets/bloques/{letra}.svg", f.bloque(letra, sub))
+        cuerpo = f"![Bloque {letra}]({c.rel(f'assets/bloques/{letra}.svg', ruta)})\n\n## 📖 De qué trata\n\n{desc}\n\n## 🧱 Partes del bloque\n\n"
+        for p in sub:
+            cuerpo += (f"### [{p['parte']:02d} · {p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n{p['objetivo']}\n\n"
+                       f"**Debate central:** {p['debate_central']}\n\n")
+        cuerpo += "## ✅ Cierre del bloque\n\n" + lista(
+            f"Parte {p['parte']:02d}: {p['laboratorio']['entregable']}" for p in sub)
+        pagina(ruta, f"Bloque {letra} · {nombre}", cuerpo)
+        filas.append(f"| [{letra}](bloques/{letra}.md) | {nombre} | {rango[0]:02d}–{rango[-1]:02d} | {len(rango) * 20} |")
+    return filas
+
+
+def indice(ps, filas):
+    ruta = "curriculum/INDEX.md"
+    cuerpo = f"![Mapa de partes](../assets/mapa-partes.svg)\n\n## Bloques\n\n| Bloque | Nombre | Partes | Clases |\n|---|---|---|---:|\n" + "\n".join(filas)
+    cuerpo += "\n\n## Todas las clases\n"
+    for p in ps:
+        cuerpo += (f"\n<details>\n<summary><b>Parte {p['parte']:02d} · {p['nombre']}</b> ({p['clases'][0]['id']}–{p['clases'][-1]['id']})</summary>\n\n"
+                   f"[Abrir guía de la parte]({c.rel(p['dir'] + '/README.md', ruta)})\n\n"
+                   + "\n".join(f"- [{cl['id']} · {cl['titulo']}]({c.rel(cl['ruta'], ruta)})" for cl in p["clases"]) + "\n\n</details>\n")
+    pagina(ruta, "Índice de las 1.200 clases", cuerpo)
+
+    mapa = "![Mapa de partes](../assets/mapa-partes.svg)\n"
+    for p in ps:
+        mapa += (f"\n## Parte {p['parte']:02d} — {p['nombre']}\n\nClases {p['clases'][0]['id']}–{p['clases'][-1]['id']}. {p['objetivo']} "
+                 f"[Guía de la parte]({c.rel(p['dir'] + '/README.md', 'curriculum/mapa_60_partes.md')})\n")
+    pagina("curriculum/mapa_60_partes.md", "Mapa de 60 partes", mapa)
+
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(["clase", "parte", "dominio", "titulo", "pregunta", "estado", "evidencia", "archivo"])
+    for p in ps:
+        for cl in p["clases"]:
+            w.writerow([cl["id"], f"{p['parte']:02d}", p["nombre"], cl["titulo"], cl["pregunta"], "GUIA_DESARROLLADA", cl["nivel"], cl["ruta"]])
+    c.escribir("curriculum/manifest_1200.csv", out.getvalue())
+
+
+def glosario(ps):
+    filas = []
+    for letra, nombre, rango, *_ in c.BLOQUES:
+        ruta = f"glosario/bloque-{letra}.md"
+        terminos = sorted(((g, ps[n - 1]) for n in rango for g in ps[n - 1]["glosario"]), key=lambda t: c.slug(t[0]["termino"]))
+        cuerpo = f"![Bloque {letra}](../assets/bloques/{letra}.svg)\n\n| Término | Definición técnica | En palabras simples | Parte |\n|---|---|---|---|\n"
+        cuerpo += "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} | [{p['parte']:02d}]({c.rel(p['dir'] + '/README.md', ruta)}) |" for g, p in terminos)
+        pagina(ruta, f"Glosario · Bloque {letra} — {nombre}", cuerpo)
+        filas.append(f"| [Bloque {letra}](bloque-{letra}.md) | {nombre} | {len(terminos)} |")
+    pagina("glosario/README.md", "Glosario maestro", """
+![Cómo usar el glosario](../assets/docs/glosario.svg)
+
+Cada término trae una definición técnica, una versión accesible y la parte donde se estudia. Se organiza por bloque porque un mismo término puede cambiar de sentido según el área.
+
+## Glosarios por bloque
+
+| Glosario | Área | Términos |
+|---|---|---:|
+""" + "\n".join(filas) + """
+
+## Cómo estudiarlo
+
+1. Tapa la columna técnica y reconstruye el término desde la versión simple.
+2. Escribe un ejemplo propio y un contraejemplo.
+3. Anota con qué término vecino se confunde.
+4. Repasa a los 7 y a los 30 días.
+""")
+    c.escribir("assets/docs/glosario.svg", f.banda("Cómo usar el glosario", ["Lee la versión simple", "Pasa a la técnica", "Crea un ejemplo", "Crea un contraejemplo", "Repasa"], "Cinco pasos de estudio."))
+
+
+def colecciones(ps):
+    """Casos, laboratorios y evaluaciones: un documento por bloque y un índice."""
+    conf = {
+        "casos": ("Casos y contracasos", "Del relato a la conclusión prudente", ["Lee la situación", "Formula hipótesis", "Busca alternativas", "Contrasta con el contracaso", "Declara límites"],
+                  "Todos los casos son **ficticios**. Sirven para razonar y nunca para diagnosticar a una persona real."),
+        "laboratorios": ("Laboratorios", "Ciclo de un laboratorio", ["Pregunta", "Diseño", "Datos o material", "Análisis", "Entregable", "Réplica"],
+                         "Se trabaja con datos inventados, públicos o simulados. No se recogen datos de personas sin consentimiento y revisión ética."),
+        "evaluaciones": ("Evaluaciones", "Tipos de evaluación a lo largo del programa", ["Diagnóstica", "Formativa", "Sumativa", "Aplicada", "Acumulativa", "Proyecto integrador"],
+                         "Se evalúa transferencia y razonamiento, no solo memoria. Para aprobar se requiere 70/100 y ningún error crítico de seguridad, ética o fuentes."),
+    }
+    for carpeta, (titulo, diag, pasos, intro) in conf.items():
+        c.escribir(f"assets/docs/{carpeta}.svg", f.banda(diag, pasos, diag))
+        indice_ = []
+        for letra, nombre, rango, *_ in c.BLOQUES:
+            ruta = f"{carpeta}/bloque-{letra}.md"
+            cuerpo = f"![{diag}](../assets/docs/{carpeta}.svg)\n\n{intro}\n"
+            for n in rango:
+                p = ps[n - 1]
+                cuerpo += f"\n## Parte {n:02d} · [{p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n"
+                if carpeta == "casos":
+                    k = p["caso"]
+                    cuerpo += f"### {k['titulo']}\n\n> **FICTICIO.** {k['situacion']}\n\n**Análisis.** {k['analisis']}\n\n**Contracaso.** {k['contracaso']}\n"
+                elif carpeta == "laboratorios":
+                    k = p["laboratorio"]
+                    cuerpo += f"### {k['titulo']}\n\n{k['proposito']}\n\n" + "\n".join(f"{i}. {s}" for i, s in enumerate(k["pasos"], 1)) + f"\n\n**Entregable:** {k['entregable']}\n"
+                else:
+                    pre = p["clases"][0]["autoevaluacion"][0][0]
+                    cuerpo += (f"| Momento | Actividad |\n|---|---|\n| Diagnóstica | {c.celda(pre)} |\n"
+                               f"| Formativa | Autoevaluaciones de las clases {p['clases'][0]['id']}–{p['clases'][-1]['id']} |\n"
+                               f"| Aplicada | [{c.celda(p['clases'][18]['titulo'])}]({c.rel(p['clases'][18]['ruta'], ruta)}) |\n"
+                               f"| Integradora | [{c.celda(p['clases'][19]['titulo'])}]({c.rel(p['clases'][19]['ruta'], ruta)}) |\n"
+                               f"| Entregable | {c.celda(p['laboratorio']['entregable'])} |\n")
+            pagina(ruta, f"{titulo} · Bloque {letra} — {nombre}", cuerpo)
+            indice_.append(f"| [Bloque {letra}](bloque-{letra}.md) | {nombre} | {len(rango)} |")
+        pagina(f"{carpeta}/README.md", titulo, f"![{diag}](../assets/docs/{carpeta}.svg)\n\n{intro}\n\n## Cómo se organiza\n\nUn documento por bloque, con una sección por cada parte.\n\n| Documento | Área | Partes |\n|---|---|---:|\n" + "\n".join(indice_)
+               + "\n\n## Rúbrica común\n\n| Criterio | Peso |\n|---|---:|\n| Comprensión | 25% |\n| Uso de evidencia | 25% |\n| Aplicación | 30% |\n| Límites y ética | 20% |")
+
+
+def rutas(ps):
+    filas = []
+    for nombre, para_que, nums, producto in RUTAS:
+        s = c.slug(nombre)
+        sub = [ps[n - 1] for n in nums]
+        ruta = f"rutas/{s}.md"
+        c.escribir(f"assets/rutas/{s}.svg", f.ruta(nombre, sub))
+        cuerpo = (f"![Ruta {nombre}](../assets/rutas/{s}.svg)\n\n## 🎯 Para qué sirve\n\n{para_que}\n\n"
+                  f"**Carga:** {len(nums)} partes · {len(nums) * 20} clases del tronco común (no se duplican).\n\n## 🧭 Recorrido\n\n"
+                  "| Paso | Parte | Qué aporta | Entregable |\n|---:|---|---|---|\n")
+        cuerpo += "\n".join(f"| {i} | [{p['parte']:02d} · {p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)}) | {c.celda(p['objetivo'])} | {c.celda(p['laboratorio']['entregable'])} |" for i, p in enumerate(sub, 1))
+        cuerpo += (f"\n\n## 🏁 Proyecto final de la ruta\n\n{producto}\n\n## ⚠️ Límite profesional\n\n"
+                   "Completar la ruta no habilita para ejercer. Las funciones profesionales exigen título, registro cuando corresponda y supervisión.")
+        pagina(ruta, f"Ruta · {nombre}", cuerpo)
+        filas.append(f"| [{nombre}]({s}.md) | {len(nums)} | {len(nums) * 20} |")
+    c.escribir("assets/docs/rutas.svg", f.banda("Cómo elegir una ruta", ["Tronco común: partes 01–03", "Elige tu interés", "Sigue el orden", "Entrega cada laboratorio", "Proyecto final"], "Cinco pasos."))
+    pagina("rutas/README.md", "Rutas de aprendizaje", "![Cómo elegir una ruta](../assets/docs/rutas.svg)\n\nCada ruta referencia partes del tronco común, sin duplicar clases. Todas comienzan por fundamentos, método y estadística.\n\n| Ruta | Partes | Clases |\n|---|---:|---:|\n" + "\n".join(filas)
+           + "\n\n## Ritmo sugerido\n\n| Dedicación | Clases por semana | Una parte |\n|---|---:|---|\n| Ligera | 3 | 7 semanas |\n| Media | 5 | 4 semanas |\n| Intensiva | 10 | 2 semanas |")
+
+
+def fuentes(ps):
+    ruta = "fuentes/BIBLIOGRAFIA.md"
+    c.escribir("assets/docs/bibliografia.svg", f.banda("Jerarquía de fuentes", ["Fuentes primarias", "Revisiones y metaanálisis", "Guías y organismos", "Manuales académicos"], "Orden de prioridad."))
+    cuerpo = "![Jerarquía](../assets/docs/bibliografia.svg)\n\nObras de partida por parte. Todas están **por verificar** (edición, DOI o URL) antes de citarse como respaldo de una afirmación concreta.\n"
+    for p in ps:
+        cuerpo += f"\n## Parte {p['parte']:02d} · [{p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n" + lista(
+            f"{x['autor']} ({x['anio']}). *{x['titulo']}*. — {x['tipo']}" for x in p["fuentes"]) + "\n"
+    pagina(ruta, "Bibliografía de partida", cuerpo)
+
+
+def estaticos():
+    """Pone cabecera y pie comunes a los documentos escritos a mano (bloques marcados)."""
+    n = 0
+    for p in sorted(c.RAIZ.rglob("*.md")):
+        ruta = p.relative_to(c.RAIZ).as_posix()
+        t = p.read_text(encoding="utf-8")
+        if ruta in FUERA or ruta.startswith(".") or not t.startswith("<!-- doc:"):
+            continue
+        titulo = re.match(r"<!-- doc: (.+?) -->", t).group(1)
+        resto = t.split("\n", 1)[1]
+        if MARCA_F in resto:
+            resto = resto.split(MARCA_F, 1)[1]
+        resto = resto.split("\n---\n\n<sub>Material educativo.")[0]
+        c.escribir(ruta, f"<!-- doc: {titulo} -->\n" + cabecera(ruta, titulo) + "\n" + resto.strip() + "\n" + pie(ruta))
+        n += 1
+    return n
+
+
+def main():
+    ps = c.partes()
+    todas = [cl for p in ps for cl in p["clases"]]
+    c.escribir("assets/portada.svg", f.portada(ps))
+    c.escribir("assets/mapa-partes.svg", f.mapa_partes(ps))
+    c.escribir("assets/flujo-clase.svg", f.flujo())
+    c.escribir("assets/evidencia.svg", f.escala_evidencia(collections.Counter(cl["nivel"] for cl in todas)))
+    for p in ps:
+        parte(p, ps)
+        for cl in p["clases"]:
+            clase(p, cl, todas)
+    filas = bloques(ps)
+    indice(ps, filas)
+    glosario(ps)
+    colecciones(ps)
+    rutas(ps)
+    fuentes(ps)
+    for nombre, (titulo, pasos) in FIGURAS.items():
+        c.escribir(f"assets/docs/{nombre}.svg", f.banda(titulo, pasos, f"{titulo}: " + ", ".join(pasos)))
+    print(f"{len(ps)} partes, {len(todas)} clases, {estaticos()} documentos estáticos")
+
+
+if __name__ == "__main__":
+    main()

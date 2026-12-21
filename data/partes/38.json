@@ -1,0 +1,1031 @@
+{
+ "parte": 38,
+ "nombre": "Jurídica y forense II",
+ "objetivo": "Planificar y examinar críticamente evaluaciones periciales, valoraciones de riesgo y actuaciones en familia y prisión, con límites metodológicos y éticos explícitos.",
+ "de_que_trata": [
+  "La segunda parte forense se centra en lo que hace un psicólogo cuando un tribunal o una institución le encarga una evaluación. Se estudia cómo se transforma un encargo en preguntas contestables, qué fuentes deben contrastarse, por qué el consentimiento tiene condiciones particulares y cómo se escribe y defiende un informe. La pericia se trata como una argumentación transparente, donde cada conclusión debe poder rastrearse hasta datos y métodos.",
+  "Luego se abordan la imputabilidad, las capacidades procesales, la simulación y la valoración del riesgo de violencia y reincidencia. Se comparan el juicio clínico libre, los instrumentos actuariales y el juicio profesional estructurado, mostrando su capacidad moderada y el problema de las tasas base. Se examinan también las disputas de cuidado personal, la violencia en la pareja y la protección de la niñez, ámbitos donde el daño de una mala evaluación puede ser profundo y duradero.",
+  "El bloque final entra en la prisión y la justicia juvenil: efectos del encarcelamiento, programas de reinserción basados en riesgo, necesidad y responsividad, salud mental penitenciaria y justicia restaurativa. Atraviesa todo una ética de roles claros, derechos humanos y conciencia de sesgos. En Chile se menciona, cuando corresponde, a los tribunales de familia, Gendarmería, las penas sustitutivas y el régimen de responsabilidad penal adolescente."
+ ],
+ "por_que_aqui": "Requiere la primera parte forense, psicometría, evaluación psicológica y psicopatología. Prepara la ética profesional, el trabajo con problemas sociales y la integración experta, donde distintas disciplinas deben comunicar incertidumbre. También conecta la medición psicológica con decisiones que afectan derechos fundamentales.",
+ "antes_de_empezar": "Repasa validez, confiabilidad, tasas base, entrevista clínica y diferencia entre asociación y predicción. Los ejemplos tratan violencia y conflicto familiar; no constituyen asesoría legal ni deben usarse para evaluar a personas reales. Ten presente que toda conclusión sobre una persona requiere haberla evaluado.",
+ "debate_central": "El núcleo es si la psicología puede predecir conducta violenta o reincidencia con precisión suficiente para decisiones que afectan la libertad. Los instrumentos estructurados superan al juicio no asistido, pero sus errores siguen siendo importantes, sobre todo cuando el resultado buscado es poco frecuente. Se discute además si reproducen desigualdades de los datos, cuánto informan sobre un individuo y si su uso debe orientarse al manejo y no a etiquetar.",
+ "errores_frecuentes": [
+  "Confundir al terapeuta de una persona con su perito evaluador.",
+  "Presentar una categoría de riesgo como certeza sobre lo que hará un individuo.",
+  "Concluir simulación a partir de una sola puntuación o de una impresión clínica.",
+  "Recomendar el cuidado de un hijo tras evaluar solo a uno de los progenitores.",
+  "Omitir las fuentes que contradicen la conclusión del informe."
+ ],
+ "glosario": [
+  {
+   "termino": "Perito",
+   "tecnica": "Profesional que aporta conocimientos especializados a un proceso sobre una cuestión determinada.",
+   "simple": "Experto que ayuda al tribunal a entender algo técnico."
+  },
+  {
+   "termino": "Imputabilidad",
+   "tecnica": "Categoría jurídica sobre la capacidad de una persona para responder penalmente por un hecho.",
+   "simple": "Si la ley puede hacerla responsable de lo que hizo."
+  },
+  {
+   "termino": "Simulación",
+   "tecnica": "Producción o exageración intencional de síntomas motivada por incentivos externos.",
+   "simple": "Fingir o inflar problemas para conseguir algo."
+  },
+  {
+   "termino": "Juicio profesional estructurado",
+   "tecnica": "Método que guía la valoración con factores definidos y una decisión final razonada del evaluador.",
+   "simple": "Una lista respaldada por estudios que ordena el criterio experto."
+  },
+  {
+   "termino": "Instrumento actuarial",
+   "tecnica": "Herramienta que combina factores mediante reglas fijas derivadas empíricamente.",
+   "simple": "Una fórmula que suma datos para estimar riesgo en grupos."
+  },
+  {
+   "termino": "Tasa base",
+   "tecnica": "Frecuencia del resultado en la población de referencia en un plazo definido.",
+   "simple": "Qué tan común es lo que se intenta predecir."
+  },
+  {
+   "termino": "Factor dinámico",
+   "tecnica": "Variable asociada al riesgo que puede modificarse con el tiempo o la intervención.",
+   "simple": "Algo que se puede cambiar, como el consumo o el apoyo."
+  },
+  {
+   "termino": "Modelo RNR",
+   "tecnica": "Marco que ajusta la intervención según riesgo, necesidades criminógenas y responsividad.",
+   "simple": "A quién intervenir más, en qué y de qué manera."
+  },
+  {
+   "termino": "Interés superior",
+   "tecnica": "Principio jurídico que orienta decisiones sobre niñez atendiendo sus derechos y circunstancias concretas.",
+   "simple": "Poner primero lo que protege y hace bien al niño."
+  },
+  {
+   "termino": "Justicia restaurativa",
+   "tecnica": "Procesos voluntarios en que afectados abordan el daño y las responsabilidades con facilitación.",
+   "simple": "Reunirse de forma segura para reparar lo dañado."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Plan de pericia y formulación de riesgo ficticia",
+  "proposito": "Diseñar una evaluación proporcionada y redactar conclusiones rastreables, con escenarios de riesgo y límites explícitos.",
+  "pasos": [
+   "Traduce el encargo ficticio en dos o tres preguntas psicolegales delimitadas.",
+   "Redacta una explicación de consentimiento o asentimiento con los límites de confidencialidad.",
+   "Selecciona fuentes y métodos, justificando cada uno y señalando su evidencia para esa población.",
+   "Organiza factores históricos, dinámicos y protectores sin convertirlos en una suma improvisada.",
+   "Construye dos escenarios plausibles con señales de cambio y estrategias de manejo.",
+   "Escribe conclusiones vinculadas a datos, incluyendo información contradictoria y preguntas no respondidas."
+  ],
+  "entregable": "Plan de evaluación y borrador de informe de tres páginas, con matriz dato-inferencia-conclusión y declaración de limitaciones."
+ },
+ "caso": {
+  "titulo": "Informe sobre una sola versión",
+  "situacion": "FICTICIO. Durante un juicio de cuidado personal, una psicóloga que atiende a Sofía, de nueve años, por ansiedad escribe a petición de la madre que el padre es un riesgo y que las visitas deben suspenderse. No entrevistó al padre, no revisó antecedentes escolares ni observó la interacción. Basa la recomendación en dibujos y en comentarios de la madre. El documento se presenta como informe pericial. El escrito llega al tribunal sin consentimiento del padre ni explicación sobre el rol de quien lo firma.",
+  "analisis": "La profesional mezcla roles de terapeuta y perito, evalúa indirectamente a una persona ausente y extrae conclusiones que sus métodos no sostienen. Los dibujos no permiten identificar maltrato. Puede informar lo que observó en el tratamiento, con las autorizaciones correspondientes, y activar los canales de protección ante señales de riesgo. Una recomendación sobre cuidado requiere un encargo independiente, múltiples fuentes e hipótesis alternativas. El contraste con otras fuentes permitiría además revisar explicaciones alternativas de la ansiedad de la niña. Las conclusiones deben limitarse a ello.",
+  "contracaso": "Si la niña hubiera comunicado un daño concreto durante la terapia, la psicóloga debería registrar sus palabras y activar protección sin esperar una pericia, evitando aun así opinar sobre aquello que no evaluó. El perito designado evaluaría después a ambos adultos con un encargo y método propios. Informaría también sus límites."
+ },
+ "fuentes": [
+  {
+   "autor": "Monahan, John",
+   "anio": 1981,
+   "titulo": "Predicting Violent Behavior: An Assessment of Clinical Techniques",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Grisso, Thomas",
+   "anio": 1986,
+   "titulo": "Evaluating Competencies: Forensic Assessments and Instruments",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Andrews, D. A. y Bonta, James",
+   "anio": 1994,
+   "titulo": "The Psychology of Criminal Conduct",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Fazel, Seena, Singh, Jay P., Doll, Helen y Grann, Martin",
+   "anio": 2012,
+   "titulo": "Use of risk assessment instruments to predict violence and antisocial behaviour: systematic review and meta-analysis",
+   "tipo": "metaanálisis"
+  },
+  {
+   "autor": "American Psychological Association",
+   "anio": 2013,
+   "titulo": "Specialty Guidelines for Forensic Psychology",
+   "tipo": "guía"
+  },
+  {
+   "autor": "Douglas, Kevin S., Hart, Stephen D., Webster, Christopher D. y Belfrage, Henrik",
+   "anio": 2013,
+   "titulo": "HCR-20 V3: Assessing Risk for Violence",
+   "tipo": "manual"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Del encargo judicial a una pregunta pericial contestable",
+   "pregunta": "¿Qué se necesita aclarar antes de comenzar una evaluación forense?",
+   "explicacion": "Se analiza la recepción del encargo: quién solicita, qué decisión está en juego, cuál es la cuestión psicolegal, quién es la persona evaluada, qué plazos y recursos existen y si hay conflicto de interés o falta de competencia. Se diferencia peritaje de informe clínico, certificado o consultoría a una parte. Formular preguntas precisas permite elegir métodos pertinentes y evita exploraciones indiscriminadas de la vida privada, así como respuestas sobre asuntos que nadie pidió ni pueden sostenerse.",
+   "contexto": "Grisso propuso en los años ochenta evaluar capacidades legales concretas y no solo diagnósticos, ordenando la práctica forense en torno a la pregunta jurídica. Esa orientación sigue siendo la base de muchos modelos de evaluación actuales.",
+   "conceptos": [
+    [
+     "Encargo",
+     "Solicitud que define objeto, destinatario y alcance de la evaluación."
+    ],
+    [
+     "Conflicto de interés",
+     "Vínculo o beneficio que puede comprometer la imparcialidad."
+    ],
+    [
+     "Proporcionalidad",
+     "Ajuste de la recogida de datos a lo necesario."
+    ],
+    [
+     "Pregunta contestable",
+     "Cuestión que los métodos disponibles pueden informar."
+    ]
+   ],
+   "evidencia_favor": "Los modelos de evaluación centrados en capacidades mejoran la relevancia de los informes respecto de aquellos que se limitan a describir síntomas o diagnósticos. Además, obligan a explicar la relación entre hallazgos clínicos y decisión.",
+   "limites": "Los tribunales pueden formular encargos amplios o ambiguos y el tiempo es escaso. La aclaración previa no siempre es posible y debe quedar documentada la interpretación adoptada.",
+   "caso": "FICTICIO. Un oficio pide «evaluar psicológicamente a las partes». Antes de citar, el perito Esteban solicita precisar qué decisión se busca informar y respecto de qué capacidades. También pide saber qué plazo tiene para responder.",
+   "practica": "Reescribe un encargo ambiguo en preguntas delimitadas. Entrega una ficha con solicitante, persona evaluada, alcance, exclusiones, posibles conflictos y aclaraciones que pedirías. Añade una justificación para cada exclusión que propongas.",
+   "mito": "Una buena pericia explora todo sobre la persona para no omitir nada.",
+   "correccion": "La evaluación debe limitarse a lo pertinente; reunir información innecesaria invade la privacidad y diluye el análisis.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace contestable a una pregunta pericial?",
+     "Que se refiera a capacidades o procesos que los métodos disponibles pueden informar."
+    ],
+    [
+     "¿Cuándo debe rechazarse un encargo?",
+     "Cuando falte competencia o exista un conflicto de interés que comprometa la imparcialidad."
+    ],
+    [
+     "¿Por qué precisar el destinatario?",
+     "Determina a quién se informa y qué límites de confidencialidad deben explicarse."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Consentimiento, roles y confidencialidad en contextos obligados",
+   "pregunta": "¿Qué debe saber la persona evaluada antes de hablar?",
+   "explicacion": "La evaluación forense no es una terapia: su destinatario suele ser un tercero y la información puede perjudicar al evaluado. Se explica quién encargó el examen, su finalidad, qué se registrará, quién leerá el informe, la posibilidad de no responder y sus consecuencias. Con niños se busca asentimiento además de la autorización que corresponda. Se examinan los roles duales, las guías de la APA y la relación con la Ley 20.584 sobre derechos de pacientes cuando intervienen antecedentes clínicos chilenos.",
+   "contexto": "Las guías especializadas de psicología forense se formalizaron desde 1991 para responder a confusiones frecuentes entre ayudar clínicamente y evaluar para un tribunal. La distinción sigue siendo central en la formación de peritos.",
+   "conceptos": [
+    [
+     "Notificación de límites",
+     "Explicación previa de quién accederá a la información."
+    ],
+    [
+     "Asentimiento",
+     "Acuerdo comprensible de quien no puede consentir por sí mismo."
+    ],
+    [
+     "Rol dual",
+     "Superposición de funciones con lealtades incompatibles."
+    ],
+    [
+     "Voluntariedad",
+     "Margen real para aceptar o negarse."
+    ]
+   ],
+   "evidencia_favor": "Las guías profesionales coinciden en separar tratamiento y pericia porque las metas, la actitud ante el relato y la confidencialidad difieren sustancialmente. Explicitar el rol protege además a la persona y la calidad del informe.",
+   "limites": "En evaluaciones ordenadas por un tribunal la voluntariedad es limitada. En zonas con pocos especialistas la separación de roles puede ser difícil y exige transparencia adicional.",
+   "caso": "FICTICIO. Antes de la entrevista, Gloria cree que la perito será su psicóloga. La profesional detiene el inicio, explica que informará al tribunal y verifica que lo haya comprendido. Solo continúa cuando Gloria lo explica con sus palabras.",
+   "practica": "Redacta una notificación de 150 palabras en lenguaje claro y tres preguntas de comprobación. Entrega también el procedimiento si la persona no entiende o se niega.",
+   "mito": "Todo lo que se dice a un psicólogo es secreto.",
+   "correccion": "En una pericia la información pertinente puede comunicarse al tribunal y a las partes, y debe advertirse de antemano.",
+   "autoevaluacion": [
+    [
+     "¿Por qué no ser terapeuta y perito de la misma persona?",
+     "La alianza terapéutica compromete la neutralidad y el informe puede dañar el tratamiento."
+    ],
+    [
+     "¿Cómo se verifica la comprensión?",
+     "Pidiendo a la persona explicar con sus palabras finalidad y destinatarios."
+    ],
+    [
+     "¿Qué diferencia consentimiento y asentimiento?",
+     "El asentimiento expresa acuerdo de quien no tiene capacidad legal plena y no sustituye la autorización requerida."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Método pericial multifuente y contraste de hipótesis",
+   "pregunta": "¿Cómo construir conclusiones que no dependan de una sola impresión?",
+   "explicacion": "Se integra entrevista forense, observación, revisión documental, informantes colaterales e instrumentos con evidencia para la población y el propósito. Cada fuente tiene errores e intereses propios; la convergencia solo vale si no comparten origen. El evaluador formula hipótesis rivales, busca activamente datos que las refuten y distingue hechos referidos, observaciones e inferencias. Se discuten sesgo de confirmación, lealtad hacia la parte que contrata, visión retrospectiva y estrategias como listas de desconfirmación y revisión por pares.",
+   "contexto": "La investigación sobre sesgo en ciencias forenses mostró que la información contextual irrelevante puede influir incluso en expertos, lo que motivó métodos de protección. Desde entonces se recomienda documentar qué información se conocía al concluir.",
+   "conceptos": [
+    [
+     "Fuente colateral",
+     "Persona o documento distinto del evaluado que aporta información."
+    ],
+    [
+     "Triangulación",
+     "Contraste entre métodos y fuentes parcialmente independientes."
+    ],
+    [
+     "Hipótesis rival",
+     "Explicación alternativa sometida a prueba."
+    ],
+    [
+     "Lealtad adversarial",
+     "Tendencia a favorecer a la parte que contrata."
+    ]
+   ],
+   "evidencia_favor": "Estudios de Murrie y colaboradores observaron que evaluadores asignados a distintas partes puntuaban diferente los mismos casos, lo que respalda la necesidad de controles contra sesgo.",
+   "limites": "Más fuentes no garantizan más exactitud. La información puede ser incompleta, contradictoria o dependiente, y las estrategias para reducir sesgo tienen eficacia variable. Debe informarse cuáles fuentes no pudieron obtenerse y por qué.",
+   "caso": "FICTICIO. Tres informantes dicen que Nelson es agresivo, pero todos repiten lo contado por la misma persona. La perito busca registros independientes y conductas observadas directamente. También registra que los tres relatos dependen entre sí.",
+   "practica": "Construye una matriz con tres hipótesis y cinco fuentes inventadas. Entrega qué apoya o contradice cada dato, su independencia y la información aún faltante. Señala además qué hipótesis queda mejor sostenida y cuál no.",
+   "mito": "Un experto experimentado es inmune a los sesgos.",
+   "correccion": "La experiencia no elimina el sesgo y puede aumentar la confianza; se requieren procedimientos explícitos de contraste.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la lealtad adversarial?",
+     "La inclinación, a veces inadvertida, a interpretar datos en favor de quien encargó el trabajo."
+    ],
+    [
+     "¿Cuándo es engañosa la convergencia?",
+     "Cuando las fuentes repiten una misma información original."
+    ],
+    [
+     "¿Para qué buscar datos desconfirmatorios?",
+     "Para evitar construir la conclusión solo con lo que apoya la primera impresión."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Instrumentos psicológicos ante el tribunal",
+   "pregunta": "¿Cuándo es defendible usar un test en una pericia?",
+   "explicacion": "Se revisa si el instrumento mide algo relacionado con la pregunta legal, si existen normas y evidencia de validez para la población, idioma y contexto, si la administración fue estandarizada y si los estilos de respuesta se evaluaron. Se critican las técnicas proyectivas cuando se usan para inferir hechos, como abuso, a partir de dibujos. El estándar Daubert en Estados Unidos ilustra criterios de admisibilidad como contrastabilidad, error conocido y aceptación, sin ser norma chilena.",
+   "contexto": "La sentencia Daubert de 1993 desplazó en tribunales federales estadounidenses la sola aceptación general hacia un examen de fiabilidad del método. El debate sobre admisibilidad continúa en muchas jurisdicciones.",
+   "conceptos": [
+    [
+     "Validez para el uso",
+     "Evidencia que sostiene una interpretación y decisión concretas."
+    ],
+    [
+     "Baremo pertinente",
+     "Referencia normativa apropiada a la persona evaluada."
+    ],
+    [
+     "Estilo de respuesta",
+     "Forma de contestar que distorsiona puntuaciones."
+    ],
+    [
+     "Error de medición",
+     "Incertidumbre propia de toda puntuación."
+    ]
+   ],
+   "evidencia_favor": "Los instrumentos con propiedades conocidas permiten informar error, comparar con referencias y revisar decisiones con mayor transparencia que una impresión no estructurada. Permiten además que otro profesional repita el análisis y detecte errores.",
+   "limites": "Muchos carecen de adaptación o baremos locales y se desarrollaron en contextos clínicos. Una buena confiabilidad general no asegura relevancia para la cuestión legal. El uso debe justificarse para la persona y la pregunta concretas.",
+   "caso": "FICTICIO. Un informe afirma abuso porque un niño dibujó una figura sin manos. La revisora indica que ese rasgo no tiene validez para identificar hechos y pide retirar la inferencia.",
+   "practica": "Evalúa la ficha de un instrumento ficticio según propósito, población, normas, administración y error. Entrega una decisión de usar, complementar o descartar, con razones. Indica qué información de la ficha resultó decisiva.",
+   "mito": "Un test estandarizado dice objetivamente si ocurrió un delito.",
+   "correccion": "Los tests describen características o desempeños; no verifican acontecimientos.",
+   "autoevaluacion": [
+    [
+     "¿Basta que un test sea popular para usarlo en juicio?",
+     "No; se requiere evidencia para el propósito y la población concretos."
+    ],
+    [
+     "¿Por qué informar el error de medición?",
+     "Para que la puntuación no se interprete como valor exacto e inamovible."
+    ],
+    [
+     "¿Qué límite tienen los dibujos?",
+     "No permiten inferir de forma válida experiencias específicas como maltrato."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Informe pericial claro y testimonio en juicio oral",
+   "pregunta": "¿Cómo comunicar hallazgos e incertidumbre a quienes no son psicólogos?",
+   "explicacion": "El informe identifica encargo, consentimiento, fuentes, métodos, resultados, análisis, conclusiones y límites, evitando jerga y datos íntimos irrelevantes. Cada conclusión debe seguirse de datos presentados y responder a una pregunta. En juicio oral se explican método y error, se reconocen puntos discutibles y se corrigen malentendidos sin convertirse en abogado de una parte. Se analiza cómo el contrainterrogatorio examina competencia, omisiones y certeza, y por qué admitir incertidumbre fortalece la credibilidad honesta.",
+   "contexto": "El paso a juicios orales en Chile con la reforma procesal penal hizo que los peritos deban explicar y defender verbalmente sus informes. Esto cambió la forma de preparar y redactar las conclusiones.",
+   "conceptos": [
+    [
+     "Trazabilidad",
+     "Vínculo visible entre datos, inferencias y conclusiones."
+    ],
+    [
+     "Imparcialidad",
+     "Deber de informar lo favorable y desfavorable sin abogar."
+    ],
+    [
+     "Lenguaje probabilístico",
+     "Expresión graduada del apoyo de una conclusión."
+    ],
+    [
+     "Contrainterrogatorio",
+     "Examen crítico de la contraparte sobre lo declarado."
+    ]
+   ],
+   "evidencia_favor": "La investigación sobre comunicación del riesgo muestra que formatos y términos distintos se interpretan de forma diferente, por lo que definirlos mejora la comprensión. Acompañar las categorías con ejemplos concretos ayuda además a interpretarlas correctamente.",
+   "limites": "Los juzgadores pueden interpretar categorías verbales de modo variable aun con explicaciones. La forma persuasiva de declarar puede influir más que la calidad del método.",
+   "caso": "FICTICIO. Preguntada si está «cien por ciento segura», la perito Alejandra responde que no, explica qué datos apoyan su conclusión y cuál información podría modificarla. También explica qué dato le falta todavía.",
+   "practica": "Transforma un párrafo cargado de jerga en una conclusión clara. Entrega original y revisión, marcando dato, inferencia, grado de apoyo y límite. Prepara además una respuesta a una objeción previsible.",
+   "mito": "Admitir dudas destruye el valor de una pericia.",
+   "correccion": "Delimitar la incertidumbre permite ponderar correctamente la opinión; la certeza injustificada es el verdadero defecto.",
+   "autoevaluacion": [
+    [
+     "¿Qué debe poder rastrearse en un informe?",
+     "Cómo cada conclusión surge de datos y métodos descritos."
+    ],
+    [
+     "¿Puede el perito omitir datos contrarios?",
+     "No; debe presentarlos y explicar cómo los ponderó."
+    ],
+    [
+     "¿Cuál es su lealtad principal?",
+     "Con la exactitud y el proceso, no con el resultado que desea quien lo presenta."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Imputabilidad y estado mental al momento del hecho",
+   "pregunta": "¿Qué puede decir la psicología sobre la responsabilidad penal de una persona?",
+   "explicacion": "Se distingue el estado actual del estado al momento de los hechos, que exige reconstrucción retrospectiva mediante antecedentes clínicos, testigos, registros y entrevista. Se revisan criterios cognitivos y volitivos que distintos ordenamientos emplean, como las reglas de M'Naghten, y su traducción a comprensión y control. En Chile la ley penal contempla eximentes por locura o demencia y privación de razón, y las medidas de seguridad. El diagnóstico nunca basta: interesa la relación funcional con la conducta.",
+   "contexto": "El caso M'Naghten de 1843 en Inglaterra fijó una regla centrada en comprender la naturaleza o ilicitud del acto, referencia histórica en sistemas anglosajones. Los ordenamientos actuales usan fórmulas distintas, por lo que no son intercambiables.",
+   "conceptos": [
+    [
+     "Evaluación retrospectiva",
+     "Reconstrucción de un estado mental pasado."
+    ],
+    [
+     "Capacidad de comprensión",
+     "Entender lo que se hacía y su carácter."
+    ],
+    [
+     "Control conductual",
+     "Posibilidad de dirigir la conducta conforme a esa comprensión."
+    ],
+    [
+     "Medida de seguridad",
+     "Respuesta orientada al riesgo y tratamiento, distinta de la pena."
+    ]
+   ],
+   "evidencia_favor": "La convergencia de registros cercanos al hecho, testigos y antecedentes permite reconstrucciones más sólidas que las basadas únicamente en el relato posterior del imputado. La coherencia entre fuentes independientes aumenta además la confianza en la reconstrucción.",
+   "limites": "No existe instrumento que observe el pasado. Los síntomas pueden cambiar, haber incentivos para distorsionar y los evaluadores discrepar en casos limítrofes. Por ello la conclusión debe graduarse y explicar sus fundamentos.",
+   "caso": "FICTICIO. Un hombre tiene diagnóstico de trastorno psicótico, pero los registros muestran estabilidad la semana del hecho. La perito evalúa esa fecha específica y no deduce inimputabilidad del diagnóstico. Revisa además testimonios cercanos a ese día.",
+   "practica": "Elabora una línea temporal de un caso inventado con fuentes anteriores, simultáneas y posteriores. Entrega las inferencias posibles sobre comprensión y control y sus vacíos.",
+   "mito": "Toda persona con un trastorno mental grave es inimputable.",
+   "correccion": "La mayoría conserva capacidades en muchos momentos; se requiere demostrar cómo se afectaron respecto del hecho concreto.",
+   "autoevaluacion": [
+    [
+     "¿Por qué no basta examinar el estado actual?",
+     "La cuestión se refiere al momento del hecho, que puede diferir por tratamiento o evolución."
+    ],
+    [
+     "¿Quién declara la inimputabilidad?",
+     "El tribunal, informado por la pericia y el resto de la prueba."
+    ],
+    [
+     "¿Qué fuentes son especialmente valiosas?",
+     "Las producidas cerca del hecho y antes de que existieran incentivos procesales."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Capacidad para participar en el proceso",
+   "pregunta": "¿Puede la persona comprender el juicio y colaborar con su defensa?",
+   "explicacion": "La capacidad procesal se refiere al presente: entender cargos, roles y consecuencias, razonar sobre opciones, comunicarse con la defensa y sostener atención durante las audiencias. Se presentan el criterio estadounidense del caso Dusky como ejemplo comparado, los instrumentos tipo MacArthur y la influencia de discapacidad intelectual, psicosis, deterioro neurocognitivo, idioma e inmadurez adolescente. La evaluación funcional identifica apoyos, ajustes y posibilidades de restauración antes de concluir que una persona no puede participar, respetando su autonomía.",
+   "contexto": "La Convención sobre los Derechos de las Personas con Discapacidad de 2006 impulsó pasar de la exclusión a la provisión de apoyos y ajustes de procedimiento.",
+   "conceptos": [
+    [
+     "Capacidad procesal",
+     "Aptitud actual para comprender y participar en el juicio."
+    ],
+    [
+     "Comprensión fáctica",
+     "Conocer elementos básicos del proceso."
+    ],
+    [
+     "Apreciación",
+     "Aplicar esa información a la propia situación."
+    ],
+    [
+     "Ajuste de procedimiento",
+     "Modificación que facilita una participación efectiva."
+    ]
+   ],
+   "evidencia_favor": "Las entrevistas estructuradas de capacidad exploran dimensiones diferenciadas y muestran que se puede recordar definiciones sin lograr aplicarlas al propio caso. Permiten además identificar con precisión qué apoyos podrían mejorar la participación.",
+   "limites": "No existe un umbral psicométrico universal. La capacidad fluctúa, depende de la complejidad del proceso y los instrumentos extranjeros requieren adaptación cuidadosa. Toda conclusión debe referirse al momento y procedimiento específicos evaluados.",
+   "caso": "FICTICIO. Jorge repite qué es un juez, pero cree que declarar siempre lo dejará libre. Con explicaciones breves y apoyo visual se reevalúa si logra comprender las consecuencias. Jorge debe explicarlo después con sus propias palabras.",
+   "practica": "Diseña preguntas funcionales para un caso ficticio y propone tres ajustes. Entrega criterios observables para decidir si mejoraron la comprensión y la comunicación. Explica qué dificultad concreta aborda cada ajuste propuesto.",
+   "mito": "Quien es incapaz de participar es también inimputable.",
+   "correccion": "Son preguntas distintas: una se refiere al presente del juicio y la otra al momento del hecho.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia comprensión y apreciación?",
+     "La primera es saber cómo funciona el proceso; la segunda, entender qué implica para uno mismo."
+    ],
+    [
+     "¿Por qué probar apoyos antes de concluir?",
+     "Porque la dificultad puede depender de cómo se entrega la información."
+    ],
+    [
+     "¿Puede cambiar la capacidad?",
+     "Sí; puede fluctuar o recuperarse, por lo que se evalúa en un momento determinado."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Simulación, disimulación y estilos de respuesta",
+   "pregunta": "¿Cómo evaluar la posibilidad de exageración u ocultamiento sin acusar sin fundamento?",
+   "explicacion": "Se consideran simulación, exageración de problemas reales, disimulación de dificultades y bajo esfuerzo en pruebas cognitivas. La evaluación usa múltiples indicadores: medidas de validez de síntomas y de rendimiento, coherencia con el funcionamiento observado y registros. Se revisan los aportes de Rogers, la diferencia con trastornos facticios y síntomas funcionales, y la importancia de las tasas base para interpretar falsos positivos. No se describen claves de instrumentos ni estrategias que permitan evadirlos.",
+   "contexto": "La preocupación por el engaño en síntomas es antigua en la medicina legal; desde los años ochenta se desarrollaron métodos sistemáticos para evaluarlo. La evaluación actual prefiere hablar de validez de las respuestas obtenidas.",
+   "conceptos": [
+    [
+     "Simulación",
+     "Falsear o exagerar intencionalmente por un incentivo externo."
+    ],
+    [
+     "Disimulación",
+     "Ocultar o minimizar problemas."
+    ],
+    [
+     "Validez de desempeño",
+     "Indicador de que el rendimiento refleja esfuerzo suficiente."
+    ],
+    [
+     "Falso positivo",
+     "Señalar invalidez en quien respondió genuinamente."
+    ]
+   ],
+   "evidencia_favor": "Combinar varios indicadores independientes de validez mejora la detección respecto del juicio clínico basado en apariencia o intuición. Los indicadores deben elegirse según la población y la queja que se evalúa.",
+   "limites": "Un indicador alterado puede deberse a dolor, fatiga, analfabetismo, idioma o deterioro grave. La intención no se observa directamente y debe inferirse con gran cautela.",
+   "caso": "FICTICIO. Ramiro rinde muy bajo en memoria, pero relata sus trámites con detalle. La evaluadora revisa fatiga, escolaridad y varios indicadores antes de hablar de validez dudosa. No emite una conclusión mientras falten esos datos.",
+   "practica": "Redacta un apartado sobre validez de respuesta para datos inventados. Entrega tres explicaciones alternativas y una formulación que distinga resultado inválido de intención. Indica además qué dato adicional permitiría decidir entre ellas.",
+   "mito": "Si hay un beneficio en juego, la persona está fingiendo.",
+   "correccion": "El incentivo aumenta la necesidad de evaluar la validez, pero no constituye evidencia de simulación.",
+   "autoevaluacion": [
+    [
+     "¿Implica un desempeño inválido que no haya daño?",
+     "No; indica que esos datos no estiman bien la capacidad, sin descartar un problema real."
+    ],
+    [
+     "¿Por qué usar varios indicadores?",
+     "Reduce la dependencia de un resultado que puede fallar."
+    ],
+    [
+     "¿Qué distingue simulación de trastorno facticio?",
+     "La primera persigue incentivos externos; en el segundo no son la motivación principal aparente."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "De la predicción clínica a la valoración estructurada del riesgo",
+   "pregunta": "¿Con qué precisión puede anticiparse la violencia?",
+   "explicacion": "Se recorre la crítica de Monahan al juicio clínico de peligrosidad y la aparición de tres enfoques: clínico no estructurado, actuarial y juicio profesional estructurado, representado por el HCR-20. Se explican discriminación, calibración, tasa base, valor predictivo y falsos positivos. El metaanálisis de Fazel y colaboradores concluyó que los instrumentos tienen utilidad moderada, mejor para identificar bajo riesgo que para asegurar que alguien actuará violentamente, por lo que no deben decidir solos.",
+   "contexto": "Casos como el de Baxstrom en Estados Unidos en los años sesenta mostraron que muchos internos considerados peligrosos no reincidían violentamente tras ser trasladados. Esto alimentó las críticas al concepto clínico de peligrosidad.",
+   "conceptos": [
+    [
+     "Discriminación",
+     "Capacidad de ordenar mayor riesgo a quienes presentan el resultado."
+    ],
+    [
+     "Calibración",
+     "Correspondencia entre riesgo estimado y frecuencia observada."
+    ],
+    [
+     "Valor predictivo positivo",
+     "Proporción de señalados que presentan el resultado."
+    ],
+    [
+     "Peligrosidad",
+     "Noción global criticada por tratar el riesgo como rasgo fijo."
+    ]
+   ],
+   "evidencia_favor": "Los enfoques estructurados superan en promedio al juicio libre y obligan a considerar factores respaldados, haciendo más revisable el razonamiento. Permiten además auditar qué factores pesaron en cada valoración emitida.",
+   "limites": "La exactitud individual es limitada, las muestras de desarrollo pueden no parecerse a la población local y los resultados poco frecuentes generan muchos falsos positivos.",
+   "caso": "FICTICIO. Un director quiere negar un beneficio a todos los clasificados en riesgo alto. El equipo explica que la categoría incluye muchas personas que no reincidirán y exige considerar manejo.",
+   "practica": "Con una población inventada, construye una tabla de aciertos y errores con una tasa base baja. Entrega el cálculo del valor predictivo y una interpretación en palabras.",
+   "mito": "Un instrumento de riesgo identifica quién volverá a delinquir.",
+   "correccion": "Estima riesgo relativo a partir de grupos, con errores sustanciales al aplicarlo a individuos.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia discriminación y calibración?",
+     "La primera ordena casos; la segunda indica si las probabilidades estimadas coinciden con las observadas."
+    ],
+    [
+     "¿Cómo influye una tasa base baja?",
+     "Aumenta la proporción de falsas alarmas entre quienes son clasificados como de riesgo."
+    ],
+    [
+     "¿Qué aporta el juicio estructurado?",
+     "Factores definidos y una formulación razonada orientada al manejo."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Formulación de riesgo orientada al manejo",
+   "pregunta": "¿Cómo pasar de una puntuación a un plan que reduzca el daño?",
+   "explicacion": "La formulación explica para quién, de qué tipo, en qué circunstancias y con qué inminencia podría aparecer una conducta dañina. Integra factores históricos, dinámicos y protectores, construye escenarios plausibles y propone tratamiento, supervisión, monitoreo y protección de posibles víctimas. Se presentan la planificación de escenarios, la revisión periódica y la comunicación a quienes deben actuar. Se evita tratar la suma de factores como explicación causal o mantener una etiqueta pese a cambios relevantes en la situación.",
+   "contexto": "El campo se desplazó desde los años noventa de predecir peligrosidad hacia evaluar y manejar riesgo, reconociendo su carácter contextual y cambiante. El énfasis actual está en prevenir más que en clasificar personas.",
+   "conceptos": [
+    [
+     "Factor protector",
+     "Condición asociada a menor probabilidad de daño."
+    ],
+    [
+     "Escenario",
+     "Descripción plausible de cómo podría ocurrir la conducta."
+    ],
+    [
+     "Señal de alerta",
+     "Cambio observable que amerita revisar el plan."
+    ],
+    [
+     "Reevaluación",
+     "Actualización programada o ante acontecimientos relevantes."
+    ]
+   ],
+   "evidencia_favor": "Los factores dinámicos ofrecen blancos de intervención y su seguimiento aporta información sobre cambios que las variables históricas no pueden reflejar. Permiten además ajustar la supervisión cuando las circunstancias de la persona cambian.",
+   "limites": "Hay menos evidencia de que usar formulaciones reduzca efectivamente la violencia que de la capacidad predictiva de las herramientas. La implementación suele ser desigual. Faltan estudios controlados que comparen planes derivados de distintas formulaciones.",
+   "caso": "FICTICIO. El plan de Víctor identifica ruptura de rutina y aislamiento como alertas. Define quién las observa, qué apoyo se activa y cuándo se revisará la valoración. El plan se comenta previamente con Víctor.",
+   "practica": "Elabora dos escenarios para un caso ficticio. Entrega desencadenantes, factores protectores, señales, acciones, responsables y fecha de revisión. Justifica además por qué cada señal elegida es observable.",
+   "mito": "Una vez clasificado como de alto riesgo, el nivel no cambia.",
+   "correccion": "El riesgo depende de circunstancias y factores modificables, por lo que debe revisarse periódicamente.",
+   "autoevaluacion": [
+    [
+     "¿Qué preguntas responde una formulación?",
+     "Qué podría pasar, contra quién, bajo qué condiciones, cuándo y cómo prevenirlo."
+    ],
+    [
+     "¿Para qué sirven los factores protectores?",
+     "Informan recursos que pueden fortalecerse en el plan."
+    ],
+    [
+     "¿Es la formulación una predicción segura?",
+     "No; es una hipótesis de trabajo revisable."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Psicopatía, evaluación y riesgo de estigma",
+   "pregunta": "¿Qué aporta el constructo de psicopatía y cuándo se abusa de él?",
+   "explicacion": "Se revisa la descripción de Cleckley y la medición mediante la PCL-R de Hare, que combina rasgos interpersonales, afectivos y de conducta antisocial. Se distingue de trastorno de personalidad antisocial y de delincuencia. Las puntuaciones se asocian con reincidencia en algunas poblaciones, pero dependen del entrenamiento, del evaluador y del contexto adversarial. Se discuten el pesimismo terapéutico, el uso de la etiqueta en jóvenes, su efecto sobre juzgadores y las controversias sobre qué dimensiones predicen realmente.",
+   "contexto": "Cleckley publicó The Mask of Sanity en 1941; Hare desarrolló décadas después una lista de verificación que se volvió influyente en sistemas penales. El concepto sigue generando debate científico y uso judicial desigual.",
+   "conceptos": [
+    [
+     "Psicopatía",
+     "Constelación de rasgos interpersonales, afectivos y conductuales."
+    ],
+    [
+     "Trastorno antisocial",
+     "Categoría diagnóstica centrada en un patrón de violación de derechos."
+    ],
+    [
+     "Confiabilidad de campo",
+     "Acuerdo entre evaluadores en la práctica real."
+    ],
+    [
+     "Efecto de etiqueta",
+     "Influencia de un rótulo sobre juicios posteriores."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis encuentran asociación entre puntuaciones y reincidencia, atribuible en buena medida a los componentes antisociales y de estilo de vida. La asociación varía según población, país y características del delito estudiado.",
+   "limites": "La confiabilidad en juicios puede ser mucho menor que en investigación. La idea de que estas personas son intratables no está bien establecida. Por ello el constructo no debe usarse como etiqueta explicativa suficiente.",
+   "caso": "FICTICIO. Una parte pide llamar «psicópata» a un acusado por mostrarse frío. La perito rechaza inferir el constructo desde una actitud en audiencia y sin evaluación adecuada. La perito describe solo conductas documentadas.",
+   "practica": "Revisa un informe inventado que usa la etiqueta. Entrega las afirmaciones no sustentadas, el riesgo de prejuicio y una redacción basada en conductas documentadas. Explica además por qué la redacción nueva es menos estigmatizante.",
+   "mito": "La psicopatía equivale a ser un asesino sin posibilidad de cambio.",
+   "correccion": "Es un constructo dimensional y heterogéneo que no implica violencia extrema ni permite declarar imposible todo cambio.",
+   "autoevaluacion": [
+    [
+     "¿En qué difiere del trastorno antisocial?",
+     "Incluye con mayor énfasis rasgos afectivos e interpersonales; las categorías se solapan sin ser iguales."
+    ],
+    [
+     "¿Qué problema genera el contexto adversarial?",
+     "Puede haber puntuaciones distintas según la parte que contrata al evaluador."
+    ],
+    [
+     "¿Por qué extremar cautela en adolescentes?",
+     "Sus rasgos están en desarrollo y la etiqueta puede perjudicar su trayectoria."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Separación parental y competencias de cuidado",
+   "pregunta": "¿Cómo evaluar arreglos de cuidado centrados en los hijos?",
+   "explicacion": "Se estudian los efectos heterogéneos de la separación, el peso del conflicto interparental persistente, la calidad de la crianza y la estabilidad. La evaluación considera necesidades de cada hijo, capacidades de ambos cuidadores, apoyo a la relación con el otro cuando es seguro, historia de violencia y opinión del niño según su madurez. En Chile los tribunales de familia resuelven estas materias y la Ley 20.680 incorporó el principio de corresponsabilidad parental. La pericia no elige un progenitor ganador.",
+   "contexto": "Goldstein, Freud y Solnit influyeron en los años setenta al defender la continuidad del vínculo; la investigación posterior amplió la mirada a múltiples relaciones significativas.",
+   "conceptos": [
+    [
+     "Cuidado personal",
+     "Responsabilidad cotidiana de crianza según el régimen aplicable."
+    ],
+    [
+     "Relación directa y regular",
+     "Contacto del hijo con quien no ejerce el cuidado personal."
+    ],
+    [
+     "Conflicto interparental",
+     "Disputa persistente que puede involucrar al niño."
+    ],
+    [
+     "Corresponsabilidad",
+     "Participación activa y equitativa de ambos padres en la crianza."
+    ]
+   ],
+   "evidencia_favor": "Síntesis como la de Amato y Keith muestran diferencias promedio modestas asociadas al divorcio, con amplio solapamiento; el conflicto intenso se relaciona con peor ajuste.",
+   "limites": "La asociación no prueba que la separación sea la causa. No existe un arreglo óptimo universal y los instrumentos de «custodia ideal» tienen apoyo insuficiente.",
+   "caso": "FICTICIO. Dos hermanos expresan necesidades distintas. La evaluadora observa rutinas con ambos cuidadores, contrasta antecedentes escolares y no les pide elegir entre sus padres. Explica a ambos cómo se usará la información.",
+   "practica": "Diseña un plan de evaluación equivalente para dos cuidadores ficticios. Entrega fuentes, necesidades de cada hijo, indicadores de riesgo y criterios comunes de análisis. Indica además cómo se escuchará la opinión de cada hijo.",
+   "mito": "La madre o el padre es por naturaleza el mejor cuidador.",
+   "correccion": "La idoneidad se examina por capacidades, vínculos y necesidades concretas, no por sexo.",
+   "autoevaluacion": [
+    [
+     "¿Qué factor suele ser especialmente dañino?",
+     "La exposición sostenida del niño al conflicto entre los adultos."
+    ],
+    [
+     "¿Se sigue siempre la preferencia del hijo?",
+     "No; se escucha y pondera según madurez, contexto y protección."
+    ],
+    [
+     "¿Puede recomendarse sin evaluar a ambos?",
+     "No debe compararse ni concluir sobre quien no fue evaluado; hay que declarar ese límite."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Alienación parental: una noción disputada",
+   "pregunta": "¿Cómo analizar el rechazo de un hijo sin presumir su causa?",
+   "explicacion": "Gardner propuso en los años ochenta el «síndrome de alienación parental», que no fue reconocido como trastorno en las principales clasificaciones diagnósticas. Se diferencia ese supuesto síndrome de conductas reales con que un adulto puede desacreditar al otro. El rechazo de un hijo admite explicaciones como maltrato o negligencia, violencia presenciada, conflicto, alianzas, afinidades propias de la edad o influencia de un cuidador. Se examina el riesgo de usar la etiqueta para desestimar denuncias de violencia.",
+   "contexto": "La noción se difundió en litigios de custodia pese a apoyarse inicialmente en observaciones clínicas sin validación sistemática, lo que generó críticas de investigadores y organismos.",
+   "conceptos": [
+    [
+     "Rechazo filial",
+     "Resistencia del hijo a relacionarse con un cuidador."
+    ],
+    [
+     "Conducta de denigración",
+     "Acciones que desacreditan al otro progenitor."
+    ],
+    [
+     "Explicación múltiple",
+     "Consideración simultánea de diversas causas posibles."
+    ],
+    [
+     "Razonamiento circular",
+     "Tomar la negación o la denuncia como prueba de la etiqueta."
+    ]
+   ],
+   "evidencia_favor": "Existe evidencia de que ciertas conductas parentales de involucrar o poner al hijo contra el otro se asocian con malestar y deterioro de vínculos. Esas conductas deben describirse con ejemplos verificables y no con etiquetas.",
+   "limites": "No hay criterios validados que permitan diagnosticar un síndrome ni distinguir con seguridad rechazo inducido de rechazo justificado. La literatura es polémica y metodológicamente débil.",
+   "caso": "FICTICIO. Una adolescente rechaza visitar a su padre. Él alega alienación; el equipo examina antecedentes de violencia, historia del vínculo y conductas de ambos antes de interpretar. Entretanto recomienda medidas que no expongan a la adolescente.",
+   "practica": "Elabora un árbol de hipótesis para un caso inventado de rechazo. Entrega datos que distinguirían cada vía y medidas de seguridad mientras no se aclare.",
+   "mito": "Si un hijo rechaza a un progenitor, el otro lo ha manipulado.",
+   "correccion": "El rechazo puede tener muchas causas, algunas protectoras; asumir manipulación puede exponerlo a daño.",
+   "autoevaluacion": [
+    [
+     "¿Es el síndrome de alienación un diagnóstico reconocido?",
+     "No figura como trastorno en las principales clasificaciones."
+    ],
+    [
+     "¿Significa eso que nadie influye en los hijos?",
+     "No; las conductas de denigración existen y deben describirse con datos."
+    ],
+    [
+     "¿Qué es razonar en círculo en este tema?",
+     "Interpretar toda objeción o denuncia como confirmación de la alienación."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Violencia en la pareja y protección de la niñez",
+   "pregunta": "¿Cómo priorizar la seguridad cuando hay violencia en la familia?",
+   "explicacion": "Se distinguen patrones como el control coercitivo de episodios de conflicto, según propuestas de Stark y Johnson, y se revisa el efecto de la exposición infantil a la violencia. La valoración considera antecedentes, escalada, amenazas, separación reciente y percepción de la víctima. Se advierte contra la mediación o las sesiones conjuntas cuando hay violencia o desbalance grave. En Chile son relevantes la Ley 20.066 sobre violencia intrafamiliar, la Ley 21.675 sobre violencia de género y la Ley 21.430 de garantías de la niñez.",
+   "contexto": "Lo que se consideraba un asunto privado pasó a ser objeto de políticas y leyes gracias a movimientos sociales y tratados como la Convención de Belém do Pará.",
+   "conceptos": [
+    [
+     "Control coercitivo",
+     "Patrón de aislamiento, vigilancia e intimidación que restringe la autonomía."
+    ],
+    [
+     "Exposición a violencia",
+     "Presenciar, oír o convivir con sus efectos."
+    ],
+    [
+     "Plan de seguridad",
+     "Medidas anticipadas y acordadas para reducir peligro."
+    ],
+    [
+     "Deber de protección",
+     "Obligación de actuar ante riesgo según el marco vigente."
+    ]
+   ],
+   "evidencia_favor": "La exposición a violencia doméstica se asocia en metaanálisis con más problemas emocionales y conductuales, y ciertos antecedentes ayudan a identificar mayor riesgo. Preguntar de forma privada y segura favorece además que la violencia se revele.",
+   "limites": "Las tipologías se solapan y no deben usarse para minimizar incidentes. La predicción de violencia letal es especialmente difícil por su baja frecuencia. Toda valoración del riesgo debe revisarse ante cambios en la situación.",
+   "caso": "FICTICIO. Verónica describe revisiones del teléfono y amenazas tras anunciar la separación. La profesional no convoca a ambos juntos, activa apoyo especializado y acuerda contactos seguros. Registra sus palabras textuales y revisa la urgencia.",
+   "practica": "Para una situación ficticia, diseña un flujo de actuación. Entrega señales de urgencia, derivaciones, resguardos de comunicación y registro mínimo necesario. Indica también quién revisará el plan y cuándo.",
+   "mito": "Si no hay golpes, no hay violencia relevante.",
+   "correccion": "El control, las amenazas y la violencia psicológica o económica pueden ser graves y preceder otras formas.",
+   "autoevaluacion": [
+    [
+     "¿Por qué evitar sesiones conjuntas?",
+     "Pueden exponer a represalias y la víctima no puede hablar ni negociar libremente."
+    ],
+    [
+     "¿Qué aporta la percepción de la víctima?",
+     "Información relevante sobre riesgo, aunque su baja preocupación no lo descarta."
+    ],
+    [
+     "¿Requiere golpes directos el daño infantil?",
+     "No; la exposición a la violencia también puede afectar al niño."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Responsabilidad penal adolescente y desarrollo",
+   "pregunta": "¿Cómo debe considerar la justicia la inmadurez y el potencial de cambio?",
+   "explicacion": "Se revisan la curva edad-delito, la distinción de Moffitt entre trayectorias limitadas a la adolescencia y persistentes, la influencia de pares, la sensibilidad a la recompensa y el control aún en desarrollo. Se analizan capacidad de comprender derechos, vulnerabilidad en interrogatorios e intervenciones que incluyen familia y escuela. En Chile la Ley 20.084 regula la responsabilidad penal de adolescentes y la Ley 21.527 creó un servicio nacional especializado de reinserción social juvenil, implementado gradualmente.",
+   "contexto": "Los primeros tribunales juveniles surgieron a fines del siglo XIX con lógica tutelar; la Convención sobre los Derechos del Niño promovió un modelo de responsabilidad con garantías.",
+   "conceptos": [
+    [
+     "Curva edad-delito",
+     "Aumento en la adolescencia y descenso posterior de la infracción."
+    ],
+    [
+     "Desistimiento",
+     "Proceso de abandono sostenido de la conducta delictiva."
+    ],
+    [
+     "Contagio entre pares",
+     "Aumento de conductas problemáticas por influencia grupal."
+    ],
+    [
+     "Especialidad",
+     "Sistema y profesionales diferenciados para adolescentes."
+    ]
+   ],
+   "evidencia_favor": "La mayoría de quienes infringen en la adolescencia desiste, y algunas intervenciones familiares y comunitarias muestran mejores resultados que el castigo aislado. Las respuestas proporcionadas y tempranas evitan además una vinculación innecesaria con el sistema penal.",
+   "limites": "La neurociencia del desarrollo describe tendencias grupales y no determina madurez individual ni responsabilidad. La tipología de Moffitt simplifica trayectorias más diversas. Las decisiones deben basarse en evaluación individual y en las garantías legales.",
+   "caso": "FICTICIO. Kevin, de quince años, firma sin entender porque teme quedar detenido. Su defensa y el evaluador revisan comprensión, sugestionabilidad y presencia efectiva de garantías. También verifican si hubo un adulto presente.",
+   "practica": "Adapta la explicación de tres derechos a lenguaje adolescente. Entrega la versión, preguntas de comprobación y ajustes si hay dificultades lectoras. Comprueba además la comprensión pidiendo una explicación con sus palabras.",
+   "mito": "Una imagen cerebral puede establecer si un joven es responsable.",
+   "correccion": "Los datos de neuroimagen son promedios de grupo sin validez para decidir la responsabilidad de una persona.",
+   "autoevaluacion": [
+    [
+     "¿Qué muestra la curva edad-delito?",
+     "Que la infracción tiende a concentrarse en la adolescencia y disminuir después."
+    ],
+    [
+     "¿Por qué evitar agrupar solo jóvenes de alto riesgo?",
+     "La influencia entre pares puede reforzar la conducta que se quiere reducir."
+    ],
+    [
+     "¿Son niños sin responsabilidad los adolescentes?",
+     "No; responden bajo un régimen especializado que considera su desarrollo."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Prisión, salud mental y efectos del encarcelamiento",
+   "pregunta": "¿Qué hace la prisión a las personas y qué papel cumple el psicólogo?",
+   "explicacion": "Se estudian la adaptación carcelaria descrita por Clemmer y Sykes, el hacinamiento, la violencia, el aislamiento prolongado y la alta presencia de problemas de salud mental y consumo. Se revisa críticamente el experimento de Stanford, cuestionado por demandas del investigador, instrucciones a los guardias y falta de control, que no permite concluir que las personas asumen roles automáticamente. El psicólogo debe proteger derechos conforme a las Reglas Mandela y evitar participar en castigos o tratos degradantes.",
+   "contexto": "Las Reglas Mandela, adoptadas por Naciones Unidas en 2015, actualizaron estándares mínimos de trato a las personas privadas de libertad. Su cumplimiento efectivo varía considerablemente entre países y establecimientos.",
+   "conceptos": [
+    [
+     "Prisionización",
+     "Adopción de normas y modos de la cultura carcelaria."
+    ],
+    [
+     "Aislamiento prolongado",
+     "Confinamiento en soledad por periodos extensos, con riesgo de daño."
+    ],
+    [
+     "Doble lealtad",
+     "Tensión entre el deber con la persona y con la institución."
+    ],
+    [
+     "Continuidad de cuidado",
+     "Vínculo de la atención antes, durante y después del encierro."
+    ]
+   ],
+   "evidencia_favor": "Revisiones internacionales, como las de Fazel, documentan una prevalencia de trastornos mentales en población penitenciaria superior a la de la población general. Las necesidades de atención suelen superar además los recursos disponibles en los recintos.",
+   "limites": "Separar efectos del encierro de problemas previos es difícil. Las consecuencias varían según régimen, duración, clima y apoyos, y los datos locales son limitados. Las conclusiones de otros países deben trasladarse con cautela.",
+   "caso": "FICTICIO. A una psicóloga de un penal le piden certificar que un interno «aguanta» aislamiento. Ella rehúsa autorizar el castigo, evalúa su salud y comunica riesgos. También propone medidas alternativas que protejan a otros.",
+   "practica": "Analiza una política penitenciaria inventada. Entrega efectos posibles sobre salud y convivencia, derechos implicados, alternativas e indicadores de seguimiento. Indica además qué dato faltaría para evaluarla bien.",
+   "mito": "El experimento de Stanford demostró que cualquiera se vuelve cruel al recibir un uniforme.",
+   "correccion": "Sus problemas de diseño e influencia del experimentador impiden sostener esa conclusión general.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la prisionización?",
+     "El proceso de adaptación a normas informales del mundo carcelario."
+    ],
+    [
+     "¿Cuál es la doble lealtad?",
+     "El conflicto entre cuidar a la persona y responder a exigencias de control institucional."
+    ],
+    [
+     "¿Por qué cuestionar el estudio de Stanford?",
+     "Por orientación de conductas, falta de controles y registro sesgado."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Reinserción, modelo RNR y justicia restaurativa",
+   "pregunta": "¿Qué intervenciones reducen la reincidencia y reparan daño?",
+   "explicacion": "El modelo de Andrews y Bonta propone dedicar más intensidad a mayor riesgo, abordar necesidades criminógenas como actitudes, pares, consumo y empleo, y ajustar la forma a capacidades y motivación. Se revisan programas cognitivo-conductuales, el modelo de buenas vidas de Ward como complemento, el apoyo pospenitenciario y la justicia restaurativa voluntaria. En Chile las penas sustitutivas de la Ley 18.216 permiten cumplir en el medio libre con condiciones. La calidad de implementación condiciona fuertemente los resultados.",
+   "contexto": "El pesimismo de los años setenta, resumido en la idea de que «nada funciona», fue revisado por metaanálisis que identificaron programas con efectos. La pregunta actual es qué funciona, para quién y en qué condiciones.",
+   "conceptos": [
+    [
+     "Necesidad criminógena",
+     "Factor modificable asociado a la conducta delictiva."
+    ],
+    [
+     "Responsividad",
+     "Adaptación del método a la persona."
+    ],
+    [
+     "Integridad del programa",
+     "Aplicación fiel a su diseño y principios."
+    ],
+    [
+     "Reparación",
+     "Acciones para atender el daño causado."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis asocian la adherencia a principios RNR con menor reincidencia; la justicia restaurativa suele mostrar alta satisfacción de víctimas participantes. El apoyo al egreso en vivienda y empleo complementa esos programas.",
+   "limites": "Los efectos son moderados y variables, hay sesgo de autoselección en programas voluntarios y evaluaciones de calidad desigual. La participación nunca debe imponerse a la víctima.",
+   "caso": "FICTICIO. Un programa mezcla personas de bajo y alto riesgo en sesiones intensivas. El equipo redistribuye recursos y suma apoyo laboral según necesidades evaluadas. Define además cómo se evaluará el cambio.",
+   "practica": "Diseña un plan para un participante ficticio con riesgo, dos necesidades, adaptaciones, indicadores y apoyo al egreso. Entrega una matriz de una página. Justifica además cada objetivo con una necesidad evaluada.",
+   "mito": "Más intervención siempre es mejor para cualquier persona infractora.",
+   "correccion": "La intervención intensiva en personas de bajo riesgo puede ser innecesaria o contraproducente.",
+   "autoevaluacion": [
+    [
+     "¿Qué dicen las tres letras RNR?",
+     "Riesgo orienta intensidad, necesidad los objetivos y responsividad la manera."
+    ],
+    [
+     "¿Puede obligarse a la víctima a participar en un proceso restaurativo?",
+     "No; la voluntariedad y la seguridad son condiciones básicas."
+    ],
+    [
+     "¿Por qué importa la integridad?",
+     "Un programa mal implementado puede perder los efectos observados en evaluaciones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio de pericia y gestión de riesgo",
+   "pregunta": "¿Cómo articular un encargo, métodos y conclusiones en un producto revisable?",
+   "explicacion": "En este laboratorio se diseña de principio a fin una evaluación ficticia: delimitación de preguntas, consentimiento, plan multifuente, selección justificada de instrumentos, registro de hipótesis, formulación de riesgo por escenarios y redacción de conclusiones. Un par revisor busca saltos inferenciales, omisiones, lenguaje estigmatizante y afirmaciones sin respaldo. La versión final conserva un historial de cambios y declara qué información no se obtuvo. No se evalúa a personas reales ni se usan ítems protegidos.",
+   "contexto": "La revisión por pares de informes es una práctica de calidad recomendada en servicios forenses para detectar errores antes de que afecten decisiones. Estas revisiones no eliminan el error, pero lo hacen más detectable.",
+   "conceptos": [
+    [
+     "Matriz de inferencia",
+     "Tabla que une datos, interpretación y conclusión."
+    ],
+    [
+     "Revisión por pares",
+     "Examen crítico por otro profesional competente."
+    ],
+    [
+     "Salto inferencial",
+     "Conclusión que excede los datos disponibles."
+    ],
+    [
+     "Limitación material",
+     "Ausencia que puede modificar una conclusión."
+    ]
+   ],
+   "evidencia_favor": "Las matrices explícitas y la revisión externa facilitan detectar contradicciones y conclusiones no sustentadas antes de emitir un documento. También obligan a separar con claridad datos referidos, observaciones e inferencias propias.",
+   "limites": "Un ejercicio simulado no reproduce presión de plazos ni conducta de partes reales. La revisión por pares puede compartir los mismos sesgos. Conviene que el revisor no conozca la conclusión preferida del autor.",
+   "caso": "FICTICIO. La revisora advierte que «impulsivo» solo proviene de una anécdota. La autora reemplaza el rasgo por la conducta referida e indica que no fue corroborada. El cambio queda anotado en el historial del borrador.",
+   "practica": "Completa el plan y el borrador para un expediente ficticio. Entrega matriz de inferencia, dos escenarios, conclusiones, limitaciones y respuesta a las observaciones del revisor.",
+   "mito": "Un informe extenso es por eso más riguroso.",
+   "correccion": "El rigor depende de pertinencia y trazabilidad, no del número de páginas.",
+   "autoevaluacion": [
+    [
+     "¿Qué revela una matriz de inferencia?",
+     "Qué conclusiones carecen de datos suficientes o ignoran información contraria."
+    ],
+    [
+     "¿Cuándo una limitación es material?",
+     "Cuando obtener el dato faltante podría cambiar la respuesta."
+    ],
+    [
+     "¿Qué busca el revisor par?",
+     "Errores de razonamiento, omisiones y lenguaje que exceda la evidencia."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada de una solicitud de beneficio penitenciario",
+   "pregunta": "¿Cómo informar una decisión sobre libertad sin prometer lo imprevisible?",
+   "explicacion": "Se trabaja un caso inventado de una persona que solicita un permiso de salida tras varios años de reclusión. El análisis separa antecedentes invariables de cambios actuales, considera conducta intrapenitenciaria, participación en programas, apoyos, empleo, víctimas potenciales y condiciones de supervisión. Se comparan opciones graduales y se comunica riesgo por escenarios. Debe evitarse que la gravedad del delito pasado funcione como única evidencia o que la buena conducta en encierro se tome como garantía externa.",
+   "contexto": "Los sistemas de libertad condicional y permisos buscan una transición supervisada, equilibrando reinserción y seguridad, con comisiones que valoran informes técnicos. Las decisiones suelen requerir además considerar la opinión de las víctimas.",
+   "conceptos": [
+    [
+     "Gradualidad",
+     "Aumento progresivo de autonomía con seguimiento."
+    ],
+    [
+     "Condición de supervisión",
+     "Exigencia o apoyo destinado a manejar un riesgo específico."
+    ],
+    [
+     "Sesgo retrospectivo",
+     "Juzgar previsible un hecho después de conocerlo."
+    ],
+    [
+     "Proporcionalidad",
+     "Restricciones ajustadas al riesgo identificado."
+    ]
+   ],
+   "evidencia_favor": "Las transiciones con apoyo de vivienda, trabajo y continuidad de tratamiento abordan factores asociados a reincidencia y ofrecen oportunidades observables de ajuste. El seguimiento cercano durante las primeras salidas permite detectar problemas a tiempo.",
+   "limites": "Los informes no eliminan la posibilidad de daño y los resultados de instrumentos extranjeros pueden no calibrar localmente. La decisión combina valores y derecho. La decisión final corresponde a la autoridad competente y no al informante.",
+   "caso": "FICTICIO. Luis tiene apoyo familiar y programas completados, pero antes recayó al perder empleo. El informe propone salidas graduales, control de esa señal y revisión temprana. Explica qué ocurriría si aparece esa señal.",
+   "practica": "Redacta un informe breve del caso con factores, escenarios, condiciones proporcionadas, información faltante y una afirmación explícita de lo que no puede predecirse. Explica además por qué cada condición es proporcionada.",
+   "mito": "La gravedad del delito original determina el riesgo actual.",
+   "correccion": "La gravedad y la probabilidad de repetición son dimensiones distintas; el riesgo actual requiere considerar cambios y contexto.",
+   "autoevaluacion": [
+    [
+     "¿Por qué no basta la buena conducta en prisión?",
+     "El contexto cerrado controla muchas situaciones que aparecen en libertad."
+    ],
+    [
+     "¿Qué ventaja tiene la gradualidad?",
+     "Permite apoyar y observar la adaptación antes de ampliar autonomía."
+    ],
+    [
+     "¿Cómo afecta el sesgo retrospectivo?",
+     "Hace parecer obvio un resultado que antes era incierto y distorsiona la revisión de decisiones."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: ética, derechos y ciencia en la práctica forense",
+   "pregunta": "¿Cuándo debe un profesional afirmar, matizar o abstenerse?",
+   "explicacion": "La síntesis une encargo, consentimiento, método, sesgos, riesgo, familia, adolescencia y prisión bajo tres preguntas: qué respalda la evidencia, qué derechos están en juego y qué rol se ocupa. Se discuten la negativa a participar en tortura o tratos degradantes, el manejo de datos sensibles, la competencia cultural, el uso de algoritmos de riesgo y sus sesgos, y la rendición de cuentas. Se propone un proceso deliberativo documentado para dilemas donde ninguna regla resuelve por completo.",
+   "contexto": "La participación de psicólogos en interrogatorios abusivos, examinada públicamente en Estados Unidos en 2015, reforzó el debate sobre límites éticos institucionales. Desde entonces varias organizaciones profesionales han revisado sus normas.",
+   "conceptos": [
+    [
+     "Abstención",
+     "Negativa fundada a concluir o participar."
+    ],
+    [
+     "Sesgo algorítmico",
+     "Error sistemático que perjudica a grupos por datos o diseño."
+    ],
+    [
+     "Competencia cultural",
+     "Capacidad de considerar contextos sin estereotipar."
+    ],
+    [
+     "Deliberación ética",
+     "Análisis documentado de principios, normas y consecuencias."
+    ]
+   ],
+   "evidencia_favor": "Los debates sobre herramientas algorítmicas han mostrado que distintos criterios de equidad pueden ser incompatibles cuando las tasas base difieren, por lo que la elección implica valores.",
+   "limites": "Los códigos ofrecen principios generales que pueden chocar entre sí o con órdenes institucionales. No sustituyen asesoría jurídica ni supervisión. La supervisión y la consulta ayudan a enfrentar esos conflictos.",
+   "caso": "FICTICIO. Una institución pide usar un puntaje automático para negar permisos. La psicóloga exige validación local, revisión por grupos, posibilidad de impugnar y decisión humana fundada. También pide informar a las personas afectadas.",
+   "practica": "Analiza un dilema forense inventado con un registro de deliberación. Entrega partes afectadas, evidencia, normas, alternativas, decisión y condiciones que obligarían a revisarla. Explica además qué alternativa descartaste y por qué razón.",
+   "mito": "Seguir la orden de quien contrata exime de responsabilidad ética.",
+   "correccion": "El profesional mantiene deberes propios hacia los derechos y la exactitud, aun cuando una institución solicite otra cosa.",
+   "autoevaluacion": [
+    [
+     "¿Cuándo corresponde abstenerse?",
+     "Cuando faltan datos, competencia o imparcialidad, o la acción vulnera derechos."
+    ],
+    [
+     "¿Es neutral un algoritmo por usar números?",
+     "No; puede reflejar sesgos de los datos y decisiones de diseño."
+    ],
+    [
+     "¿Para qué documentar la deliberación?",
+     "Para hacer revisables las razones y permitir corregir errores."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

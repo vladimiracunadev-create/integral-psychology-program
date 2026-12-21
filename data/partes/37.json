@@ -1,0 +1,1031 @@
+{
+ "parte": 37,
+ "nombre": "Jurídica y forense I",
+ "objetivo": "Comprender cómo se forma, se distorsiona y se recoge el testimonio, y aplicar principios de entrevista y atención a víctimas basados en evidencia dentro de un proceso judicial.",
+ "de_que_trata": [
+  "La parte estudia el encuentro entre la psicología y el proceso judicial desde la persona que recuerda. Examina cómo se codifica, almacena y recupera un hecho vivido o presenciado, qué condiciones del suceso afectan la exactitud y qué ocurre cuando otras personas preguntan, sugieren o confirman. La memoria se presenta como una reconstrucción útil pero vulnerable, no como una grabación, y se distingue siempre entre error honesto y engaño deliberado.",
+  "Después se recorren los procedimientos que el sistema de justicia sí puede controlar: la forma de entrevistar, las ruedas de reconocimiento, el registro de la confianza inicial y el interrogatorio de sospechosos. Se comparan protocolos como la entrevista cognitiva, el protocolo NICHD y el modelo PEACE con prácticas coercitivas o sugestivas. También se revisa por qué los indicios conductuales de mentira son débiles y qué promesas exageradas circulan sobre ellos.",
+  "El último bloque aborda la victimología: trayectorias de afectación, victimización secundaria, violencia en contextos íntimos y contra niñas, niños y adolescentes, y las condiciones de una participación digna en el proceso. En Chile se sitúa la discusión en la entrevista investigativa videograbada de la Ley 21.057 y en los tribunales penales y de familia. La meta es informar decisiones sin reemplazar la labor de quien juzga."
+ ],
+ "por_que_aqui": "Requiere método científico, memoria, desarrollo, cognición social y fundamentos de evaluación y trauma. Prepara el peritaje, la evaluación de riesgo, la intervención en familia y prisión, y las discusiones éticas de la segunda parte forense. Conecta además la investigación básica sobre memoria con decisiones institucionales.",
+ "antes_de_empezar": "Repasa codificación, recuperación y falsos recuerdos, el desarrollo del lenguaje infantil y el sesgo de confirmación. El contenido puede aludir a delitos y violencia: avanza a tu ritmo y no utilices los casos para evaluar situaciones reales. Distingue siempre entre lo que se observó, lo que se infirió y lo que se supone.",
+ "debate_central": "La disputa principal es cuánto puede confiar la justicia en el recuerdo. Una tradición subraya la maleabilidad de la memoria y las condenas erróneas apoyadas en identificaciones; otra muestra que una confianza inicial, obtenida con procedimientos limpios, puede ser muy informativa. Se discute además si los resultados de laboratorio se trasladan a hechos intensos y personales, y cómo comunicar incertidumbre sin desacreditar sistemáticamente a las víctimas.",
+ "errores_frecuentes": [
+  "Tratar la seguridad con que alguien declara ante el tribunal como prueba suficiente de exactitud.",
+  "Inferir que una persona miente porque evita la mirada, se pone nerviosa o titubea.",
+  "Concluir que un relato es falso porque contiene inconsistencias en detalles periféricos.",
+  "Repetir preguntas cerradas y sugestivas a un niño hasta obtener la respuesta esperada.",
+  "Exigir a las víctimas una reacción emocional determinada para considerarlas creíbles."
+ ],
+ "glosario": [
+  {
+   "termino": "Variable del estimador",
+   "tecnica": "Factor del testigo o del suceso que afecta la exactitud y que el sistema judicial no puede controlar.",
+   "simple": "Algo que ya pasó y solo se puede tener en cuenta, como la mala luz."
+  },
+  {
+   "termino": "Variable del sistema",
+   "tecnica": "Factor de recogida de la prueba que la institución puede modificar para reducir errores.",
+   "simple": "Lo que la policía o el tribunal sí pueden hacer mejor."
+  },
+  {
+   "termino": "Efecto de desinformación",
+   "tecnica": "Alteración del informe de memoria por información engañosa presentada después del suceso.",
+   "simple": "Lo que te cuentan después se mezcla con lo que viste."
+  },
+  {
+   "termino": "Rueda de reconocimiento",
+   "tecnica": "Procedimiento en que un testigo examina un sospechoso junto a distractores conocidos inocentes.",
+   "simple": "Mostrar varias caras para ver si reconoce a alguien sin empujarlo."
+  },
+  {
+   "termino": "Doble ciego",
+   "tecnica": "Administración en que quien conduce el reconocimiento ignora cuál de los integrantes es el sospechoso.",
+   "simple": "Quien muestra las fotos no sabe cuál es la «correcta»."
+  },
+  {
+   "termino": "Entrevista cognitiva",
+   "tecnica": "Protocolo de recuperación que combina rapport, relato libre, reinstauración del contexto y preguntas compatibles.",
+   "simple": "Una forma ordenada de ayudar a recordar sin sugerir."
+  },
+  {
+   "termino": "Sugestionabilidad",
+   "tecnica": "Grado en que el informe de una persona se modifica por presiones o información externas.",
+   "simple": "Cuánto puede influir la forma de preguntar en lo que se responde."
+  },
+  {
+   "termino": "Confesión falsa",
+   "tecnica": "Admisión de un hecho no cometido, voluntaria, por sumisión o por internalización.",
+   "simple": "Decir «fui yo» sin haberlo hecho."
+  },
+  {
+   "termino": "Victimización secundaria",
+   "tecnica": "Daño adicional producido por la respuesta de instituciones o personas tras el delito.",
+   "simple": "Sufrir de nuevo por cómo te tratan al pedir ayuda."
+  },
+  {
+   "termino": "Justicia procedimental",
+   "tecnica": "Percepción de trato justo basada en voz, neutralidad, respeto y motivos confiables de la autoridad.",
+   "simple": "Sentir que te escucharon y decidieron limpiamente, aunque no ganes."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Auditoría de un procedimiento de recogida de testimonio",
+  "proposito": "Detectar fuentes de contaminación en un expediente ficticio y proponer mejoras verificables sin juzgar la culpabilidad.",
+  "pasos": [
+   "Construye una cronología del hecho ficticio, de cada conversación posterior y de cada diligencia.",
+   "Separa variables del estimador y variables del sistema presentes en el caso.",
+   "Clasifica las preguntas de la entrevista en abiertas, directivas, de opción forzada o sugestivas.",
+   "Revisa la rueda de reconocimiento: distractores, instrucciones, ceguera del administrador y registro de confianza.",
+   "Formula dos hipótesis alternativas sobre el origen de cada discrepancia relevante.",
+   "Redacta recomendaciones de procedimiento e indica qué daño ya no puede repararse."
+  ],
+  "entregable": "Informe de auditoría de dos páginas con cronología, tabla de riesgos, hipótesis alternativas, recomendaciones y límites del análisis."
+ },
+ "caso": {
+  "titulo": "El reconocimiento en la estación",
+  "situacion": "FICTICIO. Tamara presenció de noche un robo a distancia media, con un arma visible y durante pocos segundos. Antes de declarar, un vecino le mostró en el teléfono la foto de un joven del barrio. Dos días después, un funcionario que conocía la identidad del sospechoso le presentó seis fotografías; solo una tenía fondo distinto. Tamara dudó, escuchó «fíjese bien» y señaló esa imagen. Meses más tarde declara estar completamente segura. La investigación no cuenta con cámaras ni otros testigos, y la fiscalía considera esta identificación como su principal antecedente. El joven señalado niega haber estado en el lugar.",
+  "analisis": "Confluyen condiciones de observación desfavorables, exposición previa a una imagen, una rueda con un integrante destacado, administración no ciega y retroalimentación implícita. La seguridad actual puede haber crecido después de la elección y no equivale a la confianza inicial, que fue baja. El análisis no permite afirmar que el joven sea inocente ni que Tamara mienta: indica que este reconocimiento aporta poco valor diagnóstico y que deben buscarse pruebas independientes. También conviene reconstruir qué foto vio, quién la mostró y qué dijo Tamara en cada momento.",
+  "contracaso": "Si la primera prueba hubiera sido una rueda equilibrada, doble ciego, sin fotos previas, y Tamara hubiera identificado de inmediato con alta confianza registrada textualmente, el resultado sería bastante más informativo, aunque nunca infalible. Aun así, el tribunal debería contrastarla con otros antecedentes y considerar las condiciones nocturnas de observación."
+ },
+ "fuentes": [
+  {
+   "autor": "Münsterberg, Hugo",
+   "anio": 1908,
+   "titulo": "On the Witness Stand",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Wells, Gary L.",
+   "anio": 1978,
+   "titulo": "Applied eyewitness-testimony research: System variables and estimator variables",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Fisher, Ronald P. y Geiselman, R. Edward",
+   "anio": 1992,
+   "titulo": "Memory-Enhancing Techniques for Investigative Interviewing",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Lamb, Michael E., Orbach, Yael, Hershkowitz, Irit, Esplin, Phillip W. y Horowitz, Dvora",
+   "anio": 2007,
+   "titulo": "A structured forensic interview protocol improves the quality and informativeness of investigative interviews with children",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Kassin, Saul M. et al.",
+   "anio": 2010,
+   "titulo": "Police-induced confessions: Risk factors and recommendations",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Wixted, John T. y Wells, Gary L.",
+   "anio": 2017,
+   "titulo": "The relationship between eyewitness confidence and identification accuracy: A new synthesis",
+   "tipo": "revisión"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Psicología ante los tribunales: historia y delimitación de roles",
+   "pregunta": "¿Qué puede aportar la psicología a la justicia y qué no le corresponde decidir?",
+   "explicacion": "Se distingue psicología jurídica, campo amplio que estudia normas, instituciones y conducta, de psicología forense, que responde preguntas concretas de un proceso. Se revisan los aportes de Münsterberg y Stern sobre testimonio, los roles de investigador, evaluador, terapeuta y testigo experto, y la diferencia entre pregunta psicológica y pregunta legal. El psicólogo describe capacidades, procesos y probabilidades; la culpabilidad, la responsabilidad y la pena las resuelve el tribunal conforme a derecho y prueba.",
+   "contexto": "A comienzos del siglo XX Münsterberg reclamó un lugar para la psicología en los tribunales y recibió críticas de juristas, como Wigmore, por prometer más de lo que la evidencia permitía.",
+   "conceptos": [
+    [
+     "Psicología jurídica",
+     "Estudio de la conducta relacionada con normas e instituciones de justicia."
+    ],
+    [
+     "Psicología forense",
+     "Aplicación psicológica para responder cuestiones de un proceso concreto."
+    ],
+    [
+     "Pregunta psicolegal",
+     "Cuestión legal traducida a capacidades o procesos psicológicos evaluables."
+    ],
+    [
+     "Cuestión última",
+     "Decisión jurídica final que pertenece al tribunal."
+    ]
+   ],
+   "evidencia_favor": "La investigación sobre testimonio ha motivado cambios concretos en guías de entrevista y reconocimiento en varios países, lo que muestra que el conocimiento psicológico puede mejorar procedimientos institucionales.",
+   "limites": "La traducción entre categorías clínicas y legales es imperfecta. Un diagnóstico no determina una capacidad jurídica, y la presión adversarial puede empujar a afirmaciones más tajantes de lo que los datos sostienen.",
+   "caso": "FICTICIO. Un abogado pide al psicólogo Ignacio que certifique que su cliente «no es culpable». Ignacio reformula el encargo: puede evaluar la comprensión y el control de la conducta en la fecha relevante, no dictar culpabilidad.",
+   "practica": "Convierte tres peticiones judiciales ficticias en preguntas psicolegales. Entrega una tabla con capacidad a evaluar, fuentes necesarias y aquello que el psicólogo debe declarar fuera de su competencia.",
+   "mito": "El psicólogo forense lee la mente y dice al juez quién es culpable.",
+   "correccion": "Aporta evaluaciones limitadas y probabilísticas sobre preguntas delimitadas; la valoración de la prueba y la sentencia corresponden al tribunal.",
+   "autoevaluacion": [
+    [
+     "¿En qué se diferencian psicología jurídica y forense?",
+     "La jurídica abarca el estudio amplio de la conducta ante la ley; la forense aplica ese saber a preguntas de un proceso específico."
+    ],
+    [
+     "¿Por qué un diagnóstico no resuelve una cuestión legal?",
+     "Porque lo relevante es cómo funcionaba una capacidad concreta en un momento y contexto, y el diagnóstico no lo establece por sí solo."
+    ],
+    [
+     "¿Qué debe hacer un experto si le piden decidir la culpabilidad?",
+     "Declinar esa conclusión y reformular el encargo en términos psicológicos evaluables."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Memoria reconstructiva y sus consecuencias judiciales",
+   "pregunta": "¿Por qué recordar no equivale a reproducir una grabación?",
+   "explicacion": "Se revisan codificación, consolidación, recuperación y reconsolidación aplicadas al testigo. Desde Bartlett se entiende que el recuerdo combina huellas del episodio con esquemas, inferencias e información posterior. Se analizan errores de omisión y de comisión, monitoreo de la fuente y la diferencia entre viveza subjetiva y exactitud. También se destaca que la memoria suele conservar bien el núcleo de sucesos significativos, de modo que la reconstrucción no autoriza a descartar un testimonio completo.",
+   "contexto": "Bartlett mostró en 1932 que las personas transforman relatos según sus esquemas culturales. La investigación posterior sobre falsos recuerdos trasladó esa idea al terreno judicial.",
+   "conceptos": [
+    [
+     "Reconstrucción",
+     "Recuperación que integra huellas, conocimiento previo e inferencias."
+    ],
+    [
+     "Monitoreo de fuente",
+     "Juicio sobre el origen de un contenido recordado."
+    ],
+    [
+     "Error de comisión",
+     "Informar un elemento que no ocurrió."
+    ],
+    [
+     "Error de omisión",
+     "No informar un elemento que sí ocurrió."
+    ]
+   ],
+   "evidencia_favor": "Experimentos sobre esquemas, desinformación y reconocimiento erróneo muestran de forma repetida que las personas pueden informar con convicción detalles que provienen de inferencias o de fuentes posteriores.",
+   "limites": "Los sucesos autobiográficos intensos no se comportan igual que materiales de laboratorio. El núcleo puede preservarse con exactitud aunque fallen detalles periféricos, fechas u orden temporal.",
+   "caso": "FICTICIO. Rodrigo asegura haber visto un casco rojo en un accidente. Al revisar la secuencia se descubre que el color apareció en una noticia posterior; recuerda el choque, pero confunde la fuente de ese detalle.",
+   "practica": "Toma un relato ficticio y marca qué elementos podrían proceder de percepción, inferencia o información posterior. Entrega el texto anotado con una justificación y una forma de contrastar cada caso.",
+   "mito": "Si alguien recuerda con gran viveza, el hecho ocurrió tal como lo describe.",
+   "correccion": "La viveza es una experiencia subjetiva que puede acompañar tanto recuerdos exactos como erróneos; se necesita contraste independiente.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa que la memoria sea reconstructiva?",
+     "Que al recuperar se arma el episodio combinando huellas con conocimiento e información disponibles, lo que permite errores."
+    ],
+    [
+     "¿Implica eso que todo testimonio es poco fiable?",
+     "No; implica valorar condiciones de formación y recogida, porque muchos recuerdos son sustancialmente correctos."
+    ],
+    [
+     "¿Por qué importa el monitoreo de fuente?",
+     "Porque una persona puede recordar un dato real pero atribuirlo equivocadamente a lo que presenció."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Condiciones del suceso que afectan al testigo presencial",
+   "pregunta": "¿Qué factores de la observación limitan lo que un testigo puede informar?",
+   "explicacion": "Se analizan las variables del estimador: distancia, iluminación, duración de la exposición, oclusiones, atención dividida, consumo de alcohol, edad y familiaridad con la persona observada. Se distingue ver de identificar y se discute la estimación retrospectiva de tiempos y distancias, habitualmente imprecisa. El enfoque de Wells permite incorporar estos factores al valorar una declaración, sin convertirlos en una fórmula: ninguna condición aislada determina si una identificación concreta es correcta o errónea.",
+   "contexto": "En 1978 Gary Wells separó variables del estimador y del sistema, orientando la investigación hacia aquello que las instituciones podían efectivamente corregir en la práctica.",
+   "conceptos": [
+    [
+     "Oportunidad de observar",
+     "Condiciones físicas y temporales disponibles para percibir."
+    ],
+    [
+     "Atención dividida",
+     "Reparto de recursos entre varias demandas simultáneas."
+    ],
+    [
+     "Familiaridad",
+     "Conocimiento previo de la persona que facilita su reconocimiento."
+    ],
+    [
+     "Variable del estimador",
+     "Factor no controlable por el sistema que afecta la exactitud."
+    ]
+   ],
+   "evidencia_favor": "La codificación empeora con exposiciones breves, mala visibilidad y atención repartida. Estos resultados concuerdan con principios básicos de percepción y memoria estudiados de forma independiente.",
+   "limites": "Los efectos varían según tarea y combinación de factores. La evidencia permite hablar de riesgo agregado, pero no calcular la probabilidad de error de un testigo particular a partir de una lista.",
+   "caso": "FICTICIO. Lorena observó a un desconocido desde un bus en movimiento al anochecer. Describe bien la dirección de huida, pero sus rasgos faciales son vagos; ambas informaciones se valoran por separado.",
+   "practica": "Elabora una ficha de condiciones de observación para una escena ficticia. Entrega distancia, luz, duración, obstáculos y atención, marcando qué datos se midieron y cuáles solo se estimaron.",
+   "mito": "Quien estuvo presente necesariamente puede reconocer al autor.",
+   "correccion": "Presenciar no garantiza haber atendido ni codificado el rostro con calidad suficiente para una identificación posterior.",
+   "autoevaluacion": [
+    [
+     "¿Por qué separar descripción de acción e identificación facial?",
+     "Porque dependen de procesos distintos y una puede ser precisa aunque la otra sea débil."
+    ],
+    [
+     "¿Permiten las variables del estimador decidir un caso?",
+     "No; orientan el grado de cautela, que debe combinarse con el resto de la prueba."
+    ],
+    [
+     "¿Qué problema tiene estimar la duración de memoria?",
+     "Las estimaciones retrospectivas suelen ser imprecisas, por lo que conviene contrastarlas con registros."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Estrés, violencia y foco en el arma",
+   "pregunta": "¿El miedo graba mejor los hechos o los distorsiona?",
+   "explicacion": "Se estudia cómo la activación intensa modifica atención y memoria. El metaanálisis de Deffenbacher y colaboradores encontró que un estrés elevado tiende a perjudicar identificación y recuerdo de detalles, mientras otros trabajos muestran mejor retención de elementos centrales de sucesos emocionales. El foco en el arma, revisado por Steblay, describe la captura atencional por un objeto amenazante o inusual a costa del rostro. La priorización por amenaza explica estos resultados sin suponer una memoria uniformemente buena o mala.",
+   "contexto": "La hipótesis de Easterbrook sobre estrechamiento de claves bajo activación inspiró buena parte de la investigación. La vieja curva de Yerkes y Dodson se invocó a menudo de forma demasiado simple.",
+   "conceptos": [
+    [
+     "Foco en el arma",
+     "Atención preferente al arma que reduce la codificación de otros detalles."
+    ],
+    [
+     "Detalle central",
+     "Elemento ligado al núcleo o a la amenaza del suceso."
+    ],
+    [
+     "Detalle periférico",
+     "Información secundaria para el significado inmediato."
+    ],
+    [
+     "Estrechamiento atencional",
+     "Reducción del rango de claves procesadas bajo activación."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis de laboratorio y simulaciones muestran peor identificación ante arma visible o estrés alto en promedio, especialmente cuando la exposición es breve. La convergencia con estudios sobre atención selectiva refuerza la interpretación de estos resultados.",
+   "limites": "Por razones éticas no se reproduce en laboratorio el terror real. Las personas difieren mucho y los estudios de campo ofrecen resultados heterogéneos, con poco control sobre la exactitud verdadera.",
+   "caso": "FICTICIO. Tras un asalto, Cristóbal describe con detalle el cuchillo y la mano que lo sostenía, pero no el rostro. La entrevistadora no interpreta esa asimetría como evasión ni insiste en que complete la cara.",
+   "practica": "Redacta una explicación de 150 palabras para un tribunal ficticio sobre estrés y memoria. Debe incluir una conclusión prudente, una limitación y una afirmación que la evidencia no permite.",
+   "mito": "Lo que se vive con miedo extremo queda fotografiado para siempre.",
+   "correccion": "La emoción puede favorecer ciertos elementos centrales y perjudicar otros; la persistencia y la seguridad no garantizan exactitud global.",
+   "autoevaluacion": [
+    [
+     "¿Qué predice el foco en el arma?",
+     "Que parte de la atención se dirige al objeto, con menor codificación de rostro y otros detalles."
+    ],
+    [
+     "¿Contradice esto que las víctimas recuerden bien el hecho?",
+     "No; pueden recordar con solidez el núcleo y fallar en detalles periféricos o identificativos."
+    ],
+    [
+     "¿Por qué es limitada la evidencia experimental?",
+     "Porque no se puede inducir éticamente una amenaza comparable a la de un delito real."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Información posterior al suceso y contaminación entre testigos",
+   "pregunta": "¿Cómo alteran el recuerdo las preguntas, las noticias y las conversaciones?",
+   "explicacion": "Se examina el paradigma de desinformación de Loftus, incluido el estudio con Palmer en que el verbo usado para preguntar por un choque influyó en estimaciones e informes. Se analizan la conformidad de memoria entre cotestigos, la exposición a medios y redes, y la retroalimentación confirmatoria. Las medidas preventivas incluyen separar testigos, obtener pronto un relato libre, registrar cada contacto y redactar preguntas neutras. Se discute si cambia la huella original o la decisión sobre qué informar.",
+   "contexto": "En los años setenta los experimentos de Loftus cuestionaron la imagen de la memoria como registro estable y abrieron décadas de investigación sobre sugestión y prueba testimonial.",
+   "conceptos": [
+    [
+     "Información postsuceso",
+     "Contenido recibido después del hecho que puede incorporarse al relato."
+    ],
+    [
+     "Conformidad de memoria",
+     "Convergencia del recuerdo por influencia de otra persona."
+    ],
+    [
+     "Pregunta sugestiva",
+     "Formulación que presupone o favorece una respuesta."
+    ],
+    [
+     "Relato libre",
+     "Narración inicial sin interrupciones ni opciones impuestas."
+    ]
+   ],
+   "evidencia_favor": "El efecto de desinformación se ha reproducido con múltiples materiales y poblaciones. Las conversaciones entre testigos pueden introducir detalles que cada uno luego informa como propios.",
+   "limites": "La magnitud depende de la credibilidad de la fuente, la centralidad del detalle y la advertencia. El efecto del verbo en el estudio clásico no debe generalizarse como una cifra fija.",
+   "caso": "FICTICIO. Dos vecinas comentan una pelea antes de declarar. Ambas mencionan una botella, pero solo una la vio. El registro de la conversación evita contar sus relatos como fuentes independientes.",
+   "practica": "Reescribe seis preguntas sugestivas sobre una escena inventada como invitaciones abiertas. Entrega cada par y explica qué presuposición contenía la versión original. Indica además cómo registrarías las respuestas obtenidas.",
+   "mito": "Dos testigos que coinciden confirman siempre el hecho de manera independiente.",
+   "correccion": "La coincidencia puede provenir de haber conversado o visto la misma publicación; la independencia debe verificarse.",
+   "autoevaluacion": [
+    [
+     "¿Por qué pedir pronto un relato libre?",
+     "Porque fija información antes de nuevas influencias y con menor contaminación por preguntas."
+    ],
+    [
+     "¿Qué hace sugestiva a una pregunta?",
+     "Introduce información o presuposiciones que orientan la respuesta."
+    ],
+    [
+     "¿Cuándo pierde valor la coincidencia entre testigos?",
+     "Cuando comparten una fuente posterior que puede explicar el acuerdo."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Falsos recuerdos y controversia sobre los recuerdos recuperados",
+   "pregunta": "¿Pueden recordarse sucesos que no ocurrieron, y qué se sigue de ello?",
+   "explicacion": "Se estudian la inflación por imaginación, el paradigma DRM y la implantación mediante relatos familiares, como el de perderse en un centro comercial de Loftus y Pickrell. Se discute la controversia de los noventa sobre recuerdos de abuso aparentemente recuperados en terapia. La posición prudente reconoce dos posibilidades: pueden existir olvidos prolongados y recuerdos posteriores de hechos reales, y ciertas técnicas sugestivas pueden producir recuerdos falsos. Sin corroboración no suele ser posible distinguirlos por su apariencia.",
+   "contexto": "Las llamadas guerras de la memoria enfrentaron a clínicos e investigadores en la década de 1990, con litigios que mostraron el riesgo de técnicas terapéuticas sugestivas.",
+   "conceptos": [
+    [
+     "Falso recuerdo",
+     "Memoria subjetivamente sentida de algo que no ocurrió así o no ocurrió."
+    ],
+    [
+     "Inflación por imaginación",
+     "Aumento de la creencia en un hecho tras imaginarlo."
+    ],
+    [
+     "Corroboración",
+     "Información independiente que apoya o contradice un relato."
+    ],
+    [
+     "Amnesia disociativa",
+     "Imposibilidad de recordar información autobiográfica ligada a experiencias adversas, de explicación debatida."
+    ]
+   ],
+   "evidencia_favor": "Estudios de sugestión muestran que una minoría relevante de participantes puede desarrollar creencias o recuerdos parciales de episodios inventados plausibles. La repetición y la presión de una figura de autoridad aumentan además el riesgo.",
+   "limites": "Implantar un episodio infantil benigno no prueba que cualquier acusación sea implantada. Las tasas dependen de definiciones y codificación, y estudios recientes sobre recuerdos de delitos han sido reanalizados críticamente.",
+   "caso": "FICTICIO. Un terapeuta propone a Daniela imaginar repetidamente un episodio que ella no recuerda. Su supervisora detiene la técnica: explica el riesgo de sugestión y preserva la exploración abierta sin confirmar ni negar.",
+   "practica": "Diseña una lista de conductas terapéuticas y de entrevista que aumentan o reducen sugestión. Entrega dos columnas con al menos cinco ejemplos ficticios cada una.",
+   "mito": "La hipnosis permite recuperar recuerdos exactos y reprimidos.",
+   "correccion": "La hipnosis puede aumentar la cantidad de informes y la confianza sin mejorar la exactitud, con riesgo de falsos recuerdos.",
+   "autoevaluacion": [
+    [
+     "¿Demuestran los falsos recuerdos que las denuncias tardías son falsas?",
+     "No; la demora es frecuente por muchas razones y cada relato requiere evaluación y corroboración."
+    ],
+    [
+     "¿Puede distinguirse un falso recuerdo por su detalle emocional?",
+     "No de forma fiable; los recuerdos falsos también pueden ser detallados y emotivos."
+    ],
+    [
+     "¿Qué debe evitar un terapeuta?",
+     "Sugerir hechos, interpretar síntomas como prueba de abuso y pedir imaginar episodios no recordados."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Entrevista cognitiva para adultos testigos y víctimas",
+   "pregunta": "¿Cómo obtener más información sin sugerirla?",
+   "explicacion": "La entrevista cognitiva de Fisher y Geiselman combina principios de memoria y comunicación: establecer rapport, transferir el control al entrevistado, pedir informe completo, reinstaurar mentalmente el contexto, permitir recuperaciones múltiples y ajustar las preguntas a la imagen que la persona está describiendo. Se revisan sus fases, el uso de silencios y preguntas abiertas, y la prohibición de adivinar. También se consideran versiones abreviadas, necesidades de interpretación y adaptaciones para personas mayores o con discapacidad.",
+   "contexto": "Surgió en los años ochenta como respuesta a entrevistas policiales llenas de interrupciones y preguntas cerradas, y se revisó después para incorporar la dinámica social de la conversación.",
+   "conceptos": [
+    [
+     "Rapport",
+     "Relación de trabajo respetuosa que facilita comunicar."
+    ],
+    [
+     "Reinstauración del contexto",
+     "Evocación mental de entorno y estados del momento."
+    ],
+    [
+     "Informe completo",
+     "Invitación a comunicar todo, incluso detalles parciales, sin inventar."
+    ],
+    [
+     "Embudo de preguntas",
+     "Paso de invitaciones abiertas a precisiones puntuales."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis, como el de Memon, Meissner y Fraser, muestran que obtiene sustancialmente más detalles correctos que entrevistas comparativas, con un aumento menor de errores. Sus beneficios se observan tanto en adultos jóvenes como en otros grupos evaluados.",
+   "limites": "Exige entrenamiento, tiempo y práctica supervisada. Aumenta también algo la información errónea, y no está diseñada para detectar mentiras ni para mejorar identificaciones en ruedas.",
+   "caso": "FICTICIO. Un entrevistador pide a Hernán relatar el incidente sin interrupciones. Después vuelve a una escena concreta que él mencionó y le recuerda que puede responder «no sé». Registra después literalmente las expresiones de duda.",
+   "practica": "Escribe un guion de apertura y tres preguntas de seguimiento para una entrevista simulada. Entrega el guion junto con las reglas que comunicarás a la persona entrevistada.",
+   "mito": "Cuantas más preguntas específicas se hagan, mejor será la información.",
+   "correccion": "El exceso de preguntas cerradas interrumpe la recuperación y eleva la sugestión y las respuestas por azar.",
+   "autoevaluacion": [
+    [
+     "¿Cuál es el fin de transferir el control?",
+     "Que la persona, que posee la información, dirija su recuperación sin seguir el esquema del entrevistador."
+    ],
+    [
+     "¿Sirve la entrevista cognitiva para saber si alguien miente?",
+     "No; su objetivo es facilitar el recuerdo, no evaluar credibilidad."
+    ],
+    [
+     "¿Por qué autorizar el «no sé»?",
+     "Porque reduce la presión por adivinar y con ello los errores de comisión."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Entrevista investigativa con niñas, niños y adolescentes",
+   "pregunta": "¿Cómo obtener un relato infantil útil sin contaminarlo ni revictimizar?",
+   "explicacion": "Se presentan las capacidades evolutivas relevantes para informar hechos, la sugestionabilidad y el protocolo NICHD, que ofrece fases estructuradas: explicación de reglas, práctica narrativa sobre un evento neutro, transición no sugestiva, relato libre y preguntas focalizadas solo cuando son necesarias. Se abordan lenguaje comprensible, apoyo emocional no contingente al contenido y registro audiovisual. En Chile, la Ley 21.057 regula entrevistas videograbadas y declaración judicial de menores de edad víctimas de delitos sexuales y otros delitos graves, con entrevistadores acreditados.",
+   "contexto": "Juicios por abusos múltiples en los años ochenta, con entrevistas muy sugestivas, impulsaron investigación sistemática sobre niños testigos y protocolos estructurados. Hoy se recomienda una formación especializada y supervisada para quienes entrevistan.",
+   "conceptos": [
+    [
+     "Práctica narrativa",
+     "Ensayo de relato extenso con un tema neutro."
+    ],
+    [
+     "Invitación abierta",
+     "Petición de narrar sin aportar contenido."
+    ],
+    [
+     "Apoyo no contingente",
+     "Calidez que no depende de lo que el niño responda."
+    ],
+    [
+     "Videograbación",
+     "Registro que permite revisar preguntas y evitar repeticiones."
+    ]
+   ],
+   "evidencia_favor": "La aplicación del protocolo NICHD se asocia con más invitaciones abiertas, menos sugestión y relatos más informativos; las revisiones de Lamb y colaboradores respaldan su uso.",
+   "limites": "Ningún protocolo determina si el hecho ocurrió. Los niños muy pequeños o reticentes pueden requerir adaptaciones, y la calidad decae si no hay supervisión continua del entrevistador.",
+   "caso": "FICTICIO. La entrevistadora Paz permite que Benjamín, de siete años, practique contando su cumpleaños. Cuando él dice no entender una palabra, la reformula sin introducir personas ni acciones nuevas. Toda la sesión queda grabada para su revisión posterior.",
+   "practica": "Convierte un diálogo ficticio con preguntas sugestivas en una secuencia de fases estructuradas. Entrega la versión corregida y señala qué cambio protege la calidad del relato.",
+   "mito": "Los niños pequeños no pueden aportar información fiable.",
+   "correccion": "Pueden informar hechos vividos con exactitud cuando se les pregunta de forma adecuada; la calidad de la entrevista es decisiva.",
+   "autoevaluacion": [
+    [
+     "¿Para qué sirve la práctica narrativa?",
+     "Enseña con un tema neutro que se espera un relato amplio y propio."
+    ],
+    [
+     "¿Por qué evitar entrevistas repetidas por distintas personas?",
+     "Aumentan la carga para el niño y las oportunidades de contaminación."
+    ],
+    [
+     "¿Garantiza el protocolo la veracidad?",
+     "No; mejora las condiciones de obtención, pero la valoración requiere el conjunto de la prueba."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Ruedas de reconocimiento equitativas",
+   "pregunta": "¿Qué diseño reduce las identificaciones erróneas?",
+   "explicacion": "Se estudian las variables del sistema en reconocimientos: un solo sospechoso por rueda, distractores que coincidan con la descripción, instrucción de que el autor puede no estar, administración doble ciego, ausencia de comentarios y registro literal de la confianza inmediata. Se comparan presentaciones simultáneas y secuenciales y el riesgo de mostrar una sola persona. Los análisis mediante curvas ROC separan capacidad de discriminar de disposición a elegir, distinción que modificó conclusiones previas sobre qué formato es preferible.",
+   "contexto": "Casos de exoneración por ADN revelaron que identificaciones erróneas habían participado en muchas condenas injustas, lo que impulsó reformas en la práctica de reconocimientos. Hoy existen guías internacionales que recomiendan procedimientos más exigentes.",
+   "conceptos": [
+    [
+     "Distractor",
+     "Integrante conocido inocente que se ajusta a la descripción."
+    ],
+    [
+     "Instrucción imparcial",
+     "Aviso de que el autor puede no estar presente."
+    ],
+    [
+     "Exhibición única",
+     "Presentación de una sola persona, muy sugestiva."
+    ],
+    [
+     "Discriminabilidad",
+     "Capacidad de distinguir culpable de inocente."
+    ]
+   ],
+   "evidencia_favor": "Las instrucciones imparciales y los distractores adecuados reducen falsas elecciones. La administración ciega disminuye la influencia involuntaria del funcionario sobre elección y confianza. Registrar literalmente las palabras del testigo permite además revisar la decisión.",
+   "limites": "La superioridad de la rueda secuencial está discutida: suele reducir elecciones en general, y los análisis ROC no le otorgan una ventaja clara de discriminación.",
+   "caso": "FICTICIO. En una serie de fotos, solo el sospechoso usa la prenda descrita. La revisora exige rehacer el diseño para futuras causas y advierte que la elección ya realizada quedó comprometida.",
+   "practica": "Diseña una lista de verificación para un reconocimiento ficticio. Entrega diez criterios observables, indicando cuáles deben registrarse por escrito o en video. Explica qué error intenta prevenir cada criterio incluido.",
+   "mito": "Repetir el reconocimiento y obtener la misma elección la confirma.",
+   "correccion": "La segunda prueba está contaminada por la exposición anterior; la coincidencia puede reflejar familiaridad con la foto y no con el autor.",
+   "autoevaluacion": [
+    [
+     "¿Por qué usar administración doble ciego?",
+     "Para que quien conduce no pueda transmitir, ni sin querer, cuál es el sospechoso."
+    ],
+    [
+     "¿Qué problema tiene una exhibición única?",
+     "Sugiere que esa persona es el autor y no permite detectar elecciones al azar."
+    ],
+    [
+     "¿Qué aporta la instrucción imparcial?",
+     "Legitima no elegir y reduce la presión por señalar al más parecido."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Confianza del testigo y exactitud de la identificación",
+   "pregunta": "¿Cuándo informa la seguridad declarada sobre la exactitud?",
+   "explicacion": "Se diferencia la confianza inicial, expresada en el primer reconocimiento bien realizado, de la confianza posterior en juicio. Wixted y Wells sostienen que en condiciones prístinas una confianza alta inicial se asocia con exactitud elevada, mientras una baja advierte riesgo. La retroalimentación confirmatoria, estudiada por Wells y Bradfield, infla la seguridad y modifica recuerdos sobre la propia observación. Se revisan curvas de calibración, el papel del tiempo de decisión y las condiciones que definen un procedimiento prístino.",
+   "contexto": "Durante años se repitió que la confianza apenas se relacionaba con la exactitud. Nuevos métodos de calibración matizaron esa afirmación a partir de la década de 2010.",
+   "conceptos": [
+    [
+     "Confianza inicial",
+     "Grado de seguridad registrado en la primera identificación."
+    ],
+    [
+     "Calibración",
+     "Correspondencia entre confianza expresada y proporción de aciertos."
+    ],
+    [
+     "Retroalimentación confirmatoria",
+     "Señal posterior que valida la elección del testigo."
+    ],
+    [
+     "Condición prístina",
+     "Primera prueba, equitativa, ciega, imparcial y con confianza registrada."
+    ]
+   ],
+   "evidencia_favor": "Estudios de calibración de laboratorio y algunos de campo muestran que, con procedimientos adecuados, las identificaciones de alta confianza inicial son mucho más exactas que las de baja.",
+   "limites": "Las condiciones prístinas no siempre se cumplen. Se discute cuánto se sostiene la relación con peores condiciones de observación, y alta confianza nunca significa ausencia de error.",
+   "caso": "FICTICIO. Al elegir, Fabiola dice «creo que podría ser». Tras saber que hubo una detención, afirma en juicio estar segura. El informe reproduce ambas expresiones con su momento y contexto.",
+   "practica": "Redacta un formulario de registro de confianza con palabras del testigo, hora y condiciones. Aplícalo a una escena ficticia y entrega una nota interpretativa prudente.",
+   "mito": "La confianza del testigo nunca tiene relación con la exactitud.",
+   "correccion": "Puede ser informativa en la primera prueba bien administrada; la seguridad inflada con posterioridad sí es engañosa.",
+   "autoevaluacion": [
+    [
+     "¿Qué confianza conviene valorar?",
+     "La expresada inmediatamente en la primera identificación, antes de cualquier retroalimentación."
+    ],
+    [
+     "¿Cómo actúa la retroalimentación confirmatoria?",
+     "Aumenta la seguridad y puede alterar lo que se cree haber visto, sin mejorar la exactitud."
+    ],
+    [
+     "¿Elimina una alta confianza la necesidad de otras pruebas?",
+     "No; reduce el riesgo medio, pero los errores siguen siendo posibles."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Reconocimiento de rostros, voces y sesgo de grupo propio",
+   "pregunta": "¿Qué dificultades añade identificar a desconocidos por cara o voz?",
+   "explicacion": "Se revisa la diferencia entre reconocer rostros familiares y desconocidos, el peor rendimiento habitual con caras de grupos étnicos con los que hay menos experiencia, analizado por Meissner y Brigham, la transferencia inconsciente desde otro contexto y el ensombrecimiento verbal descrito por Schooler. Se suman los reconocimientos de voz, especialmente frágiles cuando la muestra es breve, susurrada o telefónica, y los retratos construidos a partir de la memoria, cuya semejanza suele ser limitada.",
+   "contexto": "La investigación sobre el sesgo de la propia raza comenzó en la primera mitad del siglo XX y adquirió relevancia judicial con los casos de identificaciones cruzadas erróneas.",
+   "conceptos": [
+    [
+     "Sesgo de grupo propio",
+     "Mejor discriminación de caras de grupos con mayor experiencia."
+    ],
+    [
+     "Transferencia inconsciente",
+     "Atribuir al delito una cara conocida en otro contexto."
+    ],
+    [
+     "Ensombrecimiento verbal",
+     "Perjuicio del reconocimiento tras describir verbalmente en ciertas condiciones."
+    ],
+    [
+     "Identificación de voz",
+     "Reconocimiento de un hablante a partir de rasgos acústicos."
+    ]
+   ],
+   "evidencia_favor": "El sesgo de grupo propio aparece de forma consistente en metaanálisis. Una replicación multilaboratorio confirmó el ensombrecimiento verbal en condiciones específicas de demora. El contacto y la experiencia con otros grupos se relacionan con diferencias de rendimiento.",
+   "limites": "El ensombrecimiento depende mucho del momento de la descripción y no justifica dejar de tomar relatos. Las diferencias individuales en reconocimiento facial son grandes en cualquier grupo.",
+   "caso": "FICTICIO. Un comerciante señala a un repartidor como autor. Al reconstruir rutinas se advierte que lo había visto varias semanas en su local, posible origen de la sensación de familiaridad.",
+   "practica": "Analiza una identificación por voz inventada. Entrega una matriz con duración, canal, familiaridad y demora, y concluye qué peso cautelar tendría cada condición. Justifica además cada valoración con un mecanismo conocido.",
+   "mito": "Una voz oída bajo amenaza jamás se olvida ni se confunde.",
+   "correccion": "El reconocimiento de voces desconocidas es propenso a error y se degrada con muestras breves, distorsión y demora.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la transferencia inconsciente?",
+     "Confundir a alguien visto en otro contexto con la persona presente en el hecho."
+    ],
+    [
+     "¿Indica prejuicio el sesgo de grupo propio?",
+     "No necesariamente; se relaciona con la experiencia perceptiva y puede ocurrir sin actitudes hostiles."
+    ],
+    [
+     "¿Debe prohibirse pedir descripciones?",
+     "No; son necesarias, y el ensombrecimiento verbal solo ocurre en condiciones particulares."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Detección del engaño: expectativas y realidad",
+   "pregunta": "¿Es posible saber si alguien miente observando su conducta?",
+   "explicacion": "Se revisan los estudios que muestran que observadores, incluidos profesionales, distinguen verdad y mentira apenas sobre el azar cuando se basan en la conducta, según la síntesis de Bond y DePaulo. Los indicios como desviar la mirada o moverse no son marcadores fiables. Se analizan el polígrafo, que registra activación y no engaño, y enfoques más prometedores basados en el contenido y en el uso estratégico de la evidencia, que Hartwig y Granhag exploraron, sin ofrecer certeza individual.",
+   "contexto": "Desde el detector de mentiras de principios del siglo XX se ha buscado una señal corporal del engaño. Las promesas comerciales sobre microexpresiones prolongan esa aspiración.",
+   "conceptos": [
+    [
+     "Indicio conductual",
+     "Conducta observable a la que se atribuye valor sobre la veracidad."
+    ],
+    [
+     "Polígrafo",
+     "Registro de respuestas fisiológicas durante preguntas."
+    ],
+    [
+     "Uso estratégico de la evidencia",
+     "Preguntar antes de revelar datos para observar contradicciones."
+    ],
+    [
+     "Falso positivo",
+     "Clasificar como mentiroso a quien dice la verdad."
+    ]
+   ],
+   "evidencia_favor": "Entrevistas que solicitan relatos detallados y gestionan estratégicamente la evidencia pueden mejorar la discriminación respecto de observar gestos, especialmente en estudios controlados. Aumentar la carga cognitiva de la entrevista se ha propuesto como vía complementaria.",
+   "limites": "La mejora no autoriza juicios categóricos sobre individuos. El polígrafo presenta errores relevantes y susceptibilidad a contramedidas, y muchos sistemas judiciales no lo admiten como prueba.",
+   "caso": "FICTICIO. Un investigador considera mentiroso a Álvaro porque tiembla y mira al suelo. La asesora recuerda que miedo, cultura o timidez explican esas conductas y propone contrastar hechos. Sugiere además revisar registros independientes del hecho.",
+   "practica": "Recopila cinco afirmaciones populares sobre señales de mentira y redacta una respuesta a cada una. Entrega una tabla con explicación alternativa y método de verificación factual.",
+   "mito": "Las microexpresiones permiten a un experto detectar mentiras con certeza.",
+   "correccion": "No hay evidencia que respalde una detección individual fiable a partir de expresiones breves; la emoción observada no revela su causa.",
+   "autoevaluacion": [
+    [
+     "¿Qué mide el polígrafo?",
+     "Cambios fisiológicos de activación, que pueden deberse a miedo, sorpresa o engaño."
+    ],
+    [
+     "¿Por qué es peligroso un falso positivo?",
+     "Puede dirigir la investigación contra un inocente y favorecer interrogatorios coercitivos."
+    ],
+    [
+     "¿Qué estrategia es más razonable que leer gestos?",
+     "Obtener relatos detallados y contrastarlos con evidencia independiente."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Análisis de credibilidad basado en el contenido",
+   "pregunta": "¿Puede el texto de un relato indicar si procede de una experiencia vivida?",
+   "explicacion": "Se estudian el análisis de contenido basado en criterios, vinculado a la evaluación de validez de declaraciones de Steller y Köhnken, y el enfoque de control de la realidad de Johnson y Raye. Ambos suponen que los relatos de experiencias difieren en rasgos como detalles contextuales, estructura o reconocimiento de falta de memoria. Se revisan la lista de validez, las hipótesis alternativas, el efecto de la edad, la preparación o la fluidez verbal y la frecuente baja concordancia entre evaluadores en ciertos criterios.",
+   "contexto": "La tradición alemana de evaluación de declaraciones infantiles, impulsada por Undeutsch desde los años cincuenta, derivó en procedimientos estructurados usados en algunos tribunales. Su admisión como prueba sigue siendo desigual entre distintos países.",
+   "conceptos": [
+    [
+     "Hipótesis de Undeutsch",
+     "Supuesto de que los relatos vivenciados difieren cualitativamente de los inventados."
+    ],
+    [
+     "Control de la realidad",
+     "Juicio sobre el origen perceptivo o interno de un recuerdo."
+    ],
+    [
+     "Lista de validez",
+     "Revisión de factores que pueden explicar los criterios observados."
+    ],
+    [
+     "Acuerdo entre evaluadores",
+     "Coincidencia al codificar un mismo material."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis encuentran que varios criterios de contenido aparecen con mayor frecuencia en relatos verídicos que en inventados, en promedio y sobre el azar. El entrenamiento de evaluadores mejora además la aplicación uniforme de algunas categorías.",
+   "limites": "Las tasas de error son demasiado altas para decidir casos individuales. No separa bien recuerdos sugeridos, sinceramente creídos, de recuerdos reales, y los puntos de corte carecen de consenso.",
+   "caso": "FICTICIO. Una pericia concluye que un relato breve es falso por tener pocos criterios. La contrapericia observa la corta edad, la entrevista deficiente y que ausencia de rasgos no prueba invención.",
+   "practica": "Redacta un párrafo de informe ficticio que mencione hallazgos de contenido sin afirmar veracidad. Entrega además tres hipótesis alternativas y los datos necesarios para revisarlas.",
+   "mito": "El análisis de contenido es un detector científico de relatos falsos.",
+   "correccion": "Es una herramienta falible que puede organizar hipótesis, no una prueba capaz de certificar verdad o mentira.",
+   "autoevaluacion": [
+    [
+     "¿Qué supone la hipótesis de Undeutsch?",
+     "Que la experiencia vivida deja huellas cualitativas en el relato distintas de la invención."
+    ],
+    [
+     "¿Por qué influye la edad?",
+     "La capacidad narrativa cambia y afecta cuántos criterios pueden aparecer."
+    ],
+    [
+     "¿Detecta bien los falsos recuerdos sinceros?",
+     "No de forma fiable, porque la persona cree lo que narra y puede producir rasgos similares."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Interrogatorio de sospechosos y confesiones falsas",
+   "pregunta": "¿Por qué alguien confesaría algo que no hizo?",
+   "explicacion": "Se distinguen confesiones falsas voluntarias, por sumisión e internalizadas, según Kassin y Wrightsman. Se analizan factores de riesgo situacionales, como interrogatorios prolongados, privación de descanso, evidencia falsa, amenazas y promesas implícitas, y personales, como juventud, discapacidad intelectual o intoxicación. Se comparan los modelos acusatorios, asociados a la técnica Reid, con la entrevista para obtener información del modelo PEACE. Los Principios de Méndez de 2021 promueven entrevistas no coercitivas y salvaguardas como asistencia letrada y registro.",
+   "contexto": "El abandono de la tortura física dio paso a presiones psicológicas. Las exoneraciones posteriores mostraron que personas inocentes habían confesado con detalles aprendidos durante el interrogatorio.",
+   "conceptos": [
+    [
+     "Confesión por sumisión",
+     "Admisión para escapar de la presión o lograr un beneficio."
+    ],
+    [
+     "Confesión internalizada",
+     "Aceptación de culpa que la persona llega a creer."
+    ],
+    [
+     "Minimización",
+     "Restar gravedad de modo que sugiera indulgencia."
+    ],
+    [
+     "PEACE",
+     "Modelo británico no acusatorio de entrevista investigativa."
+    ]
+   ],
+   "evidencia_favor": "Paradigmas como el de Kassin y Kiechel y el de Russano muestran que la evidencia falsa, la minimización y las ofertas de trato pueden elevar admisiones de inocentes.",
+   "limites": "Los experimentos usan faltas de bajo riesgo y la prevalencia real de confesiones falsas es desconocida. El contexto legal y cultural condiciona qué prácticas están permitidas.",
+   "caso": "FICTICIO. Tras muchas horas sin dormir, un joven admite un incendio y repite datos que los funcionarios le mencionaron. Su defensa pide revisar el registro completo antes de valorar la confesión.",
+   "practica": "Analiza una transcripción ficticia e identifica presiones coercitivas. Entrega una versión alternativa basada en preguntas abiertas y una lista de salvaguardas previas. Explica qué riesgo reduce cada salvaguarda incluida.",
+   "mito": "Ninguna persona inocente confesaría un delito grave.",
+   "correccion": "La presión, la vulnerabilidad y la expectativa de salir del aprieto pueden producir confesiones falsas, incluso de hechos graves.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue la confesión internalizada?",
+     "La persona llega a creer que cometió el hecho, a veces construyendo recuerdos."
+    ],
+    [
+     "¿Por qué grabar todo el interrogatorio?",
+     "Permite verificar presiones y determinar si los detalles fueron revelados por los interrogadores."
+    ],
+    [
+     "¿Cuál es el objetivo del modelo PEACE?",
+     "Obtener información completa y contrastable, no arrancar una confesión."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Victimología: trayectorias y diversidad de respuestas",
+   "pregunta": "¿Cómo afecta un delito y por qué no existe una reacción típica?",
+   "explicacion": "Se presenta la victimología desde von Hentig y Mendelsohn, cuyas tipologías iniciales podían desplazar responsabilidad hacia la víctima, hasta enfoques de derechos. Se revisan consecuencias emocionales, económicas, sanitarias y relacionales, trayectorias de resiliencia, recuperación gradual o malestar persistente, y factores como apoyo social, gravedad, historia previa y respuesta institucional. Se discuten la creencia en un mundo justo de Lerner y la víctima ideal de Christie, que condicionan quién recibe credibilidad y ayuda.",
+   "contexto": "Tras la Segunda Guerra Mundial surgió la victimología como disciplina. Movimientos de mujeres y de víctimas transformaron después su agenda hacia la protección y los derechos.",
+   "conceptos": [
+    [
+     "Víctima ideal",
+     "Estereotipo de víctima que recibe legitimidad con mayor facilidad."
+    ],
+    [
+     "Mundo justo",
+     "Creencia de que cada quien obtiene lo que merece."
+    ],
+    [
+     "Trayectoria",
+     "Evolución del funcionamiento a lo largo del tiempo."
+    ],
+    [
+     "Polivictimización",
+     "Acumulación de distintos tipos de victimización."
+    ]
+   ],
+   "evidencia_favor": "Estudios longitudinales sobre adversidad muestran trayectorias muy distintas y que el apoyo social y la ausencia de victimizaciones repetidas se asocian con mejor recuperación. Los factores posteriores al hecho suelen ser relevantes para la recuperación observada.",
+   "limites": "Las muestras de quienes denuncian no representan a todas las víctimas. Predecir la evolución individual es difícil y hablar de resiliencia no debe usarse para negar el daño.",
+   "caso": "FICTICIO. Tras un robo violento, Ximena vuelve pronto a trabajar y parece serena. El equipo no interpreta su calma como falta de daño y le ofrece información y seguimiento voluntario.",
+   "practica": "Construye un mapa de necesidades de una víctima ficticia en áreas de seguridad, salud, economía e información. Entrega prioridades elegidas con la persona y recursos genéricos.",
+   "mito": "Una víctima verdadera siempre llora y denuncia de inmediato.",
+   "correccion": "Las reacciones y los tiempos de revelación varían ampliamente por miedo, vergüenza, dependencia o formas propias de afrontar.",
+   "autoevaluacion": [
+    [
+     "¿Qué riesgo tenían las primeras tipologías?",
+     "Atribuir a la víctima parte de la responsabilidad por lo sufrido."
+    ],
+    [
+     "¿Cómo afecta la creencia en un mundo justo?",
+     "Puede llevar a culpar a la víctima para preservar la sensación de seguridad propia."
+    ],
+    [
+     "¿Implica la resiliencia que no se necesita apoyo?",
+     "No; se puede funcionar bien y requerir información, protección o reparación."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Victimización secundaria y justicia procedimental",
+   "pregunta": "¿Cómo puede el proceso dañar o proteger a quien participa en él?",
+   "explicacion": "La victimización secundaria surge de interrogatorios repetidos, incredulidad, demoras, falta de información o exposición innecesaria al agresor. La justicia procedimental, desarrollada por Tyler y otros, muestra que voz, respeto, neutralidad y confianza influyen en cómo se evalúa a las instituciones. Se revisan medidas de protección, anticipación de etapas, acompañamiento, lenguaje claro y coordinación entre fiscalía, salud y apoyo. La participación informada debe respetar decisiones de la víctima sin prometer resultados que nadie controla.",
+   "contexto": "Desde los años setenta se documentó que el trato policial y judicial podía agravar el daño, especialmente en delitos sexuales, motivando reformas y unidades de apoyo.",
+   "conceptos": [
+    [
+     "Voz",
+     "Oportunidad de exponer la propia perspectiva y ser escuchado."
+    ],
+    [
+     "Medida de protección",
+     "Resguardo frente a riesgos o exposición durante el proceso."
+    ],
+    [
+     "Lenguaje claro",
+     "Explicación comprensible de actos y plazos."
+    ],
+    [
+     "Coordinación",
+     "Trabajo entre instituciones que evita repeticiones innecesarias."
+    ]
+   ],
+   "evidencia_favor": "La percepción de trato justo se asocia con mayor confianza y aceptación de las decisiones; las experiencias institucionales negativas se relacionan con más malestar en víctimas.",
+   "limites": "Gran parte de la evidencia es correlacional. Un buen trato no sustituye protección efectiva ni reparación, y la legitimidad percibida no demuestra que una decisión sea justa.",
+   "caso": "FICTICIO. Antes de la audiencia, una profesional explica a Camila quiénes estarán en la sala y cómo pedir una pausa. No le asegura el resultado ni ensaya el contenido de su testimonio.",
+   "practica": "Dibuja el recorrido institucional de una persona ficticia, marca puntos de repetición o desinformación y entrega tres mejoras con responsable y forma de verificar su cumplimiento.",
+   "mito": "Preparar a una víctima para el juicio consiste en ensayar lo que debe decir.",
+   "correccion": "La preparación ética explica procedimientos y apoyos sin modificar el contenido del recuerdo ni dictar respuestas.",
+   "autoevaluacion": [
+    [
+     "¿Qué produce victimización secundaria?",
+     "Respuestas como incredulidad, repetición innecesaria, exposición o falta de información."
+    ],
+    [
+     "¿Qué elementos componen un trato procedimentalmente justo?",
+     "Voz, respeto, neutralidad y motivos confiables de quien ejerce autoridad."
+    ],
+    [
+     "¿Puede el acompañante prometer una condena?",
+     "No; debe informar con honestidad sobre lo incierto del proceso."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Cómo valoran el testimonio quienes juzgan",
+   "pregunta": "¿Qué creencias sobre la memoria y la credibilidad influyen en quienes deciden?",
+   "explicacion": "Se examinan las creencias de juzgadores, jurados, policías y público sobre memoria, comparadas con la evidencia mediante encuestas como la de Simons y Chabris. Se analizan el peso persuasivo de la seguridad y del detalle, el sesgo de confirmación, los relatos coherentes que propone el modelo de la historia de Pennington y Hastie y los estereotipos sobre la conducta de las víctimas. Se revisan respuestas posibles, como testimonio experto, instrucciones judiciales y capacitación, junto con sus efectos dispares sobre la sensibilidad y el escepticismo general.",
+   "contexto": "Desde los años ochenta se estudia experimentalmente cómo deciden los jurados simulados. En Chile no hay jurados: juzgan jueces profesionales, a quienes esos hallazgos se trasladan solo con cautela.",
+   "conceptos": [
+    [
+     "Modelo de la historia",
+     "Los juzgadores organizan la prueba en relatos y deciden según su coherencia."
+    ],
+    [
+     "Heurística de confianza",
+     "Tomar la seguridad del declarante como señal de exactitud."
+    ],
+    [
+     "Instrucción judicial",
+     "Orientación formal sobre cómo valorar una prueba."
+    ],
+    [
+     "Sensibilidad",
+     "Capacidad de distinguir testimonios de calidad alta y baja."
+    ]
+   ],
+   "evidencia_favor": "Encuestas y simulaciones muestran que persisten creencias erróneas sobre la memoria y que la confianza declarada influye mucho en la credibilidad que se asigna a un testigo.",
+   "limites": "Los jurados simulados suelen ser estudiantes sin consecuencias reales. Hay menos datos sobre jueces profesionales y las instrucciones a veces generan desconfianza general sin mejorar el discernimiento.",
+   "caso": "FICTICIO. Un tribunal considera más creíble a un testigo porque relata muchos detalles sin vacilar. La defensa pide examinar cuándo apareció cada detalle y cuál fue la confianza inicial registrada.",
+   "practica": "Diseña un cuestionario breve de seis creencias sobre memoria y respóndelo desde un personaje ficticio. Entrega la clave razonada y la fuente de cada corrección propuesta.",
+   "mito": "El sentido común basta para saber cuándo un testigo recuerda bien.",
+   "correccion": "Varias intuiciones frecuentes sobre memoria contradicen la evidencia, por lo que conviene examinarlas explícitamente antes de valorar un relato.",
+   "autoevaluacion": [
+    [
+     "¿Qué propone el modelo de la historia?",
+     "Que quien juzga arma un relato con la prueba y prefiere el más completo y coherente."
+    ],
+    [
+     "¿Qué riesgo tiene un relato muy coherente?",
+     "Puede convencer aunque descanse en datos débiles o contaminados."
+    ],
+    [
+     "¿Cuándo sirve de verdad una instrucción judicial?",
+     "Cuando ayuda a discriminar la calidad de la prueba y no solo aumenta la desconfianza."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio de auditoría testimonial",
+   "pregunta": "¿Cómo revisar sistemáticamente la historia de un testimonio?",
+   "explicacion": "El laboratorio integra memoria, entrevista y reconocimiento en una auditoría de un expediente inventado. Se reconstruye la línea temporal de percepción, conversaciones, exposiciones mediáticas y diligencias; se clasifican preguntas; se revisa la rueda con criterios explícitos; y se formulan hipótesis alternativas sobre cada discrepancia. El producto separa lo observado en el registro de lo inferido, asigna nivel de preocupación con justificación y recomienda mejoras. No emite juicios de culpabilidad ni de sinceridad sobre ninguna persona.",
+   "contexto": "La revisión sistemática de diligencias se inspira en comisiones que analizaron condenas erróneas buscando fallos de sistema más que culpables individuales. Su objetivo es aprender de los fallos para prevenir que se repitan.",
+   "conceptos": [
+    [
+     "Cadena testimonial",
+     "Secuencia de influencias desde el hecho hasta la declaración."
+    ],
+    [
+     "Trazabilidad",
+     "Posibilidad de saber cuándo y cómo surgió cada dato."
+    ],
+    [
+     "Hipótesis rival",
+     "Explicación alternativa que se contrasta deliberadamente."
+    ],
+    [
+     "Auditoría",
+     "Revisión estructurada contra criterios declarados."
+    ]
+   ],
+   "evidencia_favor": "Las listas de verificación ancladas en variables del sistema hacen visibles omisiones y permiten que distintos revisores discutan sobre los mismos criterios. Documentar cada juicio permite además que un tercero revise el razonamiento.",
+   "limites": "La auditoría depende de lo que quedó registrado. No puede reconstruir conversaciones no documentadas ni transformar riesgos generales en una probabilidad exacta de error. Debe declararse explícitamente qué información faltó para completar la revisión.",
+   "caso": "FICTICIO. El equipo descubre que el detalle de una cicatriz aparece solo después de circular una publicación vecinal. Lo registra como posible contaminación y busca el primer relato disponible. También señala qué información falta para confirmarlo.",
+   "practica": "Audita un expediente ficticio de cuatro diligencias. Entrega cronología, tabla de preguntas, lista de verificación de rueda, dos hipótesis rivales y recomendaciones priorizadas. Incluye una nota sobre los límites del informe.",
+   "mito": "Encontrar un error de procedimiento demuestra que el testigo mintió.",
+   "correccion": "El error afecta el valor de la diligencia; no dice nada por sí mismo sobre la intención de quien declara.",
+   "autoevaluacion": [
+    [
+     "¿Por qué importa la primera declaración?",
+     "Suele estar menos expuesta a influencias y sirve de referencia para rastrear cambios."
+    ],
+    [
+     "¿Qué diferencia registro e inferencia?",
+     "El registro consta en documentos; la inferencia es una interpretación que debe declararse como tal."
+    ],
+    [
+     "¿Qué no puede concluir una auditoría?",
+     "La culpabilidad, la mentira o una probabilidad precisa de error."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada de un caso de testimonio infantil",
+   "pregunta": "¿Qué conclusiones permite un relato obtenido tras varias conversaciones previas?",
+   "explicacion": "Se analiza un caso ficticio en que una niña conversa con familiares, docente y funcionarios antes de la entrevista investigativa. La evaluación identifica la primera revelación y sus palabras, los contactos posteriores, las preguntas empleadas y la información espontánea en la entrevista. Se contrastan al menos tres hipótesis: experiencia relatada con fidelidad, incorporación de sugerencias y malentendido de un hecho ambiguo. La respuesta final combina protección inmediata, calidad de la prueba y cautela sobre lo que la psicología no puede determinar.",
+   "contexto": "La evaluación por hipótesis alternativas busca contrarrestar la visión de túnel, documentada en investigaciones donde una sola explicación dirigió todas las diligencias. La práctica actual recomienda documentar qué alternativas se exploraron y descartaron.",
+   "conceptos": [
+    [
+     "Revelación",
+     "Primera comunicación de una posible experiencia de victimización."
+    ],
+    [
+     "Visión de túnel",
+     "Búsqueda centrada en confirmar una sola hipótesis."
+    ],
+    [
+     "Información espontánea",
+     "Contenido aportado sin haber sido sugerido."
+    ],
+    [
+     "Protección cautelar",
+     "Resguardo adoptado sin prejuzgar el resultado del proceso."
+    ]
+   ],
+   "evidencia_favor": "La investigación sobre sugestionabilidad indica que distinguir contenido espontáneo de contenido introducido por adultos ayuda a ponderar la calidad de cada parte del relato. El contraste explícito de hipótesis obliga además a explicar los datos que no encajan.",
+   "limites": "La existencia de conversaciones previas es habitual y no invalida el relato. A menudo faltan registros de ellas, y las hipótesis pueden quedar sin resolver.",
+   "caso": "FICTICIO. Martina, de seis años, menciona un «juego secreto» a su abuela. Varios adultos preguntan detalles. La evaluadora rescata la frase inicial y evita añadir interpretaciones sobre su significado. Propone además medidas de resguardo sin prejuzgar.",
+   "practica": "Escribe un análisis de 300 palabras del caso con tres hipótesis, datos que favorecen o debilitan cada una, medidas de resguardo y límites de la conclusión.",
+   "mito": "Si un adulto preguntó antes, el relato del niño queda completamente anulado.",
+   "correccion": "Debe examinarse qué se preguntó y qué aportó el niño; la contaminación posible es parcial y graduable, no automática.",
+   "autoevaluacion": [
+    [
+     "¿Por qué buscar la frase original?",
+     "Permite separar lo que surgió del niño de lo que se incorporó después."
+    ],
+    [
+     "¿Se puede proteger sin haber probado el hecho?",
+     "Sí; las medidas cautelares responden al riesgo y no equivalen a una condena."
+    ],
+    [
+     "¿Qué combate el uso de hipótesis rivales?",
+     "La visión de túnel y el sesgo de confirmación."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Integración: del recuerdo a la prueba judicial justa",
+   "pregunta": "¿Cómo conciliar protección de las víctimas, calidad de la prueba y derechos del imputado?",
+   "explicacion": "La síntesis recorre la cadena completa: percepción, memoria, influencias posteriores, entrevista, reconocimiento, confesión, trato a la víctima y comunicación experta. Se ordenan las conclusiones según su solidez y se muestra que las buenas prácticas protegen simultáneamente a víctimas y personas acusadas, porque reducen errores en ambas direcciones. Se discute cómo explicar incertidumbre a no especialistas, evitar el testimonio experto que sustituya al juzgador y proponer reformas institucionales evaluables sin extrapolar resultados de laboratorio más allá de sus condiciones.",
+   "contexto": "Las reformas procesales de diversos países, incluida la reforma procesal penal chilena iniciada en 2000, ampliaron la oralidad y el espacio para discutir la calidad de la prueba.",
+   "conceptos": [
+    [
+     "Presunción de inocencia",
+     "Principio según el cual la culpabilidad debe probarse."
+    ],
+    [
+     "Error en dos direcciones",
+     "Riesgo de condenar inocentes o dejar sin respuesta a víctimas."
+    ],
+    [
+     "Comunicación de incertidumbre",
+     "Explicación de grados de apoyo y límites."
+    ],
+    [
+     "Extrapolación",
+     "Traslado de resultados a condiciones distintas de las estudiadas."
+    ]
+   ],
+   "evidencia_favor": "Entrevistas abiertas, reconocimientos ciegos y registro audiovisual cuentan con apoyo convergente y aumentan la posibilidad de revisar la calidad de la información. Estas medidas permiten además que distintas partes examinen lo sucedido con datos.",
+   "limites": "La adopción de protocolos no asegura su cumplimiento. Los intereses de protección y defensa pueden entrar en tensión real que requiere decisión jurídica, no solo psicológica.",
+   "caso": "FICTICIO. Una mesa interinstitucional propone grabar reconocimientos. Define indicadores de cumplimiento, resguarda datos sensibles y prevé revisar efectos inesperados tras un año. Publica también sus resultados en lenguaje claro. Informa además los resultados.",
+   "practica": "Elabora un mapa de la cadena testimonial con un riesgo, una salvaguarda y un indicador por etapa. Entrega además una nota sobre tensiones de derechos sin resolver.",
+   "mito": "Cuidar la calidad de la prueba perjudica a las víctimas.",
+   "correccion": "Procedimientos rigurosos evitan contaminaciones que debilitan causas verdaderas y reducen acusaciones erróneas.",
+   "autoevaluacion": [
+    [
+     "¿Por qué una buena entrevista protege a ambas partes?",
+     "Conserva información más exacta y revisable, disminuyendo errores que afectan a víctimas e imputados."
+    ],
+    [
+     "¿Qué debe evitar un testimonio experto?",
+     "Sustituir la valoración del tribunal sobre la credibilidad o culpabilidad concreta."
+    ],
+    [
+     "¿Cómo se evalúa una reforma?",
+     "Con indicadores de cumplimiento y de resultados, incluidos efectos no deseados."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}

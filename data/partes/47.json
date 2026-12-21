@@ -1,0 +1,1032 @@
+{
+ "parte": 47,
+ "nombre": "Cibersicología",
+ "objetivo": "Analizar cómo los entornos digitales se relacionan con la identidad, las relaciones, el juego, la conducta y el bienestar, con criterios que distingan evidencia sólida de alarma o entusiasmo sin fundamento.",
+ "de_que_trata": [
+  "La ciberpsicología estudia la conducta en entornos mediados por tecnología y la forma en que esos entornos y las personas se influyen mutuamente. Esta parte recorre la comunicación por ordenador, la presentación de la identidad, la desinhibición, las comunidades, las relaciones a distancia y las redes sociales. Rechaza la separación rígida entre vida real y vida en línea: lo que ocurre en pantalla tiene consecuencias y está atravesado por las mismas diferencias sociales.",
+  "Se examinan temas de fuerte presencia pública: uso de redes y bienestar adolescente, comparación social, imagen corporal, videojuegos, trastorno por videojuegos, ciberacoso, violencia basada en imágenes, desinformación, polarización y burbujas informativas. En todos se pregunta por el tipo de diseño, la medición del uso, la dirección causal y la magnitud, porque las correlaciones pequeñas suelen convertirse en titulares rotundos en un sentido o en el contrario.",
+  "El recorrido incluye privacidad, seguridad, protección de menores, salud mental digital, realidad virtual y métodos de investigación con datos de plataformas. Las conductas dañinas se estudian solo para prevenirlas, detectarlas y apoyar a las personas afectadas. Se cierra con criterios de intervención proporcionada en familias, escuelas y organizaciones, que combinen educación, diseño, regulación y acompañamiento, sin recurrir a la vigilancia indiscriminada ni a la culpabilización."
+ ],
+ "por_que_aqui": "Necesita desarrollo, psicología social, psicopatología, método e interacción persona-ordenador. Prepara la psicología e inteligencia artificial, la conducta colectiva, la ética y el estudio de la desinformación y la coerción. Aporta además criterios para leer noticias sobre tecnología con prudencia. También ordena criterios de protección.",
+ "antes_de_empezar": "Repasa identidad, influencia social, correlación y causalidad. Observa tus propios usos digitales sin juzgarlos. Algunos temas tratan acoso y abuso: puedes pausar y, si te afecta una situación actual, buscar apoyo. No es necesario tener cuentas en redes. Se trabaja sin exponer datos.",
+ "debate_central": "La gran controversia es si las redes sociales y los teléfonos han causado un deterioro de la salud mental adolescente. Algunos autores sostienen que hay un daño causal relevante; otros argumentan que las asociaciones son pequeñas, los datos autoinformados y los experimentos ambiguos. Es plausible que existan efectos distintos según persona, actividad y contexto, por lo que los promedios pueden ocultar daños y beneficios concretos.",
+ "errores_frecuentes": [
+  "Llamar adicción a cualquier uso frecuente de tecnología.",
+  "Sumar horas de pantalla sin distinguir actividades, contenidos ni contextos.",
+  "Convertir una correlación en prueba de que las redes causan un problema.",
+  "Suponer que las personas nacidas con internet dominan de forma natural la competencia digital.",
+  "Aconsejar a víctimas de acoso que simplemente se desconecten."
+ ],
+ "glosario": [
+  {
+   "termino": "Comunicación mediada por ordenador",
+   "tecnica": "Intercambio entre personas a través de sistemas digitales, sincrónico o asincrónico.",
+   "simple": "Hablar a través de pantallas."
+  },
+  {
+   "termino": "Desinhibición en línea",
+   "tecnica": "Reducción de la contención en la conducta digital, con expresiones benignas o tóxicas.",
+   "simple": "Atreverse en la red a lo que no se diría en persona."
+  },
+  {
+   "termino": "Identidad digital",
+   "tecnica": "Representación de sí mismo construida mediante perfiles, contenidos, huellas e inferencias.",
+   "simple": "Quién pareces ser en internet."
+  },
+  {
+   "termino": "Affordances digitales",
+   "tecnica": "Posibilidades de acción que ofrece una plataforma, como persistencia, visibilidad, replicabilidad y buscabilidad.",
+   "simple": "Lo que una aplicación permite y facilita."
+  },
+  {
+   "termino": "Colapso de contextos",
+   "tecnica": "Confluencia de audiencias distintas ante un mismo mensaje.",
+   "simple": "Que jefe, familia y amigos lean lo mismo."
+  },
+  {
+   "termino": "Relación parasocial",
+   "tecnica": "Vínculo percibido y unilateral con una figura mediática.",
+   "simple": "Sentir cercanía con alguien que no te conoce."
+  },
+  {
+   "termino": "Trastorno por videojuegos",
+   "tecnica": "Patrón de juego con control deteriorado, prioridad creciente y persistencia pese al daño, según CIE-11.",
+   "simple": "Jugar sin poder frenar y con la vida afectada."
+  },
+  {
+   "termino": "Ciberacoso",
+   "tecnica": "Agresión intencional mediante medios digitales, a menudo repetida o amplificada, con dificultad para defenderse.",
+   "simple": "Hostigar a alguien usando pantallas."
+  },
+  {
+   "termino": "Desinformación",
+   "tecnica": "Información falsa o engañosa difundida deliberadamente; la difusión sin intención se denomina información errónea.",
+   "simple": "Mentiras puestas a circular."
+  },
+  {
+   "termino": "Presencia",
+   "tecnica": "Sensación subjetiva de estar en un entorno mediado o virtual.",
+   "simple": "Sentir que estás dentro del mundo virtual."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Análisis crítico de una afirmación sobre redes y bienestar",
+  "proposito": "Evaluar la evidencia detrás de un titular ficticio y diseñar un estudio que responda mejor la pregunta.",
+  "pasos": [
+   "Redactar el titular ficticio y descomponerlo en población, exposición, resultado y causa supuesta.",
+   "Identificar qué diseños podrían sostener cada parte de la afirmación.",
+   "Comparar medidas autoinformadas de uso con registros objetivos y señalar sus límites.",
+   "Dibujar un diagrama causal con confusores y posible dirección inversa.",
+   "Proponer un diseño longitudinal o experimental con análisis por subgrupos prefijado.",
+   "Preparar consentimiento, asentimiento y protección de datos para menores.",
+   "Reescribir el titular de forma proporcionada a la evidencia."
+  ],
+  "entregable": "Ficha crítica con diagrama causal, diseño propuesto, plan ético y comunicado revisado."
+ },
+ "caso": {
+  "titulo": "El grupo de mensajes del curso",
+  "situacion": "FICTICIO. En un grupo de estudiantes de trece años circula una foto retocada de Danilo acompañada de burlas. Varios reaccionan con risas, otros callan. Danilo deja de ir a educación física y duerme con el teléfono. Sus padres quieren quitárselo y revisar en secreto todos los mensajes; la escuela dice que, como ocurrió fuera del horario, no le corresponde actuar. Un docente se entera por otra alumna y nadie ha pedido todavía que se borre la imagen. El grupo tiene treinta integrantes.",
+  "analisis": "Hay agresión con persistencia y audiencia, y efectos visibles. Conviene escuchar a Danilo, proteger sin castigarlo, conservar evidencias sin redistribuirlas, reportar en la plataforma, coordinar con la escuela según su protocolo y evaluar malestar y riesgo. Se trabaja con testigos y con quienes agredieron. Quitar el teléfono puede aislarlo y disuadir de contar futuros problemas. Debe evitarse confrontarlo en público o exigir una disculpa inmediata. Se acuerdan con él los pasos, se pide retirar la imagen y se revisa en los días siguientes si la conducta cesó.",
+  "contracaso": "Una broma aislada entre amigos que todos comprenden como mutua, sin asimetría ni daño y que cesa cuando alguien lo pide, no debe etiquetarse automáticamente como ciberacoso, aunque merezca conversación. La diferencia se establece escuchando a la persona aludida, no solo a quienes hicieron la broma. Escuchar evita errores en ambos sentidos."
+ },
+ "fuentes": [
+  {
+   "autor": "Suler, J.",
+   "anio": 2004,
+   "titulo": "The online disinhibition effect",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Turkle, S.",
+   "anio": 1995,
+   "titulo": "Life on the Screen: Identity in the Age of the Internet",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Kowalski, R. M., Giumetti, G. W., Schroeder, A. N. y Lattanner, M. R.",
+   "anio": 2014,
+   "titulo": "Bullying in the digital age: A critical review and meta-analysis of cyberbullying research among youth",
+   "tipo": "metaanálisis"
+  },
+  {
+   "autor": "Orben, A. y Przybylski, A. K.",
+   "anio": 2019,
+   "titulo": "The association between adolescent well-being and digital technology use",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Vosoughi, S., Roy, D. y Aral, S.",
+   "anio": 2018,
+   "titulo": "The spread of true and false news online",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "World Health Organization",
+   "anio": 2019,
+   "titulo": "International Classification of Diseases, 11th Revision (ICD-11)",
+   "tipo": "manual"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Qué estudia la conducta en entornos digitales",
+   "pregunta": "¿En qué se diferencia y en qué se parece la vida en línea?",
+   "explicacion": "La ciberpsicología examina cómo las características de medios y plataformas interactúan con procesos psicológicos conocidos. Persistencia, replicabilidad, alcance y buscabilidad, descritas por boyd, cambian las audiencias y consecuencias. No todo fenómeno requiere teorías nuevas: identidad, apoyo, agresión y persuasión reaparecen en otros formatos. El determinismo tecnológico, que atribuye efectos a la herramienta sola, ignora usos, diseño, normas y desigualdad. Conviene describir siempre qué actividad y qué plataforma se están estudiando.",
+   "contexto": "El campo se desarrolló con la expansión de internet en los años noventa y se transformó con los teléfonos inteligentes. Cada cambio técnico ha obligado a revisar preguntas, métodos y conclusiones previas.",
+   "conceptos": [
+    [
+     "Persistencia",
+     "El contenido permanece en el tiempo."
+    ],
+    [
+     "Replicabilidad",
+     "Puede copiarse y sacarse de contexto."
+    ],
+    [
+     "Affordance",
+     "Posibilidad de acción que ofrece el entorno."
+    ],
+    [
+     "Determinismo tecnológico",
+     "Idea de que la tecnología determina sola la conducta."
+    ]
+   ],
+   "evidencia_favor": "La investigación muestra que anonimato, visibilidad o asincronía modifican conductas, y a la vez que las características personales y sociales siguen importando. Comparar contextos permite además separar lo que aporta el medio de la persona.",
+   "limites": "Las plataformas cambian tan deprisa que los hallazgos envejecen. Hablar de internet como una sola cosa impide comparar actividades muy distintas. Además, buena parte de la investigación se concentra en pocas plataformas y países.",
+   "caso": "Un comentario ficticio dicho en el patio se olvidaría; publicado, se copia y reaparece meses después durante una postulación. La persona puede pedir retirarlo y explicar el contexto en que fue escrito.",
+   "practica": "Comparar una misma conversación en persona, por mensaje privado y en publicación abierta usando cuatro propiedades del medio. Terminar indicando cuál propiedad cambia más las consecuencias posibles.",
+   "mito": "Lo que pasa en internet no es la vida real.",
+   "correccion": "Tiene consecuencias emocionales, sociales y legales, y forma parte de la vida cotidiana.",
+   "autoevaluacion": [
+    [
+     "¿Qué son las affordances digitales?",
+     "Lo que el entorno permite o facilita hacer."
+    ],
+    [
+     "¿Qué problema tiene el determinismo?",
+     "Ignora cómo usos y contextos modifican los efectos."
+    ],
+    [
+     "¿Por qué envejecen los hallazgos?",
+     "Las plataformas y prácticas cambian."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Comunicación sin rostro y señales disponibles",
+   "pregunta": "¿Cómo se forman impresiones cuando faltan claves no verbales?",
+   "explicacion": "Las primeras teorías de claves filtradas predecían relaciones frías. El modelo de procesamiento de información social de Walther sostiene que, con tiempo, las personas adaptan el lenguaje y logran cercanía comparable. El modelo hiperpersonal añade que la autopresentación selectiva, la idealización y la edición pueden intensificarla. Emojis, puntuación y tiempos de respuesta aportan señales, ambiguas entre grupos. La riqueza de medios importa según la tarea. Las normas compartidas por cada grupo determinan cómo se interpretan esas señales.",
+   "contexto": "La teoría de la presencia social de Short, Williams y Christie, de 1976, inspiró las primeras predicciones sobre medios pobres en señales. Sus autores compararon el teléfono, el video y la conversación cara a cara.",
+   "conceptos": [
+    [
+     "Claves filtradas",
+     "Ausencia de señales no verbales en el medio."
+    ],
+    [
+     "Modelo hiperpersonal",
+     "Intimidad intensificada por edición e idealización."
+    ],
+    [
+     "Asincronía",
+     "Respuestas separadas en el tiempo."
+    ],
+    [
+     "Riqueza del medio",
+     "Capacidad de transmitir señales y retroalimentación."
+    ]
+   ],
+   "evidencia_favor": "Experimentos longitudinales muestran que las diferencias entre grupos presenciales y textuales tienden a reducirse cuando hay tiempo suficiente para interactuar. La posibilidad de editar antes de enviar facilita además expresar temas difíciles.",
+   "limites": "Los malentendidos de tono son frecuentes y los emisores sobrestiman que se les entenderá. Las comparaciones antiguas usan tecnologías ya superadas. Las diferencias individuales en comodidad con la escritura condicionan además el resultado.",
+   "caso": "Un punto final en un mensaje ficticio se lee como enfado; una llamada breve aclara que era costumbre del remitente. Desde entonces avisa con una frase cuando responde deprisa desde el trabajo.",
+   "practica": "Pedir a tres personas que interpreten el tono de cinco mensajes neutros inventados y reescribir los ambiguos. Indicar además qué señal añadida habría evitado cada interpretación errónea.",
+   "mito": "La comunicación por texto no puede generar intimidad.",
+   "correccion": "Las personas compensan la falta de señales y pueden desarrollar vínculos intensos.",
+   "autoevaluacion": [
+    [
+     "¿Qué propone Walther?",
+     "Que se construyen relaciones adaptando señales con más tiempo."
+    ],
+    [
+     "¿Qué favorece lo hiperpersonal?",
+     "Autopresentación selectiva e idealización."
+    ],
+    [
+     "¿Cómo reducir malentendidos?",
+     "Explicitando intención o cambiando a un medio más rico."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Perfiles, audiencias y presentación de sí",
+   "pregunta": "¿Cómo se construye una identidad ante públicos mezclados?",
+   "explicacion": "La metáfora teatral de Goffman ayuda a entender perfiles como escenificaciones situadas. La identidad digital combina lo que se publica, lo que otros etiquetan y lo que los sistemas infieren. El colapso de contextos reúne audiencias incompatibles y lleva a gestionar visibilidad, autocensura o cuentas separadas. Experimentar con la presentación puede ayudar a explorar, especialmente a jóvenes o minorías, pero también expone a juicio permanente y vigilancia. Lo que se decide no publicar también forma parte de esa gestión.",
+   "contexto": "Turkle analizó en los noventa la experimentación identitaria en mundos textuales, antes de que las redes vincularan perfiles a nombres reales. Su obra recogió experiencias de personas que adoptaban varios personajes en línea.",
+   "conceptos": [
+    [
+     "Autopresentación",
+     "Gestión de la impresión que se ofrece."
+    ],
+    [
+     "Audiencia imaginada",
+     "Público que se supone al publicar."
+    ],
+    [
+     "Colapso de contextos",
+     "Mezcla de audiencias diversas."
+    ],
+    [
+     "Huella digital",
+     "Rastro de datos dejado al usar servicios."
+    ]
+   ],
+   "evidencia_favor": "Los estudios de perfiles sugieren que a menudo reflejan rasgos reales además de selección favorable, y que las personas adaptan lo publicado a la audiencia que imaginan.",
+   "limites": "La distinción entre yo auténtico y falso es simplista. Muchos trabajos se centran en estudiantes de países ricos y en plataformas concretas. Las inferencias automáticas sobre usuarios permanecen además poco visibles para ellos mismos.",
+   "caso": "Una docente ficticia separa su cuenta profesional de la personal tras que un alumno comentara fotos familiares. Ajusta además quién puede etiquetarla y revisa las publicaciones más antiguas. Lo conversa con su familia.",
+   "practica": "Revisar un perfil inventado, listar audiencias posibles y decidir configuración de visibilidad para tres publicaciones, justificando. Indicar además qué riesgo quedaría aun con la configuración más restrictiva.",
+   "mito": "Los perfiles en línea son siempre falsos.",
+   "correccion": "Suelen ser selectivos, no necesariamente inventados; la selección también ocurre fuera de la red.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la audiencia imaginada?",
+     "La que el autor tiene en mente al publicar."
+    ],
+    [
+     "¿Controla uno toda su identidad digital?",
+     "No; otros y los sistemas también aportan."
+    ],
+    [
+     "¿Qué beneficio tiene experimentar?",
+     "Explorar aspectos de sí con menor riesgo en entornos seguros."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Anonimato, desinhibición e incivilidad",
+   "pregunta": "¿Por qué algunas personas se comportan de otro modo detrás de una pantalla?",
+   "explicacion": "Suler describió factores de desinhibición como anonimato disociativo, invisibilidad, asincronía y minimización de la autoridad. Puede facilitar revelar dificultades o insultar. El modelo de identidad social de la desindividuación, de Reicher, Spears y Postmes, predice que el anonimato puede reforzar las normas del grupo relevante, no solo eliminarlas. La agresión también ocurre con nombre real, y el diseño y la moderación modifican lo que se considera aceptable. La moderación y el diseño pueden favorecer una vertiente frente a otra.",
+   "contexto": "Las teorías de masas y desindividuación anteriores a internet se revisaron al observar foros donde el anonimato tenía efectos variados. Aquellos resultados obligaron a matizar la idea de pérdida total de autocontrol.",
+   "conceptos": [
+    [
+     "Desinhibición benigna",
+     "Apertura o ayuda facilitada por el medio."
+    ],
+    [
+     "Desinhibición tóxica",
+     "Hostilidad o daño facilitados."
+    ],
+    [
+     "Trol",
+     "Quien provoca deliberadamente para alterar la conversación."
+    ],
+    [
+     "Norma grupal",
+     "Conducta considerada apropiada en una comunidad."
+    ]
+   ],
+   "evidencia_favor": "Experimentos muestran que el contexto y los comentarios previos incívicos aumentan la probabilidad de responder del mismo modo. Las normas visibles y la intervención temprana reducen además algunos comentarios hostiles.",
+   "limites": "El efecto del anonimato no es uniforme y las políticas de nombre real no eliminan el acoso y pueden dañar a personas vulnerables. Muchos experimentos miden además reacciones inmediatas y no conductas sostenidas en comunidades.",
+   "caso": "Un foro ficticio de salud permite seudónimos y mantiene un trato respetuoso gracias a normas visibles y moderación activa. Las personas nuevas reciben una guía breve sobre cómo discrepar con respeto.",
+   "practica": "Redactar normas de comunidad con ejemplos positivos, consecuencias graduadas y vía de apelación para un foro inventado. Incluir además cómo apelaría alguien que considere injusta una sanción.",
+   "mito": "Quitar el anonimato acabaría con la agresión en línea.",
+   "correccion": "Mucha hostilidad se firma con nombre real; importan normas, diseño y moderación.",
+   "autoevaluacion": [
+    [
+     "¿La desinhibición es siempre negativa?",
+     "No; también facilita pedir ayuda."
+    ],
+    [
+     "¿Qué predice el enfoque de identidad social?",
+     "Que el anonimato puede aumentar la adhesión a normas del grupo."
+    ],
+    [
+     "¿Qué protege el seudónimo?",
+     "La privacidad de personas en situaciones delicadas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Comunidades virtuales y apoyo entre pares",
+   "pregunta": "¿Puede un grupo en línea sostener a sus miembros?",
+   "explicacion": "Las comunidades reúnen intereses, identidades o experiencias y permiten apoyo informativo y emocional a personas aisladas o con condiciones poco comunes. Participan miembros activos y observadores. La teoría de los lazos débiles de Granovetter y la distinción de Putnam entre capital social que une y que tiende puentes ayudan a analizarlas. También pueden difundir desinformación o normalizar conductas de riesgo, por lo que la moderación y los recursos externos importan.",
+   "contexto": "Rheingold popularizó en 1993 la expresión comunidad virtual a partir de su experiencia en redes pioneras. Desde los primeros foros, esos espacios han tratado salud, aficiones e identidades.",
+   "conceptos": [
+    [
+     "Apoyo entre pares",
+     "Ayuda de quienes comparten experiencias."
+    ],
+    [
+     "Lazo débil",
+     "Vínculo poco intenso que aporta información nueva."
+    ],
+    [
+     "Participación periférica",
+     "Leer y aprender sin publicar mucho."
+    ],
+    [
+     "Moderación",
+     "Gestión de normas y contenidos."
+    ]
+   ],
+   "evidencia_favor": "Estudios cualitativos y algunas intervenciones muestran que los participantes valoran información, reconocimiento y compañía, especialmente ante condiciones estigmatizadas. El acceso a cualquier hora resulta además valioso para quienes cuidan a otros.",
+   "limites": "Los ensayos sobre efectos en salud son heterogéneos. Quien se beneficia tiende a permanecer, lo que sesga las encuestas internas. Los consejos erróneos pueden además difundirse con la autoridad de la experiencia vivida.",
+   "caso": "Una cuidadora ficticia encuentra en un grupo moderado trucos prácticos y consuelo, y verifica con su equipo médico los consejos sobre tratamientos. Cuando alguien expresa desesperanza, las moderadoras ofrecen contactos de ayuda profesional.",
+   "practica": "Analizar un grupo ficticio según tipo de apoyo, normas, riesgos, moderación y vías de derivación. Terminar proponiendo una mejora concreta y cómo se comprobaría su efecto.",
+   "mito": "Las amistades en línea no son verdaderas.",
+   "correccion": "Pueden aportar apoyo y reciprocidad reales, con sus propias limitaciones.",
+   "autoevaluacion": [
+    [
+     "¿Qué aportan los lazos débiles?",
+     "Acceso a información y recursos diversos."
+    ],
+    [
+     "¿Leer sin publicar tiene valor?",
+     "Sí; permite aprender y sentirse acompañado."
+    ],
+    [
+     "¿Qué riesgo exige moderación?",
+     "Difusión de daño o consejos peligrosos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Vínculos, citas y relaciones a distancia",
+   "pregunta": "¿Cómo intervienen las aplicaciones en la vida afectiva?",
+   "explicacion": "Las aplicaciones amplían el acceso a posibles parejas y cambian cómo se presenta, filtra y conversa. La abundancia percibida puede favorecer comparación constante, aunque la evidencia de sobrecarga es limitada. Finkel y colaboradores cuestionaron que los algoritmos puedan predecir compatibilidad duradera solo con datos previos al encuentro. Aparecen prácticas como el abandono sin explicación y riesgos de engaño, que se abordan con verificación, límites y apoyo. La edad y la orientación sexual modifican además para qué se usan.",
+   "contexto": "De los anuncios personales y las agencias matrimoniales se pasó a plataformas masivas que hoy median muchas primeras citas en varios países. La investigación se centra hoy en bienestar, seguridad y desigualdades de acceso.",
+   "conceptos": [
+    [
+     "Ghosting",
+     "Cortar el contacto sin explicar."
+    ],
+    [
+     "Mantenimiento relacional",
+     "Conductas que sostienen el vínculo."
+    ],
+    [
+     "Phubbing",
+     "Ignorar a quien está presente por mirar el teléfono."
+    ],
+    [
+     "Vigilancia de pareja",
+     "Control invasivo de actividad y ubicación."
+    ]
+   ],
+   "evidencia_favor": "Grandes encuestas muestran que conocerse en línea se volvió una vía habitual, y los mensajes frecuentes pueden sostener relaciones a distancia. Para minorías y personas en zonas rurales amplían además mucho las oportunidades.",
+   "limites": "Las comparaciones de satisfacción según dónde se conocieron son observacionales. Las empresas rara vez abren sus algoritmos a evaluación independiente. Los rechazos repetidos se han asociado con malestar, sin clara dirección causal.",
+   "caso": "Un joven ficticio exige a su pareja compartir ubicación como prueba de amor. Conversan sobre confianza, consentimiento y derecho a decir no. Acuerdan revisar juntos qué situaciones les generan inseguridad y cómo hablarlas.",
+   "practica": "Crear una lista de seguridad y respeto para una primera cita concertada en línea, con verificación, lugar público y aviso a alguien. Indicar además cómo actuar si algo resulta incómodo durante el encuentro.",
+   "mito": "Un algoritmo puede encontrar a la pareja ideal.",
+   "correccion": "No hay demostración independiente de que prediga la calidad futura de una relación concreta.",
+   "autoevaluacion": [
+    [
+     "¿Qué cuestionaron Finkel y colaboradores?",
+     "La promesa de compatibilidad predicha algorítmicamente."
+    ],
+    [
+     "¿El control digital es cuidado?",
+     "No cuando invade, coacciona o anula la autonomía."
+    ],
+    [
+     "¿Qué es el phubbing?",
+     "Desatender al presente por el teléfono."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Figuras de internet y vínculos parasociales",
+   "pregunta": "¿Qué función cumple sentirse cercano a un creador?",
+   "explicacion": "Horton y Wohl describieron en 1956 la interacción parasocial con figuras televisivas. Las transmisiones en directo y las redes añaden respuestas ocasionales que hacen parecer recíproco el vínculo. Puede ofrecer compañía, modelos e identidad, y también influir en compras u opiniones. No es patológico en sí mismo. Conviene distinguir transparencia publicitaria, gasto, dedicación y sustitución de otras relaciones, atendiendo a edad y circunstancias. La edad de la audiencia condiciona cuánto se reconoce la intención comercial.",
+   "contexto": "La economía de creadores convirtió la cercanía percibida en un recurso comercial central. La investigación actual traslada el concepto clásico a videos, directos y audio.",
+   "conceptos": [
+    [
+     "Relación parasocial",
+     "Vínculo unilateral con una figura mediática."
+    ],
+    [
+     "Autenticidad percibida",
+     "Impresión de que alguien se muestra sin artificio."
+    ],
+    [
+     "Influente",
+     "Persona con capacidad de orientar a una audiencia."
+    ],
+    [
+     "Comunidad de seguidores",
+     "Grupo unido por el interés en una figura."
+    ]
+   ],
+   "evidencia_favor": "La intensidad parasocial se asocia con mayor influencia de recomendaciones y con sentimientos de compañía en diversos estudios. Los creadores pueden además difundir información de salud útil a públicos amplios.",
+   "limites": "Predominan encuestas transversales y medidas variadas. No se sabe bien cuándo compensa la soledad y cuándo la mantiene. La frontera entre vínculo parasocial y relación real se vuelve además difusa.",
+   "caso": "Una adolescente ficticia se angustia cuando su creadora favorita anuncia una pausa. Su familia escucha y conversa sin burlarse. Conversan sobre por qué esa persona le importa y qué otras compañías tiene.",
+   "practica": "Analizar un video inventado identificando recursos que simulan cercanía, contenido comercial y avisos que deberían ser visibles. Proponer además cómo explicarlo a alguien de menor edad sin avergonzarlo.",
+   "mito": "Sentir cariño por alguien que no te conoce es un trastorno.",
+   "correccion": "Es un fenómeno común; la preocupación depende del deterioro, la explotación o el malestar.",
+   "autoevaluacion": [
+    [
+     "¿Quién acuñó la noción?",
+     "Horton y Wohl."
+    ],
+    [
+     "¿Qué la intensifica en redes?",
+     "La frecuencia y la apariencia de respuesta personal."
+    ],
+    [
+     "¿Cuándo preocuparse?",
+     "Si hay gasto descontrolado, aislamiento o manipulación."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Redes sociales, comparación y cuerpo",
+   "pregunta": "¿Cómo afecta ver vidas y cuerpos seleccionados?",
+   "explicacion": "La comparación social de Festinger se amplifica ante imágenes curadas, filtradas y cuantificadas con reacciones. Se asocia con insatisfacción corporal, sobre todo al comparar apariencia e interiorizar ideales. La distinción entre uso activo y pasivo resultó demasiado general en revisiones recientes. La alfabetización mediática y el control de la exposición pueden ayudar. Los efectos dependen de contenido, motivos, vulnerabilidad y afectan también a chicos y hombres. Ver cuerpos diversos y realistas puede además tener efectos menos negativos.",
+   "contexto": "La preocupación por ideales corporales en revistas y televisión se trasladó a redes donde los pares también editan su imagen. Los filtros automáticos añadieron después una comparación con la propia imagen retocada.",
+   "conceptos": [
+    [
+     "Comparación ascendente",
+     "Compararse con quien parece estar mejor."
+    ],
+    [
+     "Interiorización",
+     "Adoptar un ideal como estándar propio."
+    ],
+    [
+     "Uso pasivo",
+     "Consumir sin interactuar."
+    ],
+    [
+     "Retroalimentación cuantificada",
+     "Reacciones contadas y visibles."
+    ]
+   ],
+   "evidencia_favor": "Experimentos breves muestran que ver imágenes idealizadas puede empeorar momentáneamente la satisfacción corporal en comparación con imágenes neutrales. Las intervenciones de alfabetización han mostrado mejoras modestas en algunos ensayos escolares.",
+   "limites": "Los efectos experimentales son inmediatos y no prueban cambios duraderos. Las encuestas no aclaran si el malestar lleva a buscar ese contenido. Los algoritmos pueden además intensificar la exposición de quien ya es vulnerable.",
+   "caso": "Un estudiante ficticio sigue cuentas de entrenamiento extremo y se siente insuficiente; revisa qué sigue y consulta al notar restricciones. Deja de seguir esas cuentas y observa cómo cambia su estado durante semanas.",
+   "practica": "Analizar cinco publicaciones inventadas, señalar selección, edición e intención comercial y proponer preguntas que frenen la comparación. Indicar además qué pregunta ayudaría ante la publicación más idealizada.",
+   "mito": "El uso pasivo siempre daña y el activo siempre beneficia.",
+   "correccion": "El efecto depende de qué se ve, con quién se interactúa y en qué estado.",
+   "autoevaluacion": [
+    [
+     "¿Qué es comparación ascendente?",
+     "Medirse con alguien percibido como superior."
+    ],
+    [
+     "¿Qué limita los experimentos breves?",
+     "No muestran consecuencias a largo plazo."
+    ],
+    [
+     "¿Qué puede ayudar?",
+     "Seleccionar contenidos, pensamiento crítico y apoyo si hay malestar."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Tecnología y bienestar adolescente",
+   "pregunta": "¿Qué muestra realmente la evidencia sobre pantallas y salud mental?",
+   "explicacion": "Orben y Przybylski mostraron que la asociación media entre uso tecnológico y bienestar en grandes encuestas era muy pequeña y sensible a decisiones analíticas. Twenge, Haidt y otros interpretan tendencias y experimentos como indicios de daño importante. Las medidas autoinformadas de tiempo coinciden mal con registros. Se deben considerar causalidad inversa, factores comunes, diferencias individuales, sueño desplazado, contenidos y acoso, evitando promedios que borren experiencias. Las experiencias positivas, como apoyo y amistad, deben medirse igual de cuidadosamente.",
+   "contexto": "El aumento de malestar adolescente en varios países desde la década de 2010 intensificó el debate científico y político. Gobiernos y escuelas han respondido con restricciones cuya evaluación todavía está en curso.",
+   "conceptos": [
+    [
+     "Curva de especificación",
+     "Análisis de muchas decisiones razonables sobre los mismos datos."
+    ],
+    [
+     "Desplazamiento",
+     "El uso resta tiempo a sueño u otras actividades."
+    ],
+    [
+     "Susceptibilidad diferencial",
+     "No todos reaccionan igual."
+    ],
+    [
+     "Causalidad inversa",
+     "El malestar puede cambiar el uso."
+    ]
+   ],
+   "evidencia_favor": "Existen asociaciones entre uso problemático, sueño deficiente, ciberacoso y peor salud mental, y algunos ensayos de reducción muestran mejoras pequeñas. Algunos estudios longitudinales hallan además relaciones pequeñas en ciertos periodos de edad.",
+   "limites": "Los ensayos son breves, sin enmascaramiento y heterogéneos; los metaanálisis discrepan. No puede afirmarse con certeza una causa única de las tendencias poblacionales. Además, los datos de plataformas necesarios para aclararlo apenas están disponibles.",
+   "caso": "Una familia ficticia prohíbe todo de golpe; al conversar descubren que el problema es el chat nocturno y acuerdan cargar el teléfono fuera. Revisan el acuerdo al mes y preguntan cómo ha cambiado el descanso.",
+   "practica": "Comparar en una tabla dos posturas del debate, qué datos usa cada una y qué resultado futuro les haría cambiar. Terminar señalando qué incertidumbre comparten ambas posturas sin haberla resuelto.",
+   "mito": "Está demostrado que las pantallas han destruido la salud mental de una generación.",
+   "correccion": "La magnitud y causalidad siguen discutidas, aunque ciertos riesgos concretos merecen acción.",
+   "autoevaluacion": [
+    [
+     "¿Qué hallaron Orben y Przybylski?",
+     "Asociaciones promedio muy pequeñas y dependientes del análisis."
+    ],
+    [
+     "¿Por qué no basta el promedio?",
+     "Puede ocultar grupos perjudicados o beneficiados."
+    ],
+    [
+     "¿Qué problema tiene el tiempo autoinformado?",
+     "Se ajusta mal al uso registrado."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Sueño, atención e interrupciones digitales",
+   "pregunta": "¿Qué costes tiene estar siempre disponible?",
+   "explicacion": "El uso nocturno puede retrasar el horario de dormir, activar emocionalmente e interrumpir el descanso; el efecto de la luz de pantallas suele ser menor que lo que se divulga. La multitarea con medios implica alternar y produce costes de cambio. El hallazgo de que multitareadores intensivos filtran peor, de Ophir y colaboradores, se ha replicado de forma irregular. El efecto de la mera presencia del teléfono tampoco es consistente.",
+   "contexto": "El teléfono inteligente llevó el correo, el ocio y la mensajería al dormitorio y al aula de manera permanente. Hoy algunos países discuten un derecho a la desconexión fuera del horario.",
+   "conceptos": [
+    [
+     "Coste de cambio",
+     "Pérdida al alternar entre tareas."
+    ],
+    [
+     "Procrastinación del sueño",
+     "Retrasar acostarse sin obligación externa."
+    ],
+    [
+     "Miedo a perderse algo",
+     "Inquietud por quedar fuera de experiencias."
+    ],
+    [
+     "Disponibilidad permanente",
+     "Expectativa de responder siempre."
+    ]
+   ],
+   "evidencia_favor": "Alternar entre tareas reduce rendimiento en muchos experimentos, y el uso de dispositivos en la cama se asocia con dormir menos. Silenciar avisos en bloques concretos puede además facilitar tareas que exigen concentración.",
+   "limites": "Las asociaciones con atención pueden reflejar diferencias previas. Los estudios sobre presencia del teléfono y multitarea crónica muestran replicaciones débiles. La abstinencia breve produce además resultados mixtos sobre atención y malestar.",
+   "caso": "Una universitaria ficticia agrupa notificaciones mientras estudia y deja el teléfono cargando en la cocina; registra si cambia su descanso. Tras dos semanas compara sus notas sin asumir que el cambio lo explica todo.",
+   "practica": "Llevar un registro de una semana de interrupciones y sueño, probar un solo cambio y describir resultados sin atribuir causa con certeza. Indicar además qué otros factores pudieron modificar el sueño esa semana.",
+   "mito": "El teléfono ha reducido la atención humana a la de un pez.",
+   "correccion": "Esa comparación carece de base científica; la atención depende de tarea y contexto.",
+   "autoevaluacion": [
+    [
+     "¿Qué es el coste de cambio?",
+     "El tiempo y errores añadidos al alternar."
+    ],
+    [
+     "¿Es la luz el único factor del sueño?",
+     "No; importan horario, activación e interrupciones."
+    ],
+    [
+     "¿Qué prueba un diario personal?",
+     "Describe patrones, no causalidad general."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Motivos y efectos de los videojuegos",
+   "pregunta": "¿Qué buscan y obtienen quienes juegan?",
+   "explicacion": "La teoría de la autodeterminación, aplicada por Ryan, Rigby y Przybylski, destaca competencia, autonomía y vínculo. Los juegos ofrecen retos, narrativa, cooperación y experimentación. El entrenamiento puede mejorar habilidades cercanas, con transferencia amplia discutida. Sobre violencia, algunos metaanálisis hallan efectos pequeños en agresividad medida en laboratorio y otros, corregidos por sesgo, casi nulos; no hay base para atribuir delitos violentos a jugarlos. La edad, el género y el tipo de juego modifican estas experiencias.",
+   "contexto": "Los juegos han generado pánicos morales periódicos desde los salones recreativos hasta los mundos en línea actuales. La investigación reciente intenta superar la pregunta por daño o beneficio absoluto.",
+   "conceptos": [
+    [
+     "Autonomía",
+     "Sensación de elegir lo que se hace."
+    ],
+    [
+     "Competencia",
+     "Sensación de dominar retos."
+    ],
+    [
+     "Transferencia",
+     "Aplicar una habilidad a otra situación."
+    ],
+    [
+     "Flujo",
+     "Absorción en una actividad ajustada a la capacidad."
+    ]
+   ],
+   "evidencia_favor": "La satisfacción de competencia, autonomía y vínculo predice el disfrute, y algunos juegos de acción mejoran ciertas medidas perceptivas en estudios de entrenamiento. Jugar con otros puede además sostener amistades y coordinación entre participantes.",
+   "limites": "Los beneficios cognitivos generales son pequeños o dudosos al controlar expectativas. Las medidas de agresión de laboratorio tienen validez limitada. Los motivos se miden además con autoinformes de jugadores que ya disfrutan.",
+   "caso": "Un jubilado ficticio juega cooperativamente con sus nietos; el juego abre conversación y requiere que aprenda de ellos. Deciden juntos cuánto dura cada sesión y evitan las compras dentro del juego.",
+   "practica": "Analizar un juego inventado según competencia, autonomía y vínculo, y señalar qué mecánica podría presionar a gastar. Proponer además una pregunta que un familiar podría hacer al jugador.",
+   "mito": "Los videojuegos violentos causan crímenes.",
+   "correccion": "La evidencia no sostiene esa conclusión; la violencia grave tiene múltiples determinantes.",
+   "autoevaluacion": [
+    [
+     "¿Qué necesidades destaca la autodeterminación?",
+     "Competencia, autonomía y vínculo."
+    ],
+    [
+     "¿Qué es transferencia lejana?",
+     "Mejorar capacidades muy distintas de las entrenadas."
+    ],
+    [
+     "¿Qué matiza el sesgo de publicación?",
+     "Puede inflar los efectos observados."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Uso problemático y trastorno por videojuegos",
+   "pregunta": "¿Cuándo jugar mucho se convierte en un problema clínico?",
+   "explicacion": "La CIE-11 incluye el trastorno por videojuegos cuando hay control deteriorado, prioridad sobre otras actividades y continuación pese a consecuencias, con deterioro significativo y habitualmente durante un periodo prolongado. El DSM-5 lo sitúa como condición que requiere más estudio. La afición intensa no basta. Deben explorarse depresión, ansiedad, TDAH, acoso y conflictos. La adicción a internet o al teléfono como categoría general no tiene reconocimiento equivalente. La evaluación considera además fortalezas, contexto familiar y motivos para jugar.",
+   "contexto": "Young propuso en los noventa la adicción a internet; el debate condujo a criterios más específicos centrados en el juego. La Organización Mundial de la Salud incorporó la categoría pese a opiniones discrepantes.",
+   "conceptos": [
+    [
+     "Control deteriorado",
+     "Dificultad para decidir cuánto y cuándo jugar."
+    ],
+    [
+     "Deterioro",
+     "Daño en áreas importantes de la vida."
+    ],
+    [
+     "Comorbilidad",
+     "Presencia simultánea de otros problemas."
+    ],
+    [
+     "Sobrepatologización",
+     "Tratar como trastorno una conducta habitual."
+    ]
+   ],
+   "evidencia_favor": "Un subgrupo pequeño presenta patrones persistentes con deterioro, y las intervenciones cognitivo-conductuales y familiares muestran resultados prometedores. Algunas personas mejoran además sin tratamiento formal cuando cambian sus circunstancias.",
+   "limites": "Las prevalencias varían enormemente según instrumentos. Se discute la validez de trasladar criterios de sustancias y la estabilidad del diagnóstico. Los ensayos de tratamiento suelen además ser pequeños y con seguimiento corto.",
+   "caso": "Un joven ficticio juega muchas horas en vacaciones pero retoma estudios y amistades; no hay motivo para diagnosticar un trastorno. La familia observa el sueño y los estudios antes de preocuparse por las horas.",
+   "practica": "Contrastar dos viñetas, una de afición intensa y otra de deterioro, indicando qué información falta antes de concluir. Indicar además quién debería evaluar y qué apoyos podrían ofrecerse mientras tanto.",
+   "mito": "Jugar más de cierta cantidad de horas es adicción.",
+   "correccion": "Las horas solas no definen el trastorno; importan control, daño y persistencia.",
+   "autoevaluacion": [
+    [
+     "¿Qué tres rasgos destaca la CIE-11?",
+     "Control deteriorado, prioridad creciente y persistencia pese al daño."
+    ],
+    [
+     "¿Por qué explorar otros problemas?",
+     "El juego puede ser refugio o coexistir con ellos."
+    ],
+    [
+     "¿Puede autodiagnosticarse?",
+     "No; requiere evaluación profesional."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Ciberacoso: comprender, detectar y responder",
+   "pregunta": "¿Qué distingue el hostigamiento digital y cómo proteger?",
+   "explicacion": "El ciberacoso puede alcanzar a la víctima a cualquier hora, difundirse ampliamente y persistir, con agresores a veces anónimos. Se solapa mucho con el acoso presencial. El metaanálisis de Kowalski y colaboradores lo relaciona con ansiedad, depresión e ideación. La respuesta incluye escuchar, asegurar, preservar evidencia sin redistribuir, reportar, coordinar escuela y familia, apoyar a testigos y atender a quien agrede. Las leyes varían. La edad y la relación entre implicados condicionan la respuesta adecuada.",
+   "contexto": "La investigación escolar sobre acoso iniciada por Olweus se amplió a los medios digitales a comienzos del siglo XXI. Hoy se estudian también contextos laborales, deportivos y comunidades de juego.",
+   "conceptos": [
+    [
+     "Víctima-agresor",
+     "Persona que sufre y también ejerce acoso."
+    ],
+    [
+     "Testigo activo",
+     "Quien apoya o busca ayuda."
+    ],
+    [
+     "Persistencia",
+     "El daño reaparece al permanecer el contenido."
+    ],
+    [
+     "Protocolo",
+     "Pasos acordados de actuación."
+    ]
+   ],
+   "evidencia_favor": "Programas escolares integrales muestran reducciones modestas de la agresión y victimización, también digitales, según revisiones de ensayos. El apoyo de pares, familia y docentes se asocia con menor daño.",
+   "limites": "Las definiciones y medidas difieren, lo que altera prevalencias. Gran parte de la relación con salud mental es correlacional y bidireccional. Muchos programas se han evaluado además en pocos países y por periodos breves.",
+   "caso": "Una compañera ficticia no reenvía la imagen, escribe en privado a la afectada y la acompaña a hablar con la orientadora. La orientadora activa el protocolo y acuerda con la afectada los siguientes pasos.",
+   "practica": "Diseñar un flujo de respuesta escolar con responsables, plazos, protección, registro y seguimiento, sin copiar contenido dañino. Incluir además cómo se preguntará a la víctima qué necesita en cada fase.",
+   "mito": "Basta con que la víctima apague el teléfono.",
+   "correccion": "El contenido puede seguir circulando y la desconexión la priva de apoyos.",
+   "autoevaluacion": [
+    [
+     "¿Cómo preservar evidencia?",
+     "Guardando registros necesarios sin difundirlos."
+    ],
+    [
+     "¿Qué papel tienen testigos?",
+     "Pueden frenar, apoyar y avisar."
+    ],
+    [
+     "¿Sirve solo castigar?",
+     "No; hacen falta protección, reparación y cambio de clima."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Violencia sexual digital y engaño a menores",
+   "pregunta": "¿Cómo prevenir y apoyar sin culpar a las víctimas?",
+   "explicacion": "La difusión de imágenes íntimas sin consentimiento, la coacción sexual con ellas y el acercamiento engañoso a menores son formas de violencia. La prevención incluye consentimiento, privacidad, límites, adultos de confianza y vías de denuncia. Ante un caso no se reenvía material, se busca seguridad, se reporta a plataforma y autoridad competente, y se ofrece apoyo. La responsabilidad es de quien agrede, y las imágenes falsas generadas también dañan. Las respuestas institucionales deben evitar que la víctima repita su relato innecesariamente.",
+   "contexto": "La accesibilidad de cámaras, redes y herramientas de síntesis ha impulsado nuevas normas penales y protocolos en muchos países. Existen además servicios especializados en retirar contenidos en colaboración con plataformas.",
+   "conceptos": [
+    [
+     "Consentimiento",
+     "Acuerdo libre, específico y revocable."
+    ],
+    [
+     "Sextorsión",
+     "Coacción mediante amenaza de difundir material sexual."
+    ],
+    [
+     "Grooming",
+     "Proceso de ganar confianza de un menor para abusar."
+    ],
+    [
+     "Imagen sintética",
+     "Contenido fabricado que aparenta ser real."
+    ]
+   ],
+   "evidencia_favor": "Los estudios con víctimas muestran consecuencias serias de salud y relaciones, y la educación que incluye habilidades y vías de ayuda mejora conocimientos. Contar con un adulto de confianza se asocia además con buscar ayuda antes.",
+   "limites": "La infradenuncia dificulta estimar magnitudes y hay pocos ensayos que demuestren reducción de victimización. El miedo y los sermones disuaden de contar. Las herramientas de detección automática tienen además errores y plantean dudas de privacidad.",
+   "caso": "Un adolescente ficticio recibe una amenaza, avisa a una tía que no lo reprocha, no paga ni reenvía y contactan al canal de denuncia. Guardan los mensajes necesarios, bloquean la cuenta y buscan apoyo emocional después.",
+   "practica": "Preparar una hoja de ayuda para familias con frases de acogida, acciones inmediatas y contactos locales por completar. Revisar además que ninguna frase sugiera culpa ni prometa resultados imposibles.",
+   "mito": "Quien envió una foto es responsable de su difusión.",
+   "correccion": "Compartir o amenazar sin consentimiento es responsabilidad de quien lo hace.",
+   "autoevaluacion": [
+    [
+     "¿Qué no debe hacerse con el material?",
+     "Reenviarlo, ni siquiera para avisar."
+    ],
+    [
+     "¿Qué respuesta adulta favorece contar?",
+     "Calma, apoyo y ausencia de culpa."
+    ],
+    [
+     "¿Las imágenes falsas dañan?",
+     "Sí; pueden humillar y afectar gravemente."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Desinformación y verdad percibida",
+   "pregunta": "¿Por qué se cree y comparte información falsa?",
+   "explicacion": "La repetición aumenta la verdad ilusoria; intervienen atención distraída, identidad, emoción, confianza en la fuente y conocimiento previo. Vosoughi y colaboradores hallaron que noticias falsas verificadas se difundían más en Twitter que las verdaderas en su muestra. La exposición se concentra en minorías muy activas. Ayudan correcciones claras con explicación alternativa, prevención por inoculación y preguntar por la exactitud antes de compartir, con efectos limitados. El diseño que facilita reenviar influye además en la velocidad de difusión.",
+   "contexto": "El rumor y la propaganda son antiguos; las plataformas modifican velocidad, escala y señales de popularidad. Las investigaciones actuales examinan también contenidos generados de manera automática.",
+   "conceptos": [
+    [
+     "Verdad ilusoria",
+     "La repetición hace parecer cierto."
+    ],
+    [
+     "Información errónea",
+     "Falsedad difundida sin intención de engañar."
+    ],
+    [
+     "Inoculación",
+     "Anticipar técnicas de engaño para resistirlas."
+    ],
+    [
+     "Influencia continuada",
+     "Persistencia de una creencia corregida."
+    ]
+   ],
+   "evidencia_favor": "La verdad ilusoria se replica de forma consistente y las correcciones reducen en promedio la creencia falsa, sin el efecto contraproducente generalizado que se temía.",
+   "limites": "Las mejoras decaen y creer menos no siempre cambia actitudes ni conducta. El llamado efecto rebote resultó raro, no imposible. Buena parte de los experimentos usa además titulares aislados y contextos artificiales.",
+   "caso": "Antes de reenviar un aviso alarmante, una vecina ficticia busca la fuente original y descubre que la foto es de otro año. Explica en el grupo lo que encontró sin ridiculizar a quien lo envió.",
+   "practica": "Escribir una corrección con hecho claro, advertencia, explicación del error y fuente, sin amplificar innecesariamente el bulo. Indicar además qué emoción buscaba despertar el bulo original elegido.",
+   "mito": "Corregir un bulo siempre refuerza la creencia.",
+   "correccion": "Las correcciones bien hechas suelen ayudar; el rebote no es la norma.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la verdad ilusoria?",
+     "Creer más algo por haberlo oído repetido."
+    ],
+    [
+     "¿Qué incluye una buena corrección?",
+     "El dato correcto y una explicación de por qué lo otro es falso."
+    ],
+    [
+     "¿Solo la ignorancia explica compartir?",
+     "No; influyen atención, identidad y motivos sociales."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Algoritmos, burbujas y polarización",
+   "pregunta": "¿Encierran las plataformas a cada persona en su propia visión?",
+   "explicacion": "Los sistemas de recomendación ordenan contenidos según señales de interacción. Pariser popularizó el filtro burbuja y Sunstein las cámaras de eco. Las trazas de navegación sugieren que muchas personas consumen fuentes más diversas de lo supuesto, aunque existen nichos muy segregados. Experimentos en plataformas hallaron que cambiar el orden altera lo visto sin modificar claramente la polarización en plazos cortos. Importa distinguir desacuerdo ideológico y hostilidad afectiva. Los incentivos económicos de la atención influyen además en qué se recomienda.",
+   "contexto": "Las elecciones y referendos desde 2016 llevaron la polarización digital al centro del debate público y científico. Varias colaboraciones entre académicos y empresas han intentado medir estos efectos.",
+   "conceptos": [
+    [
+     "Cámara de eco",
+     "Entorno donde predominan opiniones afines."
+    ],
+    [
+     "Filtro burbuja",
+     "Restricción por personalización algorítmica."
+    ],
+    [
+     "Polarización afectiva",
+     "Rechazo emocional hacia el grupo contrario."
+    ],
+    [
+     "Homofilia",
+     "Tendencia a vincularse con semejantes."
+    ]
+   ],
+   "evidencia_favor": "El contenido hostil hacia grupos rivales suele recibir más interacción, y la homofilia en redes está bien documentada. La mayoría de usuarios ve además poco contenido político en sus redes.",
+   "limites": "Los efectos causales sobre actitudes son inciertos y variables por país. El acceso de investigadores a datos de plataformas es restringido. Los resultados de un país bipartidista pueden además no trasladarse a otros.",
+   "caso": "Un usuario ficticio cree que todos piensan como él; al revisar fuentes fuera de su red encuentra posiciones más matizadas. Comprueba además que sus contactos más visibles no representan a toda la población.",
+   "practica": "Mapear las fuentes de una dieta informativa inventada, medir diversidad con criterios explícitos y proponer un cambio verificable. Indicar además qué dato mostraría que la diversidad realmente ha aumentado.",
+   "mito": "El algoritmo decide por completo lo que pensamos.",
+   "correccion": "Influye en la exposición, pero las elecciones propias y el entorno social también pesan.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia cámara de eco y burbuja?",
+     "La primera incluye selección social; la segunda subraya el filtrado automático."
+    ],
+    [
+     "¿Qué es polarización afectiva?",
+     "Hostilidad hacia quienes se identifican con otro grupo."
+    ],
+    [
+     "¿Qué limita la investigación?",
+     "El acceso a datos y la brevedad de los experimentos."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Privacidad, seguridad y conducta protectora",
+   "pregunta": "¿Por qué cuesta proteger los propios datos?",
+   "explicacion": "La privacidad es gestión de límites entre personas, instituciones y plataformas; la teoría de Petronio analiza cómo se comparten y protegen informaciones. Las decisiones de seguridad compiten con la tarea principal, y la fatiga lleva a reutilizar contraseñas o ignorar avisos. El engaño por mensajes explota autoridad y urgencia. Gestores de contraseñas, verificación en dos pasos, actualizaciones y diseño usable ayudan más que culpar al usuario. El contexto y las normas sociales condicionan qué flujo se considera aceptable.",
+   "contexto": "La seguridad usable surgió al reconocer, con trabajos como el de Whitten y Tygar en 1999, que el cifrado difícil no se usaba. Desde entonces se evalúan las herramientas de protección con usuarios reales.",
+   "conceptos": [
+    [
+     "Gestión de límites",
+     "Regular quién accede a la información."
+    ],
+    [
+     "Suplantación",
+     "Engaño que aparenta una fuente legítima."
+    ],
+    [
+     "Fatiga de seguridad",
+     "Desgaste ante demasiadas exigencias."
+    ],
+    [
+     "Verificación en dos pasos",
+     "Segunda prueba de identidad."
+    ]
+   ],
+   "evidencia_favor": "Las medidas técnicas y las opciones protectoras por defecto reducen incidentes, y la práctica repetida mejora algo la detección de engaños. Activar actualizaciones automáticas elimina además vulnerabilidades sin exigir decisiones constantes.",
+   "limites": "La formación contra engaños decae y su efecto en incidentes reales es discutido. Protegerse individualmente no evita filtraciones de terceros. Las personas con menos recursos digitales afrontan además mayores barreras para protegerse.",
+   "caso": "Un empleado ficticio comunica de inmediato que pulsó un enlace dudoso porque la organización no castiga por avisar. El equipo técnico cambia la clave y revisa accesos antes de que haya daño.",
+   "practica": "Crear un plan personal de protección con cuatro medidas factibles y un protocolo de qué hacer ante un incidente. Incluir además a quién avisar y en qué orden tras el incidente.",
+   "mito": "Quien no tiene nada que ocultar no necesita privacidad.",
+   "correccion": "La privacidad protege autonomía y seguridad, no solo secretos.",
+   "autoevaluacion": [
+    [
+     "¿Por qué se ignoran avisos?",
+     "Interrumpen y se repiten hasta habituar."
+    ],
+    [
+     "¿Qué cultura favorece reportar?",
+     "Una sin represalias por errores."
+    ],
+    [
+     "¿Qué aporta la segunda verificación?",
+     "Protege aunque se conozca la contraseña."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Evaluar un titular sobre redes: laboratorio causal",
+   "pregunta": "¿Cómo comprobar lo que afirma una noticia sobre efectos digitales?",
+   "explicacion": "El laboratorio descompone una afirmación en población, exposición, comparación, resultado, plazo y mecanismo. Se examina si la fuente es transversal, longitudinal o experimental, cómo midió el uso, qué confusores quedan y la magnitud. Los datos registrados o donados mejoran la medida pero plantean sesgos y privacidad. Un diagrama causal hace explícitos supuestos. El comunicado final debe expresar incertidumbre sin esconder riesgos plausibles que requieran precaución. La ficha termina indicando qué evidencia cambiaría la conclusión alcanzada.",
+   "contexto": "Las críticas metodológicas recientes promueven prerregistro, datos objetivos y análisis de robustez en la investigación sobre tecnología. Algunas revistas permiten ahora revisar el diseño antes de conocer los resultados.",
+   "conceptos": [
+    [
+     "Confusor",
+     "Factor que influye en exposición y resultado."
+    ],
+    [
+     "Diseño longitudinal",
+     "Medición repetida en el tiempo."
+    ],
+    [
+     "Donación de datos",
+     "Participantes entregan voluntariamente sus registros."
+    ],
+    [
+     "Prerregistro",
+     "Plan publicado antes de analizar."
+    ]
+   ],
+   "evidencia_favor": "Separar variación entre personas y dentro de la misma persona ayuda a evitar inferencias erróneas sobre qué ocurre cuando alguien cambia su uso. Registrar el plan de antemano reduce además la búsqueda selectiva de asociaciones.",
+   "limites": "Ningún diseño observacional elimina toda confusión, y los experimentos de abstinencia no reproducen un mundo donde los demás siguen conectados. Los cambios continuos de las plataformas dificultan además repetir el mismo estudio.",
+   "caso": "El titular ficticio «el chat causa soledad» proviene de una sola encuesta; la ficha muestra que las personas solas podrían chatear más. También podría influir un traslado reciente que la encuesta no llegó a preguntar.",
+   "practica": "Completar la ficha crítica con diagrama, diseño alternativo, protección de participantes y titular corregido. Incluir además qué subgrupos se analizarían y por qué se eligieron.",
+   "mito": "Una muestra enorme garantiza una conclusión causal.",
+   "correccion": "El tamaño mejora precisión, no elimina confusión ni mala medición.",
+   "autoevaluacion": [
+    [
+     "¿Qué aporta lo longitudinal?",
+     "Orden temporal, aunque no causalidad segura."
+    ],
+    [
+     "¿Qué es un confusor?",
+     "Una tercera variable que explica parte de la asociación."
+    ],
+    [
+     "¿Cómo comunicar incertidumbre?",
+     "Indicando qué se sabe, qué no y para quién."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Protocolo ante un incidente digital en una escuela",
+   "pregunta": "¿Cómo evaluar y mejorar la respuesta a un caso real de convivencia?",
+   "explicacion": "Se valora la actuación de una escuela ficticia ante la difusión de un video humillante. Se revisan protección inmediata, escucha, consentimiento, cadena de avisos, preservación de evidencia, riesgo emocional, contacto con familias, reporte a plataforma, medidas formativas y seguimiento. Se contrasta con derechos de la niñez y normativa local. La proporcionalidad evita tanto minimizar como vigilar indiscriminadamente o sancionar antes de comprender los hechos. El protocolo se revisa con estudiantes, docentes y familias antes de aprobarse.",
+   "contexto": "Muchos sistemas escolares incorporaron protocolos específicos tras advertir que la convivencia se extiende fuera del aula. Las normas sobre teléfonos y convivencia siguen cambiando en numerosos países.",
+   "conceptos": [
+    [
+     "Proporcionalidad",
+     "Medidas ajustadas al riesgo y los hechos."
+    ],
+    [
+     "Interés superior",
+     "Prioridad del bienestar y derechos del menor."
+    ],
+    [
+     "Reparación",
+     "Acciones que atienden el daño causado."
+    ],
+    [
+     "Seguimiento",
+     "Verificar que el acoso cesó."
+    ]
+   ],
+   "evidencia_favor": "Los enfoques que combinan normas claras, apoyo, participación del alumnado y familias y seguimiento son coherentes con la investigación sobre convivencia. Capacitar al personal y ensayar el protocolo mejora además su aplicación oportuna.",
+   "limites": "Las prácticas restaurativas tienen evidencia mixta y no convienen si ponen en riesgo o fuerzan a la víctima. Cada caso exige juicio. Las escuelas tienen además competencias limitadas sobre plataformas y hechos fuera del recinto.",
+   "caso": "La dirección ficticia propone una disculpa pública inmediata; la afectada no quiere exposición. Se sustituye por medidas acordadas y discretas. Ofrecen apoyo psicológico y revisan a la semana si el video sigue circulando.",
+   "practica": "Auditar la cronología del caso, señalar tres omisiones y redactar un protocolo corregido con responsables y plazos. Indicar además cómo se protegerá la identidad de todos los menores implicados.",
+   "mito": "Una sanción rápida cierra el problema.",
+   "correccion": "Sin apoyo, retirada de contenido y seguimiento el daño puede continuar.",
+   "autoevaluacion": [
+    [
+     "¿Qué se atiende primero?",
+     "La seguridad y el bienestar de la persona afectada."
+    ],
+    [
+     "¿Puede forzarse una mediación?",
+     "No, sobre todo con desequilibrio o miedo."
+    ],
+    [
+     "¿Qué verificar después?",
+     "Que cesó, que hay apoyo y que no hubo represalias."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Habitar lo digital con criterio: síntesis",
+   "pregunta": "¿Cómo integrar identidad, vínculos, riesgos y bienestar en línea?",
+   "explicacion": "La síntesis une propiedades del medio, comunicación, identidad, comunidades, relaciones, comparación, juego, agresión, información, privacidad y métodos. Para cada problema se pregunta quién, qué actividad, en qué plataforma, con qué diseño, con qué evidencia y qué alternativas. Las respuestas combinan habilidades personales, apoyo familiar y escolar, diseño responsable y regulación. Se rechazan tanto el pánico moral como la indiferencia, y se escucha a quienes viven esos entornos. El acuerdo resultante se revisa al cambiar la edad o las herramientas.",
+   "contexto": "Cada tecnología de comunicación ha despertado temores y promesas; la investigación madura cuando precisa condiciones en lugar de juzgar medios enteros. Precisar condiciones permite además aprender de tecnologías anteriores sin repetir alarmas.",
+   "conceptos": [
+    [
+     "Pánico moral",
+     "Alarma social desproporcionada ante un supuesto peligro."
+    ],
+    [
+     "Ciudadanía digital",
+     "Participación responsable y con derechos."
+    ],
+    [
+     "Seguridad desde el diseño",
+     "Prevenir daños en la propia plataforma."
+    ],
+    [
+     "Resiliencia digital",
+     "Capacidad de afrontar riesgos con apoyos."
+    ]
+   ],
+   "evidencia_favor": "El análisis por actividades, contextos y personas explica mejor los resultados heterogéneos que una medida global de tiempo conectado. Las habilidades aprendidas con acompañamiento parecen además más útiles que la mera restricción.",
+   "limites": "La investigación va detrás de los cambios tecnológicos, sobrerrepresenta países ricos y depende de datos que controlan las empresas. Las responsabilidades de las empresas no pueden compensarse solo con educación familiar.",
+   "caso": "Una familia ficticia acuerda horarios, revisa juntos la privacidad y pacta que contar un problema no implicará perder el teléfono. Al mes revisan qué funcionó y los menores proponen cambiar una norma.",
+   "practica": "Elaborar un acuerdo digital para un hogar o aula ficticios con derechos, responsabilidades, ayuda, revisión y voz de los menores. Indicar además qué situación obligaría a pedir ayuda externa de inmediato.",
+   "mito": "Hay que elegir entre prohibir la tecnología o dejar hacer.",
+   "correccion": "Existen acompañamiento, diseño seguro, límites graduales y educación, adaptados a la edad.",
+   "autoevaluacion": [
+    [
+     "¿Qué preguntar antes de juzgar un uso?",
+     "Actividad, persona, contexto, diseño y consecuencias."
+    ],
+    [
+     "¿Qué es un pánico moral?",
+     "Una alarma que excede la evidencia del riesgo."
+    ],
+    [
+     "¿Por qué incluir a jóvenes?",
+     "Conocen sus prácticas y favorece que pidan ayuda."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  }
+ ]
+}

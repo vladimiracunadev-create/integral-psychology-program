@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Integral Psychology Program"
+message: "Si usas este material, cítalo así."
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+version: "0.2.0"
+date-released: "2026-12-21"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/vladimiracunadev-create/integral-psychology-program"

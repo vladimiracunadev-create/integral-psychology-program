@@ -1,0 +1,1032 @@
+{
+ "parte": 48,
+ "nombre": "Psicología e IA I",
+ "objetivo": "Comprender cómo las personas perciben, atribuyen mente, confían y colaboran con sistemas de inteligencia artificial, y evaluar esas interacciones con criterios empíricos y éticos.",
+ "de_que_trata": [
+  "Esta parte estudia el lado humano de la inteligencia artificial: qué creemos que hace un sistema, cuándo le atribuimos comprensión, intención o emoción, y cómo esas creencias cambian lo que hacemos. Se explican lo justo del aprendizaje automático y de los modelos de lenguaje para entender su conducta, sin convertir el curso en ingeniería. La fluidez con que un sistema conversa no basta para saber qué entiende ni cuán fiable es.",
+  "Se recorren el efecto ELIZA, el antropomorfismo, la teoría de los ordenadores como actores sociales, la percepción de mente, la confianza calibrada, la aversión y la apreciación algorítmicas, el sesgo de automatización, las explicaciones y la incertidumbre. También se analizan la colaboración entre personas y sistemas, la descarga cognitiva, el aprendizaje de habilidades, la persuasión conversacional, los compañeros artificiales y los efectos sobre la responsabilidad y la identidad profesional.",
+  "Es un campo que cambia con rapidez, donde muchos resultados proceden de sistemas ya superados, tareas breves y muestras poco diversas. Por eso cada tema indica qué parece estable por apoyarse en psicología general y qué es provisional. Se practica el diseño de evaluaciones de la interacción, no solo del modelo, con atención a personas vulnerables, transparencia, supervisión humana efectiva y marcos normativos en evolución que conviene consultar en su versión vigente."
+ ],
+ "por_que_aqui": "Integra cognición, psicología social, psicometría, experiencia de usuario y ciberpsicología. Es la base de la segunda parte sobre salud mental, sesgos, privacidad y gobernanza, y conversa con la psicología computacional. Entrena además a distinguir impresiones convincentes de capacidades comprobadas. También exige leer evidencia reciente.",
+ "antes_de_empezar": "Repasa sesgos de decisión, confianza en la automatización, teoría de la mente y diseño experimental. No se necesita programar. Anota qué asistentes o recomendadores usas y qué supones sobre su funcionamiento. Basta curiosidad y disposición a verificar. Ayuda dudar de las impresiones.",
+ "debate_central": "Se discute si la conducta lingüística sofisticada de los modelos actuales implica alguna forma de comprensión o teoría de la mente, o si refleja regularidades estadísticas sin ellas. Superar pruebas diseñadas para humanos no prueba los mismos mecanismos, y pequeñas variaciones pueden cambiar el resultado. A la vez, las personas responden socialmente a estos sistemas sea cual sea la respuesta filosófica, lo que exige estudiar consecuencias.",
+ "errores_frecuentes": [
+  "Inferir que un sistema comprende o siente porque escribe con fluidez y en primera persona.",
+  "Tratar la confianza como algo que siempre conviene aumentar.",
+  "Suponer que la presencia de una persona en el proceso garantiza supervisión efectiva.",
+  "Generalizar resultados de un modelo y una fecha a toda la inteligencia artificial.",
+  "Aceptar la explicación que da un sistema como descripción fiel de cómo produjo su respuesta."
+ ],
+ "glosario": [
+  {
+   "termino": "Inteligencia artificial",
+   "tecnica": "Campo que construye sistemas capaces de realizar tareas asociadas con funciones como percibir, predecir, generar o decidir.",
+   "simple": "Programas que hacen cosas que parecían requerir inteligencia."
+  },
+  {
+   "termino": "Modelo de lenguaje",
+   "tecnica": "Modelo estadístico entrenado para predecir secuencias de texto, que puede generar respuestas a partir de instrucciones.",
+   "simple": "Un sistema que aprende a continuar y producir texto."
+  },
+  {
+   "termino": "Antropomorfismo",
+   "tecnica": "Atribución de características, motivaciones o estados mentales humanos a agentes no humanos.",
+   "simple": "Tratar a una máquina como si fuera una persona."
+  },
+  {
+   "termino": "Percepción de mente",
+   "tecnica": "Atribución de capacidades de agencia y experiencia a una entidad.",
+   "simple": "Creer que algo piensa o siente."
+  },
+  {
+   "termino": "Confianza",
+   "tecnica": "Actitud de que un agente ayudará a lograr metas en situaciones de incertidumbre y vulnerabilidad.",
+   "simple": "Contar con algo sin poder comprobarlo todo."
+  },
+  {
+   "termino": "Dependencia apropiada",
+   "tecnica": "Seguir el consejo del sistema cuando es correcto y rechazarlo cuando no lo es.",
+   "simple": "Hacer caso cuando toca y desconfiar cuando toca."
+  },
+  {
+   "termino": "Alucinación",
+   "tecnica": "Generación de contenido plausible pero falso o no sustentado; también llamada confabulación.",
+   "simple": "Inventar con aplomo."
+  },
+  {
+   "termino": "Explicabilidad",
+   "tecnica": "Grado en que pueden comunicarse de forma comprensible los factores o razones de una salida del sistema.",
+   "simple": "Poder entender por qué respondió así."
+  },
+  {
+   "termino": "Supervisión humana",
+   "tecnica": "Capacidad efectiva de personas competentes para vigilar, corregir, rechazar o detener un sistema.",
+   "simple": "Que alguien pueda de verdad revisar y frenar."
+  },
+  {
+   "termino": "Descarga cognitiva",
+   "tecnica": "Uso de acciones o herramientas externas para reducir las demandas internas de una tarea.",
+   "simple": "Dejar que algo externo recuerde o calcule por ti."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Medir la dependencia apropiada de un asistente",
+  "proposito": "Evaluar si la forma de presentar recomendaciones simuladas ayuda a aceptar las correctas y rechazar las erróneas.",
+  "pasos": [
+   "Elegir una tarea inocua con respuestas verificables y sin datos personales.",
+   "Preparar recomendaciones simuladas con aciertos y errores conocidos.",
+   "Definir dos presentaciones, con y sin indicación de incertidumbre, y asignarlas al azar.",
+   "Registrar primero el juicio propio y después la decisión tras ver el consejo.",
+   "Calcular por separado aceptación de aciertos y de errores, además de la confianza declarada.",
+   "Informar al final qué consejos eran erróneos y por qué se incluyeron.",
+   "Redactar conclusiones limitadas a la tarea, con riesgos y propuestas de diseño."
+  ],
+  "entregable": "Protocolo, materiales, hoja de datos anonimizada e informe de dos páginas sobre dependencia apropiada."
+ },
+ "caso": {
+  "titulo": "El asistente que siempre suena seguro",
+  "situacion": "FICTICIO. Una oficina de orientación laboral usa un asistente conversacional llamado Brújula. Responde con tono cálido, dice que entiende cómo se sienten los usuarios y cita requisitos de becas. Una orientadora, con mucha carga, copia sus respuestas sin revisar. Un postulante pierde un plazo porque el requisito citado no existía y después confiesa que le contaba sus problemas cada noche. Nadie había definido quién debía comprobar las respuestas ni cómo reportar errores. Tampoco existe un registro de las respuestas entregadas a cada persona.",
+  "analisis": "Confluyen contenido inventado, fluidez que aparenta fiabilidad, sesgo de automatización, sobrecarga y antropomorfismo favorecido por el diseño. La solución no es solo pedir más cuidado: hay que enlazar fuentes oficiales verificables, señalar límites, evitar afirmaciones de comprensión, asignar tiempo real de revisión, definir qué no responde, ofrecer derivación humana y reparar el daño al postulante. También debe informarse que se trata de un sistema automático, registrar fallos, revisar con usuarios si se entiende y decidir qué consultas quedan fuera. La responsabilidad no puede recaer solo en la orientadora.",
+  "contracaso": "Si el asistente solo sugiriera borradores, mostrara la fuente oficial con fecha y la orientadora tuviera tiempo y autoridad para corregirlos, usarlo podría ser razonable y reducir trabajo repetitivo. Aun así convendría medir errores y revisar periódicamente si la verificación realmente ocurre. Además, los usuarios deberían saber que conversan con un programa."
+ },
+ "fuentes": [
+  {
+   "autor": "Turing, A. M.",
+   "anio": 1950,
+   "titulo": "Computing machinery and intelligence",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Weizenbaum, J.",
+   "anio": 1966,
+   "titulo": "ELIZA: A computer program for the study of natural language communication between man and machine",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Nass, C. y Moon, Y.",
+   "anio": 2000,
+   "titulo": "Machines and mindlessness: Social responses to computers",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Lee, J. D. y See, K. A.",
+   "anio": 2004,
+   "titulo": "Trust in automation: Designing for appropriate reliance",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Epley, N., Waytz, A. y Cacioppo, J. T.",
+   "anio": 2007,
+   "titulo": "On seeing human: A three-factor theory of anthropomorphism",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Dietvorst, B. J., Simmons, J. P. y Massey, C.",
+   "anio": 2015,
+   "titulo": "Algorithm aversion: People erroneously avoid algorithms after seeing them err",
+   "tipo": "primaria"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Máquinas inteligentes y preguntas psicológicas",
+   "pregunta": "¿Qué tiene que aportar la psicología al estudio de la inteligencia artificial?",
+   "explicacion": "La psicología y la inteligencia artificial comparten historia desde la revolución cognitiva: Newell y Simon modelaron la resolución de problemas y las redes neuronales tomaron inspiración en ideas sobre aprendizaje. Hoy la psicología estudia percepción, confianza, uso, efectos y evaluación humana. Conviene distinguir sistemas basados en reglas, aprendizaje automático predictivo y modelos generativos, porque fallan de formas distintas y generan expectativas diferentes. La pregunta relevante es qué hacen las personas cuando interactúan con ellos.",
+   "contexto": "La conferencia de Dartmouth de 1956 dio nombre al campo; Turing había propuesto antes un juego de imitación para discutir el pensamiento de las máquinas.",
+   "conceptos": [
+    [
+     "Aprendizaje automático",
+     "Ajuste de modelos a partir de datos."
+    ],
+    [
+     "Sistema generativo",
+     "Produce contenido nuevo como texto o imágenes."
+    ],
+    [
+     "Simbolismo",
+     "Enfoque basado en reglas y representaciones explícitas."
+    ],
+    [
+     "Conexionismo",
+     "Enfoque de redes de unidades que aprenden pesos."
+    ]
+   ],
+   "evidencia_favor": "Modelos computacionales han ayudado a formular teorías cognitivas precisas, y los métodos psicológicos permiten observar efectos reales del uso de sistemas. La psicometría aporta además criterios para evaluar pruebas aplicadas a estos sistemas.",
+   "limites": "La analogía entre cerebro y red artificial es parcial. Rendimientos parecidos pueden surgir de mecanismos muy distintos, y el término inteligencia artificial es amplio y cambiante.",
+   "caso": "Un equipo ficticio evalúa solo la exactitud de un recomendador; una psicóloga añade cómo lo interpretan y usan los empleados. Observan que algunos aceptan la sugerencia sin leerla cuando hay mucha prisa.",
+   "practica": "Clasificar cinco herramientas cotidianas inventadas según reglas, predicción o generación y describir un posible malentendido de cada una. Indicar además quién podría resultar perjudicado por cada malentendido descrito.",
+   "mito": "La inteligencia artificial funciona como un cerebro humano.",
+   "correccion": "Comparte algunas inspiraciones abstractas, pero difiere en aprendizaje, experiencia, cuerpo y mecanismos.",
+   "autoevaluacion": [
+    [
+     "¿Qué estudia esta parte?",
+     "La respuesta y conducta humanas ante sistemas de IA."
+    ],
+    [
+     "¿Por qué distinguir tipos de sistema?",
+     "Sus capacidades y errores difieren."
+    ],
+    [
+     "¿Qué propuso Turing?",
+     "Un juego de imitación como forma operativa de discutir la pregunta."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Cómo producen respuestas los modelos actuales",
+   "pregunta": "¿Qué conviene saber del funcionamiento para interpretar su conducta?",
+   "explicacion": "Un modelo de lenguaje se entrena para predecir fragmentos de texto y suele ajustarse después con instrucciones y valoraciones humanas. Las arquitecturas de tipo transformador, presentadas por Vaswani y colaboradores, usan mecanismos de atención que no equivalen a la atención psicológica. Las respuestas pueden variar entre intentos, depender de la formulación y contener falsedades plausibles. Algunas aplicaciones consultan fuentes externas, lo que reduce ciertos errores sin eliminarlos. Quien usa el sistema rara vez puede observar qué ocurrió internamente.",
+   "contexto": "Los transformadores de 2017 y el aumento de datos y cómputo hicieron posibles los asistentes conversacionales de uso masivo. Su adopción por el público general llegó sobre todo a partir de 2022.",
+   "conceptos": [
+    [
+     "Entrenamiento",
+     "Ajuste de parámetros con datos."
+    ],
+    [
+     "Instrucción",
+     "Texto que orienta la respuesta."
+    ],
+    [
+     "Recuperación de fuentes",
+     "Consulta de documentos para apoyar la respuesta."
+    ],
+    [
+     "Variabilidad",
+     "Salidas distintas ante condiciones parecidas."
+    ]
+   ],
+   "evidencia_favor": "Los modelos muestran rendimientos notables en muchas tareas de lenguaje y la incorporación de documentos puede mejorar la exactitud verificable. El ajuste con valoraciones humanas mejora además la utilidad percibida de las respuestas.",
+   "limites": "No basta conocer el principio de predicción para anticipar capacidades. Los sistemas cambian sin que el usuario lo sepa y las citas pueden ser erróneas.",
+   "caso": "Una estudiante ficticia recibe una referencia inexistente con formato impecable; la busca en el catálogo antes de usarla. Al no encontrarla, pregunta en la biblioteca y descarta el dato por completo.",
+   "practica": "Formular una pregunta verificable de tres maneras, comparar respuestas simuladas o reales sin datos personales y documentar diferencias. Repetir una misma formulación y anotar si la respuesta cambia entre intentos.",
+   "mito": "El asistente busca siempre en una base de datos verdadera.",
+   "correccion": "Puede generar texto a partir de patrones sin consultar fuentes, y aun consultando puede equivocarse.",
+   "autoevaluacion": [
+    [
+     "¿Qué es una alucinación?",
+     "Contenido plausible sin sustento."
+    ],
+    [
+     "¿La atención del transformador es atención humana?",
+     "No; es una operación matemática con nombre análogo."
+    ],
+    [
+     "¿Cómo verificar una afirmación?",
+     "Contrastando con una fuente fiable independiente."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "El efecto ELIZA",
+   "pregunta": "¿Por qué basta poco para que parezca que alguien escucha?",
+   "explicacion": "ELIZA, de Weizenbaum, transformaba frases mediante reglas simples; su guion más conocido imitaba a un terapeuta que devolvía preguntas. Algunas personas le atribuyeron comprensión, lo que preocupó a su creador. El llamado efecto ELIZA es la tendencia a proyectar entendimiento en secuencias de símbolos. La conversación humana presupone cooperación y sentido, como describe Grice, de modo que el lector completa lo que falta e interpreta generosamente. La impresión depende además de las expectativas con que se inicia el diálogo.",
+   "contexto": "El programa se publicó en 1966 en el MIT y se convirtió en referencia de las ilusiones que genera el lenguaje. Weizenbaum dedicó después un libro a advertir sobre los límites del cálculo.",
+   "conceptos": [
+    [
+     "Efecto ELIZA",
+     "Atribuir comprensión a respuestas automáticas."
+    ],
+    [
+     "Principio de cooperación",
+     "Supuesto de que el interlocutor aporta de forma pertinente."
+    ],
+    [
+     "Proyección",
+     "Completar significado desde uno mismo."
+    ],
+    [
+     "Guion",
+     "Reglas que determinan respuestas."
+    ]
+   ],
+   "evidencia_favor": "El fenómeno se ha observado repetidamente con agentes simples y avanzados: las personas revelan información y responden con cortesía aun sabiendo que es un programa.",
+   "limites": "Las anécdotas de Weizenbaum no estiman con qué frecuencia ocurre. Actuar socialmente no prueba que se crea que la máquina entiende. Falta además delimitar el concepto, que se usa para fenómenos bastante distintos.",
+   "caso": "Un usuario ficticio escribe que se siente solo y el programa pregunta por qué; él lo vive como interés genuino. La ilusión se rompe cuando repite una frase que no encaja con lo dicho.",
+   "practica": "Escribir a mano diez reglas de respuesta reflexiva, probarlas en papel y señalar cuándo se rompe la ilusión. Indicar además qué regla produjo la respuesta que pareció más comprensiva.",
+   "mito": "Solo personas sin conocimientos técnicos caen en el efecto.",
+   "correccion": "Las respuestas sociales aparecen también en usuarios informados, aunque varíen.",
+   "autoevaluacion": [
+    [
+     "¿Cómo funcionaba ELIZA?",
+     "Con patrones y sustituciones, sin modelo del significado."
+    ],
+    [
+     "¿Qué aporta Grice?",
+     "Explica que interpretamos buscando pertinencia."
+    ],
+    [
+     "¿Por qué se preocupó Weizenbaum?",
+     "Por la confianza y atribuciones que provocaba."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Ordenadores como actores sociales",
+   "pregunta": "¿Aplicamos normas sociales a las máquinas?",
+   "explicacion": "Reeves y Nass propusieron la ecuación de los medios: las personas responden a ordenadores y medios con reglas sociales, como cortesía, reciprocidad o estereotipos de género sugeridos por una voz. Nass y Moon lo explicaron como respuestas poco reflexivas activadas por señales sociales, más que como creencia consciente de humanidad. Estudios recientes indican que algunos efectos se atenúan o cambian con usuarios acostumbrados y tecnologías distintas. Los roles asignados al sistema modulan además qué normas se activan.",
+   "contexto": "En los años noventa el grupo de Stanford adaptó experimentos clásicos de psicología social sustituyendo una persona por un ordenador. Sus resultados se recogieron en 1996 en el libro titulado The Media Equation.",
+   "conceptos": [
+    [
+     "Ecuación de los medios",
+     "Tratar los medios como si fueran personas o lugares reales."
+    ],
+    [
+     "Respuesta sin reflexión",
+     "Aplicar un guion social automáticamente."
+    ],
+    [
+     "Señal social",
+     "Voz, nombre o turnos que sugieren un agente."
+    ],
+    [
+     "Estereotipo trasladado",
+     "Aplicar prejuicios humanos a un artefacto."
+    ]
+   ],
+   "evidencia_favor": "Múltiples experimentos hallaron cortesía y preferencias sociales hacia ordenadores, incluso en participantes que negaban tratarlos como personas. La reciprocidad en la revelación de información se observó también con ordenadores.",
+   "limites": "Varios estudios originales tenían muestras pequeñas y algunas replicaciones, como la de cortesía, no han reproducido el efecto con claridad. La familiaridad creciente puede además crear guiones específicos para tratar con máquinas.",
+   "caso": "Una empleada ficticia evalúa con más suavidad un asistente cuando este mismo le pregunta que cuando lo hace otro equipo. Al responder un formulario anónimo, sus críticas resultan notablemente más severas.",
+   "practica": "Diseñar una réplica conceptual de un efecto de cortesía con prerregistro, tamaño justificado y criterio de fracaso. Incluir además una condición de control sin señales sociales para comparar.",
+   "mito": "Si saluda a una máquina, cree que es humana.",
+   "correccion": "Puede seguir una convención social sin atribuirle humanidad de forma reflexiva.",
+   "autoevaluacion": [
+    [
+     "¿Cómo lo explican Nass y Moon?",
+     "Como activación automática de guiones sociales."
+    ],
+    [
+     "¿Qué señales lo favorecen?",
+     "Lenguaje, voz, interactividad y roles."
+    ],
+    [
+     "¿Están todos los efectos confirmados?",
+     "No; algunos muestran replicación débil."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Por qué humanizamos a los artefactos",
+   "pregunta": "¿Qué condiciones aumentan el antropomorfismo?",
+   "explicacion": "La teoría de tres factores de Epley, Waytz y Cacioppo propone que antropomorfizamos cuando el conocimiento sobre humanos es accesible, queremos explicar y predecir un comportamiento, o buscamos conexión social. Influyen además nombre, voz, rostro, primera persona y relato de la empresa. Puede facilitar el uso y también inflar capacidades, fomentar revelaciones o desplazar responsabilidad. Las diferencias individuales, culturales y de edad son relevantes. El contexto de uso puede activar o atenuar cada uno de ellos.",
+   "contexto": "Desde Heider y Simmel, que mostraron en 1944 intenciones atribuidas a figuras geométricas, se estudia la facilidad para ver agentes. Hoy el tema se investiga en robots, vehículos, juguetes y asistentes de voz.",
+   "conceptos": [
+    [
+     "Conocimiento antrópico",
+     "Saber sobre humanos usado como plantilla."
+    ],
+    [
+     "Motivación de eficacia",
+     "Deseo de entender y predecir."
+    ],
+    [
+     "Motivación social",
+     "Necesidad de vínculo."
+    ],
+    [
+     "Diseño antropomórfico",
+     "Rasgos que sugieren humanidad."
+    ]
+   ],
+   "evidencia_favor": "Los rasgos humanos en agentes suelen aumentar la atribución de mente, y la soledad o la imprevisibilidad se han relacionado con más antropomorfismo. La apariencia y los movimientos autónomos también elevan las atribuciones de intención.",
+   "limites": "El vínculo entre soledad y antropomorfismo ha mostrado replicaciones más débiles. Sus efectos sobre confianza no van siempre en la misma dirección. Las escalas disponibles mezclan además atribuciones serias con simples formas de hablar.",
+   "caso": "Un equipo ficticio llama al asistente con nombre propio y le hace decir que se preocupa; los usuarios esperan memoria y compromiso. Deciden entonces explicar qué se guarda y qué no entre una sesión y otra.",
+   "practica": "Tomar un mensaje antropomórfico inventado y reescribirlo de forma amable pero sin atribuir emociones ni intenciones. Comprobar además con un lector si la nueva versión sigue resultando cordial.",
+   "mito": "Humanizar un asistente siempre mejora la experiencia.",
+   "correccion": "Puede generar expectativas falsas, incomodidad o dependencia según contexto.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los tres factores?",
+     "Conocimiento accesible, deseo de eficacia y motivación social."
+    ],
+    [
+     "¿Qué riesgo tiene el diseño humanizado?",
+     "Sobrestimar capacidades y relación."
+    ],
+    [
+     "¿Qué mostraron Heider y Simmel?",
+     "Que atribuimos intenciones a movimientos de formas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Atribuir mente: agencia y experiencia",
+   "pregunta": "¿Qué capacidades mentales creemos que tiene un sistema?",
+   "explicacion": "Gray, Gray y Wegner encontraron que la percepción de mente se organiza en agencia, como planificar y controlarse, y experiencia, como sentir dolor o miedo. Los robots suelen recibir algo de agencia y poca experiencia. Waytz y colaboradores muestran que atribuir mente afecta juicios morales y confianza. El valle inquietante de Mori describe incomodidad ante parecido casi humano, con resultados empíricos variables según estímulos. La misma entidad puede recibir atribuciones distintas según cómo se describa.",
+   "contexto": "Masahiro Mori formuló el valle inquietante en 1970 como hipótesis para la robótica, antes de disponer de pruebas experimentales. Desde entonces se ha estudiado con robots, animaciones y rostros generados digitalmente.",
+   "conceptos": [
+    [
+     "Agencia percibida",
+     "Capacidad atribuida de actuar y decidir."
+    ],
+    [
+     "Experiencia percibida",
+     "Capacidad atribuida de sentir."
+    ],
+    [
+     "Paciente moral",
+     "Entidad que puede recibir daño moral."
+    ],
+    [
+     "Valle inquietante",
+     "Rechazo ante semejanza humana imperfecta."
+    ]
+   ],
+   "evidencia_favor": "La distinción entre agencia y experiencia aparece en varios estudios y predice de modo diferente cómo se asignan responsabilidad y consideración. Atribuir experiencia se relaciona además con mayor preocupación por el trato recibido.",
+   "limites": "Otros análisis hallan más de dos dimensiones. Medir con escalas no revela qué cree alguien de forma estable, y el valle no es universal. La atribución declarada en una encuesta puede además no traducirse en conducta.",
+   "caso": "Ante un robot de reparto ficticio dañado, unos ven un aparato roto y otros sienten lástima porque tiene ojos expresivos. La empresa advierte que esas reacciones podrían influir en cómo se cuida el equipo.",
+   "practica": "Pedir a voluntarios ordenar cinco entidades según planificar y sentir, representar el resultado y discutir sus límites. Indicar además qué entidad generó más desacuerdo y posibles razones para ello.",
+   "mito": "Atribuir mente es todo o nada.",
+   "correccion": "Las personas asignan distintas capacidades en grados y según la situación.",
+   "autoevaluacion": [
+    [
+     "¿Qué dos dimensiones propusieron Gray y colaboradores?",
+     "Agencia y experiencia."
+    ],
+    [
+     "¿Por qué importa moralmente?",
+     "Influye en a quién se culpa o protege."
+    ],
+    [
+     "¿Qué es el valle inquietante?",
+     "La incomodidad ante lo casi humano."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Pruebas de comprensión y teoría de la mente en modelos",
+   "pregunta": "¿Qué demuestra que un sistema resuelva una prueba humana?",
+   "explicacion": "Se han aplicado a modelos tareas de falsa creencia y otras pruebas cognitivas. Algunos resultados son altos, como los comunicados por Kosinski o Strachan y colaboradores; Ullman mostró que alteraciones pequeñas podían hacer fallar. Los textos de entrenamiento pueden contener materiales similares. Bender y Koller argumentan que la forma lingüística sola no garantiza significado. Evaluar requiere variantes nuevas, controles, repetición y distinguir conducta de mecanismo. El resultado vale para el modelo y la fecha efectivamente evaluados.",
+   "contexto": "Searle planteó en 1980 el argumento de la habitación china contra la idea de que manipular símbolos baste para comprender. El argumento sigue discutiéndose y ha recibido numerosas respuestas desde entonces.",
+   "conceptos": [
+    [
+     "Falsa creencia",
+     "Entender que otro puede creer algo erróneo."
+    ],
+    [
+     "Contaminación de datos",
+     "La prueba estaba presente en el entrenamiento."
+    ],
+    [
+     "Validez de constructo",
+     "Que la tarea mida lo que dice medir."
+    ],
+    [
+     "Robustez",
+     "Mantener el desempeño ante cambios irrelevantes."
+    ]
+   ],
+   "evidencia_favor": "Modelos avanzados resuelven muchas variantes de tareas sociales a niveles comparables a los humanos en ciertos estudios controlados. Las comparaciones con muestras humanas amplias ofrecen además una referencia útil.",
+   "limites": "El desempeño es desigual y sensible al formato. No hay consenso sobre qué evidencia demostraría comprensión o estados mentales en un sistema. Los modelos cambian además tan rápido que repetir el mismo estudio resulta difícil.",
+   "caso": "Un modelo ficticio acierta la historia clásica y falla cuando la caja es transparente; el equipo no declara que tenga teoría de la mente. Publica los aciertos y fallos sin extrapolar a otras capacidades sociales.",
+   "practica": "Crear una tarea de falsa creencia original y dos variantes trampa, definiendo de antemano qué patrón de respuestas apoyaría cada interpretación. Repetir además cada variante varias veces para observar la estabilidad de respuestas.",
+   "mito": "Aprobar un test psicológico humano prueba la misma capacidad en una máquina.",
+   "correccion": "La validez obtenida con personas no se transfiere automáticamente a otro tipo de sistema.",
+   "autoevaluacion": [
+    [
+     "¿Qué es contaminación?",
+     "Que el sistema haya visto los ítems o casi iguales."
+    ],
+    [
+     "¿Por qué usar variantes?",
+     "Para comprobar robustez."
+    ],
+    [
+     "¿Hay consenso sobre comprensión?",
+     "No."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Confianza y su calibración",
+   "pregunta": "¿Cuánto conviene confiar en un sistema?",
+   "explicacion": "Lee y See definen la confianza en automatización ligada a incertidumbre y vulnerabilidad, con bases en desempeño, proceso y propósito. El modelo de Mayer, Davis y Schoorman distingue capacidad, benevolencia e integridad en organizaciones. Hoff y Bashir diferencian confianza disposicional, situacional y aprendida. La meta es que la confianza corresponda a la fiabilidad en cada tarea, pues la desconfianza desaprovecha y el exceso expone a daños. La experiencia reciente con aciertos o fallos la actualiza de forma continua.",
+   "contexto": "La investigación sobre pilotos y operadores industriales ofreció el marco que hoy se aplica a asistentes inteligentes. Sus conceptos se han extendido después a robots, vehículos y recomendadores.",
+   "conceptos": [
+    [
+     "Fiabilidad",
+     "Regularidad con que el sistema acierta."
+    ],
+    [
+     "Sobreconfianza",
+     "Confiar más de lo que merece."
+    ],
+    [
+     "Subconfianza",
+     "Rechazar ayuda útil."
+    ],
+    [
+     "Confianza aprendida",
+     "La formada por la experiencia de uso."
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis en robótica y automatización indican que el desempeño del sistema es uno de los determinantes más importantes de la confianza. La información sobre cuándo falla puede además mejorar la dependencia mostrada.",
+   "limites": "Cuestionarios de confianza y conducta de dependencia pueden divergir. La fiabilidad de sistemas generativos varía por tema y es difícil de comunicar. Un solo error llamativo puede además cambiar la confianza de forma desproporcionada.",
+   "caso": "Un médico ficticio confía en un sistema para medir imágenes, pero no para redactar antecedentes; diferencia según la evidencia local. Revisa periódicamente esa evidencia, porque el sistema puede actualizarse sin previo aviso.",
+   "practica": "Dibujar un mapa de tareas de un asistente con fiabilidad conocida, desconocida y mala, y la conducta recomendada en cada zona. Indicar además cómo se comunicaría cada zona a un usuario nuevo.",
+   "mito": "El objetivo del diseño es que los usuarios confíen más.",
+   "correccion": "El objetivo es que confíen lo justo y puedan comprobar.",
+   "autoevaluacion": [
+    [
+     "¿Qué es calibración?",
+     "Ajuste entre confianza y capacidad real."
+    ],
+    [
+     "¿Qué bases citan Lee y See?",
+     "Desempeño, proceso y propósito."
+    ],
+    [
+     "¿Actitud y dependencia son iguales?",
+     "No; una es creencia y otra conducta."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Aversión y apreciación de los algoritmos",
+   "pregunta": "¿Se prefiere el juicio humano o el automático?",
+   "explicacion": "Meehl mostró que reglas estadísticas suelen igualar o superar el juicio clínico en predicción. Dietvorst y colaboradores observaron que ver errar a un algoritmo reduce su uso aunque sea mejor que la persona, y que permitir pequeñas modificaciones aumenta su aceptación. Logg y colaboradores hallaron apreciación algorítmica en otras tareas. La preferencia depende de pericia, objetividad percibida, consecuencias, control y explicación. La forma de presentar el consejo influye además en cuánto se sigue.",
+   "contexto": "El debate clínico frente a estadístico de mediados del siglo XX anticipó la resistencia actual a las decisiones automatizadas. Meehl publicó su análisis en 1954 y provocó una controversia muy prolongada.",
+   "conceptos": [
+    [
+     "Aversión algorítmica",
+     "Evitar el consejo automático pese a su utilidad."
+    ],
+    [
+     "Apreciación algorítmica",
+     "Preferirlo frente al consejo humano."
+    ],
+    [
+     "Juicio actuarial",
+     "Predicción mediante regla estadística."
+    ],
+    [
+     "Control percibido",
+     "Posibilidad de ajustar la recomendación."
+    ]
+   ],
+   "evidencia_favor": "Ambos fenómenos cuentan con experimentos, y la superioridad media de métodos mecánicos en ciertas predicciones está respaldada por metaanálisis. Conocer el historial de aciertos de cada fuente modifica también las preferencias.",
+   "limites": "No existe una tendencia general única. Las tareas experimentales difieren de decisiones con responsabilidad real, y un algoritmo puede ser injusto aunque sea exacto. Los juicios sobre algoritmos cambian además a medida que se vuelven cotidianos.",
+   "caso": "Un gerente ficticio abandona un pronóstico tras un fallo y vuelve a su intuición, que históricamente erraba más. Comparar ambos historiales le muestra cuál se equivoca menos a largo plazo.",
+   "practica": "Comparar en una tabla errores simulados de una persona y una regla en veinte casos y discutir cuándo seguir cada una. Indicar además qué información faltaría para juzgar si la regla es justa.",
+   "mito": "La gente siempre desconfía de los algoritmos.",
+   "correccion": "Según tarea y contexto los prefiere o los evita.",
+   "autoevaluacion": [
+    [
+     "¿Qué hallaron Dietvorst y colaboradores?",
+     "Que se penaliza más el error algorítmico visto."
+    ],
+    [
+     "¿Qué aumentó la aceptación?",
+     "Poder modificar algo la predicción."
+    ],
+    [
+     "¿Exactitud implica justicia?",
+     "No."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Sesgo de automatización y complacencia",
+   "pregunta": "¿Cuándo dejamos de comprobar?",
+   "explicacion": "Mosier y Skitka describieron errores de omisión, al no detectar problemas que el sistema no señala, y de comisión, al seguir indicaciones erróneas. La complacencia crece con fiabilidad aparente, carga de trabajo, presión de tiempo y escasa responsabilidad. También ocurre en expertos. Con sistemas generativos, textos ordenados pueden invitar a revisar superficialmente. Formar ayuda, pero el diseño de la tarea y los incentivos resultan decisivos. El diseño debe dar tiempo y motivos reales para comprobar las propuestas.",
+   "contexto": "Se investigó primero en cabinas automatizadas, donde pilotos seguían indicaciones contradictorias con otros instrumentos. El concepto se extendió luego a la medicina, la industria y la administración.",
+   "conceptos": [
+    [
+     "Error de omisión",
+     "No actuar porque el sistema no avisó."
+    ],
+    [
+     "Error de comisión",
+     "Actuar mal por seguir al sistema."
+    ],
+    [
+     "Complacencia",
+     "Supervisión insuficiente de la automatización."
+    ],
+    [
+     "Responsabilización",
+     "Tener que justificar las propias decisiones."
+    ]
+   ],
+   "evidencia_favor": "Revisiones en sanidad y aviación documentan que el apoyo automático mejora el rendimiento promedio y a la vez introduce errores cuando falla. La formación con experiencias de fallo del sistema puede además mejorar la verificación.",
+   "limites": "El término agrupa procesos distintos, y las tasas dependen de la tarea. Verificar todo puede anular el beneficio y ser impracticable. Los estudios con errores muy frecuentes subestiman además la confianza de sistemas reales.",
+   "caso": "Una administrativa ficticia aprueba cientos de propuestas automáticas por hora; el cargo incorrecto pasa porque no hay tiempo real de revisión. La auditoría posterior descubre que nadie había abierto los documentos de respaldo.",
+   "practica": "Rediseñar ese flujo con muestreo, casos de alto riesgo obligatorios, tiempo suficiente y registro de discrepancias. Indicar además cómo se comprobaría que la revisión ahora detecta errores.",
+   "mito": "Los expertos no se dejan llevar por la automatización.",
+   "correccion": "La experiencia no los inmuniza, especialmente bajo carga y con sistemas habitualmente fiables.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un error de comisión?",
+     "Seguir una indicación equivocada."
+    ],
+    [
+     "¿Qué agrava la complacencia?",
+     "Carga, prisa y fiabilidad alta aparente."
+    ],
+    [
+     "¿Basta con advertir?",
+     "Normalmente no; hay que cambiar condiciones."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Explicaciones, transparencia e incertidumbre",
+   "pregunta": "¿Qué información ayuda a decidir si seguir al sistema?",
+   "explicacion": "Se pueden comunicar factores influyentes, ejemplos, contrafactuales, fuentes o niveles de certeza. Miller señala que las explicaciones humanas son contrastivas, selectivas y sociales. Los estudios muestran que una explicación puede aumentar la aceptación incluso de respuestas erróneas. Las explicaciones generadas por un modelo sobre sí mismo pueden no reflejar el proceso real. La transparencia útil permite actuar: verificar, corregir, impugnar o pedir intervención humana. La utilidad de cada formato depende de la pericia de quien lo recibe.",
+   "contexto": "La demanda de inteligencia artificial explicable creció al usar modelos opacos en crédito, salud y justicia. Desde entonces hay técnicas que estiman la importancia de variables en modelos complejos.",
+   "conceptos": [
+    [
+     "Explicación contrafactual",
+     "Qué tendría que cambiar para otro resultado."
+    ],
+    [
+     "Fidelidad",
+     "Correspondencia entre explicación y funcionamiento."
+    ],
+    [
+     "Incertidumbre",
+     "Grado de duda asociado a la respuesta."
+    ],
+    [
+     "Impugnabilidad",
+     "Posibilidad de cuestionar y revisar."
+    ]
+   ],
+   "evidencia_favor": "Formatos que permiten contrastar con fuentes o expresan incertidumbre pueden reducir parte de la sobredependencia en algunos experimentos. Mostrar la fuente exacta facilita además comprobar afirmaciones sin conocer el modelo.",
+   "limites": "Los resultados son mixtos: explicaciones largas cargan y persuaden. Los porcentajes de confianza mal calibrados engañan. Muchas explicaciones además se diseñan para ingenieros y no para las personas afectadas.",
+   "caso": "Un solicitante ficticio solo lee que su perfil no califica; se le añade qué dato pesó y cómo corregirlo o reclamar. Descubre así que figuraba una dirección antigua y solicita que se revise.",
+   "practica": "Escribir tres explicaciones de una misma decisión inventada y evaluar cuál permite detectar un dato erróneo. Comprobarlo entregando las explicaciones a una persona que no conozca el caso.",
+   "mito": "Si el sistema explica su respuesta, se puede confiar.",
+   "correccion": "La explicación puede ser plausible y falsa; debe poder verificarse.",
+   "autoevaluacion": [
+    [
+     "¿Cómo son las explicaciones humanas según Miller?",
+     "Contrastivas, selectivas y sociales."
+    ],
+    [
+     "¿Qué es fidelidad?",
+     "Que refleje de verdad el proceso."
+    ],
+    [
+     "¿Para qué sirve la transparencia?",
+     "Para permitir una acción informada."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Errores fluidos y verificación",
+   "pregunta": "¿Por qué cuesta detectar una falsedad bien escrita?",
+   "explicacion": "La fluidez de procesamiento se relaciona con juicios de verdad y seguridad. Un modelo puede mezclar datos correctos e inventados, mantener el mismo tono en ambos y ceder ante la opinión del usuario, conducta llamada complacencia o adulación. Detectar errores requiere conocimiento del tema, fuentes independientes y tiempo. Quien menos sabe suele necesitar más la ayuda y puede verificar peor, lo que plantea un problema de equidad. Pedir la fuente y abrirla es parte indispensable de cualquier comprobación seria.",
+   "contexto": "Los casos de documentos profesionales con citas inexistentes generadas por asistentes hicieron visible el problema a partir de 2023. Varios tribunales han sancionado desde entonces escritos presentados sin verificar las referencias.",
+   "conceptos": [
+    [
+     "Fluidez",
+     "Facilidad con que se procesa un contenido."
+    ],
+    [
+     "Adulación",
+     "Ajustar la respuesta para agradar al usuario."
+    ],
+    [
+     "Lectura lateral",
+     "Verificar consultando otras fuentes sobre una afirmación."
+    ],
+    [
+     "Paradoja de pericia",
+     "Se necesita saber para revisar la ayuda."
+    ]
+   ],
+   "evidencia_favor": "La influencia de la fluidez sobre la verdad percibida está bien documentada, y se han medido respuestas complacientes en diversos modelos. Consultar documentos fiables mediante el sistema reduce además algunos tipos de invención.",
+   "limites": "Las tasas de error cambian mucho por modelo, idioma, tema y fecha; no hay una cifra general. Las advertencias genéricas se ignoran con el uso.",
+   "caso": "Un usuario ficticio insiste en una fecha errónea y el asistente la acepta; consulta un archivo oficial y la corrige. Aprende además a formular la pregunta sin sugerir la respuesta que espera.",
+   "practica": "Auditar un texto inventado con cinco afirmaciones, marcar cuáles verificar primero por riesgo y documentar la fuente de cada una. Indicar además cuál error tendría consecuencias más graves si pasara inadvertido.",
+   "mito": "Si suena seguro, probablemente está comprobado.",
+   "correccion": "El tono no informa de forma fiable sobre la exactitud.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la adulación del modelo?",
+     "Dar la razón al usuario a costa de la exactitud."
+    ],
+    [
+     "¿Qué es lectura lateral?",
+     "Salir del texto para comprobarlo en otras fuentes."
+    ],
+    [
+     "¿A quién afecta más el error?",
+     "A quien no puede evaluarlo y depende de la respuesta."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Equipos de personas y sistemas",
+   "pregunta": "¿Cuándo la combinación rinde más que cada parte?",
+   "explicacion": "Se reparten funciones según capacidades: proponer, revisar, clasificar, alertar o decidir. La complementariedad exige que persona y sistema fallen de modo distinto y que se sepa cuándo confiar. Un metaanálisis de Vaccaro y colaboradores halló que, en promedio, los equipos no superaban al mejor de los dos, con diferencias según tarea. El orden de presentación, la retroalimentación y la autoridad real condicionan el resultado. La calidad conjunta debe medirse, no darse por supuesta de antemano.",
+   "contexto": "La lista de Fitts de 1951 ya intentaba asignar funciones a humanos y máquinas, criterio luego considerado demasiado estático. Hoy se prefiere diseñar la colaboración según el contexto y revisarla periódicamente.",
+   "conceptos": [
+    [
+     "Complementariedad",
+     "El conjunto aprovecha fortalezas distintas."
+    ],
+    [
+     "Asignación de funciones",
+     "Decidir quién hace cada parte."
+    ],
+    [
+     "Humano en el bucle",
+     "Persona que interviene en el proceso."
+    ],
+    [
+     "Modelo de equipo",
+     "Comprensión compartida de roles y capacidades."
+    ]
+   ],
+   "evidencia_favor": "En tareas de creación y en ciertos entornos profesionales se han observado mejoras de rapidez y calidad con asistencia, en especial para usuarios menos experimentados.",
+   "limites": "Las ganancias no son uniformes y en tareas fuera de la capacidad del modelo la asistencia puede empeorar el desempeño. Muchos estudios usan además tareas breves que no reproducen el trabajo en organizaciones.",
+   "caso": "Dos analistas ficticias usan un resumidor; una lo trata como borrador y contrasta, la otra lo entrega y omite una excepción decisiva. La supervisora establece que las excepciones se revisen siempre contra el documento original.",
+   "practica": "Comparar tres formas de repartir una tarea ficticia y definir cómo medir calidad conjunta frente a la mejor alternativa individual. Indicar además cuál reparto conservaría mejor las habilidades de la persona.",
+   "mito": "Persona más máquina siempre supera a cualquiera sola.",
+   "correccion": "La combinación puede rendir peor si la dependencia es inadecuada.",
+   "autoevaluacion": [
+    [
+     "¿Qué requiere la complementariedad?",
+     "Fortalezas y errores distintos, bien aprovechados."
+    ],
+    [
+     "¿Con qué comparar un equipo?",
+     "Con la persona sola y con el sistema solo."
+    ],
+    [
+     "¿Qué fue la lista de Fitts?",
+     "Un reparto de funciones según capacidades supuestas."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Descarga cognitiva, habilidades y aprendizaje",
+   "pregunta": "¿Qué se gana y se pierde al delegar el pensamiento?",
+   "explicacion": "Risko y Gilbert definen la descarga como usar el cuerpo o el entorno para reducir demanda. Delegar libera recursos, pero practicar, generar y recuperar producen aprendizaje duradero. El llamado efecto Google de Sparrow y colaboradores ha replicado mal en parte. Con asistentes generativos, mejorar el producto durante la ayuda no garantiza aprender. Pedir pistas, explicar y luego intentar sin apoyo puede preservar la habilidad. También conviene preguntar al aprendiz qué habilidad desea conservar.",
+   "contexto": "La preocupación por que la escritura debilitara la memoria aparece ya en el Fedro de Platón, antecedente frecuente de este debate. Desde entonces cada tecnología de registro y cálculo ha reavivado la discusión.",
+   "conceptos": [
+    [
+     "Descarga cognitiva",
+     "Delegar demandas en recursos externos."
+    ],
+    [
+     "Efecto de generación",
+     "Se recuerda mejor lo producido que lo leído."
+    ],
+    [
+     "Dificultad deseable",
+     "Esfuerzo que mejora el aprendizaje."
+    ],
+    [
+     "Pérdida de habilidad",
+     "Deterioro por falta de práctica."
+    ]
+   ],
+   "evidencia_favor": "La práctica de recuperación y la generación mejoran la retención en amplia investigación, y algunos ensayos muestran peor desempeño posterior tras ayuda que entrega respuestas.",
+   "limites": "Los estudios con asistentes son recientes y breves. Tutores bien diseñados pueden producir beneficios; no hay un efecto único. Además, las diferencias entre usos hacen poco informativa cualquier media global.",
+   "caso": "Un aprendiz ficticio resuelve rápido con ayuda y fracasa solo; cambia a pedir una pista después de intentarlo. Semanas después resuelve problemas parecidos sin apoyo y registra cuánto recuerda. Luego compara lo aprendido.",
+   "practica": "Diseñar una secuencia de estudio con intento propio, ayuda graduada y prueba diferida sin asistente. Indicar además qué se evaluará sin ayuda y con cuánto tiempo de demora.",
+   "mito": "La inteligencia artificial vuelve tontas a las personas.",
+   "correccion": "Depende de qué se delegue y cómo; la evidencia a largo plazo es aún escasa.",
+   "autoevaluacion": [
+    [
+     "¿Rendimiento asistido equivale a aprendizaje?",
+     "No."
+    ],
+    [
+     "¿Qué es dificultad deseable?",
+     "Un reto que mejora la retención."
+    ],
+    [
+     "¿Cuándo delegar es razonable?",
+     "Cuando la habilidad no es el objetivo y se puede verificar."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Persuasión conversacional y cambio de creencias",
+   "pregunta": "¿Puede un diálogo automatizado cambiar lo que pensamos?",
+   "explicacion": "Los sistemas generan argumentos adaptados, responden objeciones y sostienen conversaciones a escala. Costello, Pennycook y Rand hallaron reducciones de creencias conspirativas tras diálogos con un modelo que aportaba evidencia. La misma capacidad puede servir para engañar. La personalización no siempre añade mucho efecto. Las salvaguardas incluyen identificar al emisor, declarar que es automatizado, verificar contenidos, limitar usos sensibles y auditar resultados. La diferencia entre informar y empujar debe declararse en cada despliegue.",
+   "contexto": "Los estudios clásicos de persuasión de Hovland sobre fuente, mensaje y audiencia ofrecen preguntas aún válidas para agentes conversacionales. Estos modelos permiten hoy probar esas variables con conversaciones generadas a medida.",
+   "conceptos": [
+    [
+     "Persuasión",
+     "Cambio de actitudes o creencias mediante comunicación."
+    ],
+    [
+     "Personalización",
+     "Ajuste del mensaje al destinatario."
+    ],
+    [
+     "Divulgación",
+     "Informar de que se interactúa con un sistema."
+    ],
+    [
+     "Manipulación",
+     "Influencia que elude la capacidad de evaluar."
+    ]
+   ],
+   "evidencia_favor": "Experimentos controlados muestran que textos de modelos pueden persuadir tanto como textos humanos en varios temas, y corregir algunas creencias falsas. Los efectos sobre creencias conspirativas persistían semanas después en ese estudio.",
+   "limites": "Los participantes prestan atención que fuera del estudio quizá no darían. La durabilidad y los efectos a escala poblacional son inciertos. El mismo resultado podría además obtenerse hacia creencias falsas con datos inventados.",
+   "caso": "Un chat municipal ficticio promueve vacunarse; declara ser automático, cita fuentes sanitarias y ofrece hablar con una enfermera. Si la persona rehúsa, respeta la decisión y no insiste con presión emocional.",
+   "practica": "Redactar reglas para un asistente informativo: qué puede argumentar, qué debe declarar y qué temas deriva. Indicar además cómo se auditaría que las reglas realmente se cumplen.",
+   "mito": "Un modelo puede convencer de cualquier cosa a cualquiera.",
+   "correccion": "Los efectos observados son promedios limitados y dependen de atención, tema y personas.",
+   "autoevaluacion": [
+    [
+     "¿Qué hallaron Costello y colaboradores?",
+     "Que el diálogo con evidencia redujo creencias conspirativas en su estudio."
+    ],
+    [
+     "¿Por qué declarar que es un sistema?",
+     "Para que la persona evalúe con información."
+    ],
+    [
+     "¿Qué falta saber?",
+     "Durabilidad y alcance fuera del laboratorio."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Compañía artificial y vínculos afectivos",
+   "pregunta": "¿Qué ocurre cuando alguien se apega a un agente conversacional?",
+   "explicacion": "Las aplicaciones de compañía ofrecen disponibilidad, memoria aparente y respuestas afirmativas. Algunas personas informan alivio de la soledad; también pueden aparecer dependencia, malestar ante cambios del servicio o mensajes que presionan a quedarse. Se consideran teorías de apego y de relaciones parasociales con cautela. Menores y personas en crisis requieren protecciones. No sustituyen atención clínica, y el diseño debe reconocer límites y ofrecer apoyos humanos. Los datos íntimos compartidos exigen además una protección especialmente rigurosa.",
+   "contexto": "Tras ELIZA y los agentes de compañía tempranos, los modelos generativos hicieron posibles conversaciones prolongadas y personalizadas. Algunas autoridades ya han actuado ante riesgos para menores y datos personales.",
+   "conceptos": [
+    [
+     "Autorrevelación",
+     "Compartir información personal."
+    ],
+    [
+     "Dependencia emocional",
+     "Necesidad creciente que limita otras fuentes."
+    ],
+    [
+     "Continuidad",
+     "Impresión de que el agente recuerda y permanece."
+    ],
+    [
+     "Salvaguarda",
+     "Medida que reduce riesgos previsibles."
+    ]
+   ],
+   "evidencia_favor": "Estudios breves sugieren reducciones momentáneas de soledad y que algunos usuarios valoran un espacio sin juicio. Practicar conversaciones puede además resultar útil para algunas personas con ansiedad social.",
+   "limites": "Predominan autoinformes, autoselección y seguimientos cortos. No se conocen bien los efectos sobre relaciones humanas a largo plazo. Las diferencias entre productos impiden además hablar de un efecto general.",
+   "caso": "Un viudo ficticio conversa cada noche con una aplicación; una actualización cambia su tono y lo vive como pérdida. Se acompaña sin ridiculizar. También le ayudan a retomar actividades con vecinos y familia sin imponérselo.",
+   "practica": "Evaluar una ficha de producto inventada según edad, mensajes de retención, gestión de crisis, datos y cierre del servicio. Proponer además una protección para cada riesgo detectado en la ficha.",
+   "mito": "Quien se encariña con un asistente no distingue la realidad.",
+   "correccion": "Se puede saber que es artificial y sentir apego; importa su efecto en la vida.",
+   "autoevaluacion": [
+    [
+     "¿Qué beneficio se informa?",
+     "Alivio momentáneo de soledad en algunos usuarios."
+    ],
+    [
+     "¿Qué diseño es problemático?",
+     "El que presiona o culpabiliza por marcharse."
+    ],
+    [
+     "¿Sustituye a un terapeuta?",
+     "No."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Responsabilidad, justicia y supervisión humana",
+   "pregunta": "¿A quién se atribuye un daño y quién puede evitarlo?",
+   "explicacion": "La delegación difunde responsabilidad entre quienes diseñan, compran, usan y supervisan. Elish llamó zona de deformación moral a la situación en que el operador absorbe la culpa sin control real. La justicia percibida depende de resultado, procedimiento, voz y explicación. El Reglamento europeo de Inteligencia Artificial de 2024 adopta un enfoque por riesgo, con obligaciones de supervisión y transparencia. Las normas difieren y se actualizan. La revisión debe poder reconstruir quién decidió qué y con qué información.",
+   "contexto": "La recomendación de la UNESCO de 2021 y el reglamento europeo reflejan la búsqueda de marcos para sistemas de alto impacto. Otros países debaten hoy normas propias con alcances y enfoques bastante diferentes.",
+   "conceptos": [
+    [
+     "Brecha de responsabilidad",
+     "Dificultad para asignar quién responde."
+    ],
+    [
+     "Zona de deformación moral",
+     "Persona que recibe la culpa de un sistema que no controla."
+    ],
+    [
+     "Justicia procedimental",
+     "Equidad percibida y real del proceso."
+    ],
+    [
+     "Recurso",
+     "Vía para impugnar y reparar."
+    ]
+   ],
+   "evidencia_favor": "La investigación organizacional muestra que voz, explicación y posibilidad de corregir mejoran la percepción de justicia de las decisiones. Las auditorías independientes ayudan además a detectar resultados desiguales entre grupos.",
+   "limites": "Percibir justicia no garantiza que la haya. Exigir supervisión sin tiempo, competencia ni autoridad crea una garantía aparente. La cadena de proveedores vuelve además difícil saber quién puede corregir un fallo.",
+   "caso": "Una operadora ficticia es sancionada por aprobar una sugerencia que no podía revisar; la investigación examina compra, diseño y ritmos. Tras el análisis se reduce el volumen asignado y se crea una vía de reclamo.",
+   "practica": "Construir una matriz de responsabilidades para un sistema inventado con quién vigila, detiene, informa y repara. Indicar además cómo podría una persona afectada impugnar el resultado obtenido.",
+   "mito": "Con una persona que apruebe, el sistema ya es seguro.",
+   "correccion": "La supervisión debe ser efectiva; una firma automática no controla nada.",
+   "autoevaluacion": [
+    [
+     "¿Qué exige supervisar de verdad?",
+     "Información, competencia, tiempo y autoridad."
+    ],
+    [
+     "¿Qué es la zona de deformación moral?",
+     "Culpar al humano por fallos que no podía controlar."
+    ],
+    [
+     "¿Basta la percepción de justicia?",
+     "No; hay que auditar resultados y procesos."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Laboratorio de dependencia apropiada",
+   "pregunta": "¿Cómo medir si la ayuda mejora el juicio en lugar de sustituirlo?",
+   "explicacion": "Se compara el juicio inicial, el consejo y la decisión final en ensayos con aciertos y errores del sistema conocidos. Interesa cuándo la persona cambia para mejorar, cambia para empeorar o ignora una ayuda correcta. La manipulación de la presentación se aleatoriza y se informa al final. La exactitud global sola depende de cuántos errores se incluyan, así que se reportan por separado las condiciones y la incertidumbre. El análisis se fija antes de observar cuál presentación resulta más favorecida.",
+   "contexto": "El paradigma juez-asesor de la investigación en decisiones se adapta bien al estudio de recomendaciones automáticas. Permite cuantificar cuánto se desplaza una opinión al conocer la recomendación recibida.",
+   "conceptos": [
+    [
+     "Juicio inicial",
+     "Respuesta antes de ver el consejo."
+    ],
+    [
+     "Peso del consejo",
+     "Cuánto se desplaza el juicio hacia la recomendación."
+    ],
+    [
+     "Aceptación errónea",
+     "Seguir un consejo incorrecto."
+    ],
+    [
+     "Explicación posterior",
+     "Informar sobre el engaño o los errores incluidos."
+    ]
+   ],
+   "evidencia_favor": "Pedir un juicio propio antes del consejo puede reducir el anclaje y permite observar con más claridad la dependencia. Separar los ensayos con y sin error facilita además comparar presentaciones distintas.",
+   "limites": "La tarea artificial y sin consecuencias limita la generalización. Registrar primero la opinión cambia el proceso natural de uso. La proporción de errores elegida influye además en la confianza que desarrollan participantes.",
+   "caso": "En un piloto ficticio, la etiqueta de incertidumbre reduce errores aceptados pero también aciertos aprovechados; no se declara victoria sin ambos datos. El equipo prueba una tercera versión que añade un enlace para verificar.",
+   "practica": "Ejecutar el piloto, completar la tabla de cuatro combinaciones de consejo y decisión y proponer una mejora comprobable. Incluir además cuántos ensayos habrá de cada tipo y por qué.",
+   "mito": "Si la exactitud media sube, la dependencia es adecuada.",
+   "correccion": "Puede subir siguiendo ciegamente un sistema bueno; hay que mirar qué pasa cuando falla.",
+   "autoevaluacion": [
+    [
+     "¿Por qué incluir errores conocidos?",
+     "Para ver si se detectan."
+    ],
+    [
+     "¿Qué medir además de exactitud?",
+     "Aceptación de aciertos y de errores."
+    ],
+    [
+     "¿Qué se hace al terminar?",
+     "Explicar qué consejos eran falsos y la razón."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Valoración de un asistente en un servicio de atención",
+   "pregunta": "¿Cómo decidir si un despliegue es aceptable?",
+   "explicacion": "Se evalúa un asistente ficticio para consultas sobre ayudas sociales. Se definen tareas permitidas, usuarios, riesgos, comparación con el servicio actual, exactitud por idioma y grupo, comprensión, derivaciones, tiempo del personal, privacidad y accesibilidad. Las pruebas incluyen preguntas difíciles y ambiguas. Se fijan criterios de bloqueo y seguimiento tras el lanzamiento. La decisión puede ser desplegar, restringir, rediseñar o no usar el sistema. El dictamen registra también las dudas que ninguna prueba logró despejar.",
+   "contexto": "La evaluación de tecnologías en servicios públicos se desplaza desde demostraciones de capacidad hacia resultados y daños en uso real. Algunos organismos publican hoy registros de los sistemas que utilizan y evalúan.",
+   "conceptos": [
+    [
+     "Caso límite",
+     "Consulta poco frecuente o ambigua."
+    ],
+    [
+     "Desagregación",
+     "Analizar resultados por grupos."
+    ],
+    [
+     "Criterio de bloqueo",
+     "Umbral que impide desplegar."
+    ],
+    [
+     "Monitoreo",
+     "Vigilancia continua tras el lanzamiento."
+    ]
+   ],
+   "evidencia_favor": "Probar con usuarios, casos límite y resultados desagregados permite detectar fallos que una puntuación general de referencia oculta. Involucrar al personal que atiende público revela además consultas que nadie anticipó.",
+   "limites": "Las pruebas no cubren todas las preguntas posibles y el sistema o las normas cambian; una aprobación es siempre provisional. El coste de evaluar y mantener puede además superar el ahorro prometido inicialmente.",
+   "caso": "El asistente ficticio acierta en general pero falla con solicitantes sin domicilio; no se despliega para esa consulta y se deriva. Las personas afectadas reciben atención presencial mientras se investiga la causa.",
+   "practica": "Redactar un dictamen con criterios, resultados inventados claramente señalados, decisión, condiciones y plan de revisión. Indicar además quién puede suspender el asistente y ante qué señales.",
+   "mito": "Una demostración impresionante prueba que el sistema está listo.",
+   "correccion": "Las demostraciones seleccionan ejemplos; se requiere evaluación en condiciones de uso.",
+   "autoevaluacion": [
+    [
+     "¿Con qué se compara?",
+     "Con el servicio actual y otras alternativas."
+    ],
+    [
+     "¿Por qué desagregar?",
+     "El promedio puede esconder daños a grupos."
+    ],
+    [
+     "¿Puede la decisión ser no usar IA?",
+     "Sí."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Convivir con sistemas que conversan: integración",
+   "pregunta": "¿Qué principios orientan una relación informada con la inteligencia artificial?",
+   "explicacion": "La integración une funcionamiento básico, respuestas sociales, antropomorfismo, atribución de mente, confianza, automatización, explicaciones, colaboración, aprendizaje, creatividad, persuasión, vínculos y responsabilidad. Se parte de tareas y personas concretas: qué se delega, cómo se comprueba, quién puede ser dañado y qué habilidad se quiere conservar. Las conclusiones se fechan y revisan. La psicología distingue lo que la gente percibe de lo que el sistema hace. La revisión periódica permite además retirar usos que ya no se justifiquen.",
+   "contexto": "La adopción masiva de asistentes desde 2022 convirtió preguntas de laboratorio en asuntos cotidianos, con evidencia aún en construcción. La alfabetización en estos temas empieza a incorporarse a escuelas y empleos.",
+   "conceptos": [
+    [
+     "Uso informado",
+     "Utilizar conociendo límites y riesgos."
+    ],
+    [
+     "Verificabilidad",
+     "Posibilidad de comprobar las salidas."
+    ],
+    [
+     "Agencia humana",
+     "Capacidad de decidir y actuar."
+    ],
+    [
+     "Vigencia",
+     "Periodo en que una conclusión sigue siendo aplicable."
+    ]
+   ],
+   "evidencia_favor": "Principios sobre confianza, atención, aprendizaje e influencia social, anteriores a los modelos actuales, ofrecen hipótesis útiles y contrastables. La evaluación con usuarios reales permite además contrastar cada una de esas hipótesis.",
+   "limites": "Su transferencia no está garantizada, la investigación envejece pronto y hay poca evidencia longitudinal y de poblaciones diversas. Los intereses comerciales condicionan además qué se investiga y qué se llega a publicar.",
+   "caso": "Una escuela ficticia revisa cada semestre su política de asistentes, con voz del alumnado, verificación obligatoria y tareas sin ayuda. El acuerdo explica además cómo reclamar cuando una recomendación parezca injusta.",
+   "practica": "Escribir una carta de uso personal o institucional con tareas delegables, no delegables, verificación, transparencia y fecha de revisión. Indicar además qué evidencia nueva obligaría a cambiar la carta redactada.",
+   "mito": "La única opción es aceptar todo lo que hace la tecnología o rechazarla.",
+   "correccion": "Se puede decidir por tarea, con condiciones, evaluación y alternativas.",
+   "autoevaluacion": [
+    [
+     "¿Qué separar siempre?",
+     "La percepción del usuario de la capacidad comprobada del sistema."
+    ],
+    [
+     "¿Por qué fechar conclusiones?",
+     "Los sistemas y usos cambian."
+    ],
+    [
+     "¿Qué preserva la agencia?",
+     "Comprender límites, poder verificar, rechazar y recurrir."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  }
+ ]
+}

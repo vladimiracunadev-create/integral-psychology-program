@@ -1,0 +1,1031 @@
+{
+"parte": 15,
+"nombre": "Apego y relaciones",
+"objetivo": "Comprender cómo se forman, mantienen, dañan y reparan los vínculos cercanos desde la infancia hasta la vejez, usando la teoría del apego y otros modelos con conciencia de su evidencia, sus límites y sus usos indebidos.",
+"de_que_trata": [
+"Esta parte estudia los vínculos cercanos. Comienza con la teoría del apego de Bowlby y Ainsworth: el sistema de conductas que busca protección, la base segura, la sensibilidad del cuidador y los patrones observados en la Situación Extraña. Se examina cómo se miden esas diferencias, qué significan y qué no, y por qué un patrón de apego no es un diagnóstico ni una sentencia sobre el futuro de una persona.",
+"Luego se sigue el apego hacia la adultez, con dos tradiciones de medida que no coinciden del todo, y se amplía la mirada a la atracción, el amor, la intimidad, el compromiso, la comunicación y el conflicto. Se revisan el modelo de inversión, la interdependencia, el proceso de intimidad, los trabajos de Gottman y el apoyo social. También se tratan la amistad, los hermanos, la soledad, la ruptura y la recomposición de la vida tras una separación.",
+"La parte pone límites claros a la divulgación. Los estilos de apego no son tipos fijos que expliquen toda pelea; los llamados lenguajes del amor carecen de apoyo sólido; y ninguna fórmula predice con certeza el futuro de una pareja. Se presta especial atención a distinguir conflicto de violencia y control coercitivo, situaciones en las que la prioridad es la seguridad y no mejorar la comunicación, y a respetar la diversidad cultural y relacional."
+],
+"por_que_aqui": "Se apoya en desarrollo, emoción, motivación, aprendizaje y método. Conecta la infancia con la adultez y prepara personalidad, psicología social, psicopatología, terapia de pareja y familia, psicología forense y sexualidad. Ofrece además herramientas para describir interacciones sin convertirlas en etiquetas personales.",
+"antes_de_empezar": "Repasa temperamento, correlación, fiabilidad y diseños longitudinales. Es habitual reconocerse en las descripciones de apego; recuerda que leer categorías no permite clasificarte ni clasificar a otros, y que ningún ejercicio sustituye una orientación profesional. Elige ejemplos inventados y evita analizar a personas concretas de tu entorno.",
+"debate_central": "La controversia principal es cuánto perduran las primeras experiencias de apego. Algunos modelos proponen representaciones que guían relaciones posteriores; los seguimientos muestran continuidad en general modesta o moderada y sensible a cambios de vida. Se discute además si las diferencias son categorías o dimensiones, cuánto aporta el temperamento, cuánto la sensibilidad parental y si las tareas clásicas valen igual en distintas culturas. La evidencia apoya la importancia del cuidado sin respaldar el determinismo.",
+"errores_frecuentes": [
+"Diagnosticar el estilo de apego de una persona a partir de una lista en redes sociales.",
+"Confundir apego inseguro con trastorno de apego o con daño irreparable.",
+"Culpar exclusivamente a la madre por las dificultades relacionales de un hijo adulto.",
+"Aconsejar mejorar la comunicación cuando en realidad existe violencia o control coercitivo.",
+"Creer que una relación sana es la que no tiene conflictos."
+],
+"glosario": [
+{
+"termino": "Apego",
+"tecnica": "Vínculo afectivo duradero con una figura a la que se busca ante amenaza y que sirve de protección.",
+"simple": "El lazo con quien da seguridad."
+},
+{
+"termino": "Base segura",
+"tecnica": "Uso de la figura de apego como punto desde el que explorar y al que regresar.",
+"simple": "Alguien que permite atreverse y volver."
+},
+{
+"termino": "Modelo operativo interno",
+"tecnica": "Representaciones y expectativas sobre uno mismo, los otros y las relaciones, propuestas por Bowlby.",
+"simple": "La idea aprendida de qué esperar de los demás."
+},
+{
+"termino": "Sensibilidad",
+"tecnica": "Capacidad del cuidador para percibir, interpretar y responder de forma adecuada y oportuna a las señales.",
+"simple": "Darse cuenta y responder bien."
+},
+{
+"termino": "Ansiedad de apego",
+"tecnica": "Dimensión de preocupación por el rechazo, el abandono y la disponibilidad del otro.",
+"simple": "Miedo a que no me quieran o me dejen."
+},
+{
+"termino": "Evitación de apego",
+"tecnica": "Dimensión de incomodidad con la cercanía y la dependencia.",
+"simple": "Preferir no necesitar a nadie."
+},
+{
+"termino": "Interdependencia",
+"tecnica": "Grado en que los resultados de cada persona dependen de las acciones de la otra.",
+"simple": "Lo que uno hace afecta al otro."
+},
+{
+"termino": "Capitalización",
+"tecnica": "Compartir buenas noticias y recibir respuestas que amplían su beneficio.",
+"simple": "Celebrar juntos lo bueno."
+},
+{
+"termino": "Control coercitivo",
+"tecnica": "Patrón de intimidación, vigilancia, aislamiento y restricción que limita la libertad de otra persona.",
+"simple": "Dominar la vida del otro mediante miedo y control."
+},
+{
+"termino": "Reparación",
+"tecnica": "Acciones que restablecen la conexión tras una ruptura o desajuste en la interacción.",
+"simple": "Volver a encontrarse después de un choque."
+}
+],
+"laboratorio": {
+"titulo": "Codificación de respuestas de apoyo en diálogos ficticios",
+"proposito": "Practicar la observación de conductas relacionales concretas sin etiquetar a las personas.",
+"pasos": [
+"Lee cuatro diálogos ficticios en los que alguien comparte una preocupación o una buena noticia.",
+"Define categorías observables como preguntar, validar, aconsejar, minimizar y cambiar de tema.",
+"Codifica cada turno de quien escucha sin asignar estilos de apego.",
+"Compara tu codificación con una segunda pasada o con otra persona y discute desacuerdos.",
+"Reescribe el diálogo menos comprensivo manteniendo un estilo natural.",
+"Anota qué contexto cultural y qué historia de la relación faltan para valorar las respuestas."
+],
+"entregable": "Tabla de turnos codificados, diálogo reescrito y nota breve sobre límites de la observación."
+},
+"caso": {
+"titulo": "Los mensajes sin respuesta",
+"situacion": "Caso ficticio. Carolina y Martín llevan dos años juntos. Cuando él tarda en contestar, ella envía varios mensajes y piensa que perdió interés. Él, al verlos, se siente presionado y responde aún más tarde. Ambos se quieren y desean seguir. No hay insultos, amenazas, revisión de teléfonos ni prohibiciones. Carolina leyó que ella es ansiosa y él evitativo, y concluye que nunca podrán entenderse. Las discusiones se repiten cada semana y ambos terminan agotados, sin saber cómo empezar de otra manera.",
+"analisis": "Puede describirse un ciclo de persecución y retirada en el que cada conducta alimenta la siguiente, sin fijar etiquetas. Las dimensiones de apego pueden sugerir preguntas, pero no dictan un destino. Conviene acordar expectativas realistas de respuesta, expresar la preocupación como necesidad y no como acusación, y ensayar pausas con hora de retorno. Si el malestar persiste, una terapia de pareja podría ayudar. El objetivo no es decidir quién tiene la culpa, sino entender la secuencia y encontrar un punto donde interrumpirla juntos.",
+"contracaso": "Si Martín exigiera la ubicación constante, revisara el teléfono de Carolina y la amenazara cuando sale con amigas, no sería un ciclo mutuo de apego: habría que priorizar su seguridad y buscar apoyo especializado. En ese caso no convendría ensayar acuerdos en conjunto, sino escuchar a Carolina a solas y orientar hacia servicios especializados en violencia."
+},
+"fuentes": [
+{
+"autor": "Bowlby, J.",
+"anio": 1969,
+"titulo": "Attachment and Loss, Vol. 1: Attachment",
+"tipo": "primaria"
+},
+{
+"autor": "Ainsworth, M. D. S., Blehar, M. C., Waters, E. y Wall, S.",
+"anio": 1978,
+"titulo": "Patterns of Attachment",
+"tipo": "primaria"
+},
+{
+"autor": "Hazan, C. y Shaver, P.",
+"anio": 1987,
+"titulo": "Romantic love conceptualized as an attachment process",
+"tipo": "primaria"
+},
+{
+"autor": "Cassidy, J. y Shaver, P. R. (eds.)",
+"anio": 2016,
+"titulo": "Handbook of Attachment, 3.ª edición",
+"tipo": "manual"
+},
+{
+"autor": "Mikulincer, M. y Shaver, P. R.",
+"anio": 2007,
+"titulo": "Attachment in Adulthood",
+"tipo": "revisión"
+},
+{
+"autor": "Holt-Lunstad, J., Smith, T. B. y Layton, J. B.",
+"anio": 2010,
+"titulo": "Social relationships and mortality risk: A meta-analytic review",
+"tipo": "metaanálisis"
+}
+],
+"clases": [
+{
+"titulo": "La necesidad de pertenecer y sus vínculos",
+"pregunta": "¿Por qué las relaciones son tan centrales para las personas?",
+"explicacion": "Baumeister y Leary propusieron una necesidad de pertenecer que requiere interacciones frecuentes y positivas dentro de vínculos estables. Se distinguen relaciones de intercambio y comunales, descritas por Clark y Mills, y funciones como apego, afiliación, cuidado, amistad y sexualidad. Weiss separó la soledad emocional, por falta de un vínculo íntimo, de la social, por falta de red. Las relaciones ofrecen apoyo y también pueden ser fuente de estrés y daño.",
+"contexto": "La psicología de las relaciones se consolidó como campo en las últimas décadas del siglo veinte, integrando tradiciones evolutiva, social y clínica. Antes se estudiaban por separado la atracción, la familia y la amistad.",
+"conceptos": [
+[
+"Pertenencia",
+"Motivación de mantener vínculos significativos y estables."
+],
+[
+"Relación comunal",
+"Se atienden necesidades sin contabilizar cada devolución."
+],
+[
+"Relación de intercambio",
+"Se espera reciprocidad relativamente equivalente."
+],
+[
+"Apoyo social",
+"Recursos emocionales, informativos o materiales que otros ofrecen."
+]
+],
+"evidencia_favor": "Metaanálisis prospectivos, como el de Holt-Lunstad y colaboradores, asocian relaciones sociales más sólidas con menor riesgo de mortalidad. La exclusión experimental produce además malestar de forma rápida y consistente en muchos estudios.",
+"limites": "La asociación es observacional y la salud afecta también la vida social. No toda relación protege, y las necesidades de compañía varían entre personas. Además, los estudios miden de formas muy distintas cuán integrada está una persona.",
+"caso": "Ficticio: Gonzalo tiene muchos contactos pero nadie a quien llamar de noche. Reconoce una soledad emocional distinta de la falta de actividades. Decide escribir a un antiguo compañero y proponerle verse con regularidad.",
+"practica": "Dibuja la red de una persona ficticia y asigna a cada vínculo una o más funciones; identifica un vacío y una acción realista. Añade qué apoyo podría ofrecer esa persona a otros de su red.",
+"mito": "Una persona fuerte no necesita a nadie.",
+"correccion": "La autonomía es compatible con depender de otros; recibir y ofrecer apoyo es parte habitual de funcionar bien.",
+"autoevaluacion": [
+[
+"¿Qué distingue la soledad emocional?",
+"La ausencia de un vínculo íntimo, aunque haya compañía."
+],
+[
+"¿Qué es una relación comunal?",
+"Aquella que responde a necesidades sin llevar cuentas estrictas."
+],
+[
+"¿Las relaciones siempre protegen?",
+"No; el conflicto y el maltrato dañan."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Bowlby y un sistema orientado a la protección",
+"pregunta": "¿Qué problema resuelve el apego según su teoría?",
+"explicacion": "Bowlby combinó etología, psicoanálisis y teoría de control para describir un sistema conductual que busca proximidad ante amenaza. Llorar, seguir y aferrarse favorecen la protección. El sistema se activa con miedo, enfermedad o separación y se calma al recuperar seguridad, lo que permite explorar. Propuso fases de formación del vínculo y modelos operativos internos. Harlow mostró en monos que el contacto reconfortante importaba más allá de la alimentación. El sistema de cuidado adulto es su complemento.",
+"contexto": "Tras la Segunda Guerra Mundial, un informe de Bowlby para la OMS sobre niños separados impulsó cambios en hospitales e instituciones. Los hospitales empezaron después a permitir visitas de los padres.",
+"conceptos": [
+[
+"Sistema conductual",
+"Conjunto de conductas organizadas hacia una meta."
+],
+[
+"Figura de apego",
+"Persona específica buscada como refugio y base."
+],
+[
+"Protesta por separación",
+"Malestar y búsqueda cuando la figura se aleja."
+],
+[
+"Refugio seguro",
+"Función de consuelo ante la amenaza."
+]
+],
+"evidencia_favor": "La búsqueda de cuidadores específicos ante el malestar aparece de forma temprana y en contextos culturales muy diversos. Las observaciones etológicas en otras especies muestran también conductas de búsqueda de protección.",
+"limites": "La idea inicial de una figura materna principal fue demasiado estrecha. Los niños forman varios vínculos y los experimentos con primates, éticamente cuestionables, se extrapolan con cautela.",
+"caso": "Ficticio: en una consulta, Julia se esconde tras su abuelo, que la cría. Calmada, se acerca a los juguetes y vuelve a mirarlo. Si un ruido la asusta, vuelve primero a su abuelo y luego explora.",
+"practica": "Describe una escena ficticia señalando qué activa el sistema de apego, qué conducta aparece, qué lo desactiva y cómo cambia la exploración. Termina señalando qué parte de tu descripción es inferencia y no observación.",
+"mito": "El bebé solo se apega a quien lo alimenta.",
+"correccion": "El vínculo se forma con quienes responden y consuelan de manera regular, no únicamente con quien da comida.",
+"autoevaluacion": [
+[
+"¿Qué función atribuye Bowlby al apego?",
+"Promover protección mediante la cercanía."
+],
+[
+"¿Puede haber varias figuras?",
+"Sí; los niños suelen tener más de una."
+],
+[
+"¿Qué mostró Harlow?",
+"Que el contacto reconfortante tenía importancia propia."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "La Situación Extraña y los patrones de Ainsworth",
+"pregunta": "¿Qué se observa realmente en la Situación Extraña?",
+"explicacion": "Es un procedimiento breve de separaciones y reencuentros para niños de alrededor de un año, con una persona desconocida. Se atiende sobre todo al reencuentro. Ainsworth describió patrones seguro, evitativo y ambivalente o resistente; Main y Solomon añadieron desorganizado. El patrón describe la relación con ese cuidador en ese momento, no un rasgo global del niño. La codificación requiere entrenamiento y el procedimiento no sirve como prueba de buena crianza.",
+"contexto": "Ainsworth observó antes díadas en Uganda y en hogares de Baltimore, y diseñó luego el procedimiento de laboratorio para comparar reacciones. Su trabajo convirtió una idea teórica en un procedimiento observable.",
+"conceptos": [
+[
+"Patrón seguro",
+"Busca o saluda al cuidador y se calma para volver a explorar."
+],
+[
+"Patrón evitativo",
+"Minimiza la búsqueda al reencuentro."
+],
+[
+"Patrón resistente",
+"Busca contacto a la vez que protesta y cuesta calmarse."
+],
+[
+"Desorganización",
+"Conductas contradictorias o sin estrategia coherente ante el cuidador."
+]
+],
+"evidencia_favor": "Con codificadores entrenados el procedimiento alcanza buena fiabilidad y sus clasificaciones se asocian, modestamente, con competencia social posterior. Las distribuciones de patrones se han descrito además en metaanálisis con muchas muestras.",
+"limites": "Depende de una edad concreta y supuestos sobre separación. La desorganización no demuestra maltrato y no debe usarse para decisiones individuales. Además, las categorías pierden matices que las escalas continuas conservan mejor.",
+"caso": "Ficticio: Simón llora al salir su padre, lo busca al volver, se calma y juega. El observador describe la secuencia sin evaluar al padre como persona. Con su madre, otro día, la secuencia puede resultar bastante distinta.",
+"practica": "Lee tres reencuentros ficticios, anota solo conductas y propone una clasificación tentativa indicando qué información adicional exigiría una codificación real. Explica además por qué no usarías el resultado para aconsejar una custodia.",
+"mito": "Un niño que no llora al separarse es el más seguro.",
+"correccion": "La seguridad se juzga por la organización de la conducta, sobre todo al reencuentro, no por la ausencia de llanto.",
+"autoevaluacion": [
+[
+"¿Qué momento informa más?",
+"El reencuentro."
+],
+[
+"¿El patrón es un rasgo del niño?",
+"No; refiere a una relación concreta."
+],
+[
+"¿Desorganización prueba maltrato?",
+"No; puede tener varios antecedentes."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Sensibilidad del cuidador y transmisión entre generaciones",
+"pregunta": "¿Qué favorece la seguridad y cuánto explica?",
+"explicacion": "Ainsworth vinculó la seguridad con responder de modo sensible. El metaanálisis de De Wolff y van IJzendoorn confirmó la asociación, pero menor que la observada en el estudio original. Van IJzendoorn mostró que las representaciones de los padres predicen el apego de los hijos, con una brecha de transmisión no explicada por la sensibilidad. La mentalización o función reflexiva, propuesta por Fonagy y colaboradores, y el contexto de apoyo son candidatos complementarios.",
+"contexto": "La búsqueda del mecanismo de transmisión llevó a combinar entrevistas a adultos, observación domiciliaria y experimentos de intervención con familias. Ese programa sigue activo y añade medidas de representación parental.",
+"conceptos": [
+[
+"Respuesta contingente",
+"Reacción ligada en tiempo y contenido a la señal del niño."
+],
+[
+"Brecha de transmisión",
+"Parte de la asociación entre generaciones que la sensibilidad no explica."
+],
+[
+"Función reflexiva",
+"Interpretar la conducta en términos de estados mentales."
+],
+[
+"Susceptibilidad diferencial",
+"Algunos niños son más sensibles a ambientes buenos y malos."
+]
+],
+"evidencia_favor": "Intervenciones aleatorizadas que mejoran la sensibilidad suelen aumentar también la seguridad, lo que apoya un papel causal parcial. La estimulación de la respuesta contingente mejora además la comunicación temprana en algunos ensayos.",
+"limites": "El efecto es parcial. Temperamento, pobreza, salud mental del cuidador y apoyo influyen; responsabilizar solo a una persona es injusto e inexacto. La medida de sensibilidad también varía entre estudios.",
+"caso": "Ficticio: Lorena, agotada, a veces no nota las señales de su bebé. Un programa con video le muestra momentos en que sí conecta y los amplía. Con descanso y apoyo de su familia, le resulta más fácil responder.",
+"practica": "Toma una secuencia ficticia de cinco señales infantiles y escribe para cada una una respuesta sensible y una interpretación mentalizadora posible. Indica además qué apoyo necesitaría el cuidador para sostener esas respuestas.",
+"mito": "Para que el apego sea seguro hay que responder perfectamente siempre.",
+"correccion": "Los desajustes son normales; importan la disponibilidad general y la reparación.",
+"autoevaluacion": [
+[
+"¿Qué halló el metaanálisis sobre sensibilidad?",
+"Una asociación real pero moderada."
+],
+[
+"¿Qué es la brecha de transmisión?",
+"Lo no explicado entre representaciones parentales y apego infantil."
+],
+[
+"¿Cómo se apoya la causalidad?",
+"Con intervenciones aleatorizadas que cambian sensibilidad y seguridad."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Privación, institucionalización y trastornos del apego",
+"pregunta": "¿En qué se diferencia un trastorno de un patrón inseguro?",
+"explicacion": "La negligencia grave y la falta de cuidadores estables pueden asociarse con trastorno de apego reactivo, caracterizado por inhibición al buscar consuelo, o con trastorno de relación social desinhibida. Son condiciones infrecuentes, ligadas a cuidado gravemente insuficiente, y distintas de las categorías de la Situación Extraña. Los estudios de adoptados desde orfanatos rumanos, liderados por Rutter, mostraron recuperación notable en muchos y dificultades persistentes en algunos, según duración de la privación.",
+"contexto": "La caída del régimen rumano en 1989 reveló instituciones con privación extrema y permitió seguir a niños posteriormente adoptados en el Reino Unido. Los hallazgos respaldaron el cierre de grandes instituciones para niños pequeños.",
+"conceptos": [
+[
+"Privación",
+"Ausencia sostenida de cuidado y estimulación básicos."
+],
+[
+"Apego reactivo",
+"Escasa búsqueda de consuelo tras cuidado gravemente insuficiente."
+],
+[
+"Sociabilidad desinhibida",
+"Acercamiento indiscriminado a desconocidos."
+],
+[
+"Recuperación",
+"Mejoría del funcionamiento al cambiar las condiciones."
+]
+],
+"evidencia_favor": "Seguimientos de adopciones muestran grandes avances tras ubicación familiar y mayor riesgo persistente cuando la privación institucional fue prolongada. La sociabilidad desinhibida tiende además a persistir más que la inhibición tras la mejora.",
+"limites": "Las llamadas terapias de apego coercitivas, como contención forzada o renacimiento, carecen de apoyo y han causado daños graves; deben rechazarse. Sobre las secuelas en la vida adulta hay, además, menos datos que sobre la infancia.",
+"caso": "Ficticio: a una familia adoptiva le recomiendan sujetar al niño hasta que se rinda. La psicóloga lo desaconseja y propone rutinas, sensibilidad y apoyo especializado. La familia participa en un seguimiento y observa avances lentos pero estables.",
+"practica": "Construye un cuadro que distinga patrón inseguro, apego reactivo y sociabilidad desinhibida por contexto, frecuencia y uso, sin criterios para diagnosticar. Añade qué profesional podría evaluar cada situación y con qué fuentes.",
+"mito": "El apego roto se repara obligando al niño a aceptar contacto.",
+"correccion": "La coerción es peligrosa e ineficaz; la seguridad requiere cuidado estable, respetuoso y predecible.",
+"autoevaluacion": [
+[
+"¿Inseguro equivale a trastorno?",
+"No; los patrones inseguros son comunes y no diagnósticos."
+],
+[
+"¿Qué antecedente exigen los trastornos?",
+"Cuidado gravemente insuficiente."
+],
+[
+"¿Qué mostró el seguimiento rumano?",
+"Recuperación importante con dificultades persistentes en parte de los niños."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Apego, cultura y múltiples cuidadores",
+"pregunta": "¿Es universal la forma de la seguridad?",
+"explicacion": "La distribución de patrones varía entre y dentro de países. Van IJzendoorn y Kroonenberg hallaron mayor variación interna que entre naciones en muchos casos. En Japón, el contacto casi continuo cambia el significado de la separación; en comunidades con crianza cooperativa, como las estudiadas entre los Efe o Aka, muchos cuidadores responden. Keller cuestiona que los ideales de sensibilidad reflejen valores de clases medias occidentales. La universalidad del vínculo no implica conductas idénticas.",
+"contexto": "La teoría se formuló sobre familias euroamericanas, y la investigación transcultural puso a prueba qué partes viajan bien a otros contextos. Los trabajos comparativos crecieron desde los años ochenta.",
+"conceptos": [
+[
+"Universalidad",
+"Presencia de un proceso en las diversas culturas."
+],
+[
+"Crianza cooperativa",
+"Cuidado compartido entre varias personas."
+],
+[
+"Etnocentrismo",
+"Tomar la propia cultura como medida de otras."
+],
+[
+"Red de apego",
+"Conjunto jerarquizado o flexible de figuras protectoras."
+]
+],
+"evidencia_favor": "En las culturas estudiadas los niños desarrollan vínculos selectivos con cuidadores, y la seguridad suele ser el patrón más frecuente donde se ha medido. Las comunidades con varios cuidadores muestran además niños que exploran con confianza.",
+"limites": "Faltan muestras de muchas regiones. Las tareas y códigos pueden no ser equivalentes, y la preferencia por un patrón depende de valores sobre autonomía e interdependencia.",
+"caso": "Ficticio: un informe juzga distante a una madre porque la abuela y las tías cuidan a su hijo. El equipo revisa toda la red antes de concluir. Observan que el niño busca a la abuela y se calma con su madre.",
+"practica": "Critica un protocolo ficticio de observación e indica tres ajustes culturales y cómo comprobarías que mide lo que pretende. Incluye a una persona de la comunidad que revise el protocolo contigo.",
+"mito": "Tener varios cuidadores confunde al niño e impide un apego seguro.",
+"correccion": "El cuidado compartido y estable puede ofrecer seguridad; lo problemático es la inestabilidad y la falta de respuesta.",
+"autoevaluacion": [
+[
+"¿Dónde hay a menudo más variación?",
+"Dentro de los países, según contexto social."
+],
+[
+"¿Qué crítica hace Keller?",
+"Que las normas de sensibilidad tienen sesgo cultural."
+],
+[
+"¿Universal significa idéntico?",
+"No; el proceso puede expresarse de maneras distintas."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Continuidad y cambio desde la cuna",
+"pregunta": "¿Predice el apego infantil las relaciones adultas?",
+"explicacion": "Los seguimientos como el de Minnesota, dirigido por Sroufe y colaboradores, muestran que la historia temprana contribuye a la competencia social junto con experiencias posteriores. La estabilidad entre infancia y adultez es en promedio limitada y disminuye con sucesos como pérdidas, separaciones o cambios de cuidado, y con transformaciones del entorno social. El metaanálisis de Fraley sugirió una continuidad moderada en ciertos intervalos. Se habla de seguridad ganada cuando adultos relatan coherentemente historias difíciles.",
+"contexto": "Solo al llegar a adultas las primeras muestras evaluadas en la Situación Extraña fue posible contrastar las predicciones fuertes de la teoría. Los resultados fueron más modestos de lo que muchos esperaban.",
+"conceptos": [
+[
+"Estabilidad",
+"Conservación de la posición relativa a lo largo del tiempo."
+],
+[
+"Discontinuidad legal",
+"Cambio explicable por sucesos, no azaroso."
+],
+[
+"Seguridad ganada",
+"Relato seguro pese a experiencias tempranas adversas."
+],
+[
+"Sensibilidad posterior",
+"Influencia de cuidados y vínculos en etapas siguientes."
+]
+],
+"evidencia_favor": "Los estudios largos hallan asociaciones entre seguridad temprana y competencia relacional que se acumulan junto a otros apoyos. Los cambios de seguridad suelen además coincidir con cambios en las circunstancias familiares.",
+"limites": "Las correlaciones dejan mucha variación sin explicar. La seguridad ganada se evalúa retrospectivamente y puede reflejar también cómo se narra el pasado. También hay pocas muestras seguidas durante décadas.",
+"caso": "Ficticio: Ramiro creció con cuidados erráticos. Una mentora, una pareja estable y terapia le ofrecen experiencias que modifican sus expectativas. Años después confía más, aunque en momentos de estrés reaparece la cautela.",
+"practica": "Dibuja dos trayectorias ficticias desde el mismo inicio inseguro, con sucesos que las separan, y señala qué predicción sería injustificada. Incluye en cada trayectoria un recurso y una pérdida ocurridos en la adultez.",
+"mito": "Tu estilo de apego queda decidido antes de los dos años.",
+"correccion": "La historia temprana influye de forma probabilística; las expectativas relacionales pueden cambiar.",
+"autoevaluacion": [
+[
+"¿Cuán estable es el apego en conjunto?",
+"Solo limitada o moderadamente, según intervalo y contexto."
+],
+[
+"¿Qué es discontinuidad legal?",
+"Un cambio coherente con nuevas circunstancias."
+],
+[
+"¿Qué es seguridad ganada?",
+"Lograr un estado mental seguro tras adversidad."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Apego adulto: entrevistas, cuestionarios y dimensiones",
+"pregunta": "¿Miden lo mismo las distintas formas de evaluar el apego adulto?",
+"explicacion": "La Entrevista de Apego Adulto, de George, Kaplan y Main, analiza la coherencia del discurso sobre la infancia. Hazan y Shaver trasladaron el apego al amor romántico mediante autoinformes. Brennan y colaboradores identificaron dos dimensiones, ansiedad y evitación. Los análisis taxométricos de Fraley y Waller favorecen dimensiones frente a tipos. Ambas tradiciones, diseñadas para fines distintos, se relacionan débilmente, así que no deben tratarse como equivalentes ni usarse cuestionarios de revista como diagnóstico.",
+"contexto": "Psicólogos del desarrollo y sociales construyeron en paralelo sus medidas durante los años ochenta, con objetivos y supuestos diferentes. Hoy ambas líneas conviven y se citan con nombres parecidos.",
+"conceptos": [
+[
+"Coherencia narrativa",
+"Relato consistente, pertinente y colaborativo."
+],
+[
+"Dimensión",
+"Variación continua en una característica."
+],
+[
+"Autoinforme",
+"Respuesta de la persona sobre sí misma."
+],
+[
+"Validez convergente",
+"Acuerdo entre medidas del mismo constructo."
+]
+],
+"evidencia_favor": "La estructura de dos dimensiones aparece de forma repetida en autoinformes y se asocia de modo consistente con regulación emocional y satisfacción. Las dos dimensiones aparecen además en traducciones a varios idiomas.",
+"limites": "La entrevista exige formación intensiva y es costosa de aplicar. Los cuestionarios captan percepciones conscientes y contextuales, y la escasa convergencia complica hablar de un único apego adulto.",
+"caso": "Ficticio: Daniela puntúa alta en ansiedad tras una ruptura reciente. Meses después, en una relación estable, su puntuación es menor. La diferencia ilustra que la puntuación refleja en parte su situación actual.",
+"practica": "Representa en un plano ansiedad por evitación tres personajes ficticios usando solo conductas descritas, y explica por qué no sería una evaluación válida. Señala qué pregunta adicional harías para entender cada relación concreta.",
+"mito": "Hay cuatro tipos de personas según su apego y cada una se comporta siempre igual.",
+"correccion": "La evidencia apoya gradaciones que pueden variar entre relaciones y momentos.",
+"autoevaluacion": [
+[
+"¿Cuáles son las dos dimensiones?",
+"Ansiedad y evitación."
+],
+[
+"¿Qué analiza la entrevista adulta?",
+"La forma y coherencia del relato, más que solo los hechos."
+],
+[
+"¿Coinciden entrevista y cuestionario?",
+"Poco; capturan aspectos distintos."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Regular la emoción dentro de los vínculos",
+"pregunta": "¿Cómo influyen las estrategias de apego en momentos de amenaza?",
+"explicacion": "Mikulincer y Shaver proponen que ante amenaza se busca apoyo; si este se percibe inseguro, pueden aparecer estrategias de hiperactivación, propias de la ansiedad, o de desactivación, ligadas a la evitación. Coan, con la teoría de la base social, halló que sostener la mano de la pareja atenuaba respuestas neurales a la amenaza en un estudio pequeño. La corregulación emocional opera de modo bidireccional y la disponibilidad percibida puede calmar aun sin presencia.",
+"contexto": "La investigación experimental con adultos buscó comprobar en laboratorio predicciones que Bowlby había formulado observando separaciones infantiles. Observar parejas que se despedían en aeropuertos, como hicieron Fraley y Shaver, fue un intento naturalista conocido.",
+"conceptos": [
+[
+"Hiperactivación",
+"Intensificar señales y vigilancia para lograr cercanía."
+],
+[
+"Desactivación",
+"Suprimir necesidades y distanciarse."
+],
+[
+"Disponibilidad percibida",
+"Expectativa de que el otro responderá."
+],
+[
+"Priming de seguridad",
+"Activar brevemente recuerdos o señales de apoyo."
+]
+],
+"evidencia_favor": "Numerosos estudios correlacionales y experimentales vinculan las dimensiones de apego con diferencias en búsqueda de apoyo, atención y regulación. Los estudios diarios muestran además que la calidad del apoyo recibido modifica esas respuestas.",
+"limites": "Parte de la investigación con primado experimental y neuroimagen usa muestras pequeñas, y algunos efectos de activación breve se han replicado de forma irregular. Además, la dirección entre estrategia y satisfacción suele ser recíproca.",
+"caso": "Ficticio: ante un examen médico, Fabián dice que no es nada y evita hablar. Su pareja ofrece acompañarlo sin forzar la conversación. Más tarde Fabián acepta que le preocupa y agradece la compañía.",
+"practica": "Escribe para una amenaza ficticia una respuesta hiperactivada, una desactivada y una de búsqueda directa de apoyo, con su efecto probable en el otro. Describe también cómo podría la otra persona ayudar a bajar la escalada.",
+"mito": "Quien evita la cercanía no siente nada.",
+"correccion": "La distancia puede ser una forma de manejar la activación; no permite inferir ausencia de emociones.",
+"autoevaluacion": [
+[
+"¿Qué caracteriza la hiperactivación?",
+"Aumentar vigilancia y demandas de cercanía."
+],
+[
+"¿Qué limita el estudio de la mano?",
+"Su muestra pequeña y contexto específico."
+],
+[
+"¿La corregulación es solo infantil?",
+"No; continúa en la vida adulta."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Por qué nos atraen algunas personas",
+"pregunta": "¿Qué factores favorecen que surja atracción?",
+"explicacion": "La proximidad y la familiaridad aumentan las oportunidades; Zajonc describió el efecto de mera exposición. La similitud de actitudes y valores se asocia con atracción más que la idea de que los opuestos se atraen. Importan la reciprocidad del agrado, la calidez y el atractivo físico. Las preferencias declaradas en teoría predicen mal la elección cara a cara, como mostraron estudios de citas rápidas de Eastwick y Finkel. La cultura y las personas disponibles en cada entorno condicionan además quién conoce a quién.",
+"contexto": "El estudio de residencias universitarias de Festinger, Schachter y Back mostró hacia 1950 cuánto pesa la cercanía física en formar amistades. Después se sumaron los datos de aplicaciones de citas.",
+"conceptos": [
+[
+"Mera exposición",
+"Mayor agrado por lo encontrado repetidamente."
+],
+[
+"Similitud",
+"Coincidencia en actitudes, valores o historia."
+],
+[
+"Reciprocidad",
+"Tendencia a apreciar a quien nos aprecia."
+],
+[
+"Preferencia declarada",
+"Lo que alguien dice buscar."
+]
+],
+"evidencia_favor": "Proximidad, similitud percibida y agrado recíproco aparecen de manera consistente en estudios de formación de relaciones. El agrado recíproco se observa además en encuentros breves entre desconocidos.",
+"limites": "La mera exposición puede aumentar el rechazo si hay aversión inicial. Las explicaciones evolutivas sobre diferencias por sexo se debaten y los algoritmos no garantizan compatibilidad.",
+"caso": "Ficticio: Teresa y Lautaro coinciden cada semana en un coro. Lo que empieza como saludo cordial crece al descubrir valores compartidos y agrado mutuo. Meses más tarde empiezan a verse fuera de los ensayos por iniciativa de ambos.",
+"practica": "Analiza un encuentro ficticio e identifica proximidad, similitud y reciprocidad; propón una explicación alternativa para cada señal. Añade qué circunstancia habría impedido que la relación llegara a formarse.",
+"mito": "Los polos opuestos se atraen.",
+"correccion": "En promedio la similitud se asocia más con la atracción; algunas diferencias complementan, pero no es la regla general.",
+"autoevaluacion": [
+[
+"¿Qué es la mera exposición?",
+"Que la familiaridad tiende a aumentar el agrado."
+],
+[
+"¿Qué mostraron las citas rápidas?",
+"Que las preferencias declaradas predicen poco la elección real."
+],
+[
+"¿La proximidad causa amor?",
+"No por sí sola; crea oportunidades de interacción."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Formas de entender el amor",
+"pregunta": "¿Puede describirse científicamente algo tan diverso como amar?",
+"explicacion": "Sternberg propuso un triángulo de intimidad, pasión y compromiso cuyas combinaciones describen distintos amores, sin que ninguna sea obligatoria. Hatfield diferenció amor apasionado y compañero. Aron planteó la expansión del yo: las relaciones incorporan recursos e identidades del otro, y las actividades novedosas compartidas pueden renovar la satisfacción. Los lenguajes del amor de Chapman son populares, pero la evidencia no respalda que existan cinco tipos ni que hacerlos coincidir sea la clave.",
+"contexto": "Durante mucho tiempo el amor se consideró ajeno a la ciencia; a partir de los años setenta se desarrollaron escalas y teorías contrastables. Desde entonces se comparan concepciones del amor entre culturas.",
+"conceptos": [
+[
+"Amor apasionado",
+"Intenso anhelo y activación hacia el otro."
+],
+[
+"Amor compañero",
+"Afecto profundo, confianza y compromiso."
+],
+[
+"Expansión del yo",
+"Ampliar la identidad y recursos mediante la relación."
+],
+[
+"Compromiso",
+"Intención de mantener el vínculo a futuro."
+]
+],
+"evidencia_favor": "Los componentes de intimidad, pasión y compromiso se relacionan con satisfacción, y actividades novedosas compartidas han mostrado beneficios modestos en experimentos. El amor compañero se relaciona además con estabilidad y satisfacción en parejas de larga duración.",
+"limites": "Los componentes del triángulo se correlacionan mucho y cuesta separarlos. Las concepciones del amor y su papel en la unión varían culturalmente, y faltan estudios amplios fuera de muestras occidentales.",
+"caso": "Ficticio: tras diez años, Alma teme haber dejado de amar porque siente menos euforia. Reconoce confianza y cuidado, y decide probar actividades nuevas juntos. Semanas después valoran las conversaciones que surgieron durante esas actividades.",
+"practica": "Describe tres parejas ficticias con distintas proporciones de intimidad, pasión y compromiso, sin ordenar cuál es mejor, y señala qué no captura el modelo. Muestra además cómo podría cambiar cada triángulo al cabo de diez años.",
+"mito": "Cada persona tiene un lenguaje del amor y la pareja funciona si lo usa.",
+"correccion": "Las personas suelen valorar varias formas de afecto; la tipología tiene poco respaldo empírico.",
+"autoevaluacion": [
+[
+"¿Cuáles son los componentes de Sternberg?",
+"Intimidad, pasión y compromiso."
+],
+[
+"¿Qué propone la expansión del yo?",
+"Que las relaciones enriquecen identidad y recursos."
+],
+[
+"¿Menos pasión significa fin del amor?",
+"No necesariamente; pueden crecer otras dimensiones."
+]
+],
+"nivel": "EMERGENTE"
+},
+{
+"titulo": "La intimidad como proceso de sentirse comprendido",
+"pregunta": "¿Qué convierte una revelación en cercanía?",
+"explicacion": "Reis y Shaver describieron la intimidad como un proceso: una persona se revela, la otra responde y la primera percibe comprensión, validación y cuidado. Altman y Taylor propusieron la penetración social, con aumento gradual de amplitud y profundidad. La respuesta percibida del compañero es central. Gable mostró que responder de modo activo y constructivo a buenas noticias se asocia con bienestar. La privacidad y el ritmo consentido forman parte de una intimidad sana.",
+"contexto": "El interés pasó de contar cuánto revela cada persona a estudiar cómo se recibe esa revelación dentro del intercambio. Las grabaciones y los diarios permitieron observar ese ida y vuelta.",
+"conceptos": [
+[
+"Autorrevelación",
+"Compartir información o sentimientos propios."
+],
+[
+"Respuesta percibida",
+"Sentir que el otro entiende, valida y se interesa."
+],
+[
+"Capitalización",
+"Celebrar con otro un suceso positivo."
+],
+[
+"Penetración social",
+"Profundización gradual del intercambio."
+]
+],
+"evidencia_favor": "Estudios diarios encuentran que la comprensión percibida predice la cercanía, y experimentos de preguntas recíprocas generan proximidad temporal entre desconocidos. La respuesta entusiasta a buenas noticias se asocia además con satisfacción de pareja.",
+"limites": "La cercanía de laboratorio no equivale a una relación duradera. Revelar demasiado pronto o ante respuestas hostiles puede resultar dañino. También la comodidad al revelarse cambia según normas culturales y de género.",
+"caso": "Ficticio: Nadia cuenta que la ascendieron. Su amigo pregunta cómo se enteró y qué le entusiasma, en lugar de advertirle solo de la carga. Nadia siente que su alegría tiene lugar y comparte también sus dudas.",
+"practica": "Escribe cuatro respuestas ficticias a una buena noticia: activa o pasiva, constructiva o destructiva, y predice cómo se sentiría quien la comparte. Explica cuál elegirías si la noticia además te generara una preocupación legítima.",
+"mito": "La intimidad consiste en contarlo absolutamente todo.",
+"correccion": "Se construye con apertura elegida y respuestas cuidadosas; la privacidad también es compatible con la confianza.",
+"autoevaluacion": [
+[
+"¿Qué pasos tiene el proceso de Reis y Shaver?",
+"Revelación, respuesta y percepción de ser comprendido."
+],
+[
+"¿Qué es capitalizar?",
+"Compartir lo bueno y ampliar su efecto con otros."
+],
+[
+"¿Importa el ritmo?",
+"Sí; debe ajustarse a la confianza y el consentimiento."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Por qué continúan las relaciones",
+"pregunta": "¿Satisfacción y permanencia son lo mismo?",
+"explicacion": "La teoría de la interdependencia de Thibaut y Kelley compara resultados con expectativas y alternativas. Rusbult formuló el modelo de inversión: el compromiso depende de satisfacción, calidad percibida de alternativas e inversiones que se perderían. El compromiso favorece acomodación, sacrificio y perdón. La equidad percibida entre lo que cada uno aporta y recibe también importa. El modelo ayuda a entender por qué alguien permanece en una relación insatisfactoria, incluso dañina, sin responsabilizarlo del maltrato que recibe.",
+"contexto": "Los modelos económicos de intercambio se adaptaron para explicar que las personas no abandonan automáticamente lo que las hace infelices. Esa pregunta abrió el estudio científico del compromiso.",
+"conceptos": [
+[
+"Nivel de comparación",
+"Lo que alguien cree merecer o esperar."
+],
+[
+"Alternativas",
+"Opciones disponibles fuera de la relación."
+],
+[
+"Inversión",
+"Recursos ligados al vínculo que se perderían."
+],
+[
+"Acomodación",
+"Responder constructivamente ante una conducta negativa."
+]
+],
+"evidencia_favor": "Metaanálisis sobre el modelo de inversión, como el de Le y Agnew, muestran que sus tres componentes predicen el compromiso en diversos tipos de relación.",
+"limites": "Gran parte de los datos son autoinformes. No capta por completo miedo, coacción, normas religiosas o barreras legales que impiden salir. Además, miden a menudo a una sola persona de la pareja.",
+"caso": "Ficticio: Gladys está infeliz pero comparte casa, hijos y deudas. Explorar alternativas y apoyos amplía sus opciones sin presionarla a decidir. Al conocer opciones de vivienda y apoyo legal, puede pensar con más libertad.",
+"practica": "Completa el modelo de inversión para dos personajes ficticios con igual satisfacción y distinto compromiso, y explica la diferencia. Indica además qué recurso externo cambiaría las alternativas de cada uno.",
+"mito": "Si alguien no se va es porque está a gusto.",
+"correccion": "Permanecer puede deberse a inversiones, falta de alternativas, temor o dependencia económica.",
+"autoevaluacion": [
+[
+"¿Qué predice el compromiso según Rusbult?",
+"Satisfacción, alternativas e inversiones."
+],
+[
+"¿Qué son alternativas de calidad?",
+"Opciones atractivas fuera del vínculo."
+],
+[
+"¿El modelo culpa a quien permanece?",
+"No; describe factores que dificultan salir."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Conflicto, comunicación y reparación",
+"pregunta": "¿Qué distingue un desacuerdo manejable de una espiral destructiva?",
+"explicacion": "Gottman observó que crítica global, desprecio, actitud defensiva y bloqueo se asocian con deterioro, y que las parejas que reparan y conservan afecto positivo suelen mantenerse mejor. El patrón demanda-retirada, estudiado por Christensen, alimenta ciclos. Las atribuciones importan: interpretar un fallo como intención estable empeora la respuesta. El modelo de vulnerabilidad, estrés y adaptación de Karney y Bradbury añade que dificultades externas erosionan los recursos para comunicarse, sobre todo cuando se acumulan.",
+"contexto": "Desde los años setenta la grabación de parejas discutiendo permitió pasar de opiniones clínicas a codificar secuencias de interacción. La codificación permitió comprobar hipótesis que antes eran solo intuiciones clínicas.",
+"conceptos": [
+[
+"Desprecio",
+"Comunicación que humilla o sitúa al otro como inferior."
+],
+[
+"Demanda-retirada",
+"Uno presiona y el otro evita, reforzándose."
+],
+[
+"Intento de reparación",
+"Gesto que busca frenar la escalada."
+],
+[
+"Atribución",
+"Explicación que se da a la conducta del otro."
+]
+],
+"evidencia_favor": "Las conductas hostiles y la retirada se asocian repetidamente con menor satisfacción, y algunos programas y terapias de pareja mejoran el funcionamiento. Las secuencias de reparación exitosas se observan también en parejas satisfechas que discuten.",
+"limites": "Las cifras de predicción casi perfecta de divorcio se obtuvieron ajustando modelos a sus propios datos; fuera de esas muestras la precisión es mucho menor.",
+"caso": "Ficticio: ante la cocina sucia, Elisa dice nunca piensas en mí. Después reformula: me sentí sobrecargada, ¿podemos repartirlo hoy? Su pareja escucha, reconoce la carga y propone turnos para la semana.",
+"practica": "Reescribe una discusión ficticia convirtiendo tres críticas globales en peticiones concretas y añade dos intentos de reparación verosímiles. Añade qué harías si una de las dos personas necesita una pausa.",
+"mito": "Las parejas felices no discuten.",
+"correccion": "El desacuerdo es normal; importa cómo se trata, si hay respeto y si se repara.",
+"autoevaluacion": [
+[
+"¿Qué es demanda-retirada?",
+"Un ciclo de presión y evitación."
+],
+[
+"¿Por qué dudar de predicciones casi perfectas?",
+"Por falta de validación en muestras independientes."
+],
+[
+"¿Qué aporta el contexto de estrés?",
+"Reduce recursos para responder bien."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Violencia en la pareja y control coercitivo",
+"pregunta": "¿Cuándo un problema relacional es un problema de seguridad?",
+"explicacion": "La violencia de pareja incluye agresiones físicas, sexuales, psicológicas, económicas y digitales. Johnson distinguió violencia situacional de terrorismo íntimo, marcado por control. Stark describió el control coercitivo como restricción sistemática de la libertad. Ocurre en parejas de cualquier orientación y afecta de forma grave y desproporcionada a muchas mujeres. La prioridad es la seguridad, la escucha sin culpa y los servicios especializados; la terapia conjunta puede ser inadecuada cuando hay miedo.",
+"contexto": "Los movimientos de mujeres desde los años setenta sacaron la violencia doméstica del ámbito privado e impulsaron refugios, leyes e investigación. Hoy muchas legislaciones reconocen formas no físicas de violencia.",
+"conceptos": [
+[
+"Terrorismo íntimo",
+"Violencia inserta en un patrón de dominio."
+],
+[
+"Aislamiento",
+"Cortar apoyos y contactos de la víctima."
+],
+[
+"Violencia digital",
+"Vigilancia, acoso o difusión mediante tecnología."
+],
+[
+"Plan de seguridad",
+"Medidas acordadas con apoyo especializado para reducir riesgo."
+]
+],
+"evidencia_favor": "La investigación distingue patrones de violencia con distinta gravedad y consecuencias, y asocia el control persistente con daño psicológico y mayor riesgo. Las encuestas poblacionales muestran además que es un problema extendido en muchos países.",
+"limites": "Las tipologías no permiten clasificar con certeza un caso desde un solo relato. Las escalas de actos aislados pueden ocultar contexto, miedo y asimetría. Los datos varían además según la medida.",
+"caso": "Ficticio: Pamela debe pedir permiso para ver a su hermana y entregar su sueldo. La profesional habla con ella a solas y ofrece recursos especializados. Acuerdan una forma segura de contacto y no informan nada a la pareja.",
+"practica": "Redacta una respuesta de primera escucha ficticia en cinco frases: creer, no culpar, preguntar por seguridad, informar recursos y respetar decisiones. Evita prometer un secreto absoluto y explica con claridad los límites legales.",
+"mito": "Los celos y el control son pruebas de mucho amor.",
+"correccion": "Vigilar y restringir son señales de riesgo y vulneran derechos; no demuestran afecto sano.",
+"autoevaluacion": [
+[
+"¿Qué define el control coercitivo?",
+"Un patrón que restringe la libertad mediante miedo y dominio."
+],
+[
+"¿Siempre conviene terapia conjunta?",
+"No; ante violencia o miedo puede aumentar el riesgo."
+],
+[
+"¿Qué es prioritario?",
+"La seguridad y el apoyo especializado."
+]
+],
+"nivel": "MARCO-NORMATIVO"
+},
+{
+"titulo": "Ruptura, separación y recomposición",
+"pregunta": "¿Cómo se adaptan las personas al fin de un vínculo?",
+"explicacion": "Una ruptura puede traer tristeza, rumiación, alivio y reorganización de identidad. Sbarra y colaboradores estudian la variabilidad de la recuperación. El divorcio se asocia con más dificultades promedio en hijos, pero la mayoría no desarrolla problemas graves; Amato destacó el papel del conflicto, los recursos y la calidad de la crianza. La coparentalidad cooperativa protege. Las familias reconstituidas requieren tiempo para acordar roles. La escritura y el apoyo no ayudan igual a todos.",
+"contexto": "El aumento de las separaciones en la segunda mitad del siglo veinte motivó estudios que pasaron de buscar daño inevitable a examinar procesos. Hoy se estudian trayectorias y no solo promedios de grupo.",
+"conceptos": [
+[
+"Rumiación",
+"Pensamiento repetitivo sobre causas y consecuencias del malestar."
+],
+[
+"Claridad del autoconcepto",
+"Sentido definido de quién se es."
+],
+[
+"Coparentalidad cooperativa",
+"Coordinación respetuosa tras separarse."
+],
+[
+"Triangulación",
+"Involucrar a un hijo en el conflicto adulto."
+]
+],
+"evidencia_favor": "Seguimientos muestran que muchas personas recuperan su bienestar con el tiempo, y que el conflicto parental sostenido perjudica a los hijos. El apoyo de amistades y familia acompaña además una recuperación más favorable.",
+"limites": "La selección previa explica parte de las diferencias. Cuando hay violencia, la cooperación estrecha puede ser insegura y la separación protectora. Además, pocos estudios siguen a las personas antes de la ruptura.",
+"caso": "Ficticio: tras separarse, Julio pide a su hija que le cuente sobre su madre. Acordar comunicación directa entre adultos la libera de esa posición. La niña recupera tiempo de juego y habla de ambos con menos tensión.",
+"practica": "Diseña un mensaje de coparentalidad ficticio breve, informativo y sin reproches, y un protocolo para desacuerdos sin involucrar al hijo. Fija además una fecha para revisar el acuerdo según las necesidades del hijo.",
+"mito": "Los hijos de padres separados quedan marcados para siempre.",
+"correccion": "Los resultados son muy variados y la mayoría se adapta; importan el conflicto, el apoyo y la economía.",
+"autoevaluacion": [
+[
+"¿Qué protege a los hijos?",
+"Crianza sensible, poco conflicto y recursos estables."
+],
+[
+"¿Qué es triangular?",
+"Usar al hijo como mensajero o aliado."
+],
+[
+"¿Puede una ruptura traer alivio?",
+"Sí, especialmente al salir de relaciones dañinas."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Amistades, hermanos y vínculos a lo largo de la vida",
+"pregunta": "¿Qué ofrecen las relaciones que no son de pareja ni de crianza?",
+"explicacion": "Las amistades se basan en elección y reciprocidad y aportan diversión, apoyo e identidad. Las relaciones entre hermanos combinan cooperación, rivalidad y larga duración. Dunbar propuso límites cognitivos al tamaño de redes, una hipótesis discutida. Granovetter destacó la utilidad de los lazos débiles para acceder a información nueva. Los mentores, vecinos y animales de compañía pueden acompañar. La familia elegida es importante para muchas personas, incluidas minorías sexuales rechazadas por su familia.",
+"contexto": "La investigación privilegió durante años pareja y crianza, dejando en segundo plano vínculos que ocupan gran parte de la vida cotidiana. La investigación reciente sobre soledad corrigió en parte esa omisión.",
+"conceptos": [
+[
+"Lazo fuerte",
+"Vínculo cercano, frecuente y de apoyo."
+],
+[
+"Lazo débil",
+"Conocido que conecta con otros círculos."
+],
+[
+"Familia elegida",
+"Personas sin parentesco que cumplen funciones familiares."
+],
+[
+"Reciprocidad",
+"Intercambio mutuo de atención y ayuda."
+]
+],
+"evidencia_favor": "La calidad de las amistades se asocia con bienestar en distintas edades, y los lazos débiles facilitan información y oportunidades. Las relaciones entre hermanos ofrecen además apoyo importante en la vejez para muchas personas.",
+"limites": "El número propuesto por Dunbar tiene amplia incertidumbre. La asociación entre amistad y salud es bidireccional, con pocos seguimientos largos para separar causa y efecto, y la compañía animal muestra resultados mixtos.",
+"caso": "Ficticio: al jubilarse, Orlando pierde a sus colegas. Retoma a un hermano y entra a un taller donde nuevos conocidos se vuelven amistades. Seis meses después cuenta con varias personas a quienes llamar.",
+"practica": "Planifica para un personaje ficticio tres acciones de contacto de distinta intensidad durante un mes y cómo sabrá si le resultan valiosas. Incluye una acción en la que sea él quien ofrezca ayuda a otro.",
+"mito": "La amistad verdadera se mantiene sola sin esfuerzo.",
+"correccion": "Los vínculos suelen requerir contacto, iniciativa y atención mutua para sostenerse.",
+"autoevaluacion": [
+[
+"¿Qué aportan los lazos débiles?",
+"Acceso a información y redes distintas."
+],
+[
+"¿Qué es familia elegida?",
+"Un grupo no necesariamente emparentado que cuida como familia."
+],
+[
+"¿Es firme el número de Dunbar?",
+"No; es una propuesta debatida."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Laboratorio de escucha y apoyo receptivo",
+"pregunta": "¿Cómo observar y ensayar una respuesta de apoyo?",
+"explicacion": "El laboratorio codifica diálogos ficticios según preguntas abiertas, reflejos, validación, consejo y desvío. Cutrona y Russell propusieron que el apoyo funciona mejor cuando se ajusta a la necesidad. Bolger mostró que la ayuda visible a veces aumenta el malestar al sugerir incompetencia, mientras cierto apoyo discreto resulta útil. Se ensaya preguntar qué se necesita, escuchar antes de resolver y reconocer los límites de la propia disponibilidad emocional, sin convertirse en terapeuta.",
+"contexto": "Las habilidades de escucha se difundieron desde la consejería centrada en la persona de Rogers y se estudian hoy también en vínculos cotidianos. Hoy se investiga también la respuesta en conversaciones por mensajería.",
+"conceptos": [
+[
+"Reflejo",
+"Devolver con palabras propias lo que se entendió."
+],
+[
+"Validación",
+"Reconocer que una experiencia tiene sentido desde la situación."
+],
+[
+"Ajuste óptimo",
+"Correspondencia entre tipo de apoyo y necesidad."
+],
+[
+"Apoyo invisible",
+"Ayuda que no se percibe como tal y no amenaza la competencia."
+]
+],
+"evidencia_favor": "Los estudios diarios sugieren que la receptividad y el apoyo ajustado se asocian con mejor afrontamiento que el consejo no solicitado. La pregunta abierta y el reflejo facilitan además que la persona aclare lo que necesita.",
+"limites": "Validar no es aprobar todo. Las normas de expresión y ayuda varían, y los guiones mecánicos pueden sonar falsos o invasivos. Buena parte de la evidencia es además correlacional.",
+"caso": "Ficticio: Camilo cuenta un conflicto laboral. Su pareja pregunta si quiere desahogarse o pensar opciones, y escucha antes de proponer. Camilo se siente escuchado y luego pide ideas para hablar con su jefatura.",
+"practica": "Codifica un diálogo ficticio de doce turnos, reescribe tres consejos prematuros como reflejos o preguntas y justifica cada cambio. Lee el diálogo en voz alta y revisa si las respuestas suenan naturales.",
+"mito": "Apoyar es resolver rápidamente el problema.",
+"correccion": "A veces se necesita información o ayuda práctica y otras ser escuchado; conviene preguntar.",
+"autoevaluacion": [
+[
+"¿Qué es validar?",
+"Reconocer el sentido de una experiencia sin necesariamente aprobar la conducta."
+],
+[
+"¿Cuándo puede molestar la ayuda?",
+"Cuando se percibe como control o señal de incapacidad."
+],
+[
+"¿Qué hacer ante un riesgo que excede tus recursos?",
+"Acompañar a buscar ayuda profesional."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Evaluar un ciclo relacional sin poner etiquetas",
+"pregunta": "¿Cómo formular un problema de pareja con prudencia?",
+"explicacion": "La evaluación recoge motivo de consulta, historia, fortalezas, secuencias de interacción, estresores, cultura y seguridad, con entrevistas también individuales para detectar violencia. La formulación describe disparadores, interpretaciones, emociones, conductas y consecuencias para cada persona. La terapia focalizada en las emociones, de Johnson y Greenberg, y la terapia conductual integrativa, de Jacobson y Christensen, cuentan con estudios favorables. Se acuerdan en colaboración objetivos observables y límites de confidencialidad antes de intervenir.",
+"contexto": "La terapia de pareja evolucionó desde consejos sobre roles matrimoniales hacia modelos sometidos a ensayos y atentos a la diversidad. Los códigos profesionales exigen además aclarar quién es el cliente.",
+"conceptos": [
+[
+"Formulación circular",
+"Explicar cómo las respuestas de ambos se alimentan."
+],
+[
+"Cribado de violencia",
+"Exploración reservada de miedo, control y agresiones."
+],
+[
+"Objetivo compartido",
+"Meta acordada por quienes participan."
+],
+[
+"Fortaleza relacional",
+"Recurso que ya ayuda al vínculo."
+]
+],
+"evidencia_favor": "Ensayos y metaanálisis indican que varias terapias de pareja reducen el malestar en promedio, con mantenimiento variable. La evaluación estructurada ayuda además a fijar metas y revisar el progreso.",
+"limites": "No todas las parejas mejoran y los estudios incluyen poca diversidad y seguimientos a menudo breves. La formulación circular no debe repartir responsabilidad cuando hay violencia unilateral.",
+"caso": "Ficticio: Romina reclama y Sergio calla. Sin violencia en el cribado, mapean el ciclo y acuerdan pausas de veinte minutos con regreso asegurado. A las cuatro semanas registran menos escaladas y revisan lo que aún cuesta.",
+"practica": "Dibuja el ciclo de una pareja ficticia con dos interpretaciones alternativas, tres fortalezas y un indicador semanal de cambio. Añade cómo comprobarías en privado que ambos se sienten seguros para participar.",
+"mito": "Basta saber el estilo de apego de cada uno para explicar la pareja.",
+"correccion": "La interacción depende también de estrés, valores, habilidades, poder y circunstancias.",
+"autoevaluacion": [
+[
+"¿Por qué entrevistar por separado?",
+"Para que se pueda revelar violencia o miedo con seguridad."
+],
+[
+"¿Qué es formulación circular?",
+"Describir secuencias que se refuerzan mutuamente."
+],
+[
+"¿Cuándo no usarla como reparto de culpas?",
+"Cuando existe agresión o control unilateral."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Vínculos que protegen y que se reparan: síntesis",
+"pregunta": "¿Qué principios comparten las relaciones que cuidan?",
+"explicacion": "La síntesis integra apego infantil y adulto, intimidad, interdependencia, conflicto, apoyo y seguridad. Disponibilidad, receptividad, respeto por la autonomía y reparación aparecen como procesos recurrentes en distintas edades. Se comparan niveles de evidencia: observaciones infantiles replicadas, asociaciones adultas basadas en autoinformes e ideas populares sin apoyo. Se practica traducir conceptos a conductas concretas, reconocer influencias estructurales del contexto, como pobreza o discriminación, y distinguir apoyo cotidiano de intervención profesional y protección urgente.",
+"contexto": "El estudio de las relaciones une hoy investigación evolutiva, social y clínica, y discute cómo evitar que sus términos se vuelvan etiquetas. La divulgación masiva hace más urgente esa precaución.",
+"conceptos": [
+[
+"Receptividad",
+"Responder de modo que el otro se sienta atendido."
+],
+[
+"Autonomía relacional",
+"Mantener elecciones propias dentro del vínculo."
+],
+[
+"Resiliencia vincular",
+"Capacidad de adaptarse y reparar ante dificultades."
+],
+[
+"Límite",
+"Condición que protege integridad y expresa lo que se acepta."
+]
+],
+"evidencia_favor": "Distintas líneas coinciden en que la respuesta sensible y el apoyo se asocian con bienestar en la infancia y la adultez. La reparación tras desajustes aparece además como proceso relevante en díadas y parejas.",
+"limites": "La coincidencia no implica un mecanismo único. Muchas conclusiones son correlacionales y proceden de muestras poco diversas, y ningún principio garantiza que una relación deba mantenerse.",
+"caso": "Ficticio: tras herir a su amiga, Beatriz reconoce el daño sin justificarse, pregunta qué necesita y acepta que recuperar confianza tomará tiempo. Semanas después la amiga acepta un café y expresa lo que aún duele.",
+"practica": "Elabora un mapa de una relación ficticia con conductas de protección, riesgos, reparación y señales que exigirían ayuda externa. Marca además qué información del mapa es observada y cuál es supuesta.",
+"mito": "El amor lo puede todo.",
+"correccion": "El afecto no sustituye respeto, seguridad, recursos ni voluntad de cambiar conductas dañinas.",
+"autoevaluacion": [
+[
+"¿Qué procesos se repiten?",
+"Disponibilidad, receptividad, autonomía y reparación."
+],
+[
+"¿Toda relación debe repararse?",
+"No; algunas requieren distancia por seguridad."
+],
+[
+"¿Cómo evitar etiquetas?",
+"Describir conductas en contextos concretos."
+]
+],
+"nivel": "CONSISTENTE"
+}
+]
+}

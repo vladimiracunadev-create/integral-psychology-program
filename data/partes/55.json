@@ -1,0 +1,1032 @@
+{
+ "parte": 55,
+ "nombre": "Problemas sociales",
+ "objetivo": "Analizar pobreza, desempleo, violencia, exclusión y reinserción desde una psicología que integra niveles individuales, relacionales y estructurales, y evaluar intervenciones con criterios de evidencia, equidad y respeto por las personas afectadas.",
+ "de_que_trata": [
+  "Esta parte estudia cómo las condiciones sociales se relacionan con la conducta, la salud mental y las trayectorias vitales. Se revisan la pobreza, la desigualdad, el desempleo, la exclusión, las distintas formas de violencia, el sinhogarismo y la reinserción después del sistema penal. El foco está en los mecanismos psicológicos, como el estrés crónico, el estigma, la pérdida de control o la ruptura de vínculos, sin olvidar que esos mecanismos operan dentro de instituciones, políticas y mercados concretos.",
+  "La perspectiva es multinivel: una misma dificultad puede analizarse en la persona, la familia, la escuela, el barrio, las leyes y la cultura. Se discuten modelos como la ecología del desarrollo humano, las funciones latentes del empleo, el enfoque ecológico de la violencia y el modelo de riesgo, necesidad y responsividad. Cada uno se presenta con su evidencia y sus límites, porque ninguno explica por sí solo fenómenos tan complejos ni reemplaza la escucha de quienes los viven.",
+  "Además de comprender, la parte enseña a intervenir con prudencia. Se examinan programas de apoyo al empleo, vivienda primero, prevención de violencia e intervenciones de reinserción, prestando atención a qué resultados mejoran, en quiénes y durante cuánto tiempo. También se analizan los errores habituales: culpar a la víctima, psicologizar problemas estructurales, generalizar estudios de un país a otro o presentar correlaciones como causas. El objetivo es formar un criterio profesional útil y éticamente responsable."
+ ],
+ "por_que_aqui": "Se apoya en desarrollo, psicología social, comunitaria, cultura y conducta colectiva. Aplica esos conocimientos a problemas reales y prepara la ética profesional, la investigación causal y la integración experta, donde habrá que decidir qué puede y qué no puede resolver la psicología. También aporta criterios para leer noticias y políticas con prudencia.",
+ "antes_de_empezar": "Conviene repasar atribución, estigma, estrés y diseños correlacionales y experimentales. Esta parte trata temas que pueden tocar experiencias personales de violencia o precariedad; es legítimo pausar la lectura y buscar apoyo profesional o de redes de confianza si algo resulta difícil.",
+ "debate_central": "¿Hasta qué punto los problemas sociales se explican por características individuales o por condiciones estructurales? Las explicaciones individualistas pueden invisibilizar la falta de recursos y derechos; las puramente estructurales pueden ignorar la variabilidad y la agencia. La mayoría de la evidencia sugiere influencias recíprocas, pero persiste el desacuerdo sobre su peso relativo y sobre dónde conviene intervenir primero con recursos limitados.",
+ "errores_frecuentes": [
+  "Creer que la pobreza se debe principalmente a falta de esfuerzo o de voluntad.",
+  "Interpretar una asociación entre adversidad y trastorno como destino inevitable para cada persona.",
+  "Reducir la violencia a impulsos individuales, ignorando normas, desigualdades de poder y contextos que la sostienen.",
+  "Suponer que un programa eficaz en un país funcionará igual en cualquier otro sin adaptación ni evaluación.",
+  "Confundir intervención psicológica con solución suficiente para problemas que requieren vivienda, ingresos, justicia o políticas públicas."
+ ],
+ "glosario": [
+  {
+   "termino": "Determinantes sociales de la salud",
+   "tecnica": "Condiciones en que las personas nacen, crecen, trabajan, viven y envejecen, moldeadas por la distribución de poder y recursos, que influyen en la salud.",
+   "simple": "Las circunstancias de vida que ayudan o dañan la salud."
+  },
+  {
+   "termino": "Modelo ecológico",
+   "tecnica": "Marco que sitúa la conducta en sistemas anidados e interdependientes: individuo, relaciones, comunidad y sociedad.",
+   "simple": "Mirar a la persona dentro de sus círculos de vida."
+  },
+  {
+   "termino": "Estigma",
+   "tecnica": "Proceso de etiquetado, estereotipo, separación y discriminación que se produce en condiciones de desigualdad de poder.",
+   "simple": "Marcar a alguien y tratarlo como si valiera menos."
+  },
+  {
+   "termino": "Exclusión social",
+   "tecnica": "Proceso multidimensional por el que personas o grupos quedan apartados de recursos, derechos, relaciones y participación.",
+   "simple": "Quedar fuera de lo que otros pueden usar y decidir."
+  },
+  {
+   "termino": "Escasez",
+   "tecnica": "Condición de tener menos recursos de los percibidos como necesarios, propuesta como captadora de atención y ancho de banda cognitivo.",
+   "simple": "Cuando lo que falta ocupa la cabeza."
+  },
+  {
+   "termino": "Funciones latentes del empleo",
+   "tecnica": "Beneficios psicológicos no salariales del trabajo descritos por Jahoda: estructura temporal, contacto, propósito colectivo, estatus y actividad regular.",
+   "simple": "Lo que un trabajo aporta además del sueldo."
+  },
+  {
+   "termino": "Control coercitivo",
+   "tecnica": "Patrón sostenido de vigilancia, aislamiento, intimidación y restricción de la autonomía en una relación desigual.",
+   "simple": "Dominar la vida de otra persona poco a poco."
+  },
+  {
+   "termino": "Vivienda primero",
+   "tecnica": "Modelo que ofrece vivienda estable con apoyos voluntarios sin exigir previamente abstinencia o tratamiento.",
+   "simple": "Primero un hogar; los demás apoyos se suman."
+  },
+  {
+   "termino": "Desistimiento",
+   "tecnica": "Proceso gradual de cese y mantenimiento del abandono de la conducta delictiva, vinculado a maduración, vínculos e identidad.",
+   "simple": "Dejar de delinquir y sostener ese cambio."
+  },
+  {
+   "termino": "Factor protector",
+   "tecnica": "Variable asociada a menor probabilidad de un resultado adverso o que amortigua el efecto de un riesgo.",
+   "simple": "Algo que ayuda a que las cosas no vayan peor."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Mapa multinivel de un problema social local",
+  "proposito": "Practicar la formulación multinivel de un problema social con fuentes públicas, distinguiendo datos, inferencias y valores, sin recoger información personal de nadie.",
+  "pasos": [
+   "Elegir un problema acotado de un territorio, por ejemplo desempleo juvenil o convivencia escolar, y definirlo sin lenguaje culpabilizador.",
+   "Reunir dos o tres fuentes públicas agregadas y anotar quién las produjo, en qué fecha y qué no miden.",
+   "Ubicar factores de riesgo y protección en los niveles individual, relacional, comunitario y societal.",
+   "Marcar cada relación como causal, correlacional o hipotética y justificar la etiqueta.",
+   "Seleccionar una intervención posible, describir su mecanismo esperado y revisar la evidencia disponible.",
+   "Anticipar efectos no deseados, barreras de acceso y grupos que podrían quedar fuera.",
+   "Proponer dos indicadores de proceso y dos de resultado, con un plan para escuchar a las personas afectadas."
+  ],
+  "entregable": "Un mapa de una página y un informe breve con fuentes, nivel de certeza de cada afirmación, intervención propuesta, riesgos e indicadores."
+ },
+ "caso": {
+  "titulo": "El programa de talleres que no llegaba",
+  "situacion": "FICTICIO. Una municipalidad ofrece talleres de motivación para personas desempleadas de un barrio periférico. La asistencia cae tras la primera semana y el equipo concluye que los participantes no quieren trabajar. Al conversar con ellos aparecen otros datos: los talleres coinciden con el horario de retirar niños, el transporte es caro, varias personas tienen empleos informales por horas y algunas sienten que el contenido las trata como responsables de no haber encontrado trabajo en una zona con pocas vacantes. El equipo evalúa cerrar el programa el próximo mes.",
+  "analisis": "La conclusión inicial atribuye la conducta a rasgos personales e ignora las restricciones situacionales, un sesgo frecuente. Una formulación multinivel incluye cuidado infantil, transporte, mercado laboral local y experiencia de estigma. El equipo podría rediseñar horarios, cubrir traslados, vincular la formación con vacantes reales y codiseñar contenidos. La motivación sigue siendo relevante, pero se entiende como algo que depende también de expectativas realistas de que el esfuerzo produzca resultados. Antes de cambiar el diseño conviene preguntar directamente a quienes dejaron de asistir, registrar las barreras que describen y acordar indicadores que permitan comprobar si los ajustes mejoran la permanencia y, sobre todo, el acceso efectivo a empleos.",
+  "contracaso": "Si, eliminadas las barreras y ofrecidas vacantes reales, algunas personas siguieran sin asistir y describieran desánimo intenso, problemas de sueño y aislamiento, habría que evaluar además su salud mental y ofrecer derivación, sin abandonar por ello la mirada estructural. La formulación debe revisarse cada vez que aparezcan datos nuevos sobre la persona o su entorno."
+ },
+ "fuentes": [
+  {
+   "autor": "Bronfenbrenner, U.",
+   "anio": 1979,
+   "titulo": "The Ecology of Human Development",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Jahoda, M.",
+   "anio": 1982,
+   "titulo": "Employment and Unemployment: A Social-Psychological Analysis",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Krug, E. G., Dahlberg, L. L., Mercy, J. A., Zwi, A. B. y Lozano, R. (Eds.)",
+   "anio": 2002,
+   "titulo": "World Report on Violence and Health (OMS)",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Mullainathan, S. y Shafir, E.",
+   "anio": 2013,
+   "titulo": "Scarcity: Why Having Too Little Means So Much",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Bonta, J. y Andrews, D. A.",
+   "anio": 2017,
+   "titulo": "The Psychology of Criminal Conduct (6.ª ed.)",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Link, B. G. y Phelan, J. C.",
+   "anio": 2001,
+   "titulo": "Conceptualizing Stigma",
+   "tipo": "revisión"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "De malestar privado a problema público",
+   "pregunta": "¿Qué convierte una dificultad en un problema social?",
+   "explicacion": "Se distingue entre problemas personales y asuntos públicos, siguiendo la imaginación sociológica de C. Wright Mills, y se revisa el construccionismo de Spector y Kitsuse, para quienes los problemas sociales incluyen las reclamaciones que logran atención. Se analizan criterios como magnitud, daño, desigual distribución y posibilidad de acción colectiva. La psicología aporta el estudio de percepciones, atribuciones y encuadres que influyen en qué sufrimientos se consideran responsabilidad común y cuáles quedan como fallas individuales.",
+   "contexto": "Mills propuso en 1959 conectar la biografía con la historia; el construccionismo de los años setenta añadió que definir un problema es también un proceso político y comunicativo.",
+   "conceptos": [
+    [
+     "asunto público",
+     "dificultad que afecta a muchos y remite a estructuras"
+    ],
+    [
+     "encuadre",
+     "forma de presentar un problema que orienta causas y soluciones"
+    ],
+    [
+     "reclamación",
+     "esfuerzo de un grupo por que algo se reconozca como problema"
+    ],
+    [
+     "magnitud",
+     "cuántas personas resultan afectadas y con qué intensidad"
+    ]
+   ],
+   "evidencia_favor": "Experimentos de encuadre, como los de Iyengar sobre noticias televisivas, sugieren que presentar casos aislados frente a contextos generales modifica a quién se atribuye la responsabilidad.",
+   "limites": "El construccionismo puede leerse como si el daño fuera solo discursivo. Además, los efectos de encuadre varían según ideología, conocimiento previo y país, y no siempre persisten.",
+   "caso": "Una radio ficticia presenta el endeudamiento de una familia como mala administración. Una estudiante reescribe la nota incluyendo costos de salud, empleo inestable y condiciones del crédito, sin negar las decisiones de la familia.",
+   "practica": "Tome una noticia sobre un problema social y redacte dos versiones, una episódica y otra temática. Entregue ambas con una tabla de las causas y soluciones que cada una sugiere.",
+   "mito": "Un problema es social solo porque afecta a muchas personas.",
+   "correccion": "La extensión importa, pero también cuentan las causas compartidas, la distribución del daño y que sea reconocido como asunto que admite respuesta colectiva.",
+   "autoevaluacion": [
+    [
+     "¿Qué aporta la imaginación sociológica?",
+     "Permite relacionar experiencias personales con procesos históricos y estructurales, evitando explicar todo por la biografía individual."
+    ],
+    [
+     "¿Por qué importa el encuadre?",
+     "Porque orienta atribuciones de responsabilidad y, con ello, el tipo de soluciones que parecen razonables."
+    ],
+    [
+     "¿El construccionismo niega el daño real?",
+     "No necesariamente; estudia cómo ciertos daños llegan a reconocerse como problemas, lo que no equivale a decir que sean inventados."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Ecología del desarrollo y niveles de intervención",
+   "pregunta": "¿Cómo analizar un problema sin reducirlo a un solo nivel?",
+   "explicacion": "Se estudia el modelo de Bronfenbrenner, con microsistema, mesosistema, exosistema, macrosistema y cronosistema, y su evolución hacia el modelo proceso, persona, contexto y tiempo. Los procesos proximales, interacciones regulares y progresivamente complejas, aparecen como motor del desarrollo. Se compara con el esquema individual, relacional, comunitario y societal usado en salud pública, y con los determinantes sociales de la salud. El punto práctico es identificar en qué nivel existe un mecanismo modificable y qué actores pueden influir en él.",
+   "contexto": "Bronfenbrenner criticó en los años setenta una psicología del desarrollo centrada en situaciones artificiales y breves; participó además en el diseño del programa estadounidense Head Start.",
+   "conceptos": [
+    [
+     "microsistema",
+     "entornos de participación directa, como hogar o aula"
+    ],
+    [
+     "exosistema",
+     "entornos que afectan sin que la persona participe"
+    ],
+    [
+     "macrosistema",
+     "valores, leyes y estructuras culturales y económicas"
+    ],
+    [
+     "procesos proximales",
+     "interacciones sostenidas que impulsan el desarrollo"
+    ]
+   ],
+   "evidencia_favor": "Numerosos estudios muestran que factores familiares, escolares y barriales se asocian conjuntamente con resultados del desarrollo, y que considerar varios niveles mejora la descripción de las trayectorias.",
+   "limites": "El modelo es un marco organizador más que una teoría que genere predicciones precisas. Muchas investigaciones citan sus círculos sin medir procesos proximales ni interacciones entre niveles.",
+   "caso": "Un niño ficticio empieza a faltar a la escuela. La orientadora descubre que los turnos nocturnos de su madre, fijados por la empresa, afectan las mañanas del hogar, un ejemplo de exosistema.",
+   "practica": "Dibuje los sistemas de un estudiante ficticio con ausentismo y marque dos interacciones entre niveles. Entregue el diagrama con una intervención posible para cada una.",
+   "mito": "El modelo ecológico consiste en dibujar círculos concéntricos.",
+   "correccion": "Su núcleo son las interacciones entre persona, procesos, contexto y tiempo; una lista de factores ordenados en círculos no explica cómo operan.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un exosistema?",
+     "Un entorno que influye en la persona aunque ella no participe directamente, como el trabajo de sus cuidadores."
+    ],
+    [
+     "¿Por qué incluir el cronosistema?",
+     "Porque el momento vital y los cambios históricos modifican el efecto de una misma experiencia."
+    ],
+    [
+     "¿Cuál es un límite del modelo?",
+     "Orienta el análisis, pero rara vez permite predecir con precisión qué factor pesará más en un caso."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Atribuciones sobre la pobreza y culpa a la víctima",
+   "pregunta": "¿Por qué solemos responsabilizar a quienes sufren una desventaja?",
+   "explicacion": "Se revisan las atribuciones individualistas, estructurales y fatalistas estudiadas desde los trabajos de Feagin sobre opiniones acerca de la pobreza. Se relacionan con el error fundamental de atribución descrito por Ross, la creencia en un mundo justo de Lerner y la crítica de William Ryan a culpar a la víctima. También se examina cómo la meritocracia percibida puede legitimar desigualdades. El análisis incluye variaciones culturales e ideológicas y sus consecuencias para el apoyo a políticas y el trato profesional.",
+   "contexto": "Ryan publicó Blaming the Victim en 1971 como crítica a explicaciones que situaban en la cultura de las familias pobres el origen de sus carencias.",
+   "conceptos": [
+    [
+     "atribución individualista",
+     "explicar la pobreza por rasgos o decisiones personales"
+    ],
+    [
+     "atribución estructural",
+     "explicarla por empleo, instituciones o discriminación"
+    ],
+    [
+     "mundo justo",
+     "creencia de que cada quien recibe lo que merece"
+    ],
+    [
+     "culpa a la víctima",
+     "trasladar al afectado la causa del daño sufrido"
+    ]
+   ],
+   "evidencia_favor": "Estudios en distintos países encuentran que las atribuciones individualistas se asocian con menor apoyo a políticas redistributivas y con actitudes más negativas hacia personas en pobreza.",
+   "limites": "El sesgo de atribución varía entre culturas y situaciones. Las asociaciones con ideología son correlacionales y muchas personas combinan explicaciones individuales y estructurales a la vez.",
+   "caso": "Un profesional ficticio anota que una usuaria es poco responsable por llegar tarde. Su supervisora pide registrar primero la frecuencia de transporte y los cuidados a cargo antes de interpretar.",
+   "practica": "Reescriba cinco notas ficticias con juicios sobre usuarios en lenguaje descriptivo, separando hechos observados, hipótesis situacionales y personales. Entregue la tabla comparativa. Indique qué dato adicional permitiría confirmar o descartar cada hipótesis situacional.",
+   "mito": "Atribuir causas estructurales significa negar que las personas toman decisiones.",
+   "correccion": "Las decisiones existen dentro de opciones desiguales; reconocer restricciones permite entender la agencia sin convertirla en la única causa.",
+   "autoevaluacion": [
+    [
+     "¿Qué función puede cumplir la creencia en un mundo justo?",
+     "Protege la sensación de control, pero puede llevar a pensar que quien sufre algo hizo para merecerlo."
+    ],
+    [
+     "¿Cómo afecta la atribución al trato profesional?",
+     "Puede sesgar expectativas, lenguaje y decisiones de apoyo, reduciendo la escucha de barreras reales."
+    ],
+    [
+     "¿El error fundamental de atribución es universal en igual grado?",
+     "No; la evidencia muestra variaciones culturales y situacionales en la tendencia a preferir explicaciones disposicionales."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Medir pobreza, privación y posición social",
+   "pregunta": "¿Qué se mide cuando se dice que alguien es pobre?",
+   "explicacion": "Se comparan la pobreza absoluta, relativa y multidimensional, el enfoque de capacidades de Amartya Sen y los índices basados en privaciones como el desarrollado por Alkire y Foster. En psicología se distingue además entre ingreso, educación, ocupación y estatus social subjetivo, a menudo evaluado con la escalera de MacArthur. Elegir un indicador cambia quién aparece como afectado y qué asociaciones con la salud se observan, por lo que la operacionalización debe declararse y justificarse en cada estudio.",
+   "contexto": "Sen argumentó que el bienestar no se reduce al ingreso, sino a las libertades reales para ser y hacer; esa idea influyó en el índice de desarrollo humano.",
+   "conceptos": [
+    [
+     "pobreza relativa",
+     "carencia definida respecto del nivel de vida de una sociedad"
+    ],
+    [
+     "capacidades",
+     "oportunidades reales de lograr formas valiosas de vida"
+    ],
+    [
+     "pobreza multidimensional",
+     "privaciones simultáneas en varias áreas de la vida"
+    ],
+    [
+     "estatus subjetivo",
+     "posición que la persona cree ocupar en la jerarquía"
+    ]
+   ],
+   "evidencia_favor": "El estatus subjetivo suele asociarse con indicadores de salud incluso tras considerar medidas objetivas, lo que sugiere que distintas dimensiones de posición social aportan información complementaria.",
+   "limites": "Esa asociación puede reflejar estado de ánimo o medición imperfecta del nivel socioeconómico. Los umbrales de pobreza implican decisiones normativas que ningún procedimiento estadístico resuelve.",
+   "caso": "Dos hogares ficticios tienen el mismo ingreso; uno cuenta con vivienda propia y salud cercana, el otro paga arriendo alto y cuida a un adulto dependiente. Un indicador solo monetario los iguala.",
+   "practica": "Diseñe una ficha con un indicador de ingreso, uno de privación y uno subjetivo para un estudio ficticio. Entregue la ficha con lo que cada medida capta y omite.",
+   "mito": "El ingreso mensual basta para describir la situación socioeconómica.",
+   "correccion": "No recoge patrimonio, deudas, acceso a servicios ni estabilidad; distintos indicadores pueden mostrar patrones diferentes.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade el enfoque de capacidades?",
+     "Atiende a lo que las personas pueden efectivamente hacer con sus recursos, que depende también de salud, derechos y contexto."
+    ],
+    [
+     "¿Por qué declarar el indicador?",
+     "Porque cambiarlo altera quién se clasifica como pobre y la interpretación de los resultados."
+    ],
+    [
+     "¿Puede el estatus subjetivo sustituir al objetivo?",
+     "No; miden cosas distintas y el subjetivo puede estar influido por el estado emocional."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Escasez, atención y decisiones bajo presión",
+   "pregunta": "¿La falta de recursos cambia cómo se piensa?",
+   "explicacion": "Mullainathan y Shafir propusieron que la escasez captura la atención, favorece la concentración en lo urgente y reduce el ancho de banda disponible para otras tareas. El estudio de Mani y colaboradores de 2013, con compradores y agricultores, reportó peor rendimiento cognitivo cuando las preocupaciones económicas estaban activas o antes de la cosecha. Se discuten mecanismos alternativos, como estrés, nutrición o sueño, y la implicación de diseñar trámites simples, recordatorios y plazos que no castiguen la sobrecarga.",
+   "contexto": "La teoría surgió en la economía conductual como alternativa a explicaciones que atribuían decisiones financieras difíciles a rasgos estables de las personas pobres. Sus autores combinan psicología cognitiva y experimentos de campo.",
+   "conceptos": [
+    [
+     "ancho de banda",
+     "capacidad atencional y de control disponible"
+    ],
+    [
+     "efecto túnel",
+     "concentración en lo urgente que descuida lo demás"
+    ],
+    [
+     "carga administrativa",
+     "costos de tiempo y esfuerzo para acceder a un derecho"
+    ],
+    [
+     "holgura",
+     "margen de recursos que permite absorber imprevistos"
+    ]
+   ],
+   "evidencia_favor": "Trabajos experimentales y de campo sugieren que las preocupaciones financieras pueden ocupar recursos atencionales, y reducir cargas administrativas suele mejorar el acceso a beneficios. La evidencia sobre simplificar trámites procede de contextos distintos y resulta convergente.",
+   "limites": "Reanálisis y replicaciones han cuestionado el tamaño y la robustez de algunos efectos cognitivos, y otros estudios no encuentran cambios alrededor del día de pago. No autoriza hablar de menor inteligencia.",
+   "caso": "Una persona ficticia olvida renovar un subsidio mientras gestiona una deuda y un familiar enfermo. El servicio envía un formulario prellenado y un recordatorio con plazo flexible. Luego el equipo comprueba si renueva a tiempo.",
+   "practica": "Audite un trámite ficticio contando pasos, documentos, traslados y plazos. Proponga tres simplificaciones y entregue el antes y después con los riesgos de cada cambio.",
+   "mito": "La pobreza vuelve menos inteligentes a las personas.",
+   "correccion": "La hipótesis habla de recursos atencionales ocupados temporalmente por la situación, no de una capacidad inferior ni permanente, y su magnitud está en discusión.",
+   "autoevaluacion": [
+    [
+     "¿Qué propone la teoría de la escasez?",
+     "Que la carencia absorbe atención y deja menos margen para planificar otras cosas."
+    ],
+    [
+     "¿Qué implicación práctica tiene la carga administrativa?",
+     "Simplificar trámites evita que quienes más necesitan un apoyo queden fuera por falta de tiempo o atención."
+    ],
+    [
+     "¿Por qué conviene cautela?",
+     "Porque la evidencia sobre la magnitud del efecto cognitivo es mixta y existen explicaciones alternativas."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Adversidad económica, crianza y desarrollo infantil",
+   "pregunta": "¿Por qué vías la precariedad alcanza a niñas y niños?",
+   "explicacion": "El modelo de estrés familiar de Conger y colaboradores plantea que la presión económica aumenta el malestar de los cuidadores y los conflictos, afectando la crianza y el ajuste infantil. El modelo de inversión subraya recursos, tiempo y estimulación. Se suman condiciones de vivienda, ruido, inseguridad y calidad escolar. El estudio de experiencias adversas en la infancia de Felitti y colaboradores mostró gradientes asociativos con la salud adulta, aunque su puntaje acumulado no sirve para pronosticar casos individuales.",
+   "contexto": "Las investigaciones de Glen Elder sobre la Gran Depresión y los estudios de Conger con familias rurales en crisis agrícola dieron base al modelo de estrés familiar.",
+   "conceptos": [
+    [
+     "estrés familiar",
+     "vía desde presión económica a malestar, conflicto y crianza"
+    ],
+    [
+     "inversión familiar",
+     "recursos y tiempo destinados al desarrollo infantil"
+    ],
+    [
+     "adversidad infantil",
+     "experiencias que exigen adaptación y pueden dañar"
+    ],
+    [
+     "amortiguación",
+     "protección que ofrecen vínculos estables ante el estrés"
+    ]
+   ],
+   "evidencia_favor": "Estudios longitudinales apoyan vías mediadas por malestar parental y crianza, y algunos experimentos naturales con transferencias de ingreso sugieren beneficios en ciertos resultados infantiles. Los cuidadores estables y el apoyo social parecen amortiguar parte de ese efecto.",
+   "limites": "Parte de la asociación refleja factores genéticos y contextuales compartidos. Los ensayos de transferencias muestran resultados mixtos y las escalas retrospectivas de adversidad tienen sesgos de recuerdo.",
+   "caso": "Una madre ficticia, agobiada por un desalojo, responde con irritación a tareas escolares. El equipo aborda primero la asesoría habitacional y luego ofrece apoyo a la crianza sin culparla. Después registra con ella qué cambia en casa.",
+   "practica": "Construya un diagrama de vías desde pérdida de ingreso hasta conducta infantil, marcando dos factores protectores. Entregue el diagrama indicando qué flechas tienen apoyo causal.",
+   "mito": "Crecer en pobreza determina el futuro de una persona.",
+   "correccion": "Aumenta ciertos riesgos en promedio, pero las trayectorias son muy diversas y los vínculos, políticas y oportunidades pueden modificarlas.",
+   "autoevaluacion": [
+    [
+     "¿Qué media el modelo de estrés familiar?",
+     "El malestar de los cuidadores, el conflicto y los cambios en la crianza entre la presión económica y el ajuste infantil."
+    ],
+    [
+     "¿Por qué no usar el puntaje de adversidad como pronóstico?",
+     "Porque describe riesgo poblacional, omite intensidad y protección, y clasificaría mal a muchas personas."
+    ],
+    [
+     "¿Qué intervención no psicológica puede importar?",
+     "El apoyo de ingresos o vivienda, que actúa sobre la fuente de presión."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Desempleo y las funciones ocultas del trabajo",
+   "pregunta": "¿Qué se pierde al perder el empleo además del sueldo?",
+   "explicacion": "Se estudian el modelo de privación latente de Jahoda, el modelo de vitaminas de Warr y el enfoque de agencia restringida de Fryer. La investigación desde Marienthal describe pérdida de estructura temporal y repliegue. Metaanálisis como los de Paul y Moser muestran peor salud mental en personas desempleadas, con evidencia de que la pérdida de empleo empeora el malestar y el reempleo tiende a aliviarlo. La selección, por la cual quienes tienen más dificultades pierden antes el trabajo, también contribuye.",
+   "contexto": "El estudio de Marienthal, realizado en Austria en los años treinta por Jahoda, Lazarsfeld y Zeisel, documentó una comunidad entera tras el cierre de su fábrica.",
+   "conceptos": [
+    [
+     "privación latente",
+     "pérdida de estructura, contacto, propósito, estatus y actividad"
+    ],
+    [
+     "agencia restringida",
+     "dificultad de planificar por inseguridad de ingresos"
+    ],
+    [
+     "causalidad inversa",
+     "el malestar previo influye en perder o no hallar empleo"
+    ],
+    [
+     "inseguridad laboral",
+     "temor persistente a perder el trabajo actual"
+    ]
+   ],
+   "evidencia_favor": "Estudios longitudinales y metaanálisis indican que el desempleo se asocia con más malestar y que parte de esa relación sigue a la pérdida del puesto.",
+   "limites": "El efecto varía según protección social, duración, género y significado del trabajo. Un empleo de muy mala calidad puede no mejorar el bienestar respecto de estar desempleado.",
+   "caso": "Un hombre ficticio de cincuenta años pierde su puesto y deja de levantarse temprano. Acuerda con una psicóloga horarios, voluntariado dos días y búsqueda acotada, además de revisar beneficios. A las seis semanas revisan juntos el ánimo y el sueño.",
+   "practica": "Elabore una semana tipo para un caso ficticio que reponga las cinco funciones latentes. Entregue el horario señalando qué función cubre cada actividad y sus límites.",
+   "mito": "Cualquier empleo es siempre mejor para la salud mental que ninguno.",
+   "correccion": "La calidad importa: inseguridad, bajo control y maltrato pueden ser tan perjudiciales como el desempleo en algunos estudios.",
+   "autoevaluacion": [
+    [
+     "¿Qué enfatiza Fryer frente a Jahoda?",
+     "Que la privación económica e incertidumbre limitan la capacidad de actuar y planificar, no solo la falta de funciones latentes."
+    ],
+    [
+     "¿Qué es el efecto de selección?",
+     "Que diferencias previas en salud influyen en quién pierde el empleo o tarda en recuperarlo."
+    ],
+    [
+     "¿Qué muestra Marienthal?",
+     "Cómo el desempleo masivo alteró tiempo, expectativas y participación de una comunidad."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Desigualdad, comparación social y bienestar",
+   "pregunta": "¿Daña la desigualdad más allá de la pobreza de cada persona?",
+   "explicacion": "Wilkinson y Pickett sostienen que sociedades más desiguales presentan peores indicadores de salud y convivencia, proponiendo como mecanismos la ansiedad por el estatus, la desconfianza y la comparación social de Festinger. Otra explicación destaca la relación curvilínea entre ingreso individual y salud, que genera diferencias agregadas sin un efecto contextual. Se estudian la privación relativa, la movilidad percibida y los problemas de inferir conclusiones individuales a partir de correlaciones entre países, conocidas como falacia ecológica.",
+   "contexto": "El debate cobró visibilidad pública en 2009 con The Spirit Level, continuando décadas de investigación epidemiológica sobre gradientes sociales como los estudios Whitehall de Marmot.",
+   "conceptos": [
+    [
+     "gradiente social",
+     "la salud mejora escalón a escalón con la posición"
+    ],
+    [
+     "privación relativa",
+     "sentirse en desventaja injusta frente a referentes"
+    ],
+    [
+     "ansiedad de estatus",
+     "preocupación por el valor propio en la jerarquía"
+    ],
+    [
+     "falacia ecológica",
+     "inferir sobre individuos desde datos agregados"
+    ]
+   ],
+   "evidencia_favor": "El gradiente social en salud está ampliamente documentado, y diversos estudios asocian mayor desigualdad con menor confianza interpersonal y algunos indicadores de salud desfavorables. Los gradientes aparecen en numerosos países y periodos, con distintas medidas de posición social.",
+   "limites": "Las asociaciones entre desigualdad y salud o felicidad son inconsistentes según países, periodos y controles. Los mecanismos psicológicos propuestos cuentan con evidencia principalmente correlacional. Tampoco está claro qué umbrales de desigualdad importarían más.",
+   "caso": "Una joven ficticia con ingresos suficientes siente fracaso al compararse a diario con perfiles de lujo. La intervención explora referentes elegidos y no asume que su malestar mida la desigualdad nacional.",
+   "practica": "Analice un gráfico ficticio de desigualdad y salud entre países. Escriba tres explicaciones rivales y entregue qué datos permitirían distinguirlas. Señale además qué resultado esperaría observar bajo cada una de ellas.",
+   "mito": "Está demostrado que la desigualdad causa todos los problemas sociales.",
+   "correccion": "Hay asociaciones relevantes para algunos resultados, pero su causalidad y generalidad siguen discutidas y dependen del indicador analizado.",
+   "autoevaluacion": [
+    [
+     "¿Qué diferencia hay entre pobreza y desigualdad?",
+     "La pobreza describe carencias; la desigualdad, cómo se distribuyen los recursos entre los miembros de una sociedad."
+    ],
+    [
+     "¿Qué es la falacia ecológica?",
+     "Suponer que una relación observada entre grupos se cumple del mismo modo en cada individuo."
+    ],
+    [
+     "¿Por qué importa la comparación social?",
+     "Es un mecanismo posible que vincula jerarquías visibles con autoevaluación y estrés, aunque requiere más prueba causal."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Exclusión, ostracismo y necesidad de pertenecer",
+   "pregunta": "¿Qué ocurre cuando una persona es dejada fuera?",
+   "explicacion": "Se revisan la hipótesis de la necesidad de pertenecer de Baumeister y Leary y el modelo temporal de ostracismo de Williams, con una respuesta refleja de malestar, una fase reflexiva de afrontamiento y, si persiste, resignación. El paradigma Cyberball permite inducir exclusión breve. Se distingue ese laboratorio de la exclusión social estructural, que implica barreras a vivienda, empleo, educación y participación, y suele acumularse en el tiempo y entre generaciones.",
+   "contexto": "La investigación sobre ostracismo creció en los años noventa; Williams desarrolló tareas experimentales simples que mostraron reacciones incluso ante exclusiones aparentemente triviales. El interés se extendió luego a contextos laborales y escolares.",
+   "conceptos": [
+    [
+     "pertenencia",
+     "motivación a mantener vínculos estables y significativos"
+    ],
+    [
+     "ostracismo",
+     "ser ignorado o dejado fuera por otros"
+    ],
+    [
+     "amenaza de necesidades",
+     "daño a pertenencia, control, autoestima y sentido"
+    ],
+    [
+     "desventaja acumulativa",
+     "barreras que se refuerzan a lo largo del tiempo"
+    ]
+   ],
+   "evidencia_favor": "Muchos experimentos, incluidos estudios con Cyberball, encuentran de forma consistente malestar y menor satisfacción de necesidades tras ser excluido, al menos a corto plazo. El patrón aparece en laboratorios de distintos países y con procedimientos variados.",
+   "limites": "La analogía entre dolor social y físico basada en neuroimagen se discute porque las activaciones compartidas no son específicas. El laboratorio no reproduce la exclusión crónica.",
+   "caso": "Un migrante ficticio es omitido repetidamente de las reuniones informales de su equipo, donde se asignan turnos. La jefatura traslada esas decisiones a instancias abiertas y registradas. Tres meses después, el equipo pregunta si participa en los acuerdos.",
+   "practica": "Identifique en un centro educativo ficticio tres prácticas cotidianas que excluyen sin intención. Entregue una tabla con la barrera, a quién afecta y un cambio verificable.",
+   "mito": "La exclusión solo importa cuando es intencional y violenta.",
+   "correccion": "Omisiones rutinarias y barreras institucionales también restringen participación y afectan el bienestar aunque nadie lo pretenda.",
+   "autoevaluacion": [
+    [
+     "¿Qué necesidades amenaza el ostracismo según Williams?",
+     "Pertenencia, autoestima, control y sentido de existencia significativa."
+    ],
+    [
+     "¿Qué límite tiene Cyberball?",
+     "Estudia episodios breves y artificiales, por lo que no equivale a una exclusión prolongada."
+    ],
+    [
+     "¿Qué añade el concepto de exclusión social?",
+     "La dimensión de acceso a recursos y derechos, además de la experiencia interpersonal."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Estigma estructural, público e internalizado",
+   "pregunta": "¿Cómo una etiqueta llega a limitar una vida?",
+   "explicacion": "Se parte de Goffman y se avanza a la formulación de Link y Phelan, donde etiquetado, estereotipo, separación, pérdida de estatus y discriminación requieren desigualdad de poder. Corrigan distingue estigma público y autoestigma; Hatzenbuehler investiga el estigma estructural en leyes y políticas. Se analizan intervenciones de contacto, educación y protesta, además del efecto de anticipar rechazo, que puede llevar a ocultar condiciones, evitar servicios o abandonar oportunidades de empleo y estudio.",
+   "contexto": "Goffman publicó Stigma en 1963, describiendo cómo un atributo desacreditador afecta la identidad en la interacción; la investigación posterior incorporó el poder y las instituciones.",
+   "conceptos": [
+    [
+     "estigma público",
+     "estereotipos y discriminación en la población"
+    ],
+    [
+     "autoestigma",
+     "aplicar a sí mismo los estereotipos aceptados"
+    ],
+    [
+     "estigma estructural",
+     "normas e instituciones que restringen oportunidades"
+    ],
+    [
+     "contacto",
+     "interacción significativa que puede reducir prejuicios"
+    ]
+   ],
+   "evidencia_favor": "Revisiones indican que el contacto con personas afectadas y la educación pueden mejorar actitudes hacia problemas de salud mental, especialmente cuando se diseñan con su participación.",
+   "limites": "Los cambios de actitud suelen ser modestos, medidos a corto plazo y no siempre se traducen en conducta. Algunas campañas biologicistas reducen culpa pero aumentan distancia.",
+   "caso": "Una persona ficticia con antecedentes penales no postula a empleos porque anticipa rechazo. Un programa revisa con empleadores los filtros automáticos y apoya la preparación de su relato. También le ofrece un espacio para hablar de sus expectativas.",
+   "practica": "Revise un afiche ficticio de campaña antiestigma y señale mensajes que podrían reforzar estereotipos. Entregue una versión corregida y el indicador conductual que mediría. Explique cómo consultaría a las personas aludidas antes de difundirla.",
+   "mito": "Informar que un problema es como cualquier enfermedad elimina el estigma.",
+   "correccion": "Esa explicación puede reducir la culpa, pero también reforzar ideas de que las personas son distintas o no pueden cambiar.",
+   "autoevaluacion": [
+    [
+     "¿Por qué el poder es parte del estigma?",
+     "Porque las etiquetas solo restringen oportunidades cuando quien las aplica puede imponer consecuencias."
+    ],
+    [
+     "¿Qué diferencia autoestigma de anticipación de rechazo?",
+     "El autoestigma implica aceptar el estereotipo sobre uno mismo; la anticipación es prever que otros discriminen."
+    ],
+    [
+     "¿Qué hace más creíble una intervención antiestigma?",
+     "Codiseño con afectados, contacto significativo y medición de conductas y seguimiento."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Violencia como problema de salud pública",
+   "pregunta": "¿Se puede prevenir la violencia en lugar de solo castigarla?",
+   "explicacion": "El Informe mundial de la OMS clasifica la violencia en autoinfligida, interpersonal y colectiva, con formas físicas, sexuales, psicológicas y de privación. Propone cuatro pasos: definir el problema, identificar riesgos y protecciones, desarrollar y probar intervenciones, y difundirlas. Se revisan el aprendizaje social de Bandura, el modelo general de la agresión de Anderson y Bushman y la relevancia de normas de género, disponibilidad de armas, alcohol, desigualdad e impunidad como factores de distintos niveles.",
+   "contexto": "En 1996 la Asamblea Mundial de la Salud declaró la violencia una prioridad de salud pública, antecedente del informe mundial publicado en 2002. Ese informe consolidó un lenguaje común para investigar y prevenir.",
+   "conceptos": [
+    [
+     "violencia",
+     "uso intencional de fuerza o poder que daña o puede dañar"
+    ],
+    [
+     "prevención primaria",
+     "actuar antes de que la violencia ocurra"
+    ],
+    [
+     "factor de riesgo",
+     "condición que eleva la probabilidad sin determinarla"
+    ],
+    [
+     "norma social",
+     "expectativa compartida sobre conductas aceptables"
+    ]
+   ],
+   "evidencia_favor": "Existen programas de habilidades parentales, escolares y comunitarios con evaluaciones favorables, lo que respalda que ciertas formas de violencia pueden reducirse mediante prevención. La OMS sintetizó estos hallazgos como base para orientar políticas nacionales.",
+   "limites": "La calidad y transferencia de la evidencia es desigual, abundan seguimientos cortos y estudios de países de altos ingresos, y los factores de riesgo no predicen actos individuales.",
+   "caso": "Un liceo ficticio responde a peleas solo con suspensiones. Tras un diagnóstico, suma supervisión de puntos críticos, habilidades socioemocionales y acuerdos de convivencia, registrando incidentes mensuales. El centro escucha además a estudiantes y familias sobre los lugares inseguros.",
+   "practica": "Aplique los cuatro pasos de salud pública a un problema de convivencia ficticio. Entregue una ficha con definición, dos riesgos, dos protecciones, una intervención y su medida.",
+   "mito": "La violencia es un instinto que solo puede contenerse con castigo.",
+   "correccion": "La conducta violenta se aprende y modula por contextos y normas; la sanción puede ser necesaria, pero no agota la prevención.",
+   "autoevaluacion": [
+    [
+     "¿Qué categorías usa la OMS según quién ejerce la violencia?",
+     "Autoinfligida, interpersonal y colectiva."
+    ],
+    [
+     "¿Qué diferencia prevención primaria de atención posterior?",
+     "La primaria busca evitar la aparición; la posterior reduce daño y recurrencia."
+    ],
+    [
+     "¿Por qué un factor de riesgo no es una causa suficiente?",
+     "Porque muchas personas expuestas no ejercen violencia y otros factores modifican el resultado."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Violencia en la pareja como problema social: control coercitivo y respuesta pública",
+   "pregunta": "¿Por qué no basta con contar agresiones físicas?",
+   "explicacion": "Se distingue la agresión situacional de la violencia basada en control, siguiendo la tipología de Michael Johnson, y se estudia el control coercitivo descrito por Evan Stark: aislamiento, vigilancia, amenazas y restricción económica. Se analizan barreras para salir, como miedo, hijos, dinero, vergüenza y riesgo aumentado al separarse. La respuesta profesional prioriza seguridad, escucha sin juicio, información sobre redes especializadas y evita terapia de pareja cuando existe coerción o temor.",
+   "contexto": "Los movimientos feministas desde los años setenta impulsaron refugios y visibilidad; la discusión posterior diferenció patrones de violencia que las escalas de actos trataban como equivalentes.",
+   "conceptos": [
+    [
+     "control coercitivo",
+     "patrón que restringe la libertad y autonomía"
+    ],
+    [
+     "violencia situacional",
+     "agresiones ligadas a conflictos sin patrón de dominio"
+    ],
+    [
+     "plan de seguridad",
+     "preparación individualizada con apoyo especializado"
+    ],
+    [
+     "violencia económica",
+     "control de dinero, empleo o recursos"
+    ]
+   ],
+   "evidencia_favor": "La investigación distingue patrones con distinta gravedad y consecuencias, y el control coercitivo se asocia con miedo, daño psicológico y mayor riesgo que episodios aislados.",
+   "limites": "Las encuestas de actos y las muestras de servicios ofrecen cuadros diferentes sobre simetría de género. Las tipologías tienen fronteras difusas y no deben usarse para minimizar agresiones.",
+   "caso": "Una consultante ficticia dice que su pareja revisa su teléfono y administra su sueldo. La psicóloga evalúa miedo y seguridad en privado y le entrega contactos especializados, sin presionarla. Acuerdan una forma segura de volver a conversar.",
+   "practica": "Redacte una respuesta de primera escucha a un relato ficticio: validar, preguntar por seguridad, informar límites de confidencialidad y ofrecer recursos. Entregue el guion y su justificación.",
+   "mito": "Quien permanece en una relación violenta lo hace porque quiere.",
+   "correccion": "La permanencia suele relacionarse con miedo, dependencia impuesta, riesgos reales y esperanza de cambio; juzgarla aumenta el aislamiento.",
+   "autoevaluacion": [
+    [
+     "¿Por qué evitar terapia conjunta ante coerción?",
+     "Porque hablar frente a quien controla puede exponer a la persona y aumentar el peligro."
+    ],
+    [
+     "¿Qué muestra un enfoque centrado solo en golpes?",
+     "Un cuadro incompleto que omite aislamiento, amenazas y control económico."
+    ],
+    [
+     "¿Cuál es una prioridad inicial?",
+     "Valorar seguridad inmediata y conectar con apoyo especializado respetando las decisiones de la persona."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Maltrato infantil y ciclos que sí se rompen",
+   "pregunta": "¿Quien fue maltratado repetirá el maltrato?",
+   "explicacion": "Se revisan formas de maltrato, incluida la negligencia, y el modelo ecológico de Belsky sobre su etiología. La hipótesis de transmisión intergeneracional se examina con las críticas metodológicas de Widom: diseños retrospectivos, grupos de comparación ausentes y mayor vigilancia de familias ya conocidas. Se describen factores que favorecen la continuidad o la interrumpen, como relaciones estables y apoyo social, y programas de visitas domiciliarias y entrenamiento parental, con sus resultados variables.",
+   "contexto": "El artículo de Kempe y colaboradores de 1962 sobre el niño golpeado impulsó el reconocimiento médico del maltrato y las obligaciones de notificación en muchos países.",
+   "conceptos": [
+    [
+     "negligencia",
+     "omisión persistente de cuidados necesarios"
+    ],
+    [
+     "transmisión intergeneracional",
+     "continuidad de patrones de trato entre generaciones"
+    ],
+    [
+     "sesgo de detección",
+     "se observa más a quienes ya están bajo vigilancia"
+    ],
+    [
+     "visita domiciliaria",
+     "acompañamiento preventivo a familias en el hogar"
+    ]
+   ],
+   "evidencia_favor": "Haber sufrido maltrato eleva en promedio ciertos riesgos, y algunos programas parentales y de visitas muestran reducciones de factores de riesgo o de prácticas coercitivas.",
+   "limites": "La mayoría de quienes sufrieron maltrato no lo repiten según varias revisiones, y la magnitud de la transmisión depende mucho del diseño y la fuente de información.",
+   "caso": "Un padre ficticio teme dañar a su hija porque fue golpeado. La profesional aclara que no es un destino, explora momentos de tensión y lo acompaña en un programa de crianza.",
+   "practica": "Compare un diseño retrospectivo y uno prospectivo sobre transmisión del maltrato. Entregue un esquema con los sesgos de cada uno y la conclusión que permite.",
+   "mito": "Las personas maltratadas inevitablemente maltratan a sus hijos.",
+   "correccion": "El riesgo aumenta para algunas, pero muchas interrumpen el ciclo, especialmente con vínculos y apoyos protectores.",
+   "autoevaluacion": [
+    [
+     "¿Qué problema tienen los estudios retrospectivos?",
+     "Parten de casos conocidos y recuerdos, lo que puede inflar la asociación entre generaciones."
+    ],
+    [
+     "¿Por qué puede dañar el mito del ciclo?",
+     "Estigmatiza a sobrevivientes y puede sesgar decisiones sobre su capacidad de criar."
+    ],
+    [
+     "¿Qué debe hacer un profesional ante sospecha de maltrato actual?",
+     "Seguir los protocolos y obligaciones legales de protección, priorizando la seguridad del niño."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Violencia juvenil, barrios y eficacia colectiva",
+   "pregunta": "¿Por qué algunos barrios vulnerables tienen menos violencia que otros?",
+   "explicacion": "Sampson, Raudenbush y Earls propusieron la eficacia colectiva, combinación de cohesión y disposición a intervenir por el bien común, asociada a menor violencia en Chicago. Se relaciona con la taxonomía de Moffitt entre trayectorias antisociales persistentes y limitadas a la adolescencia, la asociación con pares y la desviación entrenada descrita por Dishion, por la cual agrupar jóvenes en riesgo puede empeorar conductas. Se revisan programas que fortalecen supervisión, oportunidades y apoyos familiares.",
+   "contexto": "La escuela de Chicago, con Shaw y McKay, ya había vinculado delincuencia juvenil con desorganización barrial más que con características de grupos particulares. Décadas después, Chicago volvió a ser el escenario de estas investigaciones.",
+   "conceptos": [
+    [
+     "eficacia colectiva",
+     "confianza vecinal unida a voluntad de actuar"
+    ],
+    [
+     "trayectoria persistente",
+     "conducta antisocial temprana y mantenida"
+    ],
+    [
+     "desviación entrenada",
+     "refuerzo mutuo de conductas problemáticas entre pares"
+    ],
+    [
+     "control informal",
+     "regulación cotidiana ejercida por la comunidad"
+    ]
+   ],
+   "evidencia_favor": "La eficacia colectiva se asocia con menor violencia en varios estudios, y terapias familiares e intervenciones ambientales cuentan con evaluaciones favorables en ciertos contextos. El refuerzo entre pares también se ha observado en estudios longitudinales y experimentales.",
+   "limites": "La relación es en buena parte correlacional y puede ser recíproca. La teoría de las ventanas rotas, a menudo mezclada, tiene evidencia discutida y aplicaciones policiales controvertidas.",
+   "caso": "En un barrio ficticio, vecinos recuperan una plaza con actividades y turnos de adultos. El equipo registra incidentes y participación antes y después, y compara con una plaza similar. Los propios jóvenes participan en elegir las actividades.",
+   "practica": "Diseñe una intervención juvenil ficticia que evite agrupar exclusivamente a jóvenes en riesgo. Entregue el plan con composición de grupos, supervisión y criterios de seguimiento.",
+   "mito": "Reunir a jóvenes problemáticos para confrontarlos los disuade.",
+   "correccion": "Programas de intimidación y agrupaciones mal supervisadas pueden no ayudar e incluso aumentar la conducta antisocial.",
+   "autoevaluacion": [
+    [
+     "¿Qué combina la eficacia colectiva?",
+     "Cohesión y confianza entre vecinos con disposición compartida a intervenir."
+    ],
+    [
+     "¿Qué distingue Moffitt?",
+     "Una trayectoria persistente desde la infancia de otra más común limitada a la adolescencia."
+    ],
+    [
+     "¿Qué riesgo tienen los programas tipo susto?",
+     "Pueden aumentar la conducta que intentan prevenir, por lo que no se recomiendan."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Sin hogar: trayectorias y vivienda primero",
+   "pregunta": "¿Debe exigirse tratamiento antes de ofrecer una vivienda?",
+   "explicacion": "El sinhogarismo se entiende como resultado de interacciones entre costo de la vivienda, pobreza, rupturas familiares, salud mental, consumo, egreso de instituciones y discriminación. Se compara el modelo escalonado, que condiciona la vivienda a logros previos, con vivienda primero, impulsado por Tsemberis en Nueva York, que ofrece hogar y apoyos voluntarios. El ensayo canadiense At Home/Chez Soi y otros estudios permiten examinar estabilidad residencial, salud, consumo y calidad de vida por separado.",
+   "contexto": "Pathways to Housing comenzó en los años noventa con personas sin hogar y trastornos mentales graves que quedaban excluidas de los recursos condicionados. Su propuesta se difundió después en Canadá y varios países europeos.",
+   "conceptos": [
+    [
+     "vivienda primero",
+     "hogar estable sin requisitos terapéuticos previos"
+    ],
+    [
+     "modelo escalonado",
+     "acceso progresivo condicionado a avances"
+    ],
+    [
+     "reducción de daños",
+     "disminuir riesgos sin exigir abstinencia"
+    ],
+    [
+     "sinhogarismo crónico",
+     "situación prolongada o repetida sin techo estable"
+    ]
+   ],
+   "evidencia_favor": "Ensayos controlados muestran de forma consistente mayor estabilidad residencial con vivienda primero que con la atención habitual en personas con necesidades complejas. El hallazgo se repite en ensayos de Norteamérica y Europa.",
+   "limites": "Los efectos sobre consumo, síntomas psiquiátricos y empleo son pequeños o inciertos, y el modelo requiere oferta de vivienda y equipos que no siempre existen.",
+   "caso": "Un hombre ficticio con consumo problemático rechaza albergues que exigen abstinencia. Acepta un departamento con visitas semanales y, meses después, pide ayuda para reducir el consumo. El equipo respeta que sea él quien fije el ritmo.",
+   "practica": "Compare ambos modelos en una tabla de supuestos, requisitos, resultados esperados y riesgos. Añada tres indicadores verificables para evaluar un piloto ficticio a un año.",
+   "mito": "Las personas sin hogar eligen vivir en la calle.",
+   "correccion": "El rechazo de ciertos albergues suele responder a reglas, inseguridad o separación de vínculos, no a preferir carecer de hogar.",
+   "autoevaluacion": [
+    [
+     "¿Cuál es el resultado más sólido de vivienda primero?",
+     "La mejora de la estabilidad residencial."
+    ],
+    [
+     "¿Qué no conviene prometer?",
+     "Que por sí sola resolverá consumo, síntomas o empleo, donde la evidencia es más débil."
+    ],
+    [
+     "¿Qué principio ético expresa?",
+     "La vivienda como necesidad y derecho no condicionado, con autonomía sobre los apoyos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Riesgo, necesidad y responsividad en reinserción",
+   "pregunta": "¿Qué distingue una intervención que reduce la reincidencia?",
+   "explicacion": "El modelo RNR de Andrews y Bonta propone ajustar la intensidad al nivel de riesgo, trabajar necesidades criminógenas modificables, como cogniciones y pares antisociales, consumo o empleo, y adaptar el modo de intervención a las capacidades y motivación de cada persona, favoreciendo métodos cognitivo-conductuales. Se estudian instrumentos de evaluación de riesgo de manera general, sin reproducir ítems, junto con sus errores de clasificación, la integridad del programa y la continuidad entre prisión y comunidad.",
+   "contexto": "Tras el pesimismo asociado a la frase nada funciona de los años setenta, los metaanálisis de programas correccionales reabrieron la pregunta sobre qué funciona y para quién.",
+   "conceptos": [
+    [
+     "principio de riesgo",
+     "más intensidad para mayor probabilidad de reincidir"
+    ],
+    [
+     "necesidad criminógena",
+     "factor modificable ligado a la reincidencia"
+    ],
+    [
+     "responsividad",
+     "adaptar la intervención a la persona"
+    ],
+    [
+     "integridad",
+     "aplicar el programa como fue diseñado"
+    ]
+   ],
+   "evidencia_favor": "Metaanálisis asocian el cumplimiento de los principios RNR con menores tasas de reincidencia, especialmente en programas aplicados en la comunidad y con buena implementación. Las intervenciones en la comunidad suelen rendir mejor que las aplicadas solo en encierro.",
+   "limites": "Parte de la evidencia proviene de estudios no aleatorizados y de autores ligados al modelo. Los instrumentos pueden reproducir desigualdades y no determinan la conducta de una persona.",
+   "caso": "Un programa ficticio aplica talleres intensivos a todos por igual. Al revisarlo, deriva a los de bajo riesgo a apoyos breves que no interrumpan su empleo ni los mezclen innecesariamente.",
+   "practica": "Clasifique diez objetivos ficticios de intervención en criminógenos o no criminógenos y justifique. Entregue la tabla y señale cuáles siguen siendo valiosos por bienestar o derechos.",
+   "mito": "Con las personas que han delinquido ningún tratamiento funciona.",
+   "correccion": "La evidencia indica que ciertas intervenciones bien implementadas reducen la reincidencia en promedio, aunque con efectos variables.",
+   "autoevaluacion": [
+    [
+     "¿Por qué no intensificar intervenciones en bajo riesgo?",
+     "Puede romper vínculos protectores y exponer a influencias de mayor riesgo sin beneficio."
+    ],
+    [
+     "¿Qué es la responsividad?",
+     "Ajustar método, lenguaje y ritmo a capacidades, motivación y contexto."
+    ],
+    [
+     "¿Qué cautela exige un puntaje de riesgo?",
+     "Es una estimación grupal con errores y sesgos; debe integrarse con juicio profesional y derechos."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Desistimiento, identidad y vidas valiosas",
+   "pregunta": "¿Cómo se construye una vida sin volver a delinquir?",
+   "explicacion": "Se estudian los puntos de inflexión de Sampson y Laub, como vínculos de pareja o empleo estable, el guion de redención descrito por Maruna y la teoría de la transformación cognitiva de Giordano. El modelo de Good Lives de Ward propone apoyar bienes humanos primarios por medios no dañinos, complementando la gestión del riesgo. Se analizan barreras como antecedentes penales, vivienda, deudas y estigma, y el papel de la justicia restaurativa con participación voluntaria.",
+   "contexto": "Los estudios longitudinales que siguieron a delincuentes juveniles durante décadas mostraron que la mayoría reduce o abandona el delito al avanzar la adultez. De ahí surgió la pregunta por los mecanismos del cambio.",
+   "conceptos": [
+    [
+     "punto de inflexión",
+     "cambio vital que abre una trayectoria distinta"
+    ],
+    [
+     "guion de redención",
+     "relato que da sentido al cambio y al futuro"
+    ],
+    [
+     "bienes primarios",
+     "fines humanos valiosos como vínculo o competencia"
+    ],
+    [
+     "justicia restaurativa",
+     "proceso voluntario orientado a reparar el daño"
+    ]
+   ],
+   "evidencia_favor": "La curva de edad y delito y los estudios de vida respaldan que el desistimiento es frecuente y se relaciona con vínculos, empleo significativo y cambios de identidad.",
+   "limites": "Es difícil separar causa y consecuencia entre identidad y abandono del delito. El modelo de Good Lives tiene desarrollo conceptual amplio, pero menos pruebas controladas que RNR.",
+   "caso": "Una mujer ficticia egresa de prisión y quiere ser cuidadora de adultos mayores. El equipo revisa requisitos legales, busca formación alternativa y preserva su proyecto de ayudar a otros. Acuerdan revisar el plan cada tres meses.",
+   "practica": "Elabore un plan de reinserción ficticio que vincule tres bienes valorados con apoyos concretos y obstáculos. Entregue el plan con fechas de revisión e indicadores.",
+   "mito": "El cambio ocurre de una vez, cuando la persona decide cambiar.",
+   "correccion": "El desistimiento suele ser gradual, con avances y retrocesos, y necesita oportunidades reales además de decisión.",
+   "autoevaluacion": [
+    [
+     "¿Qué complementa Good Lives?",
+     "La reducción de riesgo con metas de vida positivas que den razones para cambiar."
+    ],
+    [
+     "¿Qué barreras estructurales dificultan el desistimiento?",
+     "Antecedentes que cierran empleos, falta de vivienda, deudas y discriminación."
+    ],
+    [
+     "¿Qué muestra Sampson y Laub?",
+     "Que las trayectorias pueden cambiar en la adultez por vínculos y roles, sin estar fijadas en la infancia."
+    ]
+   ],
+   "nivel": "EMERGENTE"
+  },
+  {
+   "titulo": "Laboratorio aplicado: diagnóstico social multinivel",
+   "pregunta": "¿Cómo pasar de una queja difusa a un problema abordable?",
+   "explicacion": "Se integra el laboratorio de la parte mediante un diagnóstico participativo con datos agregados y fuentes públicas. Se define el problema sin etiquetar personas, se construye un mapa ecológico, se distinguen relaciones causales de correlacionales y se formula una teoría de cambio que conecte actividades, mecanismos y resultados. Se incorporan mapeo de recursos comunitarios, análisis de actores y consideraciones de confidencialidad, evitando recoger relatos sensibles sin protocolo, consentimiento ni capacidad de respuesta.",
+   "contexto": "La investigación-acción propuesta por Kurt Lewin y la tradición participativa latinoamericana de Orlando Fals Borda inspiran diagnósticos que incluyen a quienes viven el problema. Ambas vinculan el conocimiento con la transformación de las condiciones estudiadas.",
+   "conceptos": [
+    [
+     "diagnóstico participativo",
+     "análisis construido con las personas afectadas"
+    ],
+    [
+     "teoría de cambio",
+     "explicación de cómo las acciones producirían resultados"
+    ],
+    [
+     "activos comunitarios",
+     "capacidades y redes existentes en el territorio"
+    ],
+    [
+     "indicador",
+     "medida observable vinculada a un objetivo"
+    ]
+   ],
+   "evidencia_favor": "La participación comunitaria suele mejorar la pertinencia y aceptabilidad de los programas, y explicitar la teoría de cambio facilita evaluar dónde fallan. Además, ayuda a priorizar mecanismos modificables y a detectar supuestos débiles antes de gastar recursos.",
+   "limites": "Participar no garantiza representatividad ni eficacia; pueden predominar las voces más organizadas, generar expectativas incumplidas y consumir tiempo de personas con pocos recursos. Sus conclusiones deben volver a revisarse a medida que cambia el territorio.",
+   "caso": "Un equipo ficticio iba a ofrecer charlas contra la violencia. El mapeo revela un paradero oscuro y horarios sin adultos; incorpora a vecinos y ajusta la propuesta antes de financiarla.",
+   "practica": "Entregue el mapa multinivel, la teoría de cambio en una cadena de cinco eslabones y una matriz de supuestos con la forma de comprobar cada uno.",
+   "mito": "Un diagnóstico es una lista de todo lo que falta en la comunidad.",
+   "correccion": "También debe identificar recursos, relaciones causales plausibles y prioridades acordadas; la lista de déficits puede reforzar estigma.",
+   "autoevaluacion": [
+    [
+     "¿Para qué sirve una teoría de cambio?",
+     "Hace explícitos los supuestos y permite comprobar si el mecanismo previsto ocurre."
+    ],
+    [
+     "¿Por qué mapear activos?",
+     "Porque aprovecha capacidades locales y evita definir al territorio solo por sus carencias."
+    ],
+    [
+     "¿Qué resguardo exige recoger testimonios?",
+     "Consentimiento, confidencialidad, minimización de datos y capacidad de responder ante riesgos."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada: un programa de barrio a examen",
+   "pregunta": "¿Cómo saber si un programa social realmente ayudó?",
+   "explicacion": "A partir de un caso ficticio de reducción de violencia escolar se evalúa la formulación, el diseño y las conclusiones. Se revisan comparaciones antes y después sin grupo control, regresión a la media, maduración, cambios en registro e historia. Se consideran ensayos por conglomerados, series de tiempo interrumpidas y diferencias en diferencias, además de evaluación de implementación, costos, efectos adversos y equidad. El producto es un juicio proporcionado sobre qué puede afirmarse y con qué certeza.",
+   "contexto": "Campbell defendió en 1969 tratar las reformas como experimentos, advirtiendo que los indicadores usados para premiar o castigar tienden a distorsionarse. Su planteamiento sigue orientando la evaluación de políticas y programas sociales.",
+   "conceptos": [
+    [
+     "regresión a la media",
+     "valores extremos tienden a moderarse por azar"
+    ],
+    [
+     "implementación",
+     "grado y calidad con que se entregó el programa"
+    ],
+    [
+     "efecto adverso",
+     "consecuencia dañina no buscada de una intervención"
+    ],
+    [
+     "contrafactual",
+     "lo que habría ocurrido sin el programa"
+    ]
+   ],
+   "evidencia_favor": "Los diseños con comparación creíble y medición de implementación permiten distinguir mejor cambios atribuibles al programa de tendencias previas y fallos de entrega. También ayudan a detectar daños no previstos antes de ampliar el programa.",
+   "limites": "La aleatorización no siempre es factible o aceptable, los contextos cambian y un resultado promedio puede ocultar beneficios para algunos grupos y daño para otros.",
+   "caso": "Tras el año más violento de su historia, un colegio ficticio implementa talleres y los incidentes bajan. La evaluación compara con colegios similares y revisa si cambió la forma de registrar.",
+   "practica": "Redacte un informe ficticio de una página que evalúe la afirmación de éxito: amenazas a la validez, diseño mejorado, indicadores de equidad y nivel de certeza.",
+   "mito": "Si los participantes quedaron satisfechos, el programa funcionó.",
+   "correccion": "La satisfacción informa aceptabilidad, no demuestra cambios en conducta ni que se deban al programa.",
+   "autoevaluacion": [
+    [
+     "¿Por qué engaña partir de un valor extremo?",
+     "Porque es probable que disminuya por regresión a la media aun sin intervención."
+    ],
+    [
+     "¿Qué aporta evaluar implementación?",
+     "Permite saber si un resultado nulo refleja mala teoría o mala entrega."
+    ],
+    [
+     "¿Qué revisar además del promedio?",
+     "Efectos por subgrupos, daños, abandono y acceso desigual."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Síntesis: psicología, políticas y dignidad ante la desventaja",
+   "pregunta": "¿Qué puede y qué no puede aportar la psicología a los problemas sociales?",
+   "explicacion": "Se integran pobreza, desempleo, violencia, exclusión y reinserción mediante mecanismos comunes: estrés crónico, pérdida de control, estigma, ruptura de vínculos y oportunidades desiguales. Se discuten el riesgo de psicologizar, la psicología de la liberación de Martín-Baró, el empoderamiento según Rappaport y la colaboración con políticas públicas. Cada profesional debe reconocer los límites de su intervención, derivar, abogar por condiciones justas cuando corresponda y distinguir evidencia empírica de posiciones normativas. El cierre invita a evaluar cada propuesta junto con las personas afectadas.",
+   "contexto": "Ignacio Martín-Baró, asesinado en El Salvador en 1989, propuso una psicología comprometida con la realidad de las mayorías y crítica de sus propios supuestos. Su obra inspiró buena parte de la psicología comunitaria latinoamericana.",
+   "conceptos": [
+    [
+     "psicologización",
+     "tratar como individual un problema estructural"
+    ],
+    [
+     "empoderamiento",
+     "ganar control sobre asuntos que afectan la vida"
+    ],
+    [
+     "abogacía",
+     "acción para promover derechos y cambios institucionales"
+    ],
+    [
+     "agencia",
+     "capacidad de actuar dentro de condiciones concretas"
+    ]
+   ],
+   "evidencia_favor": "La convergencia de estudios sugiere que combinar apoyos materiales, relacionales y psicológicos suele responder mejor a necesidades complejas que intervenciones aisladas. También respalda evaluar los resultados junto a las personas que reciben los apoyos.",
+   "limites": "Esa combinación se ha evaluado poco como paquete, los efectos a largo plazo son inciertos y la abogacía implica valores que la evidencia informa pero no decide.",
+   "caso": "Una psicóloga ficticia atiende insomnio por un desalojo inminente. Ofrece apoyo, coordina asesoría legal y social, y documenta que la terapia no sustituye la solución habitacional. También explica a la consultante qué puede y qué no puede resolver.",
+   "practica": "Escriba una nota de política de dos páginas sobre un problema de la parte, con evidencia, incertidumbres, opciones, costos éticos y el aporte específico de la psicología.",
+   "mito": "Si el problema es estructural, la psicología no tiene nada que hacer.",
+   "correccion": "Puede reducir sufrimiento, evaluar programas, combatir estigma e informar políticas, sin presentarse como solución única.",
+   "autoevaluacion": [
+    [
+     "¿Qué significa psicologizar?",
+     "Explicar y tratar solo en la persona algo cuya causa principal está en condiciones sociales."
+    ],
+    [
+     "¿Cómo se relacionan agencia y estructura?",
+     "Las personas actúan y deciden, pero dentro de opciones que la estructura amplía o restringe."
+    ],
+    [
+     "¿Cómo separar evidencia y valores en una recomendación?",
+     "Declarando qué dicen los datos, con qué certeza, y qué prioridades éticas justifican la opción elegida."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  }
+ ]
+}

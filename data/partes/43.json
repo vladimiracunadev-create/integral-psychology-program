@@ -1,0 +1,1032 @@
+{
+ "parte": 43,
+ "nombre": "Crisis y emergencias",
+ "objetivo": "Comprender las respuestas humanas ante crisis, desastres y pérdidas, y aplicar apoyo psicosocial proporcionado y respetuoso, distinguiendo el malestar esperable de las situaciones que requieren atención especializada.",
+ "de_que_trata": [
+  "Esta parte estudia lo que ocurre cuando un acontecimiento desborda los recursos habituales de una persona, una familia o una comunidad. Revisa las nociones clásicas de crisis, los modelos de estrés y conservación de recursos, las trayectorias posteriores a la adversidad y la diferencia entre reacciones esperables y trastornos. La idea que la organiza es que sufrir después de un suceso grave resulta comprensible y que la mayoría de las personas no desarrolla un problema persistente.",
+  "El segundo eje es la intervención temprana. Se examinan los primeros auxilios psicológicos, los principios de seguridad, calma, eficacia, conexión y esperanza, la pirámide de apoyo del Comité Permanente entre Organismos y las razones por las que el debriefing obligatorio de sesión única dejó de recomendarse. También se abordan la detección de riesgo, la derivación, las intervenciones centradas en trauma cuando hay un trastorno y la coordinación con protección civil, salud y redes locales.",
+  "El tercer eje amplía la mirada hacia poblaciones y contextos: niñez, personas mayores, personas con discapacidad, migrantes y equipos de emergencia. Se estudian el duelo y sus complicaciones, la comunicación de malas noticias y de riesgos, el pánico como mito, la conducta prosocial, la preparación comunitaria y el cuidado de quienes ayudan. Todo se discute con atención a la cultura, la dignidad, la participación local y los límites de la evidencia disponible."
+ ],
+ "por_que_aqui": "Se apoya en emoción, psicopatología del trauma, intervención y psicología comunitaria. Aporta criterios de actuación escalonada que se reutilizan después en salud mental digital, ética profesional, problemas sociales y casos integradores. También entrena a pensar en niveles de apoyo y en coordinación entre sectores.",
+ "antes_de_empezar": "Conviene repasar respuesta de estrés, trastornos relacionados con el trauma, alianza de trabajo y enfoque comunitario. Algunos temas pueden remover experiencias propias: es legítimo pausar, saltar ejemplos y buscar apoyo. Este material no capacita para intervenir sin supervisión. Se recomienda avanzar con atención al propio estado emocional.",
+ "debate_central": "La controversia principal es cuánto y cuándo intervenir después de un desastre. Una postura defiende llegar pronto y a todos para prevenir trastornos; otra sostiene que la mayoría se recupera con apoyo natural y que intervenir sin indicación puede estorbar. La evidencia desaconseja el debriefing obligatorio, apoya tratamientos focalizados cuando hay síntomas persistentes y deja incertidumbre sobre la eficacia preventiva de los primeros auxilios psicológicos, hoy sostenidos sobre todo por consenso.",
+ "errores_frecuentes": [
+  "Suponer que todo acontecimiento grave produce trastorno de estrés postraumático.",
+  "Obligar a las personas afectadas a relatar con detalle lo vivido en las primeras horas.",
+  "Confundir los primeros auxilios psicológicos con psicoterapia o con diagnóstico.",
+  "Ignorar necesidades básicas de agua, abrigo, información y reunificación por atender solo emociones.",
+  "Creer que la población suele entrar en pánico y que por eso conviene ocultar información."
+ ],
+ "glosario": [
+  {
+   "termino": "Crisis",
+   "tecnica": "Estado temporal de desorganización en el que las demandas de un suceso superan los recursos de afrontamiento disponibles.",
+   "simple": "Momento en que lo que pasa nos sobrepasa."
+  },
+  {
+   "termino": "Acontecimiento potencialmente traumático",
+   "tecnica": "Suceso que implica amenaza grave a la vida o integridad y que puede, sin hacerlo necesariamente, generar secuelas psicológicas.",
+   "simple": "Un hecho muy grave que puede dejar huella, aunque no siempre."
+  },
+  {
+   "termino": "Primeros auxilios psicológicos",
+   "tecnica": "Apoyo humano, práctico y no invasivo dirigido a cubrir necesidades inmediatas, reducir malestar y conectar con recursos.",
+   "simple": "Ayudar con calma a lo urgente sin forzar a contar."
+  },
+  {
+   "termino": "Resiliencia",
+   "tecnica": "Trayectoria de funcionamiento relativamente estable o de recuperación ante la adversidad, resultado de múltiples recursos.",
+   "simple": "Seguir adelante aun habiendo sufrido."
+  },
+  {
+   "termino": "Triaje psicológico",
+   "tecnica": "Priorización rápida de la atención según riesgo, deterioro funcional y vulnerabilidad.",
+   "simple": "Decidir quién necesita ayuda primero."
+  },
+  {
+   "termino": "Debriefing psicológico",
+   "tecnica": "Sesión estructurada y temprana de revisión de hechos, pensamientos y emociones; como intervención única y obligatoria no se recomienda.",
+   "simple": "Reunión para contarlo todo justo después, hoy desaconsejada como rutina."
+  },
+  {
+   "termino": "Duelo prolongado",
+   "tecnica": "Trastorno caracterizado por anhelo o preocupación intensos y persistentes por la persona fallecida, con deterioro, más allá de lo culturalmente esperable.",
+   "simple": "Un duelo que se queda atascado y no deja funcionar."
+  },
+  {
+   "termino": "Pérdida ambigua",
+   "tecnica": "Pérdida sin confirmación o cierre claro, como la desaparición de una persona o ciertos cambios cognitivos graves.",
+   "simple": "Perder a alguien sin saber del todo si se ha perdido."
+  },
+  {
+   "termino": "Fatiga por compasión",
+   "tecnica": "Desgaste emocional asociado a la exposición continuada al sufrimiento ajeno en tareas de ayuda.",
+   "simple": "Cansancio de tanto cuidar a quien sufre."
+  },
+  {
+   "termino": "Atención escalonada",
+   "tecnica": "Organización de apoyos en niveles de intensidad creciente, asignados según necesidad y revisados mediante seguimiento.",
+   "simple": "Empezar por lo básico y subir si hace falta."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Simulacro de respuesta psicosocial ante una inundación",
+  "proposito": "Diseñar un plan escalonado de apoyo para una localidad ficticia, con prioridades, roles, mensajes y criterios de derivación.",
+  "pasos": [
+   "Describir la localidad ficticia, el suceso y los grupos afectados, incluidos los que suelen quedar fuera.",
+   "Levantar un mapa de necesidades básicas y de recursos comunitarios ya existentes.",
+   "Ubicar cada acción propuesta en un nivel de la pirámide de apoyo psicosocial.",
+   "Redactar un guion breve de primeros auxilios psicológicos sin pedir relatos detallados.",
+   "Definir señales de alarma, responsables y circuito de derivación.",
+   "Preparar un mensaje público con lo que se sabe, lo que no y la próxima actualización.",
+   "Planificar turnos, relevos y apoyo para el equipo, y cómo se evaluará el plan."
+  ],
+  "entregable": "Plan de cinco páginas con mapa de recursos, matriz por niveles, mensaje público, circuito de derivación y cuidado del equipo."
+ },
+ "caso": {
+  "titulo": "El albergue de la escuela",
+  "situacion": "FICTICIO. Tras un incendio forestal, una escuela del pueblo ficticio de Valle Sereno acoge a noventa vecinos. Un grupo de voluntarios propone reunir a todos esa misma noche para que cada uno relate lo que vio y «saque el trauma». Varias familias no saben dónde están sus parientes, una anciana perdió sus medicamentos, dos niños no duermen y el equipo lleva catorce horas sin relevo. Algunos vecinos preguntan cuándo podrán volver y nadie ha designado un portavoz. Nadie ha explicado todavía qué pasará mañana.",
+  "analisis": "La prioridad no es la narración colectiva, sino seguridad, información verificada, reunificación familiar, acceso a medicación y descanso. Se ofrecen primeros auxilios psicológicos a quien lo desee, se crea un espacio protegido para la niñez, se identifican señales de alarma para derivar y se establecen turnos. La reunión puede sustituirse por un boletín informativo periódico con preguntas voluntarias. También conviene designar un portavoz, registrar necesidades con datos mínimos, atender primero a la anciana y a los niños, y revisar cada día qué cambió antes de decidir nuevos apoyos.",
+  "contracaso": "Si semanas después una vecina presenta pesadillas, evitación intensa y no puede trabajar, ya no basta el apoyo general: corresponde evaluación clínica y, si se confirma un trastorno, ofrecer un tratamiento focalizado en trauma. La evaluación se ofrece con consentimiento, explicando opciones y manteniendo sus apoyos cotidianos. Antes se explica en qué consiste cada opción."
+ },
+ "fuentes": [
+  {
+   "autor": "Lindemann, E.",
+   "anio": 1944,
+   "titulo": "Symptomatology and management of acute grief",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Caplan, G.",
+   "anio": 1964,
+   "titulo": "Principles of Preventive Psychiatry",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Inter-Agency Standing Committee",
+   "anio": 2007,
+   "titulo": "IASC Guidelines on Mental Health and Psychosocial Support in Emergency Settings",
+   "tipo": "guía"
+  },
+  {
+   "autor": "Hobfoll, S. E. et al.",
+   "anio": 2007,
+   "titulo": "Five essential elements of immediate and mid-term mass trauma intervention",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "World Health Organization",
+   "anio": 2011,
+   "titulo": "Psychological first aid: Guide for field workers",
+   "tipo": "guía"
+  },
+  {
+   "autor": "Bonanno, G. A.",
+   "anio": 2004,
+   "titulo": "Loss, trauma, and human resilience",
+   "tipo": "revisión"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Qué convierte un suceso en una crisis",
+   "pregunta": "¿Por qué un mismo acontecimiento desorganiza a unas personas y no a otras?",
+   "explicacion": "Se distinguen emergencia, desastre, crisis vital y acontecimiento potencialmente traumático. La crisis depende de la relación entre demandas y recursos: la valoración primaria y secundaria de Lazarus y Folkman explica cómo se juzgan la amenaza y la capacidad de afrontarla. Intervienen la intensidad, la duración, la previsibilidad, las pérdidas asociadas, el momento vital y el apoyo disponible. Por eso el suceso no determina por sí solo el resultado, aunque la exposición grave aumenta el riesgo.",
+   "contexto": "Lindemann estudió el duelo agudo tras el incendio del club Cocoanut Grove y Caplan desarrolló después una teoría preventiva de la crisis en salud pública.",
+   "conceptos": [
+    [
+     "Crisis",
+     "Desorganización temporal cuando las demandas superan los recursos."
+    ],
+    [
+     "Valoración primaria",
+     "Juicio sobre si algo amenaza, daña o desafía."
+    ],
+    [
+     "Valoración secundaria",
+     "Juicio sobre los recursos para responder."
+    ],
+    [
+     "Desastre",
+     "Evento que sobrepasa la capacidad de respuesta de una comunidad."
+    ]
+   ],
+   "evidencia_favor": "La investigación sobre estrés muestra que la valoración, el apoyo social y las pérdidas de recursos se asocian con la intensidad del malestar, más allá del tipo de suceso considerado aisladamente.",
+   "limites": "La idea clásica de que toda crisis se resuelve en pocas semanas es demasiado rígida. Además, resaltar la valoración individual puede ocultar que hay sucesos y condiciones sociales que dañan a casi cualquiera.",
+   "caso": "Dos comerciantes ficticios pierden su local en un terremoto. Uno tiene seguro, familia cercana y ahorros; la otra está endeudada y sola. El mismo hecho plantea demandas muy distintas. La intervención empieza por identificar qué demanda concreta apremia a cada uno.",
+   "practica": "Elaborar para un suceso ficticio una tabla de demandas y recursos de tres personas, y justificar en un párrafo cuál requiere seguimiento prioritario. Indicar además qué recurso podría reforzarse primero.",
+   "mito": "Una crisis es simplemente un trastorno mental que aparece de golpe.",
+   "correccion": "Es un estado de desequilibrio ante demandas excepcionales; puede resolverse sin ningún trastorno, aunque a veces precede a uno.",
+   "autoevaluacion": [
+    [
+     "¿De qué depende que un suceso produzca crisis?",
+     "De la relación entre sus demandas y los recursos personales y sociales, además de su gravedad."
+    ],
+    [
+     "¿Qué añade la valoración secundaria?",
+     "Considera qué puede hacer la persona, lo que modula la sensación de desbordamiento."
+    ],
+    [
+     "¿Crisis equivale a diagnóstico?",
+     "No; describe una situación temporal y no implica por sí misma psicopatología."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "El abanico de reacciones tras un golpe grave",
+   "pregunta": "¿Qué respuestas son esperables en los primeros días y semanas?",
+   "explicacion": "Las reacciones abarcan emociones como miedo, tristeza o rabia; cambios corporales como insomnio, sobresalto o cansancio; fenómenos cognitivos como confusión, recuerdos intrusivos o dificultad para decidir; y conductas como evitación, búsqueda de compañía o hiperactividad. Fluctúan y suelen disminuir cuando vuelven la seguridad y las rutinas. Importan la intensidad, la persistencia, el deterioro y el riesgo, no la mera presencia de un síntoma. La expresión varía según edad y cultura.",
+   "contexto": "Desde las descripciones de fatiga de combate hasta los manuales diagnósticos actuales se ha discutido dónde termina la reacción comprensible y dónde empieza el trastorno.",
+   "conceptos": [
+    [
+     "Reacción aguda de estrés",
+     "Respuesta transitoria intensa ante un suceso excepcional."
+    ],
+    [
+     "Intrusión",
+     "Recuerdo o imagen que irrumpe sin ser buscado."
+    ],
+    [
+     "Hiperactivación",
+     "Estado de alerta elevado con sobresalto e insomnio."
+    ],
+    [
+     "Deterioro funcional",
+     "Dificultad para cumplir actividades y roles importantes."
+    ]
+   ],
+   "evidencia_favor": "Estudios prospectivos tras accidentes y desastres muestran que los síntomas iniciales son frecuentes y que en muchas personas descienden durante los primeros meses sin tratamiento formal.",
+   "limites": "Los síntomas tempranos predicen de forma imperfecta quién tendrá problemas después. Algunas personas empeoran tardíamente y otras ocultan malestar intenso por vergüenza o por normas de su entorno.",
+   "caso": "Una conductora ficticia duerme mal y evita la autopista durante dos semanas tras un choque. Mantiene su trabajo y conversa con su pareja; se acuerda observar y revisar en un mes.",
+   "practica": "Construir una ficha informativa en lenguaje sencillo que describa reacciones habituales, estrategias de autocuidado y señales que justifican consultar, sin convertirla en un test. Revisar que el lenguaje no alarme ni reste importancia.",
+   "mito": "Si alguien no llora ni se altera, está reprimiendo y acabará peor.",
+   "correccion": "La calma puede ser una respuesta adaptativa; no existe una forma única ni obligatoria de reaccionar.",
+   "autoevaluacion": [
+    [
+     "¿Qué criterio pesa más que tener un síntoma aislado?",
+     "Su intensidad, persistencia, el deterioro que causa y la presencia de riesgo."
+    ],
+    [
+     "¿Por qué revisar más adelante?",
+     "Porque algunas dificultades persisten o aparecen tarde y la foto inicial no basta."
+    ],
+    [
+     "¿Normalizar significa minimizar?",
+     "No; significa explicar que la reacción es comprensible sin negar el sufrimiento ni la opción de ayuda."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Trayectorias de resiliencia y recuperación",
+   "pregunta": "¿Cómo evoluciona el funcionamiento después de la adversidad?",
+   "explicacion": "Bonanno y otros investigadores describieron trayectorias de resistencia o resiliencia, recuperación gradual, cronicidad y aparición demorada. La resiliencia no es un rasgo heroico ni ausencia de dolor: depende de flexibilidad de afrontamiento, apoyo, recursos materiales, salud previa y estrés posterior. Los modelos de mezcla de crecimiento permiten identificar grupos de evolución en datos longitudinales. Esta perspectiva corrige la expectativa de daño universal y orienta a concentrar la atención intensiva donde hace falta.",
+   "contexto": "A comienzos del siglo XXI los estudios longitudinales de duelo y trauma cuestionaron la suposición de que la ausencia de gran malestar fuese patológica o excepcional.",
+   "conceptos": [
+    [
+     "Resiliencia",
+     "Mantenimiento de un funcionamiento relativamente estable tras la adversidad."
+    ],
+    [
+     "Recuperación",
+     "Descenso gradual de síntomas hasta el nivel previo."
+    ],
+    [
+     "Trayectoria crónica",
+     "Malestar elevado que persiste en el tiempo."
+    ],
+    [
+     "Flexibilidad de afrontamiento",
+     "Ajustar la estrategia a las exigencias de cada situación."
+    ]
+   ],
+   "evidencia_favor": "Muchos estudios longitudinales de pérdidas, atentados y enfermedades encuentran que la trayectoria resiliente es la más frecuente, con un grupo menor que mantiene síntomas elevados.",
+   "limites": "La proporción de cada trayectoria cambia según medidas, seguimiento, pérdidas de participantes y decisiones estadísticas. El discurso sobre resiliencia puede usarse para retirar apoyos o culpar a quien no se recupera.",
+   "caso": "Tras el cierre por un desastre, un trabajador ficticio retoma rutinas pronto, mientras su compañero empeora al acumular deudas. La diferencia incluye circunstancias, no solo carácter. Ofrecerle asesoría sobre las deudas puede modificar esa evolución.",
+   "practica": "Dibujar cuatro trayectorias hipotéticas en un gráfico de tiempo y funcionamiento, y anotar dos condiciones modificables que podrían desplazar a una persona entre ellas. Explicar por qué ninguna curva representa un destino fijo.",
+   "mito": "Las personas resilientes no sufren.",
+   "correccion": "Pueden experimentar dolor intenso y momentos difíciles mientras conservan en general su capacidad de funcionar.",
+   "autoevaluacion": [
+    [
+     "¿La resiliencia es un rasgo fijo?",
+     "No; refleja una interacción de recursos, contexto y afrontamiento que puede cambiar."
+    ],
+    [
+     "¿Qué utilidad práctica tiene conocer las trayectorias?",
+     "Permite no patologizar a la mayoría y seguir a quienes mantienen dificultades."
+    ],
+    [
+     "¿Qué riesgo tiene exaltar la resiliencia?",
+     "Justificar la falta de apoyo o responsabilizar al individuo de condiciones adversas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Recursos que se pierden y que se protegen",
+   "pregunta": "¿Por qué las pérdidas materiales y sociales pesan tanto en la salud mental?",
+   "explicacion": "La teoría de conservación de recursos de Hobfoll propone que las personas intentan obtener y proteger objetos, condiciones, características personales y energías. El estrés surge ante la amenaza o la pérdida de esos recursos, y las pérdidas pueden encadenarse en espirales. Tras un desastre, quedarse sin vivienda, empleo, documentos o vecindario añade estresores secundarios que sostienen el malestar. Restituir recursos es por tanto una intervención psicológica indirecta pero relevante. Los recursos colectivos, como escuelas o comercios, también pueden perderse.",
+   "contexto": "Hobfoll formuló la teoría a finales de los años ochenta como alternativa a modelos centrados casi exclusivamente en la percepción individual del estrés. Desde entonces se ha aplicado ampliamente a guerras, catástrofes y pandemias.",
+   "conceptos": [
+    [
+     "Recurso",
+     "Aquello que la persona valora o usa para obtener lo que valora."
+    ],
+    [
+     "Espiral de pérdida",
+     "Cadena en la que una pérdida facilita otras."
+    ],
+    [
+     "Estresor secundario",
+     "Dificultad derivada del suceso que persiste después."
+    ],
+    [
+     "Capital social",
+     "Recursos disponibles a través de relaciones y confianza."
+    ]
+   ],
+   "evidencia_favor": "La pérdida de recursos se asocia de manera repetida con síntomas de estrés postraumático y depresión en estudios sobre huracanes, terremotos, guerras y atentados. Recuperar recursos se relaciona además con menor malestar en los seguimientos.",
+   "limites": "Buena parte de la evidencia es correlacional y con autoinformes: el malestar también dificulta conservar recursos. La amplitud del concepto de recurso puede volver la teoría difícil de refutar.",
+   "caso": "Una familia ficticia sin papeles de propiedad no accede a la ayuda para reconstruir. Acompañar el trámite reduce una fuente de angustia que ninguna conversación resolvería. El equipo coordina además con la oficina municipal encargada de los registros.",
+   "practica": "Hacer un inventario de recursos antes y después de un desastre ficticio, señalar dos posibles espirales de pérdida y proponer una acción concreta para interrumpir cada una.",
+   "mito": "El psicólogo en emergencias solo debe ocuparse de emociones.",
+   "correccion": "Las necesidades materiales y sociales condicionan la salud mental; coordinar su resolución forma parte del apoyo psicosocial.",
+   "autoevaluacion": [
+    [
+     "¿Qué es una espiral de pérdida?",
+     "Una secuencia en la que perder un recurso reduce la capacidad de proteger otros."
+    ],
+    [
+     "¿Qué es un estresor secundario?",
+     "Un problema posterior, como desplazamiento o deudas, que prolonga la tensión."
+    ],
+    [
+     "¿Por qué la causalidad puede ser bidireccional?",
+     "Porque el malestar intenso también puede provocar nuevas pérdidas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Factores que aumentan o amortiguan el riesgo",
+   "pregunta": "¿Quién tiene más probabilidad de presentar problemas persistentes?",
+   "explicacion": "Se distinguen factores previos, como antecedentes de problemas de salud mental o adversidad; del suceso, como cercanía, lesiones, amenaza vital o pérdida de seres queridos; y posteriores, como falta de apoyo y estrés continuado. Los metaanálisis de Brewin y colaboradores, y de Ozer y colaboradores, destacan el peso de lo que ocurre durante y después. Ningún factor permite predecir con certeza un caso individual: se usan para ofrecer seguimiento, no para etiquetar.",
+   "contexto": "Tras reconocerse el estrés postraumático en 1980, la investigación pasó de preguntar solo por la exposición a explicar por qué la mayoría expuesta no lo desarrolla.",
+   "conceptos": [
+    [
+     "Factor de riesgo",
+     "Característica asociada con mayor probabilidad de un resultado."
+    ],
+    [
+     "Factor protector",
+     "Condición asociada con menor probabilidad de daño."
+    ],
+    [
+     "Disociación peritraumática",
+     "Sensación de irrealidad o desconexión durante el suceso."
+    ],
+    [
+     "Apoyo percibido",
+     "Creencia de que se puede contar con otros."
+    ]
+   ],
+   "evidencia_favor": "Los metaanálisis coinciden en que la falta de apoyo social, el estrés posterior y la intensidad de la exposición se relacionan con más síntomas, aunque con heterogeneidad entre estudios.",
+   "limites": "Las asociaciones individuales son modestas o moderadas y muchas medidas previas se recogen retrospectivamente, con riesgo de sesgo de memoria. Combinar factores aún produce predicciones imperfectas.",
+   "caso": "Tras un atraco, una cajera ficticia con amenazas previas y poco apoyo recibe una llamada de seguimiento programada, sin asumir que desarrollará un trastorno. La llamada ofrece apoyo práctico y explica cómo pedir ayuda si empeora.",
+   "practica": "Clasificar doce factores de una viñeta ficticia en previos, del suceso y posteriores, marcar cuáles son modificables y proponer un seguimiento proporcionado. Explicar por qué un factor no modificable también merece registrarse.",
+   "mito": "Quien desarrolla síntomas persistentes es débil.",
+   "correccion": "El riesgo depende de exposición, historia, apoyo y circunstancias posteriores; no es un juicio sobre el carácter.",
+   "autoevaluacion": [
+    [
+     "¿Por qué importan los factores posteriores?",
+     "Porque suelen ser modificables y se asocian claramente con la evolución."
+    ],
+    [
+     "¿Puede un factor de riesgo diagnosticar?",
+     "No; cambia la probabilidad en grupos y no determina casos."
+    ],
+    [
+     "¿Qué limita los datos retrospectivos?",
+     "El estado actual puede alterar cómo se recuerda el pasado."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Primeros auxilios psicológicos",
+   "pregunta": "¿Cómo acompañar en las primeras horas sin hacer daño?",
+   "explicacion": "La guía de la Organización Mundial de la Salud resume la acción en preparar, observar, escuchar y conectar. Se comprueba la seguridad, se atienden necesidades urgentes, se escucha sin presionar, se ofrece información veraz y se enlaza con familia y servicios. No es terapia, no exige relatar el suceso ni diagnosticar, y puede ofrecerla personal no especializado con formación. Se respetan la dignidad, la cultura, la capacidad de decidir y la posibilidad de rechazar ayuda.",
+   "contexto": "El enfoque se consolidó en guías de los años dos mil como alternativa al debriefing sistemático, apoyado en consenso experto y principios de apoyo humano básico.",
+   "conceptos": [
+    [
+     "Observar",
+     "Revisar seguridad, necesidades urgentes y señales de malestar grave."
+    ],
+    [
+     "Escuchar",
+     "Atender sin presionar y ayudar a calmarse."
+    ],
+    [
+     "Conectar",
+     "Vincular con información, seres queridos y servicios."
+    ],
+    [
+     "No dañar",
+     "Evitar acciones invasivas, falsas promesas o exposición."
+    ]
+   ],
+   "evidencia_favor": "Sus componentes concuerdan con lo que se sabe sobre seguridad, apoyo y afrontamiento, y la formación mejora conocimientos y confianza de quienes ayudan en varios estudios de evaluación.",
+   "limites": "Hay pocos ensayos controlados sobre efectos en las personas afectadas. No puede afirmarse que prevengan trastornos, y la calidad de la aplicación varía mucho entre programas y contextos.",
+   "caso": "Un voluntario ficticio ofrece agua y un lugar sentado, pregunta qué es lo más urgente y ayuda a localizar a una hermana, sin preguntar detalles del derrumbe. Antes de irse le explica dónde encontrar información actualizada durante la noche.",
+   "practica": "Grabar o escribir un diálogo de rol de tres minutos aplicando observar, escuchar y conectar, y revisarlo con una lista que incluya consentimiento y ausencia de promesas falsas.",
+   "mito": "Los primeros auxilios psicológicos consisten en lograr que la persona se desahogue.",
+   "correccion": "Se centran en seguridad, necesidades y conexión; hablar de lo ocurrido es voluntario y nunca se fuerza.",
+   "autoevaluacion": [
+    [
+     "¿Quién puede aplicarlos?",
+     "Personas formadas, aunque no sean especialistas, que conozcan sus límites y circuitos de derivación."
+    ],
+    [
+     "¿Qué se hace si alguien no quiere hablar?",
+     "Respetarlo, ofrecer apoyo práctico e indicar cómo pedir ayuda después."
+    ],
+    [
+     "¿Está demostrado que previenen el estrés postraumático?",
+     "No con solidez; se recomiendan por consenso y coherencia con la evidencia indirecta."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Cinco principios para la intervención temprana",
+   "pregunta": "¿Qué objetivos comunes deberían guiar la respuesta tras un desastre?",
+   "explicacion": "Hobfoll y un amplio grupo de expertos propusieron promover sensación de seguridad, calma, eficacia personal y colectiva, conexión y esperanza. No forman un protocolo cerrado, sino criterios para diseñar y revisar acciones en distintos niveles. Informar con claridad favorece seguridad y calma; implicar a los afectados en tareas refuerza eficacia; reunir familias facilita conexión; y mostrar planes realistas sostiene esperanza. Cada principio se traduce de forma distinta según la cultura y la fase de la emergencia.",
+   "contexto": "Ante la falta de ensayos en contextos de desastre, en 2007 un panel internacional extrapoló principios desde áreas de investigación relacionadas. El documento resultante se convirtió en referencia habitual de la planificación posterior.",
+   "conceptos": [
+    [
+     "Seguridad",
+     "Reducir la amenaza real y percibida."
+    ],
+    [
+     "Eficacia colectiva",
+     "Confianza del grupo en que puede actuar y lograr resultados."
+    ],
+    [
+     "Conexión",
+     "Acceso a vínculos y apoyo social."
+    ],
+    [
+     "Esperanza",
+     "Expectativa realista de que la situación puede mejorar."
+    ]
+   ],
+   "evidencia_favor": "Cada principio se apoya en literatura sobre estrés, ansiedad, autoeficacia y apoyo social, lo que ofrece una base plausible y un lenguaje compartido entre organizaciones.",
+   "limites": "El conjunto no se ha probado como paquete en ensayos rigurosos. Su generalidad permite declarar que casi cualquier actividad los cumple si no se definen indicadores verificables.",
+   "caso": "En un refugio ficticio, los adolescentes organizan juegos para niños pequeños con adultos responsables; se refuerzan conexión y eficacia sin convertirlos en terapeutas. Un adulto revisa además que ningún niño quede sin supervisión ni apoyo.",
+   "practica": "Diseñar una matriz con los cinco principios, una acción local para cada uno y un indicador observable que permita saber si se está logrando. Indicar quién recogerá el dato y con qué frecuencia se revisará.",
+   "mito": "Dar esperanza significa asegurar que todo saldrá bien.",
+   "correccion": "Las promesas sin base dañan la confianza; la esperanza se apoya en información honesta y pasos posibles.",
+   "autoevaluacion": [
+    [
+     "¿Son un protocolo manualizado?",
+     "No; son principios orientadores que requieren adaptación."
+    ],
+    [
+     "¿Cómo se favorece la eficacia?",
+     "Permitiendo decidir y participar en tareas útiles con apoyos suficientes."
+    ],
+    [
+     "¿Cuál es su principal límite probatorio?",
+     "Derivan de evidencia indirecta y consenso, no de ensayos del conjunto."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "La pirámide de apoyo psicosocial",
+   "pregunta": "¿Cómo organizar apoyos de distinta intensidad para una población?",
+   "explicacion": "La guía del Comité Permanente entre Organismos ordena la respuesta en cuatro capas: servicios básicos y seguridad, apoyos comunitarios y familiares, apoyos focalizados no especializados y servicios especializados. Deben funcionar a la vez, no como etapas sucesivas. La capa inferior beneficia a muchos; la superior atiende a una minoría con dificultades graves. El diseño exige coordinación, evaluación de recursos existentes, participación local, derechos humanos y protección de personas con trastornos previos.",
+   "contexto": "Publicada en 2007, la guía buscó evitar respuestas fragmentadas y centradas solo en trauma tras experiencias como el tsunami del Índico. Desde entonces orienta la coordinación de numerosas respuestas humanitarias internacionales.",
+   "conceptos": [
+    [
+     "Capa básica",
+     "Seguridad y servicios esenciales prestados con dignidad."
+    ],
+    [
+     "Apoyo comunitario",
+     "Fortalecimiento de redes, rituales, escuela y vida cotidiana."
+    ],
+    [
+     "Apoyo focalizado",
+     "Ayuda individual o grupal por personal formado y supervisado."
+    ],
+    [
+     "Servicio especializado",
+     "Atención clínica para problemas graves o complejos."
+    ]
+   ],
+   "evidencia_favor": "El modelo refleja un consenso internacional amplio y ayuda a planificar la coordinación y detectar vacíos, además de ser coherente con los enfoques escalonados en salud.",
+   "limites": "Es un marco organizativo más que una teoría comprobada. En la práctica las capas superiores pueden faltar, la derivación puede fallar y las actividades comunitarias rara vez se evalúan bien.",
+   "caso": "Una organización ficticia planea enviar solo terapeutas a un campamento. Al revisar la pirámide, añade iluminación segura, grupos de madres y un circuito psiquiátrico para quienes ya recibían tratamiento. El plan revisado incluye además consulta previa con líderes del campamento.",
+   "practica": "Mapear quién hace qué, dónde y cuándo en una localidad ficticia, ubicar cada actor en una capa e identificar una duplicación y un vacío. Proponer quién debería coordinar la corrección de ambos problemas.",
+   "mito": "La pirámide indica que primero se cubre una capa y después se piensa en las demás.",
+   "correccion": "Las capas se activan de forma complementaria; una persona con un trastorno grave no puede esperar a la reconstrucción.",
+   "autoevaluacion": [
+    [
+     "¿Qué población atiende la capa superior?",
+     "La minoría con problemas graves que no se resuelven con los otros apoyos."
+    ],
+    [
+     "¿Por qué evaluar recursos existentes?",
+     "Para fortalecerlos y no sustituir ni duplicar lo que la comunidad ya hace."
+    ],
+    [
+     "¿La seguridad es parte del apoyo psicosocial?",
+     "Sí; forma la base y su forma de prestarse afecta el bienestar."
+    ]
+   ],
+   "nivel": "MARCO-NORMATIVO"
+  },
+  {
+   "titulo": "Por qué se abandonó el debriefing obligatorio",
+   "pregunta": "¿Qué enseña la historia del debriefing sobre intervenir con buenas intenciones?",
+   "explicacion": "El debriefing de incidentes críticos, vinculado al trabajo de Mitchell con equipos de emergencia, reunía poco después del suceso para revisar hechos, pensamientos y reacciones. Se difundió a víctimas individuales y se aplicó de forma rutinaria. Revisiones de ensayos, entre ellas las Cochrane de Rose y colaboradores, no hallaron prevención del estrés postraumático con sesión única individual y algunos estudios sugirieron perjuicio. Las guías desaconsejan su uso obligatorio y favorecen apoyo voluntario y seguimiento.",
+   "contexto": "En los años ochenta y noventa se convirtió en práctica habitual en empresas y servicios, antes de contar con ensayos controlados suficientes sobre su efecto.",
+   "conceptos": [
+    [
+     "Sesión única",
+     "Intervención de un solo encuentro sin seguimiento."
+    ],
+    [
+     "Iatrogenia",
+     "Daño producido por la propia intervención."
+    ],
+    [
+     "Espera atenta",
+     "Seguimiento activo sin tratamiento formal inmediato."
+    ],
+    [
+     "Satisfacción",
+     "Valoración subjetiva que no equivale a eficacia."
+    ]
+   ],
+   "evidencia_favor": "A favor de retirarlo: los ensayos con sesión única individual no muestran beneficio preventivo. Muchos participantes lo valoraban bien, lo que ilustra que satisfacción y efecto pueden separarse.",
+   "limites": "Los ensayos se hicieron sobre todo con víctimas individuales y no con equipos ya constituidos, y la fidelidad varió. Defensores argumentan que no se evaluó el programa completo; eso no justifica imponerlo.",
+   "caso": "Una empresa ficticia exige asistir a una reunión tras un accidente. La psicóloga propone información voluntaria, apoyo práctico y contacto a las cuatro semanas. Quienes lo deseen pueden conversar de forma individual cuando estén preparados.",
+   "practica": "Redactar un memorando de una página que explique a una dirección por qué no imponer sesiones de relato, qué ofrecer en su lugar y cómo detectar necesidades.",
+   "mito": "Hablar del trauma cuanto antes siempre previene secuelas.",
+   "correccion": "La evidencia no respalda forzar el relato temprano; el apoyo debe ser voluntario, ajustado y acompañado de seguimiento.",
+   "autoevaluacion": [
+    [
+     "¿Qué hallaron las revisiones sobre sesión única?",
+     "No demostraron prevención y algún estudio indicó peores resultados."
+    ],
+    [
+     "¿Esto prohíbe toda conversación temprana?",
+     "No; quien quiera hablar puede ser escuchado sin inducción ni obligación."
+    ],
+    [
+     "¿Por qué la satisfacción no basta?",
+     "Puede sentirse útil algo que no cambia o incluso entorpece la evolución."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Intervención en crisis individual",
+   "pregunta": "¿Qué pasos ordenan una conversación con alguien desbordado?",
+   "explicacion": "Los modelos por etapas, como los de Roberts o James y Gilliland, proponen evaluar seguridad, establecer contacto, definir el problema, explorar emociones, generar alternativas, acordar un plan y hacer seguimiento. Son guías flexibles. La escucha reflexiva, las preguntas concretas, el ritmo pausado y la estructura ayudan a recuperar capacidad de decisión. El objetivo es estabilizar y conectar, no reconstruir toda la biografía. La confidencialidad tiene límites que se explican con claridad.",
+   "contexto": "La intervención breve en crisis creció con los centros comunitarios y líneas telefónicas de los años sesenta, inspirada en Caplan y Lindemann. Las líneas telefónicas extendieron estos principios a la atención a distancia.",
+   "conceptos": [
+    [
+     "Estabilización",
+     "Recuperar seguridad y capacidad mínima de actuar."
+    ],
+    [
+     "Escucha reflexiva",
+     "Devolver contenido y emoción para comprobar comprensión."
+    ],
+    [
+     "Plan de acción",
+     "Pasos concretos, breves y acordados."
+    ],
+    [
+     "Seguimiento",
+     "Nuevo contacto para revisar evolución y apoyos."
+    ]
+   ],
+   "evidencia_favor": "Los componentes de escucha, colaboración y planificación son coherentes con la investigación sobre alianza y resolución de problemas, y son de uso extendido en servicios de crisis.",
+   "limites": "Los modelos difieren entre sí y se han evaluado poco como secuencias completas. Seguir etapas mecánicamente puede invalidar a la persona o ignorar un riesgo que aparece en cualquier momento.",
+   "caso": "Un estudiante ficticio dice que no puede más tras perder una beca. La orientadora comprueba seguridad, escucha, ordena prioridades y acuerda contactar juntos a una persona de confianza. Fijan además una nueva conversación para dos días después y revisan avances.",
+   "practica": "Representar con un compañero una crisis no suicida y anotar en una hoja cada etapa, las frases usadas y el plan final con fecha de seguimiento.",
+   "mito": "En una crisis hay que aconsejar de inmediato para calmar.",
+   "correccion": "El consejo prematuro suele no ajustarse al problema; primero se asegura, se escucha y se comprende.",
+   "autoevaluacion": [
+    [
+     "¿Cuál es el objetivo principal?",
+     "Recuperar seguridad y capacidad de actuar, y conectar con apoyos."
+    ],
+    [
+     "¿Las etapas son rígidas?",
+     "No; se recorren con flexibilidad y la seguridad se revisa continuamente."
+    ],
+    [
+     "¿Cuándo se rompe la confidencialidad?",
+     "Ante riesgo grave según la ley y el código profesional, informando en lo posible."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Riesgo suicida en contextos de crisis",
+   "pregunta": "¿Cómo preguntar, proteger y derivar de manera responsable?",
+   "explicacion": "Ante señales de desesperanza o deseos de morir se pregunta de forma directa, serena y sin juicio; la investigación no indica que preguntar induzca la conducta. Se valoran pensamientos, intención, antecedentes, factores estresantes, razones para vivir y apoyos, sin confiar en una puntuación única. El plan de seguridad colaborativo, propuesto por Stanley y Brown, recoge señales, estrategias, personas y servicios de contacto. Ante riesgo inminente se activa atención urgente y no se deja sola a la persona.",
+   "contexto": "La prevención pasó de contratos de no suicidio, sin respaldo, a planes colaborativos de seguridad y seguimiento activo tras las crisis. El enfoque actual prioriza la relación colaborativa sobre la promesa forzada.",
+   "conceptos": [
+    [
+     "Ideación",
+     "Pensamientos sobre la muerte o el suicidio."
+    ],
+    [
+     "Plan de seguridad",
+     "Guía personal acordada para afrontar un momento de riesgo."
+    ],
+    [
+     "Derivación urgente",
+     "Acceso inmediato a atención ante peligro cercano."
+    ],
+    [
+     "Razones para vivir",
+     "Vínculos, valores o metas que sostienen a la persona."
+    ]
+   ],
+   "evidencia_favor": "Los planes de seguridad acompañados de seguimiento se han asociado con menos conductas suicidas en metaanálisis, y preguntar no parece aumentar la ideación. El contacto posterior a un alta también ha mostrado resultados prometedores.",
+   "limites": "Predecir quién intentará suicidarse sigue siendo muy impreciso y las escalas no deben usarse para negar atención. La formación breve no sustituye protocolos, supervisión ni servicios disponibles.",
+   "caso": "Una mujer ficticia evacuada comenta que sería mejor no despertar. La profesional pregunta directamente, permanece con ella y coordina valoración urgente con su consentimiento y el protocolo local. Después se organiza seguimiento cercano y se informa a la red acordada.",
+   "practica": "Elaborar el circuito de actuación de un servicio ficticio: quién pregunta, a quién se avisa, teléfonos locales por completar, registro y seguimiento. Sin escalas protegidas.",
+   "mito": "Preguntar por el suicidio puede meter la idea en la cabeza.",
+   "correccion": "Preguntar con respeto no aumenta el riesgo según la evidencia disponible y abre la puerta a protegerse.",
+   "autoevaluacion": [
+    [
+     "¿Cómo se pregunta?",
+     "De forma directa, clara, calmada y sin juzgar, con disposición a escuchar."
+    ],
+    [
+     "¿Puede una escala predecir con seguridad?",
+     "No; la predicción individual es limitada y se requiere juicio y seguimiento."
+    ],
+    [
+     "¿Qué se hace ante peligro inminente?",
+     "Activar la ayuda urgente, acompañar y seguir el protocolo vigente."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Trastornos relacionados con el trauma tras una emergencia",
+   "pregunta": "¿Cuándo el malestar requiere evaluación clínica?",
+   "explicacion": "El estrés agudo y el trastorno de estrés postraumático agrupan intrusiones, evitación, alteraciones cognitivas y afectivas, e hiperactivación, con duración y deterioro definidos. La CIE-11 añade el estrés postraumático complejo. Tras desastres aparecen también depresión, ansiedad, consumo problemático y duelo prolongado, de modo que mirar solo el trauma deja problemas sin atender. El cribado identifica a quién evaluar, pero no diagnostica; hacen falta entrevista, contexto y juicio profesional. La evaluación debe incluir además las fortalezas y los apoyos disponibles.",
+   "contexto": "El diagnóstico de estrés postraumático entró en el DSM-III en 1980, influido por veteranos de guerra y movimientos de supervivientes. La CIE-11 introdujo en 2019 nuevas precisiones sobre estos cuadros.",
+   "conceptos": [
+    [
+     "Estrés agudo",
+     "Cuadro clínico en el primer mes tras la exposición."
+    ],
+    [
+     "Comorbilidad",
+     "Coexistencia de varios problemas en la misma persona."
+    ],
+    [
+     "Cribado",
+     "Detección inicial que requiere confirmación."
+    ],
+    [
+     "Estrés postraumático complejo",
+     "Categoría CIE-11 con alteraciones adicionales en afecto, identidad y relaciones."
+    ]
+   ],
+   "evidencia_favor": "Los cuadros postraumáticos se han descrito en poblaciones muy diversas y se asocian con deterioro; reconocerlos permite ofrecer tratamientos con respaldo empírico. La detección oportuna facilita además coordinar apoyos en trabajo, escuela y familia.",
+   "limites": "Los criterios cambian entre manuales y ediciones y no siempre identifican a las mismas personas. Las expresiones culturales del sufrimiento pueden quedar infrarrepresentadas o patologizadas.",
+   "caso": "Meses después de un terremoto, un albañil ficticio consume más alcohol y evita edificios altos. La evaluación explora trauma, ánimo y consumo, no solo las pesadillas. El plan considera además su situación laboral y el apoyo de su familia.",
+   "practica": "Comparar en una tabla descriptiva estrés agudo, estrés postraumático, depresión y duelo prolongado por desencadenante, temporalidad y foco, sin copiar ítems de instrumentos. Señalar qué datos faltarían antes de sostener cualquier hipótesis clínica.",
+   "mito": "Después de un desastre el único problema relevante es el estrés postraumático.",
+   "correccion": "Depresión, ansiedad, consumo y duelo son frecuentes y pueden aparecer solos o combinados.",
+   "autoevaluacion": [
+    [
+     "¿Cribado y diagnóstico son lo mismo?",
+     "No; el cribado selecciona casos para una evaluación más completa."
+    ],
+    [
+     "¿Por qué evaluar comorbilidad?",
+     "Porque condiciona el plan, el riesgo y la respuesta al tratamiento."
+    ],
+    [
+     "¿Qué aporta la temporalidad?",
+     "Ayuda a distinguir reacciones tempranas de cuadros persistentes."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Tratamientos focalizados cuando hay un trastorno",
+   "pregunta": "¿Qué intervenciones tienen respaldo para el estrés postraumático?",
+   "explicacion": "Las guías recomiendan terapias psicológicas centradas en el trauma: terapia cognitiva del modelo de Ehlers y Clark, terapia de procesamiento cognitivo de Resick, exposición prolongada de Foa y EMDR de Shapiro. Trabajan el recuerdo, los significados y la evitación dentro de una relación segura y con consentimiento. En niñez se emplea la terapia cognitivo-conductual centrada en el trauma. La estabilidad, la comorbilidad y las amenazas vigentes orientan la preparación y el ritmo.",
+   "contexto": "Los ensayos controlados se multiplicaron desde los años noventa y sustituyeron la idea de que remover recuerdos era necesariamente peligroso. Las guías actuales se actualizan a medida que aparecen nuevos estudios.",
+   "conceptos": [
+    [
+     "Exposición",
+     "Afrontamiento gradual y seguro de recuerdos o situaciones evitadas."
+    ],
+    [
+     "Reestructuración",
+     "Revisión de significados que mantienen la amenaza o la culpa."
+    ],
+    [
+     "EMDR",
+     "Procedimiento que combina reprocesamiento del recuerdo y estimulación bilateral."
+    ],
+    [
+     "Consentimiento",
+     "Decisión informada y revocable sobre el tratamiento."
+    ]
+   ],
+   "evidencia_favor": "Numerosos ensayos y metaanálisis muestran que las terapias centradas en trauma reducen síntomas más que la espera o el apoyo inespecífico en muchos adultos. Varias de ellas pueden aplicarse en formatos breves o a distancia.",
+   "limites": "Parte de los pacientes abandona o mantiene síntomas. La contribución específica de los movimientos oculares en EMDR se discute y faltan estudios en entornos de emergencia continuada.",
+   "caso": "Una enfermera ficticia evita su antiguo pabellón y se culpa. Acordada la terapia, trabaja creencias de responsabilidad y regresa gradualmente, con seguimiento de síntomas. La terapeuta explica antes en qué consiste cada paso y puede pausar.",
+   "practica": "Preparar una hoja de decisión compartida que describa dos tratamientos, en qué consisten, demandas, incertidumbres y alternativas, en lenguaje comprensible. Incluir además la opción informada de esperar y la forma de retomarla.",
+   "mito": "Trabajar el recuerdo traumático siempre retraumatiza.",
+   "correccion": "Aplicada con competencia y consentimiento, la exposición terapéutica suele reducir síntomas; el malestar transitorio se vigila.",
+   "autoevaluacion": [
+    [
+     "¿Para quién están indicadas?",
+     "Para quienes presentan un trastorno o síntomas relevantes persistentes, no para todos los expuestos."
+    ],
+    [
+     "¿Qué se debate sobre EMDR?",
+     "Si la estimulación bilateral añade algo más que la exposición y el reprocesamiento."
+    ],
+    [
+     "¿Qué hacer si la amenaza continúa?",
+     "Priorizar protección y adaptar objetivos, sin tratar como irracional un peligro real."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Duelo, rituales y pérdidas sin cierre",
+   "pregunta": "¿Cómo acompañar la pérdida sin imponer un guion?",
+   "explicacion": "El modelo de proceso dual de Stroebe y Schut describe la oscilación entre orientarse a la pérdida y a la reconstrucción. La teoría de los vínculos continuos reconoce que mantener una relación interna con quien murió puede ser saludable. Las etapas de Kübler-Ross no constituyen una secuencia universal comprobada. El duelo prolongado, incluido en CIE-11 y DSM-5-TR, exige intensidad, persistencia y deterioro fuera de lo esperable culturalmente. Boss describió la pérdida ambigua.",
+   "contexto": "Freud, Lindemann y Bowlby marcaron modelos clásicos; desde los años noventa se cuestionó que el duelo sano requiriera desligarse del fallecido. Hoy conviven varios modelos que describen procesos y no etapas obligatorias.",
+   "conceptos": [
+    [
+     "Proceso dual",
+     "Alternancia entre afrontar la pérdida y atender la vida."
+    ],
+    [
+     "Vínculos continuos",
+     "Relación simbólica que se mantiene con la persona fallecida."
+    ],
+    [
+     "Duelo prolongado",
+     "Duelo persistente, intenso e incapacitante."
+    ],
+    [
+     "Pérdida ambigua",
+     "Ausencia sin confirmación o cierre claro."
+    ]
+   ],
+   "evidencia_favor": "La investigación muestra gran variabilidad individual, que muchas personas se adaptan sin terapia y que los tratamientos específicos ayudan a quienes presentan duelo prolongado. Los rituales y el apoyo comunitario parecen aportar sentido a muchas personas.",
+   "limites": "El umbral temporal y la categoría diagnóstica generan debate por el riesgo de patologizar. Ofrecer terapia a todos los dolientes no ha mostrado beneficios claros.",
+   "caso": "La familia ficticia de un pescador desaparecido alterna esperanza y despedida. El equipo valida la incertidumbre y apoya decisiones compartidas sin exigirles cerrar el duelo. Se mantiene además el contacto durante las fechas que resulten más difíciles.",
+   "practica": "Diseñar una guía de acompañamiento para tres situaciones de pérdida, con frases útiles, frases a evitar y señales para recomendar evaluación. Revisar que ninguna frase imponga plazos ni creencias ajenas.",
+   "mito": "El duelo pasa siempre por cinco etapas en orden.",
+   "correccion": "No hay una secuencia obligatoria; el modelo surgió de entrevistas con personas enfermas y no describe a todos los dolientes.",
+   "autoevaluacion": [
+    [
+     "¿Qué propone el proceso dual?",
+     "Que es adaptativo alternar entre el dolor por la pérdida y las tareas de la vida."
+    ],
+    [
+     "¿Mantener un vínculo simbólico es patológico?",
+     "No necesariamente; depende de su significado, cultura y efecto en el funcionamiento."
+    ],
+    [
+     "¿Qué distingue la pérdida ambigua?",
+     "La falta de certeza o cierre, que dificulta los rituales y las decisiones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Niñez y adolescencia en emergencias",
+   "pregunta": "¿Cómo cambian las necesidades según la etapa del desarrollo?",
+   "explicacion": "Niños y niñas pueden mostrar apego intenso, regresiones, juego repetitivo, quejas corporales, irritabilidad o problemas escolares; los adolescentes, retraimiento o conductas de riesgo. La protección, la reunificación, los cuidadores disponibles y las rutinas son prioritarios. Se explica lo ocurrido con palabras ajustadas a la edad, sin mentir, limitando la exposición repetida a imágenes. Los espacios amigables requieren personal verificado y vías de protección frente a abuso y explotación. Los cuidadores también necesitan apoyo, porque su estado influye en los menores.",
+   "contexto": "Los estudios de Anna Freud y Burlingham durante la Segunda Guerra Mundial ya destacaron el peso de la separación y del estado de los cuidadores.",
+   "conceptos": [
+    [
+     "Reunificación",
+     "Restablecer de forma segura el vínculo con los cuidadores."
+    ],
+    [
+     "Regresión",
+     "Retorno temporal a conductas de etapas anteriores."
+    ],
+    [
+     "Espacio amigable",
+     "Lugar protegido para actividades y apoyo infantil."
+    ],
+    [
+     "Salvaguarda",
+     "Medidas para prevenir y responder al maltrato."
+    ]
+   ],
+   "evidencia_favor": "El apoyo parental y el funcionamiento familiar se asocian con la adaptación infantil, y las intervenciones centradas en trauma cuentan con respaldo cuando existen síntomas persistentes.",
+   "limites": "Los espacios amigables y muchas actividades escolares tienen evaluaciones débiles o resultados pequeños y variables. Los adultos pueden subestimar el malestar interno de los menores.",
+   "caso": "Un niño ficticio de seis años vuelve a mojar la cama tras la evacuación. Se orienta a sus padres, se recuperan rutinas y se acuerda revisar, sin regaños. La escuela recibe además indicaciones para acogerlo sin señalarlo ante sus compañeros.",
+   "practica": "Escribir tres explicaciones del mismo suceso para edades de cinco, diez y quince años, con verdad, sencillez y espacio para preguntas. Revisar con un adulto que ninguna versión asuste ni oculte hechos.",
+   "mito": "Los niños pequeños no se enteran, así que es mejor no hablarles.",
+   "correccion": "Perciben cambios y emociones; la información sencilla y honesta reduce confusión y fantasías atemorizantes.",
+   "autoevaluacion": [
+    [
+     "¿Qué es prioritario con menores?",
+     "La seguridad, los cuidadores, las rutinas y la protección frente a abusos."
+    ],
+    [
+     "¿La regresión indica siempre un trastorno?",
+     "No; puede ser transitoria, aunque si persiste conviene evaluar."
+    ],
+    [
+     "¿Por qué limitar imágenes repetidas?",
+     "La exposición reiterada puede mantener la activación y confundir a los pequeños."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Conducta colectiva y comunicación de riesgo",
+   "pregunta": "¿Qué hace la gente en una emergencia y cómo debe informársele?",
+   "explicacion": "La investigación sobre desastres, desde Quarantelli hasta los estudios de Drury sobre identidad social, muestra que el pánico irracional es poco común y que abunda la cooperación. Las personas pueden demorarse buscando confirmar la alerta y a sus familiares. La comunicación eficaz es rápida, honesta, coherente, comprensible y accionable; reconoce la incertidumbre y usa fuentes de confianza. Los rumores llenan vacíos informativos, por lo que se anuncian actualizaciones aunque haya pocas novedades.",
+   "contexto": "La planificación de la defensa civil partió del temor al pánico masivo, que los estudios de campo de mediados del siglo XX fueron cuestionando. Hoy se estudia también el papel de las redes sociales en las alertas.",
+   "conceptos": [
+    [
+     "Mito del pánico",
+     "Creencia exagerada de que las masas pierden la razón."
+    ],
+    [
+     "Identidad compartida",
+     "Sentido de pertenencia que facilita la ayuda mutua."
+    ],
+    [
+     "Demora de evacuación",
+     "Tiempo entre la alerta y la acción protectora."
+    ],
+    [
+     "Rumor",
+     "Información no verificada que circula ante la incertidumbre."
+    ]
+   ],
+   "evidencia_favor": "Entrevistas y observaciones de evacuaciones muestran ayuda frecuente entre desconocidos y que instrucciones claras y creíbles facilitan la conducta protectora. Las comunidades suelen ser las primeras en rescatar antes de llegar equipos.",
+   "limites": "Buena parte de los datos son retrospectivos y de supervivientes. Ciertas condiciones de atrapamiento o densidad generan peligro, y la cooperación no está garantizada ni se reparte igual.",
+   "caso": "Un alcalde ficticio quiere callar un posible corte de agua para evitar alarma. El equipo propone decir qué se sabe, qué hacer y cuándo habrá novedades. Acuerdan además publicar el mensaje en los idiomas que usa la población.",
+   "practica": "Redactar un aviso de ochenta palabras con riesgo, acción, lugar, fuente y próxima actualización, y probar su comprensión con dos lectores. Registrar qué palabra generó dudas y cambiarla antes de difundir.",
+   "mito": "Informar de un peligro provoca pánico generalizado.",
+   "correccion": "La información clara suele ayudar a actuar; ocultarla deteriora la confianza y alimenta rumores.",
+   "autoevaluacion": [
+    [
+     "¿Qué respuesta colectiva es habitual?",
+     "La búsqueda de información y la ayuda mutua, más que el pánico irracional."
+    ],
+    [
+     "¿Qué debe contener un aviso?",
+     "Riesgo, acción concreta, quién informa y cuándo habrá actualización."
+    ],
+    [
+     "¿Por qué reconocer incertidumbre?",
+     "Protege la credibilidad cuando los datos cambian."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "El cuidado de quienes responden",
+   "pregunta": "¿Cómo proteger la salud mental de los equipos de emergencia?",
+   "explicacion": "Rescatistas, sanitarios, voluntariado y personal local afrontan exposición a sufrimiento, jornadas largas, decisiones difíciles y a veces pérdidas propias. Se estudian estrés traumático secundario, agotamiento y daño moral. La prevención es organizativa: preparación, rol claro, turnos, descanso, supervisión, apoyo entre compañeros, acceso confidencial a atención y reconocimiento. El autocuidado individual ayuda, pero no compensa la falta de recursos. El seguimiento continúa después del despliegue, cuando pueden aparecer dificultades. Las jefaturas deben además modelar el descanso y pedir ayuda sin penalización.",
+   "contexto": "Figley popularizó la noción de fatiga por compasión en los años noventa; la pandemia de COVID-19 dio visibilidad al daño moral sanitario. Ambas nociones se estudian hoy con instrumentos y definiciones todavía diversos.",
+   "conceptos": [
+    [
+     "Estrés traumático secundario",
+     "Síntomas ligados a conocer el trauma de otras personas."
+    ],
+    [
+     "Daño moral",
+     "Malestar por actos u omisiones que violan valores profundos."
+    ],
+    [
+     "Apoyo entre pares",
+     "Escucha estructurada por compañeros formados."
+    ],
+    [
+     "Relevo",
+     "Sustitución planificada que permite descansar."
+    ]
+   ],
+   "evidencia_favor": "La sobrecarga, el escaso apoyo de jefaturas y la falta de preparación se asocian con más malestar; el apoyo organizativo se relaciona con mejor afrontamiento.",
+   "limites": "Los conceptos de fatiga por compasión, trauma vicario y agotamiento se solapan y se miden de formas distintas. Las intervenciones preventivas cuentan con evidencia limitada.",
+   "caso": "Un jefe de brigada ficticio ofrece solo un taller de relajación a un equipo sin descanso. La revisión introduce relevos obligatorios y supervisión confidencial. Se programa además un contacto un mes después de terminar el despliegue.",
+   "practica": "Diseñar un plan de cuidado para antes, durante y después de un despliegue, con responsables, frecuencia e indicadores que no expongan datos individuales. Señalar quién revisará el plan tras cada activación real.",
+   "mito": "Un buen profesional no se ve afectado.",
+   "correccion": "La formación ayuda, pero nadie es inmune; reconocer límites protege al trabajador y a quienes atiende.",
+   "autoevaluacion": [
+    [
+     "¿Quién es responsable del cuidado?",
+     "La organización y las personas; no puede delegarse solo en el autocuidado."
+    ],
+    [
+     "¿Qué es el daño moral?",
+     "El sufrimiento ligado a transgredir o ver transgredidos valores importantes."
+    ],
+    [
+     "¿Por qué seguir tras el despliegue?",
+     "Porque las dificultades pueden surgir cuando baja la urgencia."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Plan escalonado para una comunidad inundada",
+   "pregunta": "¿Cómo convertir los principios en un plan verificable?",
+   "explicacion": "El laboratorio integra evaluación rápida de necesidades, mapa de recursos, pirámide de apoyo, primeros auxilios psicológicos, cribado, derivación, comunicación pública y cuidado del equipo. Cada acción necesita responsable, plazo, población destinataria e indicador. Se revisa la accesibilidad para personas mayores, con discapacidad, migrantes o aisladas, y se contrasta el plan con representantes locales. Los datos recogidos se limitan a lo necesario y se protegen, incluso bajo presión de la urgencia.",
+   "contexto": "Los sistemas de gestión de emergencias incorporaron gradualmente la salud mental y el apoyo psicosocial como función transversal de coordinación. Los simulacros periódicos forman parte habitual de esta preparación institucional.",
+   "conceptos": [
+    [
+     "Evaluación rápida",
+     "Recogida breve de necesidades para decidir prioridades."
+    ],
+    [
+     "Matriz de actores",
+     "Registro de quién hace qué, dónde y cuándo."
+    ],
+    [
+     "Indicador",
+     "Dato observable que muestra avance o problema."
+    ],
+    [
+     "Minimización de datos",
+     "Recoger solo la información necesaria."
+    ]
+   ],
+   "evidencia_favor": "Las guías internacionales y la experiencia acumulada indican que coordinar, partir de recursos locales y definir derivaciones reduce vacíos y duplicaciones en la respuesta. Contar con acuerdos previos entre instituciones acelera además las primeras decisiones.",
+   "limites": "Un plan escrito no garantiza su cumplimiento; los contextos cambian deprisa y la evidencia sobre resultados de planes completos es escasa. Requiere simulacros y revisión.",
+   "caso": "El equipo ficticio de Río Manso descubre que su punto de atención no es accesible en silla de ruedas y que faltan intérpretes; corrige antes del simulacro. Incorpora además a una organización de personas con discapacidad en la revisión.",
+   "practica": "Entregar la matriz de acciones por nivel con responsable, plazo e indicador, más una revisión de accesibilidad y protección de datos. Indicar qué acción se suspendería primero si faltara personal.",
+   "mito": "En una emergencia no hay tiempo para planificar ni consultar a la comunidad.",
+   "correccion": "La preparación previa y la consulta breve evitan errores costosos y aumentan la aceptación de la ayuda.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace verificable una acción?",
+     "Un responsable, un plazo, destinatarios y un indicador observable."
+    ],
+    [
+     "¿Por qué incluir representantes locales?",
+     "Conocen barreras, recursos y significados que un equipo externo puede pasar por alto."
+    ],
+    [
+     "¿Qué datos registrar?",
+     "Solo los necesarios para proteger y atender, con acceso restringido."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Valoración de una respuesta ante un accidente en una fábrica",
+   "pregunta": "¿Qué se hizo bien, qué dañó y cómo saberlo?",
+   "explicacion": "Se evalúa una respuesta ficticia distinguiendo estructura, proceso y resultados. Deben revisarse voluntariedad, seguridad, información, priorización, derivaciones completadas, apoyo al personal y efectos no deseados. La satisfacción no sustituye a los resultados, y la ausencia de consultas no demuestra ausencia de necesidad. Diseños antes y después sin comparación difícilmente separan la recuperación natural del efecto de la ayuda, por lo que las conclusiones deben ser prudentes y explícitas sobre su incertidumbre.",
+   "contexto": "La evaluación de programas psicosociales ha ido ganando espacio tras críticas a respuestas bien intencionadas cuyo efecto nunca se comprobó. Hoy varios marcos humanitarios incluyen indicadores de resultado para estos programas.",
+   "conceptos": [
+    [
+     "Proceso",
+     "Lo que efectivamente se hizo y cómo."
+    ],
+    [
+     "Resultado",
+     "Cambio observado en las personas o el sistema."
+    ],
+    [
+     "Recuperación natural",
+     "Mejoría que ocurre sin la intervención."
+    ],
+    [
+     "Efecto adverso",
+     "Consecuencia perjudicial que debe registrarse."
+    ]
+   ],
+   "evidencia_favor": "Registrar derivaciones, cobertura, participación y malestar en varios momentos permite detectar fallos concretos y ajustar la respuesta, aunque no pruebe por sí solo causalidad. También ayuda a justificar recursos y a retirar actividades que no sirven.",
+   "limites": "En emergencias suele faltar línea base y grupo de comparación, se pierden participantes y medir puede resultar invasivo. Algunos resultados importantes tardan meses en observarse.",
+   "caso": "Una empresa ficticia celebra que el noventa por ciento quedó satisfecho con una charla obligatoria; nadie comprobó derivaciones ni preguntó por molestias. La conclusión es insuficiente. Tampoco se preguntó al personal cómo había vivido las horas posteriores.",
+   "practica": "Analizar el informe ficticio y entregar una tabla de fortalezas, fallos, datos ausentes y tres cambios priorizados con su justificación. Señalar además qué conclusión no puede sostenerse con los datos disponibles.",
+   "mito": "Si nadie se quejó, la intervención funcionó.",
+   "correccion": "El silencio puede deberse a miedo, desconfianza o falta de canales; hay que medir proceso, resultados y daños.",
+   "autoevaluacion": [
+    [
+     "¿Por qué no basta un antes y después?",
+     "No separa la intervención de la recuperación natural ni de otros cambios."
+    ],
+    [
+     "¿Qué indica una derivación no completada?",
+     "Posibles barreras de acceso que deben investigarse y corregirse."
+    ],
+    [
+     "¿Cómo evaluar sin invadir?",
+     "Con medidas breves, voluntarias, protegidas y vinculadas a decisiones útiles."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "De la alarma a la reconstrucción: integrar la respuesta",
+   "pregunta": "¿Cómo articular preparación, apoyo inmediato, atención clínica y recuperación?",
+   "explicacion": "La integración recorre un ciclo: mitigar y preparar antes, proteger y apoyar durante, seguir y tratar después, y reconstruir redes a largo plazo. Une modelos de estrés y recursos, trayectorias, apoyo escalonado, comunicación, duelo, diversidad y cuidado de equipos. La decisión profesional combina evidencia, derechos, contexto y preferencias, revisando si cada acción sigue siendo necesaria. Se reconoce además que la vulnerabilidad se distribuye desigualmente y que la recuperación es también social y política.",
+   "contexto": "Los marcos de reducción del riesgo de desastres, como el de Sendái de 2015, insisten en la preparación, la inclusión y la reconstrucción con mejoras.",
+   "conceptos": [
+    [
+     "Preparación",
+     "Capacidades construidas antes de la emergencia."
+    ],
+    [
+     "Recuperación comunitaria",
+     "Restablecimiento de redes, funciones y proyectos colectivos."
+    ],
+    [
+     "Vulnerabilidad",
+     "Exposición y menor capacidad de afrontar por condiciones concretas."
+    ],
+    [
+     "Proporcionalidad",
+     "Ajustar la intensidad del apoyo a la necesidad."
+    ]
+   ],
+   "evidencia_favor": "La literatura converge en que la preparación, el apoyo social, la restitución de recursos y la atención focalizada a quien la necesita son elementos complementarios útiles.",
+   "limites": "Los desastres son heterogéneos y la investigación rigurosa es difícil. Muchas recomendaciones provienen de consenso y de contextos de altos ingresos, con transferencia incierta. El cambio climático añade emergencias repetidas que los modelos de evento único no capturan.",
+   "caso": "Un año después del incendio ficticio de Valle Sereno, el plan mantiene seguimiento clínico, apoya la asociación vecinal y ensaya la alerta con quienes quedaron aislados. Las lecciones aprendidas quedan registradas para la siguiente temporada de incendios.",
+   "practica": "Elaborar un mapa de una página que enlace fases, apoyos, responsables, criterios de escalada y dos incertidumbres que se investigarán. Indicar además cuándo se revisará el mapa y quién convocará.",
+   "mito": "La emergencia psicológica termina cuando se retiran los equipos externos.",
+   "correccion": "Muchas necesidades persisten o aparecen después; la continuidad depende de servicios y redes locales.",
+   "autoevaluacion": [
+    [
+     "¿Qué principio regula la intensidad?",
+     "La proporcionalidad según necesidad, riesgo y preferencias, con revisión."
+    ],
+    [
+     "¿Por qué pensar a largo plazo?",
+     "Los estresores secundarios y el duelo pueden prolongarse durante meses."
+    ],
+    [
+     "¿Qué aporta la equidad?",
+     "Evita que quienes tienen más barreras queden fuera de la recuperación."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  }
+ ]
+}

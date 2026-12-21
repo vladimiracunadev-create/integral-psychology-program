@@ -1,0 +1,1032 @@
+{
+"parte": 18,
+"nombre": "Psicología social I",
+"objetivo": "Explicar cómo las personas perciben y juzgan su mundo social, forman y cambian actitudes y son influidas por otras, evaluando críticamente los estudios clásicos a la luz de la replicación y de la ética.",
+"de_que_trata": [
+"Esta parte estudia cómo la presencia real, imaginada o implícita de otras personas afecta pensamientos, emociones y conductas. Comienza con los métodos y con la cognición social: esquemas, primeras impresiones, atribuciones y el yo social. Se presta atención a la diferencia entre procesos rápidos y deliberados, y a la frecuencia con que las personas explican su conducta y la ajena de maneras sesgadas sin advertirlo.",
+"El segundo tramo aborda las actitudes: su estructura, su medición explícita e implícita, su relación con la conducta, la disonancia cognitiva y la persuasión. El tercero examina la influencia social, desde las normas y la conformidad hasta la obediencia, las técnicas de cumplimiento, la conducta de ayuda y la agresión. Se analizan para comprender y protegerse, no para manipular, y se señalan los dilemas éticos de estudiarlas.",
+"Muchos experimentos célebres se han contado como lecciones simples y definitivas. Aquí se revisa qué se hizo realmente, qué se encontró, qué críticas metodológicas existen y qué se ha replicado. Se discuten los fallos conocidos de ciertos efectos de activación, la reinterpretación de la prisión de Stanford, las reservas sobre las medidas implícitas y la diversidad cultural, para sostener conclusiones proporcionadas a la evidencia."
+],
+"por_que_aqui": "Usa método, estadística, cognición, aprendizaje, emoción y personalidad. Prepara Psicología social II sobre grupos y prejuicio, además de consumidor y marketing, salud, jurídica, organizacional, conducta colectiva y crisis de la ciencia psicológica. Ofrece además herramientas para analizar situaciones cotidianas donde otras personas influyen sin que lo notemos.",
+"antes_de_empezar": "Repasa experimento, asignación aleatoria, validez interna y externa, heurísticas y rasgos frente a situación. Algunos estudios históricos implicaron engaño y malestar; se presentan para analizar su ética y no para repetirlos. Anota qué experimentos famosos conoces y qué crees que demostraron.",
+"debate_central": "La controversia principal es cuánto poder tienen las situaciones y cuán fiables son los efectos que lo ilustran. La tradición clásica mostró influencias sorprendentes, pero la crisis de replicación puso en duda varios resultados y prácticas de análisis. Además, se discute si la obediencia y la conformidad reflejan sumisión automática o identificación activa con fines y grupos. La respuesta exige distinguir efectos sólidos de anécdotas, y persona, situación y significado.",
+"errores_frecuentes": [
+"Presentar la prisión de Stanford como prueba de que cualquiera se vuelve cruel al recibir un rol.",
+"Tratar el test de asociación implícita como diagnóstico del prejuicio de una persona.",
+"Creer que las propias opiniones son objetivas y los sesgos afectan solo a los demás.",
+"Suponer que dar información basta para cambiar conductas.",
+"Usar técnicas de influencia sin respetar el consentimiento informado y los intereses de la otra persona."
+],
+"glosario": [
+{
+"termino": "Cognición social",
+"tecnica": "Estudio de cómo se codifica, almacena, recupera y usa la información sobre personas y situaciones.",
+"simple": "Cómo pensamos sobre los demás y sobre nosotros."
+},
+{
+"termino": "Atribución",
+"tecnica": "Inferencia sobre las causas de una conducta o suceso.",
+"simple": "La explicación que damos de por qué pasó algo."
+},
+{
+"termino": "Error fundamental de atribución",
+"tecnica": "Tendencia a sobrestimar disposiciones y subestimar la situación al explicar conductas ajenas.",
+"simple": "Culpar a la persona y olvidar las circunstancias."
+},
+{
+"termino": "Actitud",
+"tecnica": "Evaluación favorable o desfavorable de un objeto, con distintos grados de fuerza.",
+"simple": "Cuánto nos gusta o rechazamos algo."
+},
+{
+"termino": "Disonancia cognitiva",
+"tecnica": "Tensión ante cogniciones o conductas inconsistentes que motiva a reducirla.",
+"simple": "La incomodidad de actuar contra lo que se piensa."
+},
+{
+"termino": "Norma social",
+"tecnica": "Expectativa compartida sobre lo que se hace o se debe hacer en un grupo.",
+"simple": "La regla, dicha o no, de cómo comportarse."
+},
+{
+"termino": "Conformidad",
+"tecnica": "Cambio de juicio o conducta hacia el de un grupo sin petición directa.",
+"simple": "Hacer o decir lo que hace la mayoría."
+},
+{
+"termino": "Obediencia",
+"tecnica": "Cumplimiento de una orden de una figura percibida como autoridad.",
+"simple": "Hacer lo que manda quien tiene autoridad."
+},
+{
+"termino": "Difusión de responsabilidad",
+"tecnica": "Disminución de la responsabilidad sentida cuando hay otros presentes.",
+"simple": "Pensar que alguien más ayudará."
+},
+{
+"termino": "Reactancia",
+"tecnica": "Motivación a recuperar una libertad percibida como amenazada.",
+"simple": "Resistirse cuando intentan obligarnos."
+}
+],
+"laboratorio": {
+"titulo": "Auditoría ética de un mensaje persuasivo",
+"proposito": "Reconocer recursos de influencia en una campaña ficticia y distinguir persuasión respetuosa de manipulación.",
+"pasos": [
+"Lee una campaña ficticia de inscripción a un voluntariado.",
+"Identifica fuente, mensaje, audiencia, canal y acción solicitada.",
+"Marca apelaciones a normas, escasez, emoción y autoridad.",
+"Comprueba si cada afirmación es verificable y si la libertad de rechazar es clara.",
+"Reescribe el mensaje eliminando presión indebida y datos sin respaldo.",
+"Diseña una comparación aleatoria de dos versiones con un indicador ético y uno de resultado.",
+"Anota qué consentimiento y revisión requeriría aplicarlo."
+],
+"entregable": "Mensaje original anotado, versión revisada y plan de prueba de una página."
+},
+"caso": {
+"titulo": "Nadie respondió en el chat",
+"situacion": "Caso ficticio. En un grupo de mensajería de un curso, alguien escribe que se siente muy mal y que no sabe si puede seguir adelante. El grupo tiene cuarenta integrantes. Varios leen el mensaje y esperan: unos suponen que es una exageración, otros que un amigo cercano ya habrá escrito en privado, y algunos temen decir algo inadecuado. Pasa media hora sin respuesta hasta que Paula duda qué hacer. Nadie sabe quién debería responder primero ni a quién avisar. qué hacer.",
+"analisis": "Se combinan ambigüedad, difusión de responsabilidad e ignorancia pluralista: cada uno interpreta el silencio ajeno como señal de que no es grave. Conviene que Paula contacte directamente, escuche sin juzgar, avise a un adulto o profesional y, ante peligro inmediato, recurra a emergencias. Pedir ayuda a personas concretas, con tareas concretas, reduce la dilución de responsabilidad. Después conviene que el curso acuerde de antemano qué hacer ante mensajes así, con contactos conocidos por todos, para no depender de la improvisación.",
+"contracaso": "Si el mensaje fuera una frase claramente humorística sobre un examen, seguida de risas de su autor, la intervención urgente sería desproporcionada, aunque preguntar en privado si todo va bien sigue siendo razonable. Aun así, si el tono cambia o la persona deja de responder, Paula debería tratarlo como una señal seria y pedir ayuda sin esperar."
+},
+"fuentes": [
+{
+"autor": "Asch, S. E.",
+"anio": 1956,
+"titulo": "Studies of independence and conformity: A minority of one against a unanimous majority",
+"tipo": "primaria"
+},
+{
+"autor": "Festinger, L.",
+"anio": 1957,
+"titulo": "A Theory of Cognitive Dissonance",
+"tipo": "primaria"
+},
+{
+"autor": "Milgram, S.",
+"anio": 1974,
+"titulo": "Obedience to Authority",
+"tipo": "primaria"
+},
+{
+"autor": "Petty, R. E. y Cacioppo, J. T.",
+"anio": 1986,
+"titulo": "Communication and Persuasion",
+"tipo": "primaria"
+},
+{
+"autor": "Fiske, S. T. y Taylor, S. E.",
+"anio": 1984,
+"titulo": "Social Cognition",
+"tipo": "manual"
+},
+{
+"autor": "Open Science Collaboration",
+"anio": 2015,
+"titulo": "Estimating the reproducibility of psychological science",
+"tipo": "primaria"
+}
+],
+"clases": [
+{
+"titulo": "La mirada social sobre la conducta",
+"pregunta": "¿Qué distingue una explicación sociopsicológica?",
+"explicacion": "Allport definió el campo como el estudio de cómo pensamientos, sentimientos y conductas se ven influidos por la presencia real, imaginada o implícita de otros. Lewin propuso que la conducta es función de persona y ambiente. Triplett estudió tempranamente la facilitación social, y Zajonc la explicó por activación que favorece respuestas dominantes. La disciplina analiza niveles individual, interpersonal y grupal, atendiendo al significado que la situación tiene para quien actúa.",
+"contexto": "Los primeros experimentos datan de fines del siglo diecinueve; la guerra y el totalitarismo impulsaron después el estudio de influencia, actitudes y grupos. Desde entonces dialoga con la sociología y la cognición.",
+"conceptos": [
+[
+"Situación",
+"Condiciones y significados que rodean la conducta."
+],
+[
+"Construal",
+"Interpretación subjetiva de la situación."
+],
+[
+"Facilitación social",
+"Cambio de desempeño ante la presencia de otros."
+],
+[
+"Respuesta dominante",
+"La más probable o practicada."
+]
+],
+"evidencia_favor": "La presencia de otros tiende a mejorar tareas simples y dificultar las complejas, un patrón respaldado por metaanálisis aunque de magnitud modesta. La interpretación de una situación modifica además las respuestas en muchos experimentos.",
+"limites": "No toda audiencia actúa igual; importan evaluación, distracción y habilidad. Las explicaciones situacionales no eliminan diferencias individuales. Además, buena parte de las muestras proviene de estudiantes universitarios.",
+"caso": "Ficticio: Gustavo toca mejor una pieza dominada ante público, pero se traba en una nueva. Practicar más antes de exhibirse le ayuda. Con el tiempo la segunda pieza también le sale con soltura ante otros.",
+"practica": "Explica una conducta ficticia con factores de persona, situación e interpretación, y propone una observación que evalúe cada uno. Indica además qué resultado te haría descartar una de las tres explicaciones.",
+"mito": "La psicología social es sentido común.",
+"correccion": "El sentido común admite refranes opuestos; la investigación precisa condiciones y pone a prueba predicciones.",
+"autoevaluacion": [
+[
+"¿Qué formas de presencia incluye Allport?",
+"Real, imaginada e implícita."
+],
+[
+"¿Qué propuso Lewin?",
+"Que la conducta depende de persona y ambiente."
+],
+[
+"¿Cuándo perjudica la audiencia?",
+"Con frecuencia en tareas complejas o poco aprendidas."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Experimentar con personas: control, realismo y ética",
+"pregunta": "¿Cómo se investiga la influencia sin dañar ni engañarse?",
+"explicacion": "Se revisan observación, encuestas, experimentos de laboratorio y campo, asignación aleatoria, manipulación y medidas. Orne advirtió sobre las características de demanda y Rosenthal sobre expectativas del experimentador. La crisis de replicación llevó a prerregistro, muestras mayores y proyectos multicéntricos. El proyecto de la Open Science Collaboration de 2015 halló tasas de replicación menores en estudios sociales que cognitivos. El engaño requiere justificación, riesgo mínimo, posibilidad de retiro, devolución y protección de la privacidad.",
+"contexto": "Los abusos en investigación dieron lugar al Informe Belmont y a comités de ética, que hoy impiden repetir muchos procedimientos clásicos. Las revisiones éticas actuales son obligatorias en muchas instituciones.",
+"conceptos": [
+[
+"Asignación aleatoria",
+"Reparto por azar a condiciones."
+],
+[
+"Características de demanda",
+"Pistas que sugieren cómo comportarse."
+],
+[
+"Prerregistro",
+"Declarar hipótesis y análisis antes de ver los datos."
+],
+[
+"Esclarecimiento",
+"Explicación posterior del estudio y sus engaños."
+]
+],
+"evidencia_favor": "Prerregistro, mayor potencia y replicaciones colaborativas mejoran la capacidad de distinguir efectos fiables de hallazgos casuales. Compartir materiales y datos permite además que otros equipos revisen los análisis.",
+"limites": "El control de laboratorio puede sacrificar realismo. Una replicación fallida no prueba por sí sola inexistencia, y el prerregistro no garantiza una buena teoría. Los proyectos multicéntricos además exigen recursos que no todos los equipos tienen.",
+"caso": "Ficticio: un estudiante quiere insultar participantes sin aviso. El comité exige una alternativa menos dañina, consentimiento y esclarecimiento. El estudiante rediseña la tarea con una dificultad leve y anunciada. Al terminar explica a cada participante el propósito de la tarea.",
+"practica": "Diseña un experimento inocuo sobre tono de una invitación, con hipótesis prerregistrada, azar, medida y plan de devolución. Incluye además el criterio para detener el estudio si aparece malestar.",
+"mito": "Si un estudio es famoso, está comprobado.",
+"correccion": "La fama no sustituye la replicación ni el examen del método.",
+"autoevaluacion": [
+[
+"¿Qué permite la asignación aleatoria?",
+"Atribuir diferencias a la manipulación con mayor confianza."
+],
+[
+"¿Qué son características de demanda?",
+"Señales que revelan lo que se espera."
+],
+[
+"¿Cuándo es aceptable engañar?",
+"Solo con justificación, riesgo mínimo, revisión y esclarecimiento."
+]
+],
+"nivel": "MARCO-NORMATIVO"
+},
+{
+"titulo": "Esquemas y primeras impresiones",
+"pregunta": "¿Cómo se forma una opinión con tan poca información?",
+"explicacion": "Los esquemas organizan conocimiento y guían atención y memoria. Asch mostró que rasgos como cálido o frío reorganizan una impresión, y Kelley lo estudió con un profesor visitante. El modelo de contenido estereotípico de Fiske y colaboradores destaca calidez y competencia. Willis y Todorov hallaron juicios rápidos de rostros que no cambian mucho con más tiempo, aunque rapidez y consenso no implican acierto. Las expectativas pueden autocumplirse en la interacción.",
+"contexto": "Desde los años setenta la psicología social adoptó herramientas cognitivas para estudiar cómo se procesa la información sobre personas. La metáfora del computador orientó buena parte de ese giro.",
+"conceptos": [
+[
+"Esquema",
+"Estructura de conocimiento que orienta la interpretación."
+],
+[
+"Efecto de primacía",
+"Mayor peso de la información inicial."
+],
+[
+"Efecto halo",
+"Una cualidad colorea el juicio sobre otras."
+],
+[
+"Profecía autocumplida",
+"Una expectativa provoca conductas que la confirman."
+]
+],
+"evidencia_favor": "Las impresiones rápidas muestran acuerdo entre observadores y las expectativas pueden influir en el trato y la respuesta del otro. La información individual relevante reduce además el peso de las categorías previas.",
+"limites": "Los juicios faciales de carácter tienen poca validez. El célebre efecto Pigmalión en el aula es en promedio menor de lo divulgado. Además, un mismo rostro puede juzgarse distinto según la fotografía.",
+"caso": "Ficticio: una entrevistadora cree que un postulante es frío y le sonríe menos. Él se tensa; una pauta estructurada reduce ese ciclo. Todos los postulantes responden las mismas preguntas y se puntúan sus respuestas.",
+"practica": "Escribe dos descripciones ficticias que difieran en una palabra inicial y planifica cómo medir su efecto sobre tres juicios. Controla además el orden y explica por qué asignarías las versiones al azar.",
+"mito": "La primera impresión nunca se equivoca.",
+"correccion": "Puede ser rápida y compartida, pero a menudo imprecisa; conviene actualizarla con información relevante.",
+"autoevaluacion": [
+[
+"¿Qué dos dimensiones destaca Fiske?",
+"Calidez y competencia."
+],
+[
+"¿Consenso equivale a exactitud?",
+"No; muchos pueden compartir el mismo error."
+],
+[
+"¿Cómo opera la profecía autocumplida?",
+"La expectativa altera el trato y este la conducta ajena."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Atribuir causas a lo que hacen otros",
+"pregunta": "¿Cuándo explicamos por la persona y cuándo por las circunstancias?",
+"explicacion": "Heider distinguió causas internas y externas; Kelley propuso usar consenso, distintividad y consistencia; Jones y Davis estudiaron inferencias correspondientes. Jones y Harris hallaron que se atribuían actitudes a autores de ensayos aun sabiendo que la postura les fue asignada. Ross llamó a esta tendencia error fundamental de atribución. La asimetría actor-observador es más débil de lo que se enseñaba, según el metaanálisis de Malle. La cultura y la motivación de quien juzga modulan las explicaciones.",
+"contexto": "Heider comparó en 1958 a la gente corriente con científicos intuitivos que buscan causas estables para prever su entorno. Su libro sentó las bases de la teoría de la atribución.",
+"conceptos": [
+[
+"Consenso",
+"Si otros actúan igual."
+],
+[
+"Distintividad",
+"Si la persona actúa así solo ante ese estímulo."
+],
+[
+"Consistencia",
+"Si se repite en el tiempo."
+],
+[
+"Sesgo de correspondencia",
+"Inferir disposiciones desde conductas condicionadas."
+]
+],
+"evidencia_favor": "El sesgo de correspondencia se ha replicado en muchas tareas, con variaciones según carga mental, información y contexto cultural. La información situacional visible reduce además el sesgo en algunas condiciones.",
+"limites": "No siempre es un error: a veces las disposiciones sí importan. La asimetría actor-observador general no tiene el respaldo que se suponía. Las tareas de laboratorio además simplifican mucho las explicaciones que damos a diario.",
+"caso": "Ficticio: un conductor adelanta bruscamente y Hugo lo llama irresponsable. Luego ve que lleva a alguien herido y revisa la atribución. Comprende que solo con verlo pasar no tenía información suficiente.",
+"practica": "Aplica consenso, distintividad y consistencia a tres incidentes ficticios y decide qué atribución es más razonable en cada uno. Añade para cada incidente un dato que cambiaría tu conclusión.",
+"mito": "Si alguien lo hizo, es porque así es.",
+"correccion": "La misma conducta puede surgir de roles, presiones, información o circunstancias pasajeras.",
+"autoevaluacion": [
+[
+"¿Qué criterios propuso Kelley?",
+"Consenso, distintividad y consistencia."
+],
+[
+"¿Qué mostraron Jones y Harris?",
+"Que se subestima la restricción situacional."
+],
+[
+"¿Toda atribución interna es errónea?",
+"No; debe basarse en información suficiente."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "El yo ante la mirada de otros",
+"pregunta": "¿Cómo construimos y protegemos una imagen en sociedad?",
+"explicacion": "Festinger propuso que nos comparamos con otros ante la falta de criterios objetivos. El yo del espejo de Cooley y las ideas de Mead subrayan la mirada ajena. Bem planteó que a veces inferimos actitudes observando nuestra conducta. El sesgo autosirviente atribuye éxitos a uno y fracasos a causas externas. Goffman describió la presentación de sí, y Leary propuso la autoestima como sociómetro de aceptación. Compararse con quien está mejor o peor tiene efectos distintos.",
+"contexto": "Sociólogos y psicólogos del siglo veinte coincidieron en que la identidad personal se forma en interacción y no en aislamiento. La psicología experimental retomó esas ideas décadas después.",
+"conceptos": [
+[
+"Comparación ascendente",
+"Compararse con quien está mejor en algo."
+],
+[
+"Autopercepción",
+"Inferir estados a partir de la propia conducta."
+],
+[
+"Manejo de impresiones",
+"Regular la imagen que otros reciben."
+],
+[
+"Efecto foco",
+"Sobrestimar cuánto nos observan."
+]
+],
+"evidencia_favor": "El sesgo autosirviente y el efecto foco aparecen en diversos estudios, y la exclusión reduce de forma consistente sentimientos de valía. La comparación con personas cercanas influye además en la autoevaluación cotidiana.",
+"limites": "La magnitud varía culturalmente. La comparación puede inspirar o desanimar, y los datos sobre redes sociales son en parte correlacionales. Las muestras además suelen ser poco diversas.",
+"caso": "Ficticio: Renzo cree que todos notaron su camisa manchada. Al preguntar a dos amigos, descubre que casi nadie la vio. La siguiente vez se preocupa menos y atiende a la conversación.",
+"practica": "Anota tres comparaciones de un personaje ficticio, su dirección, efecto y una comparación consigo mismo que la complemente. Explica además cuál de las comparaciones ayuda más al personaje y por qué.",
+"mito": "Nos conocemos directamente y sin interpretar.",
+"correccion": "Parte del autoconocimiento se infiere y está sesgada por motivos y contexto.",
+"autoevaluacion": [
+[
+"¿Cuándo nos comparamos según Festinger?",
+"Cuando faltan criterios objetivos."
+],
+[
+"¿Qué es el sesgo autosirviente?",
+"Atribuirse éxitos y externalizar fracasos."
+],
+[
+"¿Qué mide el sociómetro?",
+"La percepción de aceptación social."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Qué son y cómo se miden las actitudes",
+"pregunta": "¿Puede alguien evaluar algo de dos maneras a la vez?",
+"explicacion": "Las actitudes integran información afectiva, cognitiva y conductual, y varían en fuerza, accesibilidad y ambivalencia, y pueden cambiar con la experiencia. Se miden con escalas de Likert, diferencial semántico y medidas indirectas, como el test de asociación implícita de Greenwald, McGhee y Schwartz, o el priming evaluativo de Fazio. Las medidas implícitas no son ventanas infalibles: tienen fiabilidad test-retest modesta y relación limitada con la conducta individual, por lo que no sirven para diagnosticar.",
+"contexto": "Thurstone afirmó en 1928 que las actitudes podían medirse, y abrió un siglo de escalas y controversias sobre qué captan. Hoy las escalas conviven con medidas basadas en tiempos de respuesta.",
+"conceptos": [
+[
+"Ambivalencia",
+"Coexistencia de evaluaciones positivas y negativas."
+],
+[
+"Fuerza actitudinal",
+"Resistencia e impacto de una actitud."
+],
+[
+"Medida explícita",
+"Informe deliberado de la evaluación."
+],
+[
+"Medida implícita",
+"Evaluación inferida de respuestas como tiempos de reacción."
+]
+],
+"evidencia_favor": "El test de asociación implícita produce efectos medios muy robustos en grupos y correlaciona en parte con medidas explícitas. Las actitudes fuertes y accesibles predicen además mejor el comportamiento posterior.",
+"limites": "Metaanálisis como el de Forscher y colaboradores muestran que cambiar puntuaciones implícitas no cambia necesariamente la conducta. Faltan además estudios con medidas de conducta real y seguimiento.",
+"caso": "Ficticio: una empresa quiere usar un test implícito para sancionar. La consultora explica que no tiene precisión individual y propone revisar decisiones. La empresa decide estandarizar criterios de ascenso y revisar resultados por grupo.",
+"practica": "Redacta cinco ítems originales de actitud hacia el reciclaje, incluye uno invertido y justifica qué componente evalúa cada uno. Pide además a dos personas ficticias que expliquen qué entendieron en cada ítem.",
+"mito": "El test implícito revela lo que de verdad piensas.",
+"correccion": "Mide asociaciones relativas en una tarea, influidas por contexto y error; no una verdad oculta.",
+"autoevaluacion": [
+[
+"¿Qué componentes suele tener una actitud?",
+"Afectivo, cognitivo y conductual."
+],
+[
+"¿Qué es ambivalencia?",
+"Evaluar algo positiva y negativamente a la vez."
+],
+[
+"¿Por qué no diagnosticar con medidas implícitas?",
+"Por su fiabilidad y predicción individual limitadas."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "De lo que se opina a lo que se hace",
+"pregunta": "¿Cuándo predicen las actitudes la conducta?",
+"explicacion": "El estudio de LaPiere en 1934 sugirió una gran brecha, con límites metodológicos. Wicker concluyó que la relación era débil. Ajzen y Fishbein mostraron que mejora cuando actitud y conducta se miden con igual especificidad. La teoría de la conducta planificada añade norma subjetiva y control percibido, que forman la intención. Gollwitzer propuso intenciones de implementación para acortar la distancia entre intención y acto. Hábitos, oportunidades y costos pesan mucho.",
+"contexto": "La decepción por la débil predicción de los años sesenta llevó a precisar qué actitud, qué conducta y en qué condiciones. El debate impulsó modelos que incluyen intenciones y contexto.",
+"conceptos": [
+[
+"Correspondencia",
+"Ajuste entre nivel de especificidad de medida y conducta."
+],
+[
+"Norma subjetiva",
+"Presión social percibida de personas importantes."
+],
+[
+"Control percibido",
+"Facilidad o dificultad que se anticipa."
+],
+[
+"Intención de implementación",
+"Plan que liga una situación con una acción."
+]
+],
+"evidencia_favor": "Metaanálisis indican que la conducta planificada explica parte relevante de intenciones y conductas, y que los planes específicos ayudan. Las actitudes basadas en experiencia directa predicen además mejor la conducta.",
+"limites": "Queda una brecha considerable entre intención y acto. El modelo atiende poco a hábitos y emoción, y gran parte de la evidencia es correlacional y de autoinforme.",
+"caso": "Ficticio: Ana apoya donar sangre pero nunca va. Anotar día, lugar y transporte convierte su intención en un plan. Elige el centro más cercano y pide a una amiga que la acompañe.",
+"practica": "Analiza una conducta saludable ficticia con actitud, norma y control, y escribe dos planes si-entonces que aborden barreras. Indica además cómo registrarías si la conducta ocurrió realmente.",
+"mito": "Si cambias lo que la gente piensa, cambia lo que hace.",
+"correccion": "El cambio de actitud es a veces insuficiente sin oportunidades, habilidades y apoyo a la acción.",
+"autoevaluacion": [
+[
+"¿Qué componentes tiene la conducta planificada?",
+"Actitud, norma subjetiva y control percibido."
+],
+[
+"¿Qué es correspondencia?",
+"Medir actitud y conducta al mismo nivel."
+],
+[
+"¿Para qué sirve un plan si-entonces?",
+"Para facilitar el inicio de la acción en el momento adecuado."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Disonancia: justificar lo que ya se hizo",
+"pregunta": "¿Por qué a veces las acciones cambian las creencias?",
+"explicacion": "Festinger propuso que la inconsistencia genera tensión. En el estudio de Festinger y Carlsmith, quienes recibieron poco dinero por mentir sobre una tarea aburrida la evaluaron mejor que quienes recibieron mucho. Se estudian justificación del esfuerzo, elección libre y aquiescencia inducida. Cooper y Fazio destacan la responsabilidad por consecuencias, y Steele la autoafirmación. Una replicación multilaboratorio reciente del paradigma del ensayo contraactitudinal no confirmó que la sensación de libre elección produjera el efecto esperado.",
+"contexto": "Festinger observó un grupo que esperaba el fin del mundo y que intensificó su fe cuando la profecía falló. Esa observación inspiró un programa experimental muy influyente.",
+"conceptos": [
+[
+"Justificación insuficiente",
+"Cambiar de actitud al faltar razones externas."
+],
+[
+"Justificación del esfuerzo",
+"Valorar más lo que costó conseguir."
+],
+[
+"Racionalización posdecisional",
+"Ensalzar la opción elegida y devaluar la rechazada."
+],
+[
+"Autoafirmación",
+"Reforzar valores propios para reducir defensividad."
+]
+],
+"evidencia_favor": "Hay una larga tradición experimental que muestra cambios de actitud tras conducta inconsistente y esfuerzo, explicados por varias teorías. El efecto de elegir entre opciones parecidas se ha observado también en diversas muestras.",
+"limites": "El papel de la libre elección está en revisión tras replicaciones recientes. La tensión se infiere a menudo de forma indirecta y autopercepción puede predecir resultados similares.",
+"caso": "Ficticio: tras pagar un curso caro y decepcionante, Bruno insiste en que fue excelente. Separar el costo del contenido le permite valorarlo. Reconoce que aprendió algo, aunque no volvería a pagar ese precio.",
+"practica": "Explica un caso ficticio con disonancia y con autopercepción, y diseña un dato que ayude a distinguirlas. Añade qué resultado sería incompatible con ambas explicaciones a la vez.",
+"mito": "Un premio grande siempre convence más.",
+"correccion": "Las recompensas fuertes pueden dar una justificación externa y reducir el cambio privado en ciertas condiciones.",
+"autoevaluacion": [
+[
+"¿Qué halló el estudio del dólar?",
+"Más cambio de opinión con la recompensa pequeña."
+],
+[
+"¿Qué es justificar el esfuerzo?",
+"Valorar más aquello que costó."
+],
+[
+"¿Está todo resuelto?",
+"No; replicaciones cuestionan condiciones centrales."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Persuasión por dos rutas",
+"pregunta": "¿Cuándo convencen los argumentos y cuándo las señales superficiales?",
+"explicacion": "El grupo de Yale de Hovland estudió fuente, mensaje y audiencia. El modelo de probabilidad de elaboración de Petty y Cacioppo distingue una ruta central, que evalúa argumentos cuando hay motivación y capacidad, y una periférica, basada en señales como atractivo o número de argumentos. Chaiken propuso un modelo heurístico-sistemático afín. El cambio por elaboración tiende a ser más persistente y resistente. La misma variable puede cumplir distintos papeles según el grado de elaboración.",
+"contexto": "La investigación sobre propaganda en la Segunda Guerra Mundial dio origen a un programa experimental sobre quién dice qué a quién. Después se aplicó a salud, publicidad y política.",
+"conceptos": [
+[
+"Ruta central",
+"Cambio por examen cuidadoso de argumentos."
+],
+[
+"Ruta periférica",
+"Cambio por señales ajenas al mérito."
+],
+[
+"Necesidad de cognición",
+"Gusto por pensar con esfuerzo."
+],
+[
+"Efecto durmiente",
+"Aumento diferido del impacto de un mensaje de fuente poco creíble."
+]
+],
+"evidencia_favor": "Experimentos muestran que argumentos fuertes pesan más con alta implicación, y señales de fuente pesan más con baja elaboración. La repetición de argumentos de calidad puede además favorecer una evaluación más cuidadosa.",
+"limites": "El modelo es flexible y a veces difícil de refutar. Los efectos de campañas reales suelen ser pequeños y dependen del canal. Además, buena parte de los estudios usa muestras universitarias.",
+"caso": "Ficticio: Sara compra una suscripción por un famoso que le resulta simpático; al comparar condiciones con calma cambia de opinión. Desde entonces revisa precio, duración y condiciones antes de suscribirse a cualquier servicio.",
+"practica": "Redacta para una campaña ficticia de vacunación dos mensajes honestos, uno para alta y otro para baja implicación. Revisa que ninguno de los dos mensajes omita riesgos o exagere beneficios.",
+"mito": "Un buen argumento convence a cualquiera.",
+"correccion": "La audiencia necesita motivación y capacidad para evaluarlo, e influyen identidad y creencias previas.",
+"autoevaluacion": [
+[
+"¿Qué dos condiciones abren la ruta central?",
+"Motivación y capacidad."
+],
+[
+"¿Qué cambio dura más?",
+"Por lo general el basado en elaboración."
+],
+[
+"¿Quién inició el programa de Yale?",
+"Carl Hovland y colaboradores."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Resistir, inocular y corregir desinformación",
+"pregunta": "¿Cómo protegerse de mensajes engañosos?",
+"explicacion": "McGuire propuso inocular con versiones débiles de argumentos y su refutación. Trabajos de van der Linden y Roozenbeek aplican la advertencia previa a técnicas de desinformación. Brehm describió la reactancia ante amenazas a la libertad. Las correcciones suelen reducir creencias falsas, aunque persiste influencia continuada; el efecto contraproducente es mucho menos común de lo temido. Repetir una afirmación aumenta su apariencia de verdad. Corregir bien implica dar el dato, explicar la falacia y ofrecer una alternativa.",
+"contexto": "Las preocupaciones por el adoctrinamiento de prisioneros de guerra motivaron estudiar cómo fortalecer creencias frente a ataques. La desinformación digital renovó ese interés y lo trasladó a redes sociales y juegos en línea.",
+"conceptos": [
+[
+"Inoculación",
+"Exposición debilitada acompañada de defensa."
+],
+[
+"Verdad ilusoria",
+"Lo repetido parece más cierto."
+],
+[
+"Influencia continuada",
+"Una información corregida sigue afectando."
+],
+[
+"Prebunking",
+"Advertir antes sobre una táctica engañosa."
+]
+],
+"evidencia_favor": "Metaanálisis y estudios multiculturales apoyan beneficios de la inoculación y la corrección, con magnitudes que tienden a disminuir con el tiempo. Las advertencias breves sobre precisión reducen además en parte lo que se comparte.",
+"limites": "Mejorar el reconocimiento en una tarea no garantiza cambiar lo que se comparte. Algunas intervenciones también aumentan desconfianza hacia noticias verdaderas. Pocos estudios siguen además a los participantes durante meses.",
+"caso": "Ficticio: antes de elecciones estudiantiles, Gael explica la táctica de citas falsas y enseña a buscar la fuente original. Sus compañeros localizan el texto completo y descubren que la cita estaba alterada.",
+"practica": "Escribe una corrección ficticia con hecho claro, aviso de falsedad, explicación y alternativa, sin repetir innecesariamente el rumor. Comprueba además que la corrección no ridiculice a quienes creyeron el rumor.",
+"mito": "Corregir un bulo siempre lo refuerza.",
+"correccion": "En general las correcciones ayudan; el rebote no es la norma.",
+"autoevaluacion": [
+[
+"¿Qué es reactancia?",
+"Resistencia ante la amenaza a la libertad."
+],
+[
+"¿Qué hace la inoculación?",
+"Entrena defensas con exposición debilitada."
+],
+[
+"¿Qué riesgo tiene repetir?",
+"Aumentar la familiaridad y la sensación de verdad."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Normas que guían sin decirse",
+"pregunta": "¿Cómo influye lo que creemos que hacen los demás?",
+"explicacion": "Sherif mostró con el efecto autocinético que los grupos forman normas ante la ambigüedad. Cialdini distinguió normas descriptivas, sobre lo que se hace, e imperativas, sobre lo que se aprueba. Prentice y Miller hallaron ignorancia pluralista acerca del consumo de alcohol en universitarios. Las intervenciones de norma social corrigen percepciones erradas, pero pueden producir rebote en quienes estaban mejor que la media si no se añade aprobación. A escala cultural, Gelfand compara sociedades de normas estrictas y flexibles.",
+"contexto": "En los años treinta Sherif demostró experimentalmente que una norma arbitraria puede transmitirse y mantenerse entre participantes sucesivos. Desde entonces las normas son un tema central de la disciplina.",
+"conceptos": [
+[
+"Norma descriptiva",
+"Percepción de lo que la mayoría hace."
+],
+[
+"Norma imperativa",
+"Percepción de lo que se aprueba."
+],
+[
+"Ignorancia pluralista",
+"Creer que uno difiere de un grupo que en realidad comparte su postura."
+],
+[
+"Efecto búmeran",
+"Acercarse a la media empeorando una conducta."
+]
+],
+"evidencia_favor": "Estudios de campo sobre basura y consumo de energía muestran que hacer salientes las normas modifica conductas. Corregir percepciones equivocadas ha modificado además algunas conductas en universitarios.",
+"limites": "Los efectos varían y suelen ser modestos. Publicar que muchos incumplen puede normalizar la conducta indeseada. Además, la mayoría de los estudios mide efectos solo a corto plazo.",
+"caso": "Ficticio: un cartel dice que muchos no reciclan y empeora. Se cambia por datos veraces sobre quienes sí lo hacen y por qué importa. Unas semanas después se compara lo recogido con el período anterior.",
+"practica": "Diseña un mensaje de norma ficticio con dato verificable, componente de aprobación y medida para detectar rebote. Explica además qué harías si la norma real fuera poco favorable.",
+"mito": "Cada uno decide sin importarle lo que hagan otros.",
+"correccion": "Las normas influyen a menudo, incluso cuando las personas no lo reconocen.",
+"autoevaluacion": [
+[
+"¿Diferencia entre ambas normas?",
+"Lo que se hace frente a lo que se aprueba."
+],
+[
+"¿Qué es ignorancia pluralista?",
+"Error compartido sobre lo que piensan los demás."
+],
+[
+"¿Cómo evitar el rebote?",
+"Añadiendo una señal de aprobación a la conducta deseable."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Conformidad frente a una mayoría",
+"pregunta": "¿Cuándo se cede ante el grupo y cuándo se resiste?",
+"explicacion": "En los estudios de Asch, los participantes comparaban líneas mientras cómplices daban respuestas erróneas. Muchos cedieron alguna vez, pero la mayoría de las respuestas fueron independientes, y un aliado reducía mucho la conformidad. Deutsch y Gerard distinguieron influencia informativa y normativa. El metaanálisis de Bond y Smith mostró variación cultural y temporal. Moscovici estudió cómo una minoría consistente puede influir, sobre todo provocando reflexión. La conformidad puede ser adaptativa o dañina.",
+"contexto": "Asch quería probar la independencia del juicio en los años cincuenta, aunque su estudio suele citarse solo por la sumisión. Sus resultados se repitieron con muchas variantes.",
+"conceptos": [
+[
+"Influencia informativa",
+"Seguir a otros porque parecen saber."
+],
+[
+"Influencia normativa",
+"Seguir para ser aceptado o evitar rechazo."
+],
+[
+"Aceptación privada",
+"Cambio genuino de opinión."
+],
+[
+"Influencia minoritaria",
+"Cambio promovido por quienes son menos."
+]
+],
+"evidencia_favor": "La presión de mayorías unánimes produce conformidad en muchas replicaciones, y la presencia de disidentes la disminuye. Responder en privado reduce además el acuerdo con la mayoría en varios estudios.",
+"limites": "La magnitud varía según cultura, época, tarea y anonimato. La influencia minoritaria tiene efectos menos uniformes. Además, los experimentos clásicos usaron tareas muy distintas a decisiones reales.",
+"caso": "Ficticio: en una reunión todos aprueban un plan inseguro. Norma expresa una duda y otros dos admiten compartirla. El grupo posterga la decisión y revisa las condiciones de seguridad. Después vota con esa información sobre la mesa.",
+"practica": "Diseña un procedimiento de reunión ficticio que recoja opiniones por escrito antes de discutir y asigne un espacio al disenso. Indica cómo evitarías que la persona de mayor rango hable primero.",
+"mito": "Asch demostró que las personas siguen ciegamente al grupo.",
+"correccion": "La mayoría de las respuestas fueron independientes; mostró tanto presión como resistencia.",
+"autoevaluacion": [
+[
+"¿Qué dos influencias se distinguen?",
+"Informativa y normativa."
+],
+[
+"¿Qué reduce la conformidad?",
+"Un aliado o responder en privado."
+],
+[
+"¿Qué favorece a una minoría?",
+"La consistencia sin rigidez."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Obediencia a la autoridad: Milgram revisitado",
+"pregunta": "¿Qué llevó a personas corrientes a continuar?",
+"explicacion": "Milgram pidió administrar descargas que en realidad eran falsas a un cómplice. En una condición conocida, la mayoría llegó al máximo, pero la obediencia cambió mucho según proximidad, legitimidad y presencia de disidentes. Burger hizo en 2009 una replicación parcial con límites éticos. Perry documentó desviaciones y dudas sobre la credibilidad. Haslam y Reicher proponen que la continuidad refleja identificación con el propósito científico más que obediencia ciega a órdenes.",
+"contexto": "Los estudios comenzaron en 1961, coincidiendo con el juicio a Eichmann, para indagar cómo gente común participa en daños. Sus informes provocaron un intenso debate ético.",
+"conceptos": [
+[
+"Autoridad legítima",
+"Figura cuyo derecho a dirigir se reconoce."
+],
+[
+"Compromiso gradual",
+"Pasos pequeños que dificultan detenerse."
+],
+[
+"Desplazamiento de responsabilidad",
+"Atribuir el acto a quien ordena."
+],
+[
+"Seguimiento comprometido",
+"Actuar por identificarse con la causa."
+]
+],
+"evidencia_favor": "Las variaciones originales y la replicación parcial indican que el contexto de autoridad puede llevar a muchos a actuar contra su malestar. Las órdenes más directas, paradójicamente, solían producir más rechazo que las justificaciones.",
+"limites": "El procedimiento causó angustia y no puede repetirse igual. La interpretación y la fidelidad al guion están cuestionadas. Además, sus participantes no representan a toda la población.",
+"caso": "Ficticio: una técnica recibe la orden de omitir un control de seguridad. Cita la norma, se niega y escala el problema por escrito. Su equipo la respalda y el control se realiza antes de continuar.",
+"practica": "Elabora un protocolo ficticio para objetar órdenes dañinas con frases, canales, testigos y protección contra represalias. Añade cómo se protegería a quien denuncie de buena fe.",
+"mito": "Milgram probó que todos somos verdugos en potencia sin remedio.",
+"correccion": "Muchos se negaron y las tasas dependieron fuertemente de las condiciones.",
+"autoevaluacion": [
+[
+"¿Las descargas eran reales?",
+"No; el supuesto alumno actuaba."
+],
+[
+"¿Qué reducía la obediencia?",
+"Cercanía de la víctima, menor legitimidad y compañeros que se negaban."
+],
+[
+"¿Qué proponen Haslam y Reicher?",
+"Identificación con el proyecto más que sumisión automática."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Roles, poder de la situación y la prisión de Stanford",
+"pregunta": "¿Puede un rol transformar por sí solo a las personas?",
+"explicacion": "Zimbardo simuló en 1971 una prisión con estudiantes y detuvo el estudio antes de lo previsto por abusos y malestar. Durante décadas se presentó como prueba del poder de los roles. Revisiones de archivos, como la de Le Texier, muestran instrucciones a los guardias, influencia del equipo y problemas de diseño. El estudio de la BBC de Reicher y Haslam no halló adopción automática de roles. Hoy se destaca la identificación y el liderazgo.",
+"contexto": "El experimento coincidió con debates sobre la violencia carcelaria y alcanzó difusión cultural mucho mayor que su rigor como prueba. Décadas después, los archivos permitieron revisar lo ocurrido.",
+"conceptos": [
+[
+"Rol social",
+"Conductas esperadas de una posición."
+],
+[
+"Desindividuación",
+"Menor atención a la identidad individual en ciertos contextos grupales."
+],
+[
+"Liderazgo de identidad",
+"Influir definiendo quiénes somos y qué debemos hacer."
+],
+[
+"Validez experimental",
+"Grado en que el diseño permite la conclusión."
+]
+],
+"evidencia_favor": "Las instituciones y líderes pueden legitimar abusos, algo coherente con análisis históricos y con estudios sobre identidad. Los relatos de instituciones cerradas muestran además el peso de la supervisión externa.",
+"limites": "La prisión de Stanford careció de control adecuado y hubo orientación del comportamiento. No demuestra que los roles produzcan crueldad espontánea. Las muestras eran además pequeñas y formadas por varones jóvenes.",
+"caso": "Ficticio: en un internado, un jefe celebra humillar a los nuevos. Cambiar normas, supervisión y canales de queja reduce la práctica. Algunos estudiantes que dudaban empiezan a negarse abiertamente a participar.",
+"practica": "Enumera cinco fallos de diseño de una simulación ficticia y proponlos como condiciones para una investigación ética alternativa. Incluye el criterio independiente que obligaría a detener la simulación.",
+"mito": "Dales un uniforme y se convertirán en tiranos.",
+"correccion": "El abuso depende de instrucciones, identificación, normas y vigilancia; muchos resisten.",
+"autoevaluacion": [
+[
+"¿Qué mostraron los archivos?",
+"Que hubo orientación a los guardias y problemas graves."
+],
+[
+"¿Qué halló el estudio de la BBC?",
+"Que los roles no se asumieron automáticamente."
+],
+[
+"¿Exime la situación de responsabilidad?",
+"No; ayuda a entender, no justifica."
+]
+],
+"nivel": "EN-DEBATE"
+},
+{
+"titulo": "Técnicas de cumplimiento y cómo reconocerlas",
+"pregunta": "¿Por qué aceptamos peticiones que habríamos rechazado?",
+"explicacion": "Cialdini sintetizó principios de reciprocidad, compromiso, prueba social, autoridad, simpatía y escasez, a los que más tarde añadió el de unidad. Freedman y Fraser estudiaron el pie en la puerta; Cialdini y colaboradores, la puerta en la cara y la bola baja. Se analizan para identificarlas y decidir con libertad: pedir tiempo, separar regalo de compromiso y revisar condiciones. Usarlas con engaño, aprovechando vulnerabilidades o impidiendo rechazar, es manipulación y puede vulnerar la ley.",
+"contexto": "Cialdini combinó experimentos con observación participante en ventas y recaudación para identificar recursos usados por profesionales. Sus principios se difundieron en un libro muy leído.",
+"conceptos": [
+[
+"Reciprocidad",
+"Sentir que se debe devolver un favor."
+],
+[
+"Pie en la puerta",
+"Pedir algo pequeño antes de algo mayor."
+],
+[
+"Puerta en la cara",
+"Pedir mucho y luego moderar."
+],
+[
+"Escasez",
+"Valorar más lo que parece limitado."
+]
+],
+"evidencia_favor": "Metaanálisis apoyan efectos pequeños del pie en la puerta y la puerta en la cara bajo condiciones específicas. La reciprocidad se observa además en experimentos de campo con pequeños obsequios.",
+"limites": "Los efectos dependen del contexto y no garantizan éxito. Algunos hallazgos populares sobre escasez y compromiso han sido irregulares. Además, muchos estudios miden solo aceptación inmediata.",
+"caso": "Ficticio: una vendedora dice que la oferta acaba hoy tras regalar una muestra. Julián pide las condiciones por escrito y decide mañana. Al día siguiente compara dos alternativas y rechaza la oferta sin culpa.",
+"practica": "Identifica técnicas en un guion de venta ficticio y escribe para cada una una respuesta que preserve el derecho a decir no. Señala además cuál de las técnicas sería ilegal si usara datos falsos.",
+"mito": "A mí no me afectan las técnicas de venta.",
+"correccion": "La influencia puede operar sin advertirse; las reglas propias y la pausa protegen mejor que la confianza.",
+"autoevaluacion": [
+[
+"¿Qué es la puerta en la cara?",
+"Hacer una petición grande seguida de una menor."
+],
+[
+"¿Cuándo la influencia es manipulación?",
+"Cuando engaña, coacciona o explota vulnerabilidad."
+],
+[
+"¿Qué ayuda a resistir?",
+"Tomarse tiempo y evaluar la oferta por sí misma."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Ayudar o mirar: la intervención de testigos",
+"pregunta": "¿Por qué la presencia de otros puede frenar la ayuda?",
+"explicacion": "Darley y Latané propusieron pasos: notar, interpretar como emergencia, asumir responsabilidad, saber cómo ayudar y decidir. La difusión de responsabilidad y la ignorancia pluralista interfieren. El metaanálisis de Fischer y colaboradores confirmó el efecto espectador, atenuado en situaciones peligrosas. Philpot y colaboradores observaron en grabaciones de conflictos públicos que casi siempre alguien intervino. El relato de los testigos indiferentes del caso Genovese fue exagerado. Batson estudió la relación entre empatía y altruismo.",
+"contexto": "La investigación nació en 1964 a partir de la cobertura periodística de un asesinato en Nueva York, después corregida. El caso inspiró décadas de experimentos sobre testigos.",
+"conceptos": [
+[
+"Efecto espectador",
+"Menor probabilidad individual de ayudar con más presentes."
+],
+[
+"Responsabilidad asumida",
+"Sentir que corresponde actuar."
+],
+[
+"Empatía",
+"Preocupación por el bienestar de otro."
+],
+[
+"Ayuda indirecta",
+"Avisar o pedir apoyo sin exponerse."
+]
+],
+"evidencia_favor": "Experimentos repetidos muestran que la probabilidad de ayuda de cada individuo suele bajar cuando se percibe que otros podrían actuar. La formación de testigos aumenta además la disposición declarada a intervenir.",
+"limites": "Más testigos pueden aumentar la probabilidad de que al menos uno ayude. En peligros claros el efecto se reduce. Además, los escenarios de laboratorio son poco realistas.",
+"caso": "Ficticio: en el metro alguien se desploma. Ema señala a una persona para llamar a emergencias y pide espacio a las demás. Otra persona busca ayuda del personal mientras llega la atención médica.",
+"practica": "Crea una guía ficticia de testigo seguro con cinco pasos y tres formas de ayudar sin ponerse en riesgo. Indica además cuándo es preferible no intervenir físicamente y avisar.",
+"mito": "Treinta y ocho vecinos observaron un crimen sin hacer nada.",
+"correccion": "Esa versión fue exagerada: pocos pudieron ver con claridad y hubo al menos algunas reacciones.",
+"autoevaluacion": [
+[
+"¿Cuáles son los pasos para ayudar?",
+"Notar, interpretar, responsabilizarse, saber cómo y actuar."
+],
+[
+"¿Cómo romper la difusión?",
+"Pidiendo a alguien concreto una acción concreta."
+],
+[
+"¿Qué hallaron las grabaciones?",
+"Que en la mayoría de conflictos alguien intervino."
+]
+],
+"nivel": "ROBUSTA"
+},
+{
+"titulo": "Agresión desde una perspectiva social",
+"pregunta": "¿Qué condiciones aumentan o reducen la conducta dañina?",
+"explicacion": "Se distinguen agresión hostil e instrumental. La hipótesis de frustración-agresión fue reformulada por Berkowitz. Bandura mostró imitación de conductas agresivas observadas en niños. El modelo general de agresión de Anderson y Bushman integra persona y situación. Provocación, alcohol, calor, normas y acceso a armas se relacionan con violencia. La catarsis, desahogarse golpeando, no reduce la ira según la evidencia. Los efectos de videojuegos violentos sobre violencia grave siguen en disputa y parecen pequeños.",
+"contexto": "El debate sobre instinto, frustración y aprendizaje atravesó el siglo veinte, reavivado por cada nuevo medio y ola de violencia. Los primeros libros sobre el tema aparecieron a fines de los años treinta.",
+"conceptos": [
+[
+"Agresión",
+"Conducta con intención de dañar a quien quiere evitarlo."
+],
+[
+"Agresión instrumental",
+"Daño como medio para otro fin."
+],
+[
+"Sesgo hostil",
+"Interpretar intenciones ambiguas como agresivas."
+],
+[
+"Desescalada",
+"Acciones que reducen la tensión."
+]
+],
+"evidencia_favor": "Provocación, alcohol y aprendizaje de modelos muestran relaciones consistentes con conductas agresivas en experimentos o estudios amplios. La disponibilidad de armas se asocia además con mayor letalidad de los conflictos.",
+"limites": "Las medidas de laboratorio son sustitutos discutidos. Muchos efectos de activación, como el de las armas, tienen evidencia de sesgo de publicación. Tampoco hay acuerdo sobre qué medida representa mejor la agresión real.",
+"caso": "Ficticio: tras un empujón accidental, Kevin supone mala intención. Una pausa y preguntar evitan que la discusión escale. La otra persona se disculpa y ambos siguen su camino sin incidentes.",
+"practica": "Analiza un incidente ficticio con factores de persona y situación y propone tres puntos de desescalada que no culpen a la víctima. Añade qué harías si la tensión supera lo que puedes manejar.",
+"mito": "Golpear un saco calma la rabia.",
+"correccion": "Rumiar mientras se golpea suele mantener o aumentar la ira; calmar la activación ayuda más.",
+"autoevaluacion": [
+[
+"¿Hostil frente a instrumental?",
+"Una busca dañar por ira; otra usa el daño como medio."
+],
+[
+"¿Qué mostró Bandura?",
+"Que se imitan conductas agresivas observadas."
+],
+[
+"¿La catarsis funciona?",
+"La evidencia no la respalda."
+]
+],
+"nivel": "CONSISTENTE"
+},
+{
+"titulo": "Laboratorio de replicación de efectos sociales",
+"pregunta": "¿Cómo se decide cuánto creer en un hallazgo célebre?",
+"explicacion": "El laboratorio compara estudios originales y replicaciones. Ejemplos: la activación de la idea de vejez sobre la velocidad al caminar, de Bargh, no se replicó claramente en el trabajo de Doyen; los proyectos Many Labs confirmaron anclaje y otros efectos, pero no varios de priming social. Se revisan tamaño muestral, intervalos, flexibilidad analítica, sesgo de publicación, fidelidad del procedimiento y moderadores propuestos antes o después. El objetivo es graduar la confianza, sin cinismo.",
+"contexto": "Hacia 2011 varios casos, incluido el fraude de Stapel, detonaron una revisión profunda de las prácticas de la psicología social. La respuesta incluyó nuevas normas de transparencia en las revistas.",
+"conceptos": [
+[
+"Replicación directa",
+"Repetir el procedimiento con nuevos datos."
+],
+[
+"Sesgo de publicación",
+"Publicar más los resultados positivos."
+],
+[
+"P-hacking",
+"Probar análisis hasta obtener significación."
+],
+[
+"Intervalo de confianza",
+"Rango que expresa imprecisión de una estimación."
+]
+],
+"evidencia_favor": "Las colaboraciones multicéntricas estiman efectos con precisión y han confirmado algunos clásicos mientras reducen la confianza en otros. Muchos equipos comparten hoy datos abiertos que permiten verificar los cálculos.",
+"limites": "Las diferencias de contexto pueden importar, pero invocarlas solo después vuelve la hipótesis irrefutable. Tampoco un fraude invalida todo un campo. Además, algunas áreas cuentan todavía con muy pocas replicaciones disponibles.",
+"caso": "Ficticio: una docente quiere enseñar un efecto viral. Su curso revisa la muestra, busca replicaciones y lo etiqueta como incierto. Explica al curso qué evidencia haría falta para cambiar esa etiqueta.",
+"practica": "Completa una ficha de un efecto con estudio original, replicación, diferencias, nivel de confianza y dato que lo cambiaría. Justifica además el nivel asignado en dos frases comprensibles.",
+"mito": "Si no se replica una vez, todo era mentira.",
+"correccion": "Hay que ponderar el conjunto de evidencia, su calidad y precisión.",
+"autoevaluacion": [
+[
+"¿Qué es replicación directa?",
+"Volver a probar el procedimiento con datos nuevos."
+],
+[
+"¿Cómo sesga la publicación?",
+"Sobrestima efectos al ocultar resultados nulos."
+],
+[
+"¿Qué caso de fraude fue notorio?",
+"El de Diederik Stapel."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Evaluar una intervención de cambio de conducta",
+"pregunta": "¿Cómo saber si una campaña realmente funcionó?",
+"explicacion": "Con un caso de ahorro de agua se formula un modelo lógico, se diagnostican barreras, se eligen mecanismos como normas, compromiso o facilitación, y se compara con un control. Se miden conducta objetiva, persistencia, efectos en subgrupos y daños. Walton y Wilson estudian intervenciones psicológicas breves cuyo efecto depende del contexto. Los análisis de empujones conductuales muestran promedios modestos y posible sesgo de publicación. La transparencia permite intervenir sin manipular.",
+"contexto": "Gobiernos y organizaciones crearon unidades de ciencias del comportamiento en el siglo veintiuno, con exigencias crecientes de evaluación. Los ensayos de campo se han vuelto su herramienta preferida.",
+"conceptos": [
+[
+"Modelo lógico",
+"Cadena esperada entre actividades, mecanismos y resultados."
+],
+[
+"Grupo control",
+"Comparación sin la intervención evaluada."
+],
+[
+"Empujón",
+"Cambio del contexto de elección sin prohibir opciones."
+],
+[
+"Fidelidad",
+"Grado en que se aplica lo planeado."
+]
+],
+"evidencia_favor": "Ensayos de campo muestran que algunas intervenciones de normas y opciones por defecto modifican conductas a bajo costo. Los recordatorios oportunos facilitan además conductas que la persona ya quería realizar.",
+"limites": "Los efectos varían mucho y pueden desvanecerse. Sin control, la estacionalidad u otras campañas pueden explicar el cambio. El costo y la aceptación pública también condicionan su uso.",
+"caso": "Ficticio: el consumo baja tras unos carteles, pero también llovió. Comparar edificios asignados al azar separa mejor ambas influencias. El equipo informa a los residentes y publica los resultados de ambas condiciones.",
+"practica": "Diseña una evaluación ficticia con pregunta, asignación, indicador objetivo, seguimiento, daño posible y regla de decisión. Añade cómo comunicarás a los participantes lo que se hizo y por qué.",
+"mito": "Si la conducta cambió después, la campaña la causó.",
+"correccion": "La secuencia temporal no descarta otras causas; se necesita una comparación adecuada.",
+"autoevaluacion": [
+[
+"¿Para qué un control?",
+"Para estimar qué habría pasado sin la intervención."
+],
+[
+"¿Qué es un empujón?",
+"Una modificación de la elección que conserva la libertad."
+],
+[
+"¿Por qué medir persistencia?",
+"Porque el efecto inicial puede desaparecer."
+]
+],
+"nivel": "PRÁCTICA-PROFESIONAL"
+},
+{
+"titulo": "Pensar, evaluar y ceder ante otros: síntesis",
+"pregunta": "¿Cómo se conectan juicio, actitud e influencia?",
+"explicacion": "La síntesis une percepción social, atribución, actitudes, disonancia, persuasión, normas, conformidad, obediencia, ayuda y agresión en un recorrido común: interpretar una situación, evaluarla y actuar en un entorno con otros. Se distinguen efectos robustos, matizados e inciertos. Se revisa la interacción persona-situación, la variación cultural y el uso ético. El resultado es una caja de preguntas para analizar episodios cotidianos sin reducirlos a una única causa ni a un experimento famoso.",
+"contexto": "La psicología social atraviesa una reforma metodológica que conserva sus preguntas centrales y exige respuestas más precisas. Ese esfuerzo, visible en prerregistros y estudios multicéntricos, sigue en curso.",
+"conceptos": [
+[
+"Interpretación",
+"Significado que da sentido a la situación."
+],
+[
+"Contrapeso",
+"Condición que permite resistir una presión."
+],
+[
+"Proporcionalidad",
+"Ajustar la conclusión a la fuerza de la evidencia."
+],
+[
+"Agencia",
+"Posibilidad de elegir y actuar dentro de condicionantes."
+]
+],
+"evidencia_favor": "Normas, atribuciones y atajos de juicio cuentan con líneas de evidencia amplias que ayudan a diseñar ambientes mejores. Las intervenciones que facilitan la conducta suelen complementar bien el cambio de actitudes.",
+"limites": "No hay una teoría unificada de la influencia. Gran parte de la evidencia es de muestras WEIRD y de tareas breves. Además, los contextos digitales plantean condiciones que los estudios clásicos no contemplaron.",
+"caso": "Ficticio: en una oficina circula un rumor. Vale analiza fuente, atribuciones y norma, pregunta directamente y no lo reenvía. Luego conversa con quien fue aludido para aclarar lo ocurrido y reparar el daño.",
+"practica": "Toma un episodio ficticio y redacta una matriz con juicio, actitud, influencia, alternativa de acción y nivel de certeza. Comparte la matriz con otra persona y anota en qué discrepan.",
+"mito": "La situación anula la responsabilidad individual.",
+"correccion": "Las situaciones modifican probabilidades y opciones, pero las personas conservan diversos grados de agencia y responsabilidad.",
+"autoevaluacion": [
+[
+"¿Qué une cognición e influencia?",
+"La interpretación que cada uno hace de la situación."
+],
+[
+"¿Qué es un contrapeso?",
+"Un apoyo para resistir, como un aliado o una norma clara."
+],
+[
+"¿Cómo graduar conclusiones?",
+"Según replicación, precisión y diversidad de la evidencia."
+]
+],
+"nivel": "CONSISTENTE"
+}
+]
+}

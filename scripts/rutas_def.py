@@ -1,0 +1,21 @@
+"""Definición de las 16 rutas: (nombre, para qué, partes, proyecto final)."""
+B = [1, 2, 3]
+
+RUTAS = [
+    ("Clínica", "Comprender evaluación, psicopatología e intervención con criterio de evidencia.", B + [20, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 56], "Formulación de un caso ficticio con hipótesis alternativas, plan basado en evidencia y criterios de derivación."),
+    ("Neuropsicología", "Relacionar cerebro y conducta y entender la evaluación neuropsicológica.", B + [4, 5, 6, 7, 9, 13, 14, 20, 23, 28, 40], "Informe ficticio de perfil cognitivo con sus límites de interpretación."),
+    ("Cognitiva y experimental", "Estudiar procesos mentales con diseños experimentales.", B + [6, 7, 8, 9, 10, 11, 50, 57, 59], "Protocolo prerregistrable de un experimento con plan de análisis."),
+    ("Desarrollo", "Seguir el cambio psicológico desde lo prenatal hasta la vejez.", B + [13, 14, 15, 16, 17, 25, 53], "Línea de desarrollo de un caso ficticio con factores de riesgo y protección."),
+    ("Educacional", "Aplicar la psicología al aprendizaje, la inclusión y la convivencia.", B + [7, 8, 9, 11, 12, 13, 14, 34, 58], "Plan de apoyo para un aula ficticia, con medidas de seguimiento."),
+    ("Organizacional y RR. HH.", "Trabajar selección, desempeño, liderazgo y salud laboral con rigor.", B + [12, 17, 18, 19, 20, 35, 36, 56], "Diagnóstico de una organización ficticia con instrumento, plan y resguardos éticos."),
+    ("Social", "Entender actitudes, influencia, grupos y conflicto.", B + [18, 19, 53, 54, 55, 57], "Análisis de un fenómeno colectivo con explicaciones rivales."),
+    ("Forense y jurídica", "Conocer el aporte psicológico a la justicia y sus límites.", B + [9, 20, 22, 24, 28, 37, 38, 56], "Borrador de peritaje ficticio que separe hechos, inferencias e incertidumbre."),
+    ("Salud", "Relacionar conducta, enfermedad, dolor y adherencia.", B + [4, 12, 22, 27, 29, 30, 39, 51], "Programa ficticio de cambio de conducta con indicadores."),
+    ("Deporte", "Aplicar la psicología al rendimiento y la recuperación.", B + [7, 12, 19, 39, 41, 51], "Plan psicológico de temporada para un equipo ficticio."),
+    ("Comunitaria", "Intervenir con participación, prevención y redes.", B + [18, 19, 42, 43, 53, 55, 56], "Diagnóstico participativo simulado y plan de prevención."),
+    ("Investigación y psicometría", "Diseñar, medir y sintetizar evidencia.", B + [20, 21, 23, 57, 59, 60], "Estudio de validación simulado con código y datos sintéticos reproducibles."),
+    ("UX y consumidor", "Diseñar para personas sin manipularlas.", B + [6, 7, 10, 18, 44, 45, 46, 47], "Auditoría de un producto ficticio con pruebas de uso y revisión de patrones engañosos."),
+    ("Crisis y emergencias", "Apoyar en desastres, duelo y situaciones críticas sin causar daño.", B + [12, 24, 26, 42, 43, 56], "Protocolo ficticio de primeros auxilios psicológicos y derivación."),
+    ("Gerontología", "Comprender envejecimiento, cognición y bienestar en la vejez.", B + [9, 14, 15, 28, 39, 40, 51], "Plan de acompañamiento para una persona mayor ficticia y su entorno."),
+    ("Psicología computacional e IA", "Modelar la mente y evaluar la relación humano-IA.", B + [10, 46, 47, 48, 49, 50, 59], "Evaluación de riesgos de un asistente conversacional ficticio."),
+]

@@ -1,0 +1,1031 @@
+{
+ "parte": 40,
+ "nombre": "Neuropsicología",
+ "objetivo": "Relacionar funciones cognitivas y conducta con sistemas cerebrales, y comprender la evaluación y rehabilitación tras daño o enfermedad con sus alcances y límites.",
+ "de_que_trata": [
+  "La neuropsicología estudia cómo el daño, la enfermedad o el desarrollo atípico del sistema nervioso se expresan en la cognición, la emoción y la conducta. La parte comienza con su historia, desde Broca y Wernicke hasta las redes distribuidas, y con la lógica de inferir funciones a partir de lesiones. Se advierte que localizar un déficit no equivale a ubicar una función entera en un solo punto del cerebro.",
+  "Luego se recorren dominios y síndromes: atención y heminegligencia, memoria y amnesia, lenguaje y afasias, percepción y agnosias, praxias, funciones ejecutivas y cognición social. Se relacionan con causas frecuentes como el accidente cerebrovascular, el traumatismo craneoencefálico, las demencias y la epilepsia. Cada cuadro se estudia considerando la variabilidad individual, la edad, la escolaridad, la lengua y los factores emocionales que pueden alterar el rendimiento observado.",
+  "La parte final trata la evaluación y la rehabilitación: entrevista, pruebas y baremos, validez ecológica, restitución y compensación, ayudas externas, metas funcionales y trabajo con familias. Se examina por qué el entrenamiento computarizado suele transferir poco a la vida diaria. No se reproducen ítems de instrumentos protegidos ni se entregan criterios para autodiagnosticarse; las sospechas clínicas requieren evaluación profesional coordinada."
+ ],
+ "por_que_aqui": "Requiere neuroanatomía, atención, memoria, lenguaje, psicometría y evaluación cognitiva. Prepara la rehabilitación en salud, el análisis de conmociones en deporte, el peritaje y la investigación avanzada sobre cerebro y conducta. Aporta además una mirada funcional útil para equipos de salud.",
+ "antes_de_empezar": "Repasa lóbulos, sustancia blanca, disociaciones, memoria declarativa y conceptos de confiabilidad y normas. Ante cambios cognitivos bruscos en una persona real, lo correcto es buscar atención médica de urgencia. No apliques ninguna tarea de este material a otras personas. Anota tus dudas.",
+ "debate_central": "Se discute cómo mapear funciones en el cerebro. La tradición localizacionista identifica áreas cuyo daño produce déficits específicos; los enfoques de redes subrayan conexiones, compensación y efectos a distancia. Otra controversia es qué puede recuperar la rehabilitación: restituir una función, compensarla o adaptar el entorno, y cuánto de una mejora en tareas entrenadas se traslada realmente a la autonomía cotidiana.",
+ "errores_frecuentes": [
+  "Atribuir una función compleja completa a una única área cerebral.",
+  "Interpretar una puntuación baja como daño sin considerar escolaridad, idioma, ánimo o esfuerzo.",
+  "Suponer que la recuperación termina en una fecha fija para todas las personas.",
+  "Creer que mejorar en un juego cognitivo implica mejorar en la vida diaria.",
+  "Confundir una afasia con pérdida de inteligencia o confusión mental."
+ ],
+ "glosario": [
+  {
+   "termino": "Disociación doble",
+   "tecnica": "Patrón en que dos pacientes o grupos muestran deterioros inversos en dos tareas.",
+   "simple": "Uno falla en A y no en B, y otro al revés."
+  },
+  {
+   "termino": "Afasia",
+   "tecnica": "Trastorno adquirido del lenguaje por lesión cerebral.",
+   "simple": "Dificultad para hablar o entender palabras tras un daño."
+  },
+  {
+   "termino": "Amnesia anterógrada",
+   "tecnica": "Dificultad para formar nuevos recuerdos declarativos tras el inicio de una lesión.",
+   "simple": "No poder guardar lo nuevo."
+  },
+  {
+   "termino": "Heminegligencia",
+   "tecnica": "Fallo en orientar y responder a estímulos de un lado del espacio no explicado por déficit sensorial primario.",
+   "simple": "Actuar como si un lado no existiera."
+  },
+  {
+   "termino": "Agnosia",
+   "tecnica": "Incapacidad de reconocer estímulos con sensación relativamente preservada.",
+   "simple": "Ver algo pero no saber qué es."
+  },
+  {
+   "termino": "Apraxia",
+   "tecnica": "Alteración de actos motores aprendidos no explicada por debilidad o incomprensión.",
+   "simple": "Saber qué hacer pero no lograr organizar el gesto."
+  },
+  {
+   "termino": "Funciones ejecutivas",
+   "tecnica": "Procesos de control que permiten planificar, inhibir, actualizar y cambiar conductas dirigidas a metas.",
+   "simple": "La dirección que organiza lo que hacemos."
+  },
+  {
+   "termino": "Anosognosia",
+   "tecnica": "Falta de conciencia de un déficit debida a la alteración neurológica.",
+   "simple": "No darse cuenta del propio problema."
+  },
+  {
+   "termino": "Reserva cognitiva",
+   "tecnica": "Hipótesis sobre diferencias en la capacidad de mantener el funcionamiento ante una patología cerebral.",
+   "simple": "Un margen que ayuda a resistir mejor el daño."
+  },
+  {
+   "termino": "Validez ecológica",
+   "tecnica": "Grado en que los resultados de evaluación informan el funcionamiento en situaciones reales.",
+   "simple": "Si la prueba dice algo sobre la vida diaria."
+  }
+ ],
+ "laboratorio": {
+  "titulo": "Formulación neuropsicológica y plan funcional",
+  "proposito": "Integrar historia, observaciones y resultados ficticios en hipótesis cognitivas y metas de rehabilitación relevantes.",
+  "pasos": [
+   "Ordena antecedentes, curso temporal y motivo de consulta del caso inventado.",
+   "Identifica factores que podrían afectar el rendimiento, como visión, ánimo, sueño o idioma.",
+   "Agrupa hallazgos por dominio distinguiendo fortalezas y dificultades.",
+   "Formula al menos dos hipótesis y señala qué datos las diferenciarían.",
+   "Traduce dificultades en actividades cotidianas afectadas y acuerda metas funcionales.",
+   "Propone estrategias de compensación, apoyos familiares e indicadores de revisión."
+  ],
+  "entregable": "Informe formativo de tres páginas con perfil cognitivo, hipótesis, metas, plan de apoyo y límites."
+ },
+ "caso": {
+  "titulo": "La cocina después del golpe",
+  "situacion": "FICTICIO. Mauricio, de 34 años, volvió a casa tras un traumatismo craneoencefálico. Conversa con fluidez y rinde en el rango esperado en varias pruebas breves. Su pareja refiere que deja la cocina encendida, inicia tareas sin terminarlas y se irrita ante cambios. Él asegura que todo está igual que antes. La familia interpreta su conducta como flojera y discuten a diario. En el trabajo anterior era ordenado y puntual, según sus compañeros y su familia. Antes del accidente administraba los gastos del hogar y cocinaba con frecuencia.",
+  "analisis": "El rendimiento en tareas estructuradas puede ocultar dificultades ejecutivas y de atención que aparecen en situaciones abiertas. La limitada conciencia del problema puede ser neurológica y no terquedad. Se requiere observar actividades reales, recoger información de cercanos y explorar ánimo, sueño y dolor. El plan incluye medidas de seguridad, rutinas y señales externas, retroalimentación respetuosa y psicoeducación familiar, coordinadas con el equipo tratante. Conviene evaluar en el propio hogar y acordar metas que Mauricio considere importantes para su vida diaria.",
+  "contracaso": "Si las dificultades hubieran existido igual antes del golpe y no afectaran la seguridad, no correspondería atribuirlas a la lesión; se investigarían hábitos, contexto y otras explicaciones. Aun así, cualquier riesgo doméstico actual debería abordarse con medidas prácticas acordadas con él y su pareja. La decisión se documentaría y revisaría más adelante."
+ },
+ "fuentes": [
+  {
+   "autor": "Broca, Paul",
+   "anio": 1861,
+   "titulo": "Remarques sur le siège de la faculté du langage articulé",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Scoville, William B. y Milner, Brenda",
+   "anio": 1957,
+   "titulo": "Loss of recent memory after bilateral hippocampal lesions",
+   "tipo": "primaria"
+  },
+  {
+   "autor": "Luria, Alexander R.",
+   "anio": 1973,
+   "titulo": "The Working Brain: An Introduction to Neuropsychology",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Lezak, Muriel D.",
+   "anio": 1976,
+   "titulo": "Neuropsychological Assessment",
+   "tipo": "manual"
+  },
+  {
+   "autor": "Cicerone, Keith D. et al.",
+   "anio": 2011,
+   "titulo": "Evidence-based cognitive rehabilitation: Updated review of the literature from 2003 through 2008",
+   "tipo": "revisión"
+  },
+  {
+   "autor": "Simons, Daniel J. et al.",
+   "anio": 2016,
+   "titulo": "Do «brain-training» programs work?",
+   "tipo": "revisión"
+  }
+ ],
+ "clases": [
+  {
+   "titulo": "Historia de la relación entre lesión y conducta",
+   "pregunta": "¿Cómo se aprendió que distintas zonas cerebrales contribuyen a funciones diferentes?",
+   "explicacion": "Se recorren la frenología, errónea en su método pero insistente en la especialización, los experimentos de Flourens, el caso de Phineas Gage descrito por Harlow, los pacientes de Broca y Wernicke y el conexionismo de Lichtheim y Geschwind. Luria propuso sistemas funcionales que cooperan. Se examina qué enseñaron los casos únicos, cómo la reconstrucción histórica puede exagerarlos y por qué la neuroimagen amplió, sin reemplazar, el método de lesiones.",
+   "contexto": "El siglo XIX enfrentó localizacionistas y defensores de la acción global del cerebro; los hallazgos clínicos inclinaron el debate hacia una especialización matizada. El debate se renueva hoy con los modelos de redes cerebrales.",
+   "conceptos": [
+    [
+     "Localización",
+     "Relación entre una región y ciertos procesos."
+    ],
+    [
+     "Sistema funcional",
+     "Conjunto de áreas que cooperan en una función."
+    ],
+    [
+     "Frenología",
+     "Doctrina refutada que leía facultades en la forma del cráneo."
+    ],
+    [
+     "Método anatomoclínico",
+     "Correlación de síntomas con lesiones."
+    ]
+   ],
+   "evidencia_favor": "Las correlaciones entre lesiones y déficits han mostrado regularidades reproducibles, confirmadas en muchos casos por estimulación y neuroimagen. La convergencia entre métodos independientes aumenta además la confianza en estas asociaciones.",
+   "limites": "Los casos antiguos tenían lesiones mal delimitadas y descripciones incompletas. El relato popular de Gage suele omitir su posterior adaptación. La variabilidad individual impide trasladar un mapa idéntico a cualquier persona.",
+   "caso": "FICTICIO. Una estudiante afirma que Gage «perdió la moral para siempre». El grupo revisa qué fuentes existen, qué fue inferido y qué cambió con los años. Concluye distinguiendo lo documentado de lo que se añadió después.",
+   "practica": "Construye una línea de tiempo con cinco hitos. Entrega para cada uno el hallazgo, el método y una sobreinterpretación posible. Cierra además con una idea que hoy siga vigente.",
+   "mito": "Usamos solo el diez por ciento del cerebro.",
+   "correccion": "La evidencia de lesiones y neuroimagen muestra actividad y función en todo el encéfalo a lo largo de distintas tareas y estados.",
+   "autoevaluacion": [
+    [
+     "¿Qué acertó y erró la frenología?",
+     "Intuyó especialización, pero sus facultades y su método craneal eran inválidos."
+    ],
+    [
+     "¿Qué propuso Luria?",
+     "Que las funciones complejas dependen de sistemas de áreas cooperantes."
+    ],
+    [
+     "¿Por qué revisar casos célebres?",
+     "Porque su transmisión puede añadir detalles no documentados."
+    ]
+   ],
+   "nivel": "HISTÓRICA"
+  },
+  {
+   "titulo": "Disociaciones y lógica de la inferencia neuropsicológica",
+   "pregunta": "¿Qué permite concluir un déficit sobre la organización de la mente?",
+   "explicacion": "Se estudian asociaciones y disociaciones de síntomas, disociación simple y doble según Teuber y Shallice, supuestos de modularidad y sustractividad, y la diferencia entre necesidad y participación. Los estudios de casos y de grupos aportan información distinta. El mapeo lesión-síntoma basado en vóxeles permite análisis estadísticos más finos. Se discuten la plasticidad, las diferencias premórbidas y la distribución no aleatoria de las lesiones vasculares, que pueden sesgar conclusiones.",
+   "contexto": "La neuropsicología cognitiva de los años setenta y ochenta usó pacientes individuales para poner a prueba modelos de procesamiento de información. El enfoque obligó a formular con precisión qué procesos componen cada tarea.",
+   "conceptos": [
+    [
+     "Disociación simple",
+     "Deterioro en una tarea con otra relativamente preservada."
+    ],
+    [
+     "Disociación doble",
+     "Patrones inversos en dos casos."
+    ],
+    [
+     "Sustractividad",
+     "Supuesto de que la lesión resta componentes sin crear un sistema nuevo."
+    ],
+    [
+     "Necesidad causal",
+     "La región es requerida para una función normal."
+    ]
+   ],
+   "evidencia_favor": "Las dobles disociaciones han permitido distinguir procesos que parecían únicos, como distintos sistemas de memoria. Permiten además someter a prueba predicciones de modelos sobre procesos independientes.",
+   "limites": "Una disociación no demuestra módulos independientes por sí sola, y la reorganización cerebral viola el supuesto de sustractividad. La generalización desde un solo caso requiere replicación en otras personas.",
+   "caso": "FICTICIO. Un paciente nombra mal herramientas pero bien animales. Antes de proponer almacenes separados, se controlan frecuencia, familiaridad y complejidad visual de las palabras. El equipo también compara el rendimiento con controles.",
+   "practica": "Con datos inventados de dos pacientes, identifica si hay disociación simple o doble. Entrega una alternativa basada en dificultad de tareas y cómo descartarla. Explica además qué dato debilitaría tu conclusión sobre los dos pacientes.",
+   "mito": "Si una lesión altera algo, esa función reside allí.",
+   "correccion": "La lesión puede interrumpir conexiones o un componente; la función completa suele depender de una red.",
+   "autoevaluacion": [
+    [
+     "¿Por qué la disociación simple es débil?",
+     "Una tarea puede ser simplemente más difícil o sensible que la otra."
+    ],
+    [
+     "¿Qué supone la sustractividad?",
+     "Que el sistema dañado equivale al normal menos un componente."
+    ],
+    [
+     "¿Para qué sirven los estudios de grupo?",
+     "Para estimar regularidades y variabilidad que un caso no muestra."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Redes cerebrales, sustancia blanca y plasticidad",
+   "pregunta": "¿Cómo afecta un daño local a sistemas distribuidos?",
+   "explicacion": "Se revisan vías de asociación, proyección y comisurales, el concepto de diasquisis de von Monakow, las redes identificadas por conectividad funcional y los síndromes de desconexión de Geschwind, incluidos los estudios de cerebro dividido de Sperry y Gazzaniga. La plasticidad permite reorganización tras la lesión, condicionada por edad, extensión, localización, tiempo y experiencia. No siempre es beneficiosa. Se evita la idea de que el cerebro infantil siempre se recupera mejor, porque lesiones tempranas pueden afectar desarrollos posteriores.",
+   "contexto": "La tractografía y la neuroimagen funcional de fines del siglo XX reactivaron las ideas conexionistas clásicas con nuevos métodos. Hoy se combinan lesiones, conectividad y estimulación para probar esas ideas.",
+   "conceptos": [
+    [
+     "Diasquisis",
+     "Disfunción de regiones distantes conectadas con la lesión."
+    ],
+    [
+     "Desconexión",
+     "Déficit por interrupción de comunicación entre áreas."
+    ],
+    [
+     "Plasticidad",
+     "Capacidad de cambio estructural y funcional."
+    ],
+    [
+     "Penumbra",
+     "Tejido en riesgo alrededor de una zona isquémica aguda."
+    ]
+   ],
+   "evidencia_favor": "Alteraciones funcionales a distancia y déficits por daño de tractos apoyan modelos en red además de la localización cortical. Los estudios de recuperación muestran además cambios de activación con la práctica.",
+   "limites": "La conectividad por neuroimagen depende del análisis y no equivale a conexión anatómica directa. Los patrones de reorganización no predicen bien cada recuperación. Las imágenes grupales describen tendencias que no siempre se cumplen individualmente.",
+   "caso": "FICTICIO. Una lesión profunda pequeña produce dificultades atencionales amplias. El equipo explica que puede afectar conexiones importantes aunque la corteza se vea conservada. Contrasta esa hipótesis con la historia y las pruebas.",
+   "practica": "Dibuja una red hipotética con tres nodos y sus conexiones. Entrega qué ocurriría al dañar un nodo o una vía y qué datos lo distinguirían.",
+   "mito": "El cerebro de un niño compensa por completo cualquier lesión.",
+   "correccion": "La plasticidad temprana tiene límites y algunas dificultades emergen más tarde, cuando aumentan las demandas.",
+   "autoevaluacion": [
+    [
+     "¿Qué es la diasquisis?",
+     "Alteración de zonas no lesionadas por perder aportes de una zona conectada."
+    ],
+    [
+     "¿Es siempre positiva la plasticidad?",
+     "No; puede producir adaptaciones inútiles o perjudiciales."
+    ],
+    [
+     "¿Qué muestran los casos de cerebro dividido?",
+     "Que la comunicación interhemisférica es necesaria para integrar ciertas informaciones."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Daño cerebrovascular y traumatismo craneoencefálico",
+   "pregunta": "¿Cómo influye la causa de la lesión en el perfil cognitivo?",
+   "explicacion": "Se comparan accidentes isquémicos y hemorrágicos, con déficits relacionados con territorios vasculares, y traumatismos focales o difusos, con lesión axonal y frecuente compromiso frontotemporal. Se revisan gravedad inicial, amnesia postraumática, fases de recuperación y diferencia entre secuelas cognitivas, emocionales y conductuales. Se consideran dolor, sueño, ánimo, medicación y litigios. Los síntomas neurológicos súbitos son una urgencia médica; la neuropsicología interviene coordinada con el equipo y no reemplaza esa atención.",
+   "contexto": "Las grandes guerras del siglo XX generaron muchos sobrevivientes con lesiones cerebrales y dieron impulso a la evaluación y rehabilitación sistemáticas. La atención aguda actual ha mejorado mucho la supervivencia y sus secuelas.",
+   "conceptos": [
+    [
+     "Ictus isquémico",
+     "Daño por interrupción del flujo sanguíneo."
+    ],
+    [
+     "Lesión axonal difusa",
+     "Daño extendido de conexiones por fuerzas de aceleración."
+    ],
+    [
+     "Amnesia postraumática",
+     "Periodo de confusión con dificultad para registrar lo que ocurre."
+    ],
+    [
+     "Curso",
+     "Evolución temporal de los síntomas."
+    ]
+   ],
+   "evidencia_favor": "La gravedad del traumatismo y la extensión de la lesión se relacionan en promedio con el pronóstico, y la recuperación suele ser más rápida al inicio.",
+   "limites": "La variabilidad individual es grande. En lesiones leves, síntomas persistentes dependen de múltiples factores y no se explican por un solo mecanismo. El pronóstico individual debe comunicarse con prudencia y revisarse periódicamente.",
+   "caso": "FICTICIO. Semanas después de un golpe leve, Fernanda duerme mal y le cuesta concentrarse. Se evalúan sueño, dolor, ánimo y expectativas junto con la cognición. El plan se comparte con el médico tratante.",
+   "practica": "Compara dos historias inventadas, vascular y traumática. Entrega perfil esperado, incertidumbres, factores a explorar y motivos de derivación. Explica además cómo verificarías la seguridad de cada persona en su hogar.",
+   "mito": "Si el escáner inicial es normal, no puede haber dificultades.",
+   "correccion": "La imagen habitual puede no captar alteraciones sutiles, y otros factores también producen síntomas reales.",
+   "autoevaluacion": [
+    [
+     "¿Por qué difieren los perfiles?",
+     "Los mecanismos afectan el tejido de forma focal o distribuida."
+    ],
+    [
+     "¿Qué indica la amnesia postraumática?",
+     "Es un indicador de gravedad y del estado confusional tras el golpe."
+    ],
+    [
+     "¿Qué hacer ante debilidad o habla alterada de inicio súbito?",
+     "Buscar atención de urgencia de inmediato."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Atención y heminegligencia espacial",
+   "pregunta": "¿Cómo puede desaparecer un lado del mundo sin estar ciego?",
+   "explicacion": "Se distinguen alerta, atención selectiva, sostenida y dividida, y las redes de alerta, orientación y control propuestas por Posner y Petersen. La heminegligencia es más frecuente y persistente tras lesiones del hemisferio derecho y afecta el espacio izquierdo; se diferencia de la hemianopsia. Bisiach mostró negligencia en imágenes mentales. Se revisan la extinción, la anosognosia, el impacto en seguridad y movilidad, y estrategias como el entrenamiento de exploración visual.",
+   "contexto": "El experimento de la plaza del Duomo de Milán, de Bisiach y Luzzatti, mostró que la negligencia también alcanza la representación mental del espacio. El hallazgo influyó mucho en las teorías sobre la conciencia espacial.",
+   "conceptos": [
+    [
+     "Heminegligencia",
+     "Fallo atencional hacia un lado del espacio."
+    ],
+    [
+     "Hemianopsia",
+     "Pérdida de una mitad del campo visual."
+    ],
+    [
+     "Extinción",
+     "Omisión de un estímulo cuando hay otro simultáneo en el lado sano."
+    ],
+    [
+     "Exploración visual",
+     "Búsqueda sistemática del entorno."
+    ]
+   ],
+   "evidencia_favor": "El entrenamiento de exploración visual cuenta con respaldo en revisiones de rehabilitación para mejorar el desempeño en negligencia. La práctica guiada con señales del lado afectado puede facilitar actividades concretas.",
+   "limites": "La generalización a la vida diaria es variable y otras técnicas, como la adaptación con prismas, han dado resultados inconsistentes en ensayos. La gravedad inicial y la conciencia del déficit condicionan además los resultados.",
+   "caso": "FICTICIO. Humberto come solo la mitad derecha del plato y choca con marcos a la izquierda. El equipo descarta déficit visual primario y entrena señales de búsqueda. La familia aprende a avisar sin reprender.",
+   "practica": "Diseña una modificación segura de una habitación ficticia y una rutina de exploración. Entrega indicadores observables de progreso en actividades diarias. Explica además cómo involucrarías a quienes conviven con la persona.",
+   "mito": "La persona con negligencia ignora un lado porque no presta suficiente voluntad.",
+   "correccion": "Es una alteración neurológica de la orientación atencional y a menudo de la conciencia del déficit.",
+   "autoevaluacion": [
+    [
+     "¿Cómo se distingue de la hemianopsia?",
+     "La hemianopsia es sensorial y la persona suele compensar moviendo la mirada."
+    ],
+    [
+     "¿Qué demostró Bisiach?",
+     "Que la omisión puede darse en la imaginación de lugares conocidos."
+    ],
+    [
+     "¿Por qué importa la anosognosia?",
+     "Quien no percibe el problema usa menos estrategias y corre más riesgo."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Amnesias y sistemas de memoria",
+   "pregunta": "¿Qué enseñan las personas que no pueden formar recuerdos nuevos?",
+   "explicacion": "El paciente H. M., estudiado por Milner tras una cirugía temporal medial bilateral, mostró amnesia anterógrada grave con memoria a corto plazo y aprendizaje motor relativamente conservados. Se distinguen memoria episódica, semántica, procedimental y de trabajo, amnesia retrógrada y gradiente temporal, y síndrome de Korsakoff ligado a déficit de tiamina. Se discuten los modelos de consolidación estándar y de huellas múltiples, y las implicaciones prácticas de aprovechar capacidades preservadas al enseñar rutinas.",
+   "contexto": "El informe de Scoville y Milner de 1957 transformó la comprensión del lóbulo temporal medial y llevó a abandonar la resección bilateral. Su caso se estudió durante décadas y motivó una enorme literatura posterior.",
+   "conceptos": [
+    [
+     "Amnesia anterógrada",
+     "Dificultad para aprender información nueva."
+    ],
+    [
+     "Amnesia retrógrada",
+     "Pérdida de recuerdos anteriores a la lesión."
+    ],
+    [
+     "Memoria procedimental",
+     "Aprendizaje de habilidades expresado al ejecutarlas."
+    ],
+    [
+     "Consolidación",
+     "Estabilización de la memoria con el tiempo."
+    ]
+   ],
+   "evidencia_favor": "Las disociaciones entre memoria declarativa y aprendizaje de habilidades se han replicado en otros pacientes con daño temporal medial. Las pistas y la repetición espaciada ayudan además a aprender información útil.",
+   "limites": "El papel permanente del hipocampo en recuerdos antiguos sigue debatido, y la amnesia pura es rara en la clínica habitual. Cada paciente combina alteraciones distintas según la extensión y causa del daño.",
+   "caso": "FICTICIO. Celia no recuerda haber practicado el uso de su nuevo andador, pero cada sesión lo maneja mejor. El equipo incorpora práctica repetida y pistas estables. No exigen que ella recuerde haber entrenado.",
+   "practica": "Clasifica ejemplos cotidianos según sistema de memoria. Entrega además una estrategia de enseñanza que use una capacidad preservada en un caso inventado. Explica además cómo comprobarías que la estrategia funciona.",
+   "mito": "La amnesia típica borra la identidad y se cura con otro golpe.",
+   "correccion": "La forma común afecta sobre todo aprender lo nuevo, y un nuevo traumatismo solo añade daño.",
+   "autoevaluacion": [
+    [
+     "¿Qué preservaba H. M.?",
+     "Capacidades como la retención breve y el aprendizaje de habilidades motoras."
+    ],
+    [
+     "¿Qué es un gradiente temporal?",
+     "Que los recuerdos recientes anteriores a la lesión se afectan más que los remotos."
+    ],
+    [
+     "¿Cómo aprovechar la memoria procedimental?",
+     "Practicando rutinas consistentes sin depender de recordar las sesiones."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Afasias y trastornos del lenguaje adquiridos",
+   "pregunta": "¿Cómo puede romperse el lenguaje de distintas maneras?",
+   "explicacion": "Se revisan afasias no fluentes y fluentes, las descripciones clásicas de Broca, Wernicke, conducción y global, la anomia y las alteraciones de lectura y escritura. El modelo de doble vía de Hickok y Poeppel actualiza la visión clásica. Los perfiles reales suelen ser mixtos y cambian con la recuperación. Se estudian estrategias de comunicación de apoyo, terapia del lenguaje intensiva a cargo de fonoaudiología y el respeto de la capacidad de decidir de quien tiene dificultades expresivas.",
+   "contexto": "Las observaciones de Broca (1861) y Wernicke (1874) fundaron el estudio del lenguaje en el cerebro, con un modelo luego revisado. Los modelos actuales describen redes amplias más que centros aislados del lenguaje.",
+   "conceptos": [
+    [
+     "Fluidez",
+     "Facilidad y extensión de la producción verbal."
+    ],
+    [
+     "Anomia",
+     "Dificultad para encontrar palabras."
+    ],
+    [
+     "Comunicación de apoyo",
+     "Uso de recursos para facilitar expresión y comprensión."
+    ],
+    [
+     "Lateralización",
+     "Predominio hemisférico de una función."
+    ]
+   ],
+   "evidencia_favor": "Revisiones de ensayos indican que la terapia del lenguaje mejora la comunicación funcional tras un ictus, con beneficio de una intensidad suficiente. La participación de cercanos en la conversación puede ampliar además las oportunidades de práctica.",
+   "limites": "Las categorías clásicas no clasifican bien a muchos pacientes y la correspondencia con áreas de Broca o Wernicke es imperfecta. La respuesta varía según extensión de la lesión, tiempo y objetivos.",
+   "caso": "FICTICIO. A Eduardo le cuesta decir lo que desea y la familia decide por él. Con imágenes, tiempo y preguntas claras puede expresar sus preferencias. Verifican cada decisión confirmando su respuesta.",
+   "practica": "Diseña pautas de comunicación para una familia ficticia. Entrega seis acciones concretas y una forma de comprobar comprensión sin infantilizar. Incluye además una pauta para momentos de frustración.",
+   "mito": "La persona con afasia ha perdido su inteligencia.",
+   "correccion": "La alteración afecta el lenguaje; muchas capacidades y la identidad pueden estar preservadas.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue afasia fluente de no fluente?",
+     "La facilidad y estructura de la producción, aunque los perfiles se combinan."
+    ],
+    [
+     "¿Quién aborda la terapia del lenguaje?",
+     "Principalmente fonoaudiología, en coordinación con el equipo."
+    ],
+    [
+     "¿Por qué evitar hablar por la persona?",
+     "Limita su participación y sus decisiones."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Agnosias y apraxias",
+   "pregunta": "¿Qué falla cuando se ve sin reconocer o se entiende sin poder actuar?",
+   "explicacion": "Lissauer distinguió agnosias aperceptivas y asociativas. La prosopagnosia afecta el reconocimiento de rostros. El caso de D. F., estudiado por Milner y Goodale, mostró acciones visualmente guiadas preservadas pese a percibir mal las formas, base del modelo de vías ventral y dorsal. Las apraxias, descritas sistemáticamente por Liepmann, alteran gestos y uso de objetos. Se diferencian de debilidad, déficit sensorial, incomprensión o demencia y se analizan sus efectos en actividades diarias.",
+   "contexto": "A fines del siglo XIX y comienzos del XX se describieron estos trastornos como fallos superiores, distintos de la ceguera o la parálisis. Muchas de esas descripciones siguen siendo útiles para orientar la evaluación clínica.",
+   "conceptos": [
+    [
+     "Agnosia aperceptiva",
+     "Fallo en construir una percepción integrada."
+    ],
+    [
+     "Agnosia asociativa",
+     "Percepción formada sin acceso a su significado."
+    ],
+    [
+     "Prosopagnosia",
+     "Dificultad para reconocer rostros."
+    ],
+    [
+     "Apraxia ideomotora",
+     "Alteración al realizar gestos a la orden o por imitación."
+    ]
+   ],
+   "evidencia_favor": "Disociaciones entre reconocimiento y acción apoyan la existencia de procesamiento visual parcialmente diferenciado. El análisis de errores permite además orientar qué apoyos pueden ser útiles.",
+   "limites": "La separación estricta entre vía ventral y dorsal simplifica sistemas muy interconectados, y las agnosias puras son raras. Los problemas de atención o lenguaje pueden confundirse con estos cuadros.",
+   "caso": "FICTICIO. Lidia reconoce a su hermano por la voz pero no por la cara. Acuerdan que él se presente al llegar y que use una señal distintiva. Practican juntos la estrategia en distintos lugares.",
+   "practica": "Diseña compensaciones para dos dificultades inventadas, una de reconocimiento y otra de acción. Entrega la capacidad preservada que aprovecha cada una. Indica además cómo verificarás que la compensación resulta aceptable.",
+   "mito": "Si alguien no reconoce objetos, necesita solo cambiar de lentes.",
+   "correccion": "La agnosia es un problema de procesamiento cerebral, aunque siempre deba evaluarse la visión.",
+   "autoevaluacion": [
+    [
+     "¿Qué distingue agnosia de ceguera?",
+     "La sensación está relativamente preservada, pero no se logra reconocer."
+    ],
+    [
+     "¿Qué mostró el caso D. F.?",
+     "Que guiar la acción y percibir conscientemente la forma pueden disociarse."
+    ],
+    [
+     "¿Qué debe descartarse ante una apraxia?",
+     "Debilidad, problemas sensoriales y falta de comprensión."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Funciones ejecutivas y regulación de la conducta",
+   "pregunta": "¿Cómo se organiza la conducta hacia metas y qué ocurre al fallar?",
+   "explicacion": "Se estudian inhibición, actualización y flexibilidad según Miyake, el sistema atencional supervisor de Norman y Shallice, la planificación y la iniciativa. Las lesiones frontales y de sus conexiones pueden producir impulsividad, apatía, perseveración o juicio alterado; el marcador somático de Damasio propuso un papel de señales emocionales en decisiones. El concepto de «síndrome disejecutivo» evita reducirlo a un lóbulo. Muchas personas rinden bien en pruebas estructuradas y fallan en situaciones abiertas.",
+   "contexto": "Los cambios de conducta tras lesiones frontales, célebres desde Gage, desafiaron a pruebas de inteligencia que parecían mostrar normalidad. Hoy se estudian como procesos de control distribuidos en redes amplias.",
+   "conceptos": [
+    [
+     "Inhibición",
+     "Frenar respuestas automáticas o irrelevantes."
+    ],
+    [
+     "Actualización",
+     "Renovar contenidos de la memoria de trabajo."
+    ],
+    [
+     "Flexibilidad",
+     "Cambiar de criterio o estrategia."
+    ],
+    [
+     "Apatía",
+     "Reducción de la iniciativa y la conducta dirigida a metas."
+    ]
+   ],
+   "evidencia_favor": "Análisis factoriales muestran componentes ejecutivos relacionados pero separables, y la gestión de metas entrenada tiene apoyo en rehabilitación. Entrenar estrategias de planificación en actividades reales puede mejorar su ejecución.",
+   "limites": "Las pruebas ejecutivas mezclan varios procesos y correlacionan modestamente con la vida diaria. La hipótesis del marcador somático ha recibido críticas metodológicas. La fatiga y el ánimo influyen además en el rendimiento observado.",
+   "caso": "FICTICIO. Ariel enumera los pasos para preparar una comida, pero al hacerlo se distrae y omite apagar el horno. Se entrena una pauta de detenerse y verificar. Se registran los olvidos para revisar la pauta.",
+   "practica": "Descompón una tarea cotidiana en pasos y puntos de control. Entrega una lista externa para un caso ficticio y cómo se retirarán apoyos. Indica además cómo sabrás que puede retirarse un apoyo.",
+   "mito": "Las funciones ejecutivas son una sola capacidad situada en el lóbulo frontal.",
+   "correccion": "Son varios procesos que dependen de redes que incluyen regiones frontales y no frontales.",
+   "autoevaluacion": [
+    [
+     "¿Cuáles son los tres componentes de Miyake?",
+     "Inhibición, actualización y cambio."
+    ],
+    [
+     "¿Por qué un buen test no descarta dificultades?",
+     "La situación estructurada aporta la organización que falta en la vida real."
+    ],
+    [
+     "¿Confundiría apatía con depresión?",
+     "Pueden solaparse, por lo que se evalúa la tristeza y otros signos además de la iniciativa."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Cognición social, emoción y cambios de personalidad",
+   "pregunta": "¿Cómo altera el daño cerebral la forma de relacionarse?",
+   "explicacion": "Se revisan reconocimiento de emociones, teoría de la mente, empatía, regulación y conducta social, con contribuciones de amígdala, corteza prefrontal ventromedial y redes temporoparietales. Traumatismos, demencia frontotemporal e ictus pueden provocar desinhibición, indiferencia o malentendidos sociales. Se distinguen cambios neurológicos, reacciones psicológicas a la pérdida y rasgos previos. La depresión posterior al ictus es frecuente y relevante. Ante desesperanza o riesgo de autolesión se requiere derivación y apoyo inmediato según protocolos.",
+   "contexto": "La neurociencia social y afectiva amplió desde los años noventa una neuropsicología antes centrada en memoria, lenguaje y percepción. El área integra hoy métodos clínicos, experimentales y de neuroimagen.",
+   "conceptos": [
+    [
+     "Teoría de la mente",
+     "Atribución de estados mentales a otros."
+    ],
+    [
+     "Desinhibición",
+     "Dificultad para contener conductas inapropiadas."
+    ],
+    [
+     "Depresión postictus",
+     "Cuadro depresivo posterior a un accidente cerebrovascular."
+    ],
+    [
+     "Cambio premórbido",
+     "Diferencia respecto del funcionamiento anterior."
+    ]
+   ],
+   "evidencia_favor": "Alteraciones de cognición social aparecen en varias condiciones neurológicas y se asocian con dificultades de relación y reinserción laboral. Las observaciones de familiares aportan además información que las pruebas breves omiten.",
+   "limites": "Las pruebas disponibles dependen de cultura y lenguaje, y tienen menos normas. La evidencia sobre su rehabilitación es aún limitada. Conviene combinar pruebas, observación e informantes antes de sacar conclusiones.",
+   "caso": "FICTICIO. Desde su lesión, Patricio hace comentarios hirientes. Su familia aprende a anticipar situaciones y dar retroalimentación breve, sin tolerar riesgos ni humillarlo. También preguntan al equipo médico por su ánimo.",
+   "practica": "Analiza un intercambio inventado. Entrega posibles causas del cambio, datos previos necesarios y una respuesta familiar respetuosa y segura. Señala además qué apoyo ofrecerías a la familia.",
+   "mito": "Tras una lesión, la persona se porta mal a propósito.",
+   "correccion": "La regulación puede estar alterada neurológicamente, aunque el contexto y las consecuencias sigan influyendo.",
+   "autoevaluacion": [
+    [
+     "¿Por qué recoger el funcionamiento previo?",
+     "Para saber si la conducta representa un cambio atribuible."
+    ],
+    [
+     "¿Qué hacer si hay señales de riesgo vital?",
+     "Activar ayuda urgente y no dejar el asunto para una revisión rutinaria."
+    ],
+    [
+     "¿Son universales las pruebas sociales?",
+     "No; dependen de convenciones culturales y lingüísticas."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Trastornos neurocognitivos y envejecimiento",
+   "pregunta": "¿Cómo diferenciar el envejecimiento habitual de un deterioro patológico?",
+   "explicacion": "Se describen cambios esperables de velocidad y memoria, trastorno neurocognitivo leve y mayor, y perfiles típicos de enfermedad de Alzheimer, vascular, por cuerpos de Lewy y frontotemporal, que con frecuencia coexisten. Se distingue del delirium, de inicio agudo y fluctuante, y de problemas como depresión, fármacos o déficits sensoriales. Los biomarcadores aportan información especializada. La Comisión Lancet identifica factores potencialmente modificables, sin que ello permita garantizar la prevención en una persona concreta.",
+   "contexto": "Alzheimer describió en 1906 un caso que dio nombre a la enfermedad; durante décadas se atribuyó buena parte del deterioro a la «senilidad» normal. La investigación actual busca además detectar antes los cambios relevantes.",
+   "conceptos": [
+    [
+     "Deterioro leve",
+     "Declive cognitivo con autonomía básicamente conservada."
+    ],
+    [
+     "Demencia",
+     "Declive que interfiere en la independencia."
+    ],
+    [
+     "Delirium",
+     "Alteración aguda de atención y conciencia."
+    ],
+    [
+     "Factor modificable",
+     "Exposición sobre la que es posible intervenir."
+    ]
+   ],
+   "evidencia_favor": "El curso, el perfil cognitivo y el funcionamiento ayudan a orientar el diagnóstico; factores como hipertensión, audición e inactividad se asocian a mayor riesgo. El seguimiento en el tiempo mejora además la precisión de las conclusiones clínicas.",
+   "limites": "Los perfiles se superponen y no confirman la patología. No todo deterioro leve progresa y la evidencia preventiva experimental es parcial. El acceso a evaluación especializada y biomarcadores es además desigual.",
+   "caso": "FICTICIO. En dos días, Doña Berta se muestra confusa y somnolienta. Su hija no lo atribuye a la edad y busca atención urgente por posible delirium. El equipo médico busca infecciones, fármacos y otras causas.",
+   "practica": "Elabora una tabla que compare envejecimiento, delirium, depresión y demencia. Entrega inicio, curso, señales de alerta y derivación. Añade además una recomendación para hablar con la familia.",
+   "mito": "Perder la memoria de forma incapacitante es normal al envejecer.",
+   "correccion": "Los cambios habituales no anulan la autonomía; un declive notorio requiere evaluación.",
+   "autoevaluacion": [
+    [
+     "¿Qué separa trastorno leve y mayor?",
+     "La interferencia con la independencia en actividades cotidianas."
+    ],
+    [
+     "¿Qué sugiere un inicio en horas o días?",
+     "Delirium u otra causa aguda que exige atención médica."
+    ],
+    [
+     "¿Garantiza la prevención controlar factores de riesgo?",
+     "No; reduce riesgo a nivel poblacional sin asegurar resultados individuales."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Entrevista, historia y observación neuropsicológica",
+   "pregunta": "¿Qué se necesita saber antes de interpretar una prueba?",
+   "explicacion": "La evaluación comienza con la pregunta de derivación, curso de los síntomas, antecedentes médicos, escolares y laborales, idioma, medicamentos, sueño, sustancias, ánimo y actividades cotidianas. Se recoge información de un informante con autorización y se observan atención, comunicación, fatiga, estrategias y conciencia del déficit. Se revisan visión, audición y motricidad. El enfoque hipotético-deductivo selecciona pruebas según hipótesis, frente a baterías fijas como la Halstead-Reitan, cada uno con ventajas.",
+   "contexto": "La evaluación pasó de detectar «organicidad» a describir perfiles funcionales que orienten diagnóstico, apoyos y rehabilitación. Hoy se valora también la experiencia subjetiva de la persona evaluada.",
+   "conceptos": [
+    [
+     "Funcionamiento premórbido",
+     "Nivel anterior a la lesión o enfermedad."
+    ],
+    [
+     "Informante",
+     "Persona que aporta observaciones sobre cambios cotidianos."
+    ],
+    [
+     "Batería fija",
+     "Conjunto estándar de pruebas para todos."
+    ],
+    [
+     "Enfoque flexible",
+     "Selección guiada por hipótesis y características."
+    ]
+   ],
+   "evidencia_favor": "La historia y el curso aportan información diagnóstica que las puntuaciones aisladas no contienen, especialmente para interpretar el rendimiento esperado. La observación directa permite además formular hipótesis sobre estrategias y apoyos.",
+   "limites": "Los recuerdos de pacientes e informantes tienen sesgos, y la estimación premórbida es imprecisa, sobre todo con baja escolaridad o lenguas distintas. La disponibilidad de informantes confiables no siempre está garantizada en consulta.",
+   "caso": "FICTICIO. Antes de evaluar a Yolanda se descubre que olvidó sus lentes y durmió muy poco. La profesional reprograma parte del examen y lo registra. Explica a Yolanda por qué cambia la fecha.",
+   "practica": "Diseña una entrevista para un motivo ficticio de olvidos. Entrega preguntas por área, información colateral y factores que obligarían a aplazar o derivar. Explica además por qué cada área es pertinente al motivo.",
+   "mito": "Las pruebas hablan por sí solas.",
+   "correccion": "Una puntuación adquiere sentido al relacionarla con historia, condiciones de aplicación y funcionamiento.",
+   "autoevaluacion": [
+    [
+     "¿Por qué estimar el nivel premórbido?",
+     "Para distinguir un declive de un desempeño habitual en la persona."
+    ],
+    [
+     "¿Qué ventaja tiene el enfoque flexible?",
+     "Ajusta la exploración a las hipótesis y reduce pruebas innecesarias."
+    ],
+    [
+     "¿Qué registrar sobre la sesión?",
+     "Fatiga, apoyos sensoriales, interrupciones y cualquier desviación del procedimiento."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Normas, puntuaciones e interpretación de perfiles",
+   "pregunta": "¿Cuándo una puntuación baja indica un problema real?",
+   "explicacion": "Se revisan puntuaciones estándar y percentiles, baremos por edad y escolaridad, error de medición, efectos de práctica y cambio confiable. Al administrar muchas pruebas es frecuente que personas sanas obtengan alguna puntuación baja, por lo que se consideran tasas base de dispersión. Se examinan sensibilidad, especificidad, sesgos culturales y validez del desempeño. La interpretación busca patrones convergentes y coherentes con la historia, sin convertir un corte en diagnóstico. No se difunden contenidos protegidos de pruebas.",
+   "contexto": "La profesión desarrolló normas demográficas al constatar que muchas diferencias atribuidas a lesión reflejaban educación o idioma. Las normas deben actualizarse porque las poblaciones cambian con el tiempo.",
+   "conceptos": [
+    [
+     "Percentil",
+     "Posición relativa respecto del grupo normativo."
+    ],
+    [
+     "Efecto de práctica",
+     "Mejora por haber realizado antes la prueba."
+    ],
+    [
+     "Cambio confiable",
+     "Diferencia que excede la variación esperable por error."
+    ],
+    [
+     "Sensibilidad",
+     "Proporción de casos afectados que se detectan."
+    ]
+   ],
+   "evidencia_favor": "Ajustar normas y analizar dispersión reduce falsos positivos frente a interpretar cada puntuación baja como déficit. Comunicar intervalos de confianza ayuda además a no sobrevalorar diferencias pequeñas.",
+   "limites": "Faltan baremos adecuados para muchos grupos, los ajustes pueden ocultar diferencias relevantes y las pruebas tienen validez ecológica limitada. Toda conclusión debe señalar la pertinencia de las normas utilizadas.",
+   "caso": "FICTICIO. De veinte índices, dos están bajos en un adulto sin quejas. El evaluador no diagnostica; revisa condiciones, coherencia y frecuencia esperable de ese patrón. Ofrece revisar en el futuro si aparecen cambios.",
+   "practica": "Interpreta una tabla ficticia de puntuaciones. Entrega qué hallazgos convergen, cuáles podrían ser ruido y qué información adicional pedirías. Indica además qué nivel de confianza tiene cada conclusión.",
+   "mito": "Toda puntuación bajo el promedio revela daño cerebral.",
+   "correccion": "Por definición muchas personas sanas puntúan bajo el promedio, y múltiples factores explican un resultado bajo.",
+   "autoevaluacion": [
+    [
+     "¿Por qué muchas pruebas generan falsos hallazgos?",
+     "Aumentan la probabilidad de que alguna puntuación sea baja por azar."
+    ],
+    [
+     "¿Qué problema tiene repetir una prueba?",
+     "La práctica puede mejorar el resultado sin cambio real de la función."
+    ],
+    [
+     "¿Basta un punto de corte?",
+     "No; el error, las tasas base y el contexto condicionan su significado."
+    ]
+   ],
+   "nivel": "ROBUSTA"
+  },
+  {
+   "titulo": "Neuropsicología infantil y del neurodesarrollo",
+   "pregunta": "¿Qué cambia cuando el cerebro evaluado está en desarrollo?",
+   "explicacion": "Se estudian trayectorias de desarrollo, efectos de lesiones perinatales, epilepsia, traumatismos, prematuridad y condiciones como el trastorno por déficit de atención o las dificultades específicas de aprendizaje, con perfiles heterogéneos. Se advierte que un déficit puede manifestarse tarde, al crecer las exigencias. La evaluación integra familia y escuela, observa adaptaciones y evita inferir un diagnóstico solo por un perfil. El objetivo principal es orientar apoyos educativos y de participación con metas revisables.",
+   "contexto": "Los modelos adultos de lesión se trasladaron inicialmente a la infancia, hasta reconocer que un sistema en formación sigue reglas distintas. Hoy se reconoce la infancia como un campo con métodos y preguntas propios.",
+   "conceptos": [
+    [
+     "Trayectoria",
+     "Evolución de una función con la edad."
+    ],
+    [
+     "Efecto demorado",
+     "Dificultad que aparece cuando se requiere la función."
+    ],
+    [
+     "Comorbilidad",
+     "Presencia conjunta de varias condiciones."
+    ],
+    [
+     "Ajuste educativo",
+     "Modificación que facilita aprender y participar."
+    ]
+   ],
+   "evidencia_favor": "Los estudios longitudinales de lesiones tempranas muestran que edad, gravedad y ambiente familiar influyen en los resultados a largo plazo. La estimulación y los apoyos escolares acompañan además una mejor participación.",
+   "limites": "Los perfiles cognitivos no permiten por sí solos diagnosticar TDAH ni dislexia, y las normas locales pueden ser escasas. La comparación con normas exige considerar lengua, escolaridad y contexto familiar.",
+   "caso": "FICTICIO. Tras un traumatismo a los cinco años, Amanda parecía recuperada, pero a los diez le cuesta organizar tareas. Se revisa la historia y se coordinan apoyos escolares. La familia y la escuela acuerdan una revisión.",
+   "practica": "Redacta recomendaciones escolares para un perfil inventado. Entrega cuatro ajustes, quién los aplica y cómo se revisará su utilidad. Indica además cómo participará el niño en las decisiones.",
+   "mito": "Si un niño se ve recuperado, no necesita seguimiento.",
+   "correccion": "Algunas dificultades emergen con demandas posteriores y conviene vigilar el desarrollo.",
+   "autoevaluacion": [
+    [
+     "¿Qué es un efecto demorado?",
+     "Una alteración que se hace visible cuando la función debería consolidarse o exigirse."
+    ],
+    [
+     "¿Por qué incluir a la escuela?",
+     "Informa el funcionamiento real y aplica los apoyos."
+    ],
+    [
+     "¿Diagnostica un test el TDAH?",
+     "No; se requiere historia, síntomas en distintos contextos y juicio clínico."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Epilepsia, cirugía cerebral y mapeo de funciones",
+   "pregunta": "¿Qué aporta la neuropsicología antes y después de una intervención sobre el cerebro?",
+   "explicacion": "Se estudian las epilepsias focales y generalizadas, sus efectos sobre memoria, atención, lenguaje y ánimo, y la influencia de las crisis, los fármacos y el estigma. En quienes se evalúan para cirugía, el perfil neuropsicológico contribuye a lateralizar disfunciones y a estimar riesgos cognitivos, junto con neuroimagen y electroencefalografía. Se revisan la estimulación cortical de Penfield, el procedimiento de Wada, la resonancia funcional y la evaluación despierta durante cirugías de tumores para preservar funciones relevantes.",
+   "contexto": "Penfield y sus colaboradores en Montreal cartografiaron desde los años treinta funciones mediante estimulación eléctrica de la corteza en pacientes despiertos operados por epilepsia. Sus mapas siguen citándose en la enseñanza.",
+   "conceptos": [
+    [
+     "Epilepsia focal",
+     "Crisis que se originan en redes limitadas a un hemisferio."
+    ],
+    [
+     "Lateralización del lenguaje",
+     "Predominio de un hemisferio para procesos lingüísticos."
+    ],
+    [
+     "Mapeo cortical",
+     "Identificación de funciones mediante estimulación o registro."
+    ],
+    [
+     "Riesgo cognitivo",
+     "Probabilidad de perder capacidades tras una intervención."
+    ]
+   ],
+   "evidencia_favor": "Un buen rendimiento previo en memoria verbal se asocia con mayor riesgo de declive tras ciertas resecciones temporales izquierdas, información útil para decidir junto con el equipo.",
+   "limites": "Las predicciones individuales son inciertas, las técnicas de mapeo no coinciden siempre y los efectos de crisis y medicamentos dificultan atribuir cada dificultad a una región.",
+   "caso": "FICTICIO. Antes de una cirugía, Javiera teme perder las palabras. El equipo explica qué estiman sus evaluaciones, qué incertidumbre queda y recoge cuáles actividades le importa más preservar. Con eso acuerdan prioridades y un seguimiento posterior.",
+   "practica": "Redacta una explicación previa a cirugía para un personaje ficticio. Entrega beneficios buscados, riesgos cognitivos posibles, incertidumbres y tres preguntas para el equipo tratante. Usa frases claras y sin alarmismo.",
+   "mito": "Una persona con epilepsia tiene necesariamente menor inteligencia.",
+   "correccion": "El funcionamiento cognitivo es muy variable y muchas personas con epilepsia rinden dentro de lo esperado.",
+   "autoevaluacion": [
+    [
+     "¿Para qué evaluar antes de operar?",
+     "Para tener una línea base, orientar la localización y estimar riesgos cognitivos."
+    ],
+    [
+     "¿Qué factores además de la lesión afectan el rendimiento?",
+     "Las crisis, los medicamentos, el sueño y el estado de ánimo."
+    ],
+    [
+     "¿Por qué operar con el paciente despierto en algunos casos?",
+     "Permite comprobar en el momento funciones como el lenguaje y preservar zonas necesarias."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Principios y evidencia de la rehabilitación cognitiva",
+   "pregunta": "¿Qué puede recuperarse y qué conviene compensar?",
+   "explicacion": "Se distinguen restauración, compensación, sustitución y modificación ambiental, dentro de modelos de funcionamiento como la CIF de la OMS. Las revisiones de Cicerone y colaboradores respaldan entrenamiento de estrategias para atención, memoria y ejecución, y programas integrales. Se estudian práctica distribuida, aprendizaje sin errores, desarrollado por Baddeley y Wilson para amnesia, metas específicas y generalización planificada. La intervención se integra con terapia ocupacional, fonoaudiología, kinesiología y medicina, centrada en lo que importa a la persona.",
+   "contexto": "Zangwill propuso en 1947 distinguir compensación, sustitución y reentrenamiento, categorías que aún organizan la rehabilitación. Hoy la práctica combina esas opciones según metas y características de cada persona.",
+   "conceptos": [
+    [
+     "Restitución",
+     "Intento de recuperar la función alterada."
+    ],
+    [
+     "Compensación",
+     "Uso de recursos alternativos para lograr la actividad."
+    ],
+    [
+     "Aprendizaje sin errores",
+     "Práctica que minimiza respuestas equivocadas."
+    ],
+    [
+     "Generalización",
+     "Aplicación de lo aprendido a otros contextos."
+    ]
+   ],
+   "evidencia_favor": "El entrenamiento en estrategias compensatorias y los programas interdisciplinarios cuentan con apoyo para mejorar funcionamiento en daño adquirido. La práctica en contextos reales facilita además el uso cotidiano de estrategias.",
+   "limites": "Los ensayos son heterogéneos y a menudo pequeños. No siempre se sabe qué componente actúa ni cuánto se sostiene la mejora. El acceso y la continuidad de los programas influyen además en los resultados.",
+   "caso": "FICTICIO. Ramón desea volver a cocinar. En lugar de ejercitar listas abstractas, practica recetas reales con temporizador, pasos visibles y supervisión decreciente. Ajustan los apoyos según lo observado cada semana.",
+   "practica": "Convierte un déficit inventado en una meta funcional, una estrategia y un plan de generalización. Entrega cómo medirás el avance en la actividad. Incluye además la opinión de la persona sobre su meta.",
+   "mito": "El cerebro es un músculo que se recupera haciendo cualquier ejercicio mental.",
+   "correccion": "La mejora tiende a ser específica; se necesita práctica dirigida a metas y transferencia planificada.",
+   "autoevaluacion": [
+    [
+     "¿Cuándo priorizar compensación?",
+     "Cuando la restitución es limitada y existe una vía alternativa para lograr la actividad."
+    ],
+    [
+     "¿Por qué evitar errores en amnesia grave?",
+     "La persona puede fortalecer el error sin recordar que lo era."
+    ],
+    [
+     "¿Qué es una meta funcional?",
+     "Un logro observable en la vida diaria que la persona valora."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Ayudas externas, familia y reinserción",
+   "pregunta": "¿Cómo mantener la autonomía y la participación con déficits persistentes?",
+   "explicacion": "Se revisan agendas, alarmas, listas, aplicaciones y adaptaciones del hogar, con aprendizaje explícito de su uso; el estudio NeuroPage de Wilson mostró utilidad de recordatorios. Se aborda el ajuste emocional y la identidad según enfoques holísticos como el de Prigatano, la psicoeducación familiar, la sobrecarga del cuidador, el retorno al estudio o trabajo y los ajustes razonables. En Chile la Ley 20.422 establece normas sobre igualdad de oportunidades e inclusión de personas con discapacidad.",
+   "contexto": "Los programas holísticos surgidos en los años setenta y ochenta integraron cognición, emoción y comunidad en la rehabilitación. Estos modelos destacaron además la conciencia del déficit y las relaciones sociales.",
+   "conceptos": [
+    [
+     "Ayuda externa",
+     "Recurso fuera de la memoria que apoya una actividad."
+    ],
+    [
+     "Participación",
+     "Implicación en roles sociales significativos."
+    ],
+    [
+     "Ajuste razonable",
+     "Adaptación necesaria que no impone carga desproporcionada."
+    ],
+    [
+     "Desvanecimiento",
+     "Retiro gradual de apoyos."
+    ]
+   ],
+   "evidencia_favor": "Los recordatorios externos mejoran la realización de tareas cotidianas en personas con problemas de memoria y planificación en ensayos controlados. El apoyo a familias mejora además el ajuste y la carga percibida.",
+   "limites": "Su uso se abandona si no hay entrenamiento o no se ajusta a preferencias, y la reinserción depende también de empleadores y servicios. Faltan comparaciones de largo plazo entre distintas ayudas y modos de enseñanza.",
+   "caso": "FICTICIO. Ignacia vuelve a trabajar con una lista digital, pausas y tareas secuenciadas. Revisa con su jefatura qué funciona sin divulgar más salud de la necesaria. Fijan una fecha para revisar los ajustes.",
+   "practica": "Selecciona una ayuda para una persona ficticia. Entrega criterios de elección, pasos para enseñarla, apoyo familiar y señales de que debe cambiarse. Explica además cómo recogerás la preferencia de la persona.",
+   "mito": "Usar ayudas externas impide que el cerebro se recupere.",
+   "correccion": "No hay base para asumirlo; las ayudas permiten participar y practicar actividades significativas.",
+   "autoevaluacion": [
+    [
+     "¿Qué hace útil una ayuda?",
+     "Que sea accesible, se entrene y responda a una necesidad concreta."
+    ],
+    [
+     "¿Por qué incluir a la familia?",
+     "Puede sostener rutinas y necesita comprender los cambios y cuidarse."
+    ],
+    [
+     "¿Quién decide qué contar en el trabajo?",
+     "La persona, informada de sus derechos y de las adaptaciones que requiere."
+    ]
+   ],
+   "nivel": "CONSISTENTE"
+  },
+  {
+   "titulo": "Laboratorio de perfil neuropsicológico",
+   "pregunta": "¿Cómo pasar de datos dispersos a una explicación útil?",
+   "explicacion": "El laboratorio integra una historia, observaciones, informante y puntuaciones inventadas. Se construye una tabla de dominios, se distinguen fortalezas y debilidades, se verifican condiciones de validez y se formulan hipótesis alternativas considerando curso y neuroanatomía sin forzar localización. Luego se redacta una devolución comprensible que conecta hallazgos con actividades, propone apoyos y declara incertidumbres. Un par revisa conclusiones excesivas, lenguaje deficitario y recomendaciones que no respondan a los problemas de la persona.",
+   "contexto": "La devolución se ha consolidado como parte de la intervención, no solo como entrega de resultados a otros profesionales. Se recomienda además preguntar qué entendió la persona y qué le preocupa.",
+   "conceptos": [
+    [
+     "Perfil",
+     "Patrón de fortalezas y dificultades."
+    ],
+    [
+     "Coherencia anatomoclínica",
+     "Compatibilidad entre hallazgos y lesión conocida."
+    ],
+    [
+     "Devolución",
+     "Explicación y diálogo sobre resultados."
+    ],
+    [
+     "Recomendación accionable",
+     "Propuesta concreta, factible y con responsable."
+    ]
+   ],
+   "evidencia_favor": "Integrar fuentes y vincular resultados con metas mejora la utilidad de la evaluación para pacientes, familias y equipos. La revisión entre colegas permite además detectar interpretaciones alternativas no consideradas.",
+   "limites": "Con datos ficticios no se practica la relación real ni la administración. La formulación puede parecer más ordenada que en la clínica. También conviene ensayar la devolución con una audiencia no especializada.",
+   "caso": "FICTICIO. El grupo observa lentitud generalizada que podría afectar memoria y ejecución. Reformula el perfil antes de informar tres déficits independientes. También ajusta las recomendaciones según ese nuevo perfil. Luego comparte el borrador con el resto del equipo.",
+   "practica": "Analiza el expediente inventado y entrega tabla de dominios, dos hipótesis, devolución en una página y tres recomendaciones accionables. Incluye además una fortaleza en cada apartado pertinente.",
+   "mito": "Un buen informe es el que usa más términos neuroanatómicos.",
+   "correccion": "Debe ser preciso, comprensible y útil para decidir apoyos.",
+   "autoevaluacion": [
+    [
+     "¿Cómo afecta la lentitud a otras pruebas?",
+     "Puede bajar puntuaciones dependientes del tiempo sin un déficit específico adicional."
+    ],
+    [
+     "¿Qué incluye una devolución útil?",
+     "Hallazgos comprensibles, fortalezas, implicaciones y pasos acordados."
+    ],
+    [
+     "¿Qué revisa el par?",
+     "Saltos inferenciales, omisiones y recomendaciones poco factibles."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  },
+  {
+   "titulo": "Evaluación aplicada de un programa de entrenamiento cerebral",
+   "pregunta": "¿Qué evidencia permitiría creer que un entrenamiento mejora la vida diaria?",
+   "explicacion": "Se evalúa un programa ficticio que promete prevenir demencia y mejorar la memoria general mediante juegos. Se distinguen mejoras en la tarea entrenada, transferencia cercana y lejana; se revisan grupos de control activos, expectativas, medidas funcionales, seguimiento, abandono y conflictos de interés. La revisión de Simons y colaboradores halló poco apoyo para transferencia amplia. El dictamen debe separar entretenimiento, práctica específica y promesas sanitarias, y advertir costos de oportunidad para personas y servicios.",
+   "contexto": "El auge comercial del entrenamiento cerebral en los años 2000 motivó declaraciones de científicos y sanciones por publicidad engañosa en algunos países. El desacuerdo sobre sus beneficios continúa entre investigadores y empresas.",
+   "conceptos": [
+    [
+     "Transferencia cercana",
+     "Mejora en tareas muy parecidas a la entrenada."
+    ],
+    [
+     "Transferencia lejana",
+     "Mejora en capacidades o actividades distintas."
+    ],
+    [
+     "Control activo",
+     "Comparación con una actividad que genera expectativas similares."
+    ],
+    [
+     "Medida funcional",
+     "Indicador de desempeño en la vida diaria."
+    ]
+   ],
+   "evidencia_favor": "Las personas mejoran con la práctica en las tareas entrenadas y a veces en tareas cercanas, y algunos ensayos grandes observan efectos acotados. Algunas actividades de práctica cognitiva pueden resultar motivadoras y agradables para quienes participan.",
+   "limites": "La transferencia lejana es débil o inconsistente y no hay base para prometer prevención de demencia a partir de estos juegos. Los resultados de un programa no deben extenderse automáticamente a otros.",
+   "caso": "FICTICIO. Una residencia quiere destinar su presupuesto a licencias. La evaluadora propone comparar con actividades sociales y medir participación antes de adoptarlo. Acuerdan evaluar satisfacción y funcionamiento cotidiano. Luego comparte el borrador con el resto del equipo.",
+   "practica": "Redacta un dictamen de una página sobre la oferta inventada. Entrega afirmaciones aceptables, no demostradas y el ensayo que las pondría a prueba. Indica además qué medida funcional usarías en ese ensayo.",
+   "mito": "Subir de nivel en una aplicación demuestra que la memoria mejoró.",
+   "correccion": "Puede reflejar aprendizaje de esa tarea y estrategias propias, sin mejora general.",
+   "autoevaluacion": [
+    [
+     "¿Para qué un control activo?",
+     "Separa el efecto específico de las expectativas y la implicación."
+    ],
+    [
+     "¿Qué demuestra la transferencia cercana?",
+     "Cambio en habilidades similares, no necesariamente en la vida diaria."
+    ],
+    [
+     "¿Qué es el costo de oportunidad?",
+     "Lo que se deja de hacer al gastar tiempo y dinero en algo de beneficio incierto."
+    ]
+   ],
+   "nivel": "EN-DEBATE"
+  },
+  {
+   "titulo": "Integración: cerebro, persona y participación",
+   "pregunta": "¿Cómo unir explicación cerebral y vida concreta sin reduccionismo?",
+   "explicacion": "La síntesis relaciona historia, lógica de inferencia, redes, etiologías, síndromes, evaluación y rehabilitación. Se formula cada caso desde la persona: lesión o enfermedad, perfil cognitivo, emoción, entorno, actividades y metas. Se ponderan certezas, se evita el neuroesencialismo y se discuten autonomía, consentimiento cuando la capacidad fluctúa, privacidad y acceso desigual a rehabilitación. El producto final es un plan interdisciplinario con seguimiento, criterios de ajuste y participación efectiva de la persona y su red.",
+   "contexto": "La Clasificación Internacional del Funcionamiento de 2001 integró estructuras corporales, actividad, participación y factores ambientales en un lenguaje común. Ese marco favorece además que distintos profesionales compartan objetivos comprensibles.",
+   "conceptos": [
+    [
+     "Neuroesencialismo",
+     "Reducir la persona a explicaciones cerebrales."
+    ],
+    [
+     "Capacidad de decidir",
+     "Aptitud específica para comprender y elegir en una situación."
+    ],
+    [
+     "Trabajo interdisciplinario",
+     "Integración de saberes hacia metas comunes."
+    ],
+    [
+     "Factor ambiental",
+     "Condición externa que facilita o limita."
+    ]
+   ],
+   "evidencia_favor": "Los enfoques que combinan estrategias cognitivas, apoyo emocional y adaptación del entorno abordan mejor la participación que el entrenamiento aislado. Las metas compartidas facilitan además coordinar el trabajo de distintos profesionales.",
+   "limites": "El acceso a equipos completos es desigual y faltan ensayos de largo plazo. Las metas personales pueden entrar en tensión con la seguridad. La evaluación de planes complejos requiere medir varios resultados a lo largo del tiempo.",
+   "caso": "FICTICIO. Don Efraín quiere seguir viviendo solo. El equipo y su familia prueban apoyos graduales, definen riesgos inaceptables y acuerdan revisar con él cada mes. Documentan también sus razones y preferencias.",
+   "practica": "Elabora un plan integrador para un caso inventado. Entrega metas, apoyos, responsables, dilema ético y criterios de revisión. Explica además cómo participará la persona en cada revisión.",
+   "mito": "Conocer la lesión basta para saber qué vida podrá llevar la persona.",
+   "correccion": "La participación depende también de estrategias, emociones, apoyos y ambiente.",
+   "autoevaluacion": [
+    [
+     "¿Qué añade la participación al déficit?",
+     "Muestra cómo la condición afecta roles reales y qué puede facilitarse."
+    ],
+    [
+     "¿Se pierde la capacidad de decidir en bloque?",
+     "No; depende de la decisión y del momento, y puede apoyarse."
+    ],
+    [
+     "¿Cómo resolver seguridad y autonomía?",
+     "Deliberando con la persona, graduando apoyos y revisando evidencia del riesgo."
+    ]
+   ],
+   "nivel": "PRÁCTICA-PROFESIONAL"
+  }
+ ]
+}
