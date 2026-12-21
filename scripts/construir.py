@@ -45,6 +45,30 @@ def lista(items):
     return "\n".join(f"- {i}" for i in items)
 
 
+def enlaces(x):
+    """DOI y URL comprobados de una fuente, como enlaces Markdown."""
+    url = lambda u: u.replace("(", "%28").replace(")", "%29")
+    res = []
+    if x.get("doi"):
+        res.append(f"[DOI {x['doi']}](https://doi.org/{url(x['doi'])})")
+    if x.get("url"):
+        res.append(f"[enlace]({url(x['url'])})")
+    return " · ".join(res)
+
+
+def estado(x):
+    return f"✅ {enlaces(x)}" if x.get("verificada") else "⏳ por verificar"
+
+
+def referencia(x, marcar):
+    return f"{x['autor']} ({x['anio']}). *{x['titulo']}*." + (f" {estado(x)}" if marcar else "")
+
+
+def revisada(p):
+    """La parte ya pasó por la comprobación de referencias (al menos una está marcada)."""
+    return any(x.get("verificada") for x in p["fuentes"])
+
+
 def clase(p, cl, todas):
     ruta, n = cl["ruta"], cl["num"]
     r = lambda d: c.rel(d, ruta)
@@ -60,9 +84,17 @@ def clase(p, cl, todas):
     c.escribir(ficha, f.mapa_clase(p, cl))
     preg = "\n\n".join(f"**{i}. {q}**" for i, (q, _) in enumerate(cl["autoevaluacion"], 1))
     resp = "\n".join(f"{i}. {a}" for i, (_, a) in enumerate(cl["autoevaluacion"], 1))
-    fuentes = lambda tipos: lista(f"{x['autor']} ({x['anio']}). *{x['titulo']}*." for x in p["fuentes"] if x["tipo"].split()[0] in tipos)
+    fuentes = lambda tipos: lista(referencia(x, revisada(p)) for x in p["fuentes"] if x["tipo"].split()[0] in tipos)
     prim = fuentes({"primaria"}) or "- Sin fuente primaria asignada a esta parte: pendiente de verificación."
     otras = fuentes({"revisión", "metaanálisis", "manual", "guía"}) or "- Pendiente de verificación."
+    politica = f"[política de fuentes]({r('fuentes/POLITICA_DE_FUENTES.md')})"
+    if revisada(p):
+        aviso = (f"✅ significa **referencia comprobada** (la obra existe y sus datos coinciden) y ⏳ pendiente, según la {politica}. "
+                 "No equivale a clase verificada: el texto no está cotejado frase por frase y la etiqueta de evidencia no se ha revisado. "
+                 "Estado de la clase: guía de estudio desarrollada; faltan el análisis de estudio clásico e investigación contemporánea y la revisión experta.")
+    else:
+        aviso = (f"Referencias de partida **por verificar** según la {politica}. Estado de la clase: guía de estudio desarrollada; "
+                 "faltan el análisis de estudio clásico e investigación contemporánea con cita verificada y la revisión experta.")
     cuerpo = f"""
 **Parte {p['parte']:02d} · {p['nombre']}** · clase {(n - 1) % 20 + 1}/20 · {NIVEL_ICONO[cl['nivel']]} `{cl['nivel']}`
 
@@ -155,7 +187,7 @@ Al terminar la clase podrás:
 
 {otras}
 
-> Referencias de partida **por verificar** según la [política de fuentes]({r('fuentes/POLITICA_DE_FUENTES.md')}). Estado de la clase: guía de estudio desarrollada; faltan el análisis de estudio clásico e investigación contemporánea con cita verificada y la revisión experta.
+> {aviso}
 
 ## 🔗 Conexiones
 
@@ -186,7 +218,11 @@ def parte(p, ps):
     clases = "\n".join(
         f"- **[{cl['id']} · {cl['titulo']}]({cl['id']}.md)** {NIVEL_ICONO[cl['nivel']]} — {cl['pregunta']}" for cl in p["clases"])
     glos = "\n".join(f"| **{c.celda(g['termino'])}** | {c.celda(g['tecnica'])} | {c.celda(g['simple'])} |" for g in p["glosario"])
-    fuentes = "\n".join(f"| {c.celda(x['autor'])} | {x['anio']} | *{c.celda(x['titulo'])}* | {x['tipo']} |" for x in p["fuentes"])
+    marcar = revisada(p)
+    tabla = "| Autor | Año | Obra | Tipo |" + (" Referencia |" if marcar else "") + "\n|---|---:|---|---|" + ("---|" if marcar else "") + "\n"
+    tabla += "\n".join(f"| {c.celda(x['autor'])} | {x['anio']} | *{c.celda(x['titulo'])}* | {x['tipo']} |"
+                       + (f" {estado(x)} |" if marcar else "") for x in p["fuentes"])
+    titulo_fuentes = "Fuentes de partida" + ("" if marcar else " (por verificar)")
     pagina(ruta, f"Parte {n:02d} · {p['nombre']}", f"""
 ![Parte {n:02d}]({r(f'assets/partes/{n:02d}.svg')})
 
@@ -246,11 +282,9 @@ def parte(p, ps):
 |---|---|---|
 {glos}
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ {titulo_fuentes}
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-{fuentes}
+{tabla}
 
 {nav}
 """)
@@ -389,11 +423,48 @@ def rutas(ps):
 def fuentes(ps):
     ruta = "fuentes/BIBLIOGRAFIA.md"
     c.escribir("assets/docs/bibliografia.svg", f.banda("Jerarquía de fuentes", ["Fuentes primarias", "Revisiones y metaanálisis", "Guías y organismos", "Manuales académicos"], "Orden de prioridad."))
-    cuerpo = "![Jerarquía](../assets/docs/bibliografia.svg)\n\nObras de partida por parte. Todas están **por verificar** (edición, DOI o URL) antes de citarse como respaldo de una afirmación concreta.\n"
+    todas = [x for p in ps for x in p["fuentes"]]
+    hechas = sum(bool(x.get("verificada")) for x in todas)
+    cuerpo = ("![Jerarquía](../assets/docs/bibliografia.svg)\n\nObras de partida por parte. "
+              f"**{hechas} de {len(todas)}** referencias están comprobadas (✅, con DOI o URL); las demás siguen **por verificar**. "
+              "Una referencia comprobada no implica que cada afirmación de las clases esté cotejada con ella.\n")
     for p in ps:
         cuerpo += f"\n## Parte {p['parte']:02d} · [{p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n" + lista(
-            f"{x['autor']} ({x['anio']}). *{x['titulo']}*. — {x['tipo']}" for x in p["fuentes"]) + "\n"
+            f"{referencia(x, False)} — {x['tipo']} — {estado(x)}" for x in p["fuentes"]) + "\n"
     pagina(ruta, "Bibliografía de partida", cuerpo)
+
+
+def programa(ps):
+    ruta = "docs/PROGRAMA.md"
+    cuerpo = ("![Recorrido del programa](../assets/docs/programa.svg)\n\n10 bloques, 60 partes y 1.200 clases. "
+              "Cada parte tiene guía, 20 clases, laboratorio, caso, glosario y fuentes.\n")
+    for letra, nombre, rango, _, desc in c.BLOQUES:
+        cuerpo += f"\n## Bloque {letra} · {nombre}\n\n{desc}\n"
+        for n in rango:
+            p = ps[n - 1]
+            cuerpo += (f"\n### [Parte {n:02d} · {p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)})\n\n"
+                       f"Clases {p['clases'][0]['id']}–{p['clases'][-1]['id']}. {p['objetivo']}\n\n"
+                       f"- **Por qué aquí:** {p['por_que_aqui']}\n- **Debate central:** {p['debate_central']}\n"
+                       f"- **Entregable:** {p['laboratorio']['entregable']}\n")
+    pagina(ruta, "Programa académico", cuerpo)
+
+
+def estado_contenido(ps):
+    ruta = "docs/ESTADO.md"
+    todas = [x for p in ps for x in p["fuentes"]]
+    hechas = sum(bool(x.get("verificada")) for x in todas)
+    niveles = collections.Counter(cl["nivel"] for p in ps for cl in p["clases"])
+    cuerpo = ("![Del borrador a la clase completa](../assets/docs/estado.svg)\n\nEsta página se calcula desde los datos al construir.\n\n"
+              "## Resumen\n\n| Aspecto | Avance |\n|---|---|\n| Guías de clase desarrolladas | 1.200 de 1.200 |\n"
+              f"| Referencias comprobadas | {hechas} de {len(todas)} |\n| Clases con afirmaciones cotejadas | 0 de 1.200 |\n"
+              "| Clases con revisión experta | 0 de 1.200 |\n| Clases completas (30 puntos) | 0 de 1.200 |\n\n"
+              "## Etiquetas de evidencia (provisionales)\n\n| Etiqueta | Clases |\n|---|---:|\n"
+              + "\n".join(f"| {NIVEL_ICONO[k]} {k} | {niveles[k]} |" for k in NIVEL_ICONO)
+              + "\n\n## Referencias por parte\n\n| Parte | Nombre | Comprobadas |\n|---:|---|---:|\n"
+              + "\n".join(f"| {p['parte']:02d} | [{p['nombre']}]({c.rel(p['dir'] + '/README.md', ruta)}) | "
+                          f"{sum(bool(x.get('verificada')) for x in p['fuentes'])} de {len(p['fuentes'])} |" for p in ps)
+              + "\n\nUna referencia comprobada no implica que las clases estén cotejadas: ver el [estándar de clase](ESTANDAR_CLASE.md).")
+    pagina(ruta, "Estado del contenido", cuerpo)
 
 
 def estaticos():
@@ -431,6 +502,8 @@ def main():
     colecciones(ps)
     rutas(ps)
     fuentes(ps)
+    programa(ps)
+    estado_contenido(ps)
     for nombre, (titulo, pasos) in FIGURAS.items():
         c.escribir(f"assets/docs/{nombre}.svg", f.banda(titulo, pasos, f"{titulo}: " + ", ".join(pasos)))
     print(f"{len(ps)} partes, {len(todas)} clases, {estaticos()} documentos estáticos")

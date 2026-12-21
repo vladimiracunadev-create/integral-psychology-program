@@ -17,6 +17,19 @@
 
 ![Cambios](assets/docs/cambios.svg)
 
+## Sin publicar
+
+### Contenido
+- Comprobación de referencias y atribuciones de las partes 26–33 (28 y 29 sin terminar el texto), con [informe](fuentes/VERIFICACION_E_F.md).
+
+### Datos y herramientas
+- Campos `verificada`, `doi` y `url` en las fuentes, validados y mostrados en las páginas.
+- Páginas generadas de programa académico y estado del contenido.
+
+### Documentación
+- Documentación reescrita y ampliada de principio a fin.
+- Nuevos documentos: alcance, competencias, metodología, instalación, validación, accesibilidad y gobernanza.
+
 ## 0.2.0 — 2026-12-21
 
 - 1.200 guías de clase con título y pregunta propios, caso, práctica, autoevaluación y solución.

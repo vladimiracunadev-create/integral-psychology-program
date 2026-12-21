@@ -17,22 +17,24 @@
 
 ![Estándares de evidencia](../assets/docs/evidencia.svg)
 
-| Etiqueta | Cuándo se usa |
-|---|---|
-| 🟢 ROBUSTA | Replicada ampliamente y con síntesis convergentes |
-| 🔵 CONSISTENTE | Apoyo estable con límites conocidos |
-| 🟡 EMERGENTE | Prometedora, pocos estudios o poco diversos |
-| 🟠 EN-DEBATE | Resultados o interpretaciones en conflicto |
-| 🟤 HISTÓRICA | Importa para entender la disciplina, no como hecho vigente |
-| 🔴 PSEUDOCIENCIA | Se presenta como ciencia sin cumplir sus criterios |
-| 🟣 PRÁCTICA-PROFESIONAL | Procedimiento o consenso de oficio |
-| ⚫ MARCO-NORMATIVO | Norma legal, deontológica o institucional |
+## Etiquetas
+
+| Etiqueta | Cuándo se usa | Cómo leerla |
+|---|---|---|
+| 🟢 ROBUSTA | Replicada ampliamente y con síntesis convergentes | Puedes apoyarte en ella, con sus condiciones |
+| 🔵 CONSISTENTE | Apoyo estable con límites conocidos | Útil; revisa en quién se estudió |
+| 🟡 EMERGENTE | Prometedora, pocos estudios o poco diversos | No la des por establecida |
+| 🟠 EN-DEBATE | Resultados o interpretaciones en conflicto | Conoce las posturas |
+| 🟤 HISTÓRICA | Importa para entender la disciplina, no como hecho vigente | Contexto, no respaldo |
+| 🔴 PSEUDOCIENCIA | Se presenta como ciencia sin cumplir sus criterios | Se estudia para reconocerla |
+| 🟣 PRÁCTICA-PROFESIONAL | Procedimiento o consenso de oficio | No equivale a eficacia probada |
+| ⚫ MARCO-NORMATIVO | Norma legal, deontológica o institucional | Depende del país y la fecha |
 
 ## Distribución actual
 
 ![Clases por nivel de evidencia](../assets/evidencia.svg)
 
-Las etiquetas son **provisionales**: se asignaron al redactar las guías y esperan revisión especializada.
+Las etiquetas son **provisionales**: se asignaron al redactar las guías y esperan revisión especializada. Que una referencia esté comprobada no confirma la etiqueta.
 
 ## Preguntas para juzgar una afirmación
 
@@ -41,6 +43,16 @@ Las etiquetas son **provisionales**: se asignaron al redactar las guías y esper
 3. ¿Se replicó de forma independiente?
 4. ¿Qué tamaño tiene el efecto y con qué incertidumbre?
 5. ¿Qué explicación rival queda abierta?
+6. ¿Quién financió el estudio y hay conflictos de interés?
+
+## Errores de lectura frecuentes
+
+| Se lee | Pero significa |
+|---|---|
+| «Es significativo» | Que el resultado sería raro bajo la hipótesis nula, no que sea grande ni importante |
+| «Se asocia con» | Que varían juntos, no que uno cause el otro |
+| «Funciona» | Que superó a un comparador concreto, en una muestra concreta |
+| «No hay evidencia» | Que no se ha estudiado o no se detectó, no que se demostró que no existe |
 
 ---
 

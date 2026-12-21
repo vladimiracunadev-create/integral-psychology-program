@@ -39,8 +39,19 @@ Un archivo `data/partes/NN.json` (NN = 01..60) por cada parte del mapa (`curricu
 Cantidades exactas: 20 clases, 10 términos de glosario, 4-6 fuentes por parte; 4 conceptos y 3 pares de autoevaluación por clase.
 Las 20 clases progresan de lo básico a lo avanzado; las tres últimas son: laboratorio aplicado, evaluación aplicada con caso, e integración y síntesis (con título específico de la parte).
 
+## Marca de verificación (opcional en cada fuente)
+
+```json
+{"autor": "", "anio": 1990, "titulo": "", "tipo": "primaria",
+ "verificada": "AAAA-MM-DD", "doi": "10.…", "url": "https://…"}
+```
+
+`verificada` exige `doi` o `url`, y `doi`/`url` exigen `verificada`. Significado en la [política de fuentes](../fuentes/POLITICA_DE_FUENTES.md).
+
+![Del dato a la afirmación](../assets/docs/fuentes.svg)
+
 ## Reglas de rigor
-- No inventar referencias, cifras ni estudios. En `fuentes` solo obras clásicas o muy conocidas de cuya existencia, autoría y año haya certeza. Sin DOI ni URL.
+- No inventar referencias, cifras ni estudios. En `fuentes` solo obras clásicas o muy conocidas de cuya existencia, autoría y año haya certeza. Sin DOI ni URL al redactar; se añaden al comprobarlas.
 - No dar tamaños de efecto ni porcentajes si no hay certeza.
 - Señalar fallos de replicación conocidos cuando corresponda.
 - Seguridad: sin detalles de métodos de autolesión o suicidio; sin dosis de fármacos; sin reproducir ítems protegidos de tests; ningún contenido sirve para autodiagnóstico ni para manipular o coaccionar a personas.

@@ -42,9 +42,23 @@
 - Una IA no es fuente. Puede fabricar citas verosímiles.
 - No se reproducen ítems de tests protegidos ni textos con derechos.
 
+## Cómo se marca una referencia
+
+En `data/partes/NN.json`, cada entrada de `fuentes` comprobada lleva:
+
+| Campo | Contenido |
+|---|---|
+| `verificada` | Fecha de la comprobación (`AAAA-MM-DD`) |
+| `doi` | DOI devuelto por Crossref o por la editorial en esa comprobación |
+| `url` | Página consultada (editorial, repositorio, catálogo u organismo) |
+
+`verificada` exige al menos `doi` o `url`; el validador lo comprueba. Se compara autor, año, título y tipo con el registro consultado. **No significa que se haya leído la obra completa.** Sin esa marca, la referencia se muestra como pendiente.
+
 ## Estado actual
 
-La [bibliografía de partida](BIBLIOGRAFIA.md) lista obras conocidas por parte, **sin verificación de edición ni DOI**, y el texto de las clases todavía no está cotejado frase por frase contra ellas.
+- **Partes 26–33:** referencias comprobadas; el texto de las partes 28 y 29 quedó a medio revisar y las partes 24 y 25 están pendientes. Lo corregido y lo que quedó pendiente está en el [informe de verificación](VERIFICACION_E_F.md).
+- **Resto de partes:** la [bibliografía de partida](BIBLIOGRAFIA.md) lista obras conocidas, **sin verificar**.
+- En ninguna parte está el texto de las clases cotejado frase por frase, y las etiquetas de evidencia siguen sin revisión.
 
 ---
 

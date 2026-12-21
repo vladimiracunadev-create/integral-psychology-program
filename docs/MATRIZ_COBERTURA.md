@@ -17,7 +17,7 @@
 
 ![Matriz de cobertura](../assets/docs/cobertura.svg)
 
-La fuente única es [manifest_1200.csv](../curriculum/manifest_1200.csv): ID, parte, título, pregunta, estado, etiqueta y archivo.
+La fuente única es [manifest_1200.csv](../curriculum/manifest_1200.csv): ID, parte, título, pregunta, estado, etiqueta y archivo. El detalle parte por parte está en el [programa académico](PROGRAMA.md) y el avance de la comprobación en [estado](ESTADO.md).
 
 ## Cobertura por bloque
 
@@ -36,13 +36,15 @@ La fuente única es [manifest_1200.csv](../curriculum/manifest_1200.csv): ID, pa
 
 ## Vacíos por auditar
 
-- Psicofarmacología para psicólogos (hoy repartida, sin parte propia).
-- Historia de la psicología en Chile y América Latina.
-- Neurodiversidad y discapacidad como eje transversal.
-- Psicología ambiental y del transporte.
-- Psicología política.
+| Tema | Situación |
+|---|---|
+| Psicofarmacología para psicólogos | Repartida, sin parte propia |
+| Historia de la psicología en Chile y América Latina | Sin parte propia |
+| Neurodiversidad y discapacidad | Falta como eje transversal |
+| Psicología ambiental y del transporte | Candidata |
+| Psicología política | Candidata |
 
-Se registran como candidatos a ampliación; no están auditados contra planes de estudio oficiales.
+Son candidatos a ampliación; no están auditados contra planes de estudio oficiales.
 
 ---
 

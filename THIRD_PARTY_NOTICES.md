@@ -18,8 +18,10 @@
 ![Avisos de terceros](assets/docs/licencia.svg)
 
 - No se incluyen bibliotecas, fuentes tipográficas ni imágenes de terceros. Las figuras SVG se generan con los scripts del repositorio.
-- Las insignias del README se cargan desde [shields.io](https://shields.io).
+- Las insignias se cargan desde [shields.io](https://shields.io).
+- El flujo de CI usa la acción `actions/checkout` de GitHub.
 - Los nombres de instrumentos, manuales y clasificaciones citados son marcas u obras de sus titulares; no se reproduce su contenido protegido.
+- Los DOI y enlaces de la bibliografía apuntan a sitios de terceros, con sus propias condiciones.
 
 ---
 

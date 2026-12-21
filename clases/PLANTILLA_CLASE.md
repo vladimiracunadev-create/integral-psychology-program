@@ -54,6 +54,15 @@ Contrato que sigue cada archivo de clase. El estado de cada punto es honesto: lo
 | 29 | Conexiones | Anterior, siguiente, parte | ✅ |
 | 30 | Límites profesionales y seguridad | Explícitos | ✅ |
 
+## Qué falta para completar los pendientes
+
+| Puntos | Qué hay que hacer |
+|---|---|
+| 13 Estudio clásico | Elegir un estudio pertinente a la clase, leerlo y describir pregunta, diseño, resultado y límites |
+| 14 Investigación contemporánea | Lo mismo con un trabajo reciente, indicando si replica o contradice |
+| 26 y 27 Fuentes | Comprobar las referencias de las partes pendientes y asignar fuente a cada afirmación central |
+| 28 Nivel de evidencia | Revisión por especialista |
+
 ## Etiquetas de evidencia
 
 `ROBUSTA` · `CONSISTENTE` · `EMERGENTE` · `EN-DEBATE` · `HISTÓRICA` · `PSEUDOCIENCIA` · `PRÁCTICA-PROFESIONAL` · `MARCO-NORMATIVO`

@@ -25,13 +25,22 @@
 4. Objetivo: 1.200 clases profundas (60 × 20), ampliables si la auditoría detecta vacíos.
 5. No convertir el programa en una colección de títulos.
 6. Cada clase cumple la [plantilla](../clases/PLANTILLA_CLASE.md) y aporta evidencia, controversias, práctica y evaluación.
-7. No inventar referencias.
+7. No inventar referencias, cifras ni estudios.
+8. No marcar nada como verificado sin haberlo consultado.
+9. Editar `data/`, nunca los archivos generados.
+10. La documentación se actualiza completa, de principio a fin, con cada cambio que la afecte.
 
 ## Ciclo
 
-**Preservar → auditar → completar → profundizar → validar.**
+**Preservar → auditar → completar → profundizar → validar → documentar.**
 
-La especificación de datos que usan autores y agentes está en [data/ESPECIFICACION.md](../data/ESPECIFICACION.md).
+## Antes de entregar
+
+- [ ] Construcción y validación en verde
+- [ ] [Estado](ESTADO.md), [registro de cambios](../CHANGELOG.md) y documentos afectados al día
+- [ ] Informe honesto de lo hecho y lo pendiente
+
+La especificación de datos está en [data/ESPECIFICACION.md](../data/ESPECIFICACION.md) y las reglas breves para agentes en [AGENTS.md](../AGENTS.md).
 
 ---
 

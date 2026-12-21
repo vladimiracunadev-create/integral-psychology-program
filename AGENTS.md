@@ -23,6 +23,7 @@
 - El contenido se edita en `data/partes/`, nunca en los archivos generados.
 - No inventes referencias ni marques nada como verificado sin haberlo leído.
 - No añadas métodos de autolesión, dosis, ítems de tests ni técnicas de coerción.
+- La documentación se actualiza completa, de principio a fin, cuando un cambio la afecta.
 - Antes de entregar: `python3 scripts/construir.py` y `python3 scripts/validar.py`.
 
 ---

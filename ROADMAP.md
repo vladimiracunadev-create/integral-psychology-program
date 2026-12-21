@@ -21,10 +21,19 @@
 |---|---|---|
 | 0.1.0 | Mapa de 60 partes, manifiesto y plantilla | ✅ |
 | 0.2.0 | 1.200 guías de clase, figuras SVG, glosario, casos, laboratorios, rutas | ✅ |
-| 0.3.0 | Verificación de referencias por bloque, partiendo por E y F | ⏳ |
+| 0.3.0 | Verificación de referencias por bloque, partiendo por E y F | 🔄 En curso: partes 26–33 |
 | 0.4.0 | Revisión especializada y etiquetas de evidencia confirmadas | ⏳ |
 | 0.5.0 | Sitio web navegable | ⏳ |
 | 1.0.0 | Clases completas según los 30 puntos | ⏳ |
+
+## Siguiente en 0.3.0
+
+1. Partes 24, 25, 28 y 29, para cerrar los bloques E y F.
+2. Partes 34–47 (ámbitos aplicados, incluye ley y peritaje).
+3. Partes 20–23 (medición).
+4. Partes 01–19 y 48–60.
+
+El avance real se ve en [estado del contenido](docs/ESTADO.md). No hay fechas comprometidas.
 
 ---
 

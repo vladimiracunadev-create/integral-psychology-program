@@ -1,5 +1,5 @@
 """Valida data/partes/*.json. Uso: python3 scripts/validar_datos.py [NN ...]"""
-import json, sys
+import json, re, sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -35,6 +35,18 @@ def validar(n):
             err.append(f"clase {i}: nivel {c.get('nivel')}")
         if len(c.get("explicacion", "").split()) < 55:
             err.append(f"clase {i}: explicación corta")
+    for i, f in enumerate(d["fuentes"], 1):
+        if ("doi" in f or "url" in f) and not f.get("verificada"):
+            err.append(f"fuente {i}: doi/url sin fecha 'verificada'")
+        if "verificada" in f:
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(f["verificada"])):
+                err.append(f"fuente {i}: 'verificada' debe ser AAAA-MM-DD")
+            if not (f.get("doi") or f.get("url")):
+                err.append(f"fuente {i}: verificada sin doi ni url")
+            if f.get("doi") and not f["doi"].startswith("10."):
+                err.append(f"fuente {i}: doi mal formado")
+            if f.get("url") and not f["url"].startswith("https://"):
+                err.append(f"fuente {i}: url sin https")
     return [f"{ruta.name}: {e}" for e in err]
 
 

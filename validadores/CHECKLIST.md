@@ -19,14 +19,7 @@
 
 ## Comprobaciones automáticas
 
-| Comprobación | Herramienta |
-|---|---|
-| 60 archivos de datos con 20 clases, 10 términos y 4–6 fuentes | `scripts/validar_datos.py` |
-| 1.200 IDs y títulos únicos | `scripts/validar.py` |
-| Todos los enlaces internos existen | `scripts/validar.py` |
-| Todos los SVG son XML válido, con `title` y `desc` | `scripts/validar.py` |
-| Todas las clases tienen las mismas secciones | `scripts/validar.py` |
-| Ningún `.md` publicado sin diagrama | `scripts/validar.py` |
+El detalle está en [validación](../docs/VALIDACION.md).
 
 ```bash
 python3 scripts/validar.py
@@ -34,13 +27,22 @@ python3 scripts/validar.py
 
 ## Revisión humana (pendiente hasta que se haga)
 
+### Contenido
 - [ ] Progresión y prerrequisitos coherentes dentro de cada parte
 - [ ] Sin duplicación innecesaria entre partes
-- [ ] Etiquetas de evidencia revisadas por especialista
-- [ ] Referencias verificadas (autor, año, edición, DOI)
 - [ ] Ciencia, historia, controversia y pseudociencia bien separadas
+- [ ] Etiquetas de evidencia revisadas por especialista
+
+### Fuentes
+- [ ] Referencias comprobadas en las 60 partes (hoy: partes 26–33)
+- [ ] Afirmaciones centrales cotejadas con el texto de la fuente
+- [ ] Enlaces externos y DOI revisados periódicamente
+
+### Cuidado
 - [ ] Casos respetuosos y claramente ficticios
 - [ ] Límites profesionales revisados en clínica, forense y crisis
+- [ ] Recursos de ayuda vigentes
+- [ ] Accesibilidad probada con lector de pantalla
 - [ ] Auditoría final de vacíos
 
 ## Cómo reportar un fallo

@@ -17,21 +17,33 @@
 
 ![Guía del estudiante](../assets/docs/estudiante.svg)
 
-## Antes de leer
+## Cómo estudiar una clase (unos 60 minutos)
 
-Escribe en una frase tu respuesta a la pregunta central. Equivocarte ahí mejora lo que recuerdas después.
+| Momento | Qué haces | Minutos |
+|---|---|---:|
+| Antes | Escribe en una frase tu respuesta a la pregunta central | 5 |
+| Lectura | Mira el mapa conceptual y lee el desarrollo y el contexto | 15 |
+| Reconstrucción | Tapa la tabla y define los cuatro conceptos | 10 |
+| Práctica | Trabaja el caso y el ejercicio, y guarda el entregable | 20 |
+| Cierre | Responde la autoevaluación y recién entonces abre la solución | 10 |
 
 ## Mientras lees
 
-- Mira primero el mapa conceptual.
 - Separa lo que la clase presenta a favor de lo que presenta como límite.
+- Fíjate en la etiqueta de evidencia y recuerda que es provisional.
+- Revisa la marca de cada fuente: ✅ referencia comprobada, ⏳ pendiente.
 - Anota una duda que la clase no resuelva.
 
-## Después
+## Cómo estudiar una parte
 
-- Reconstruye los cuatro conceptos sin mirar.
-- Haz el ejercicio y guarda el entregable en tu portafolio.
-- Responde la autoevaluación y recién entonces abre la solución.
+1. Lee la guía de la parte: objetivo, prerrequisitos y debate central.
+2. Recorre las 20 clases en orden; las tres últimas integran lo anterior.
+3. Haz el laboratorio y discute el caso y su contracaso.
+4. Repasa el glosario de la parte.
+
+## Portafolio
+
+Guarda en una carpeta tus respuestas iniciales, entregables y notas de repaso. Comparar la respuesta inicial con la final es la mejor señal de que aprendiste algo.
 
 ## Calendario de repaso
 
@@ -42,12 +54,17 @@ Escribe en una frase tu respuesta a la pregunta central. Equivocarte ahí mejora
 | 30 días | Explicar la idea a otra persona |
 | Fin de parte | Laboratorio y caso |
 
-## Errores comunes al estudiar psicología
+## Errores comunes
 
-- Diagnosticar a conocidos con lo que acabas de leer.
+- Diagnosticar a conocidos, o a ti mismo, con lo que acabas de leer.
 - Confundir correlación con causa.
 - Creer que algo es cierto porque es famoso.
 - Saltarse método y estadística.
+- Citar la clase como si fuera la fuente original.
+
+## Si el contenido te afecta
+
+Puedes saltarte cualquier tema. Si aparece malestar, detente y revisa [seguridad y límites](SEGURIDAD_Y_LIMITES.md).
 
 ---
 

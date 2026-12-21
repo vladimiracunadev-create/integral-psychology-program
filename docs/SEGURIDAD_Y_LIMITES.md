@@ -32,15 +32,27 @@
 
 Fuera de Chile, usa el número de emergencias local o la línea de crisis de tu país. Comprueba que los números sigan vigentes.
 
+## Si alguien cercano está en riesgo
+
+1. Tómalo en serio y escucha sin juzgar.
+2. No dejes sola a la persona si el peligro es inmediato.
+3. Llama a emergencias o a una línea de crisis.
+4. No prometas guardar el secreto.
+5. Acompaña a buscar atención y haz seguimiento.
+
 ## Qué no es este programa
 
 - No es psicoterapia ni evaluación psicológica.
 - No reemplaza a un profesional habilitado.
-- No sirve para autodiagnosticarse.
+- No sirve para autodiagnosticarse ni etiquetar a otras personas.
 
 ## Contenido sensible
 
-Las partes sobre psicopatología, crisis, forense, sexualidad y problemas sociales tratan temas difíciles. Puedes saltarlas o estudiarlas acompañado.
+Las partes sobre psicopatología, intervención, crisis, forense, sexualidad y problemas sociales tratan temas difíciles. Puedes saltarlas o estudiarlas acompañado.
+
+## Menores de edad
+
+El material está pensado para personas adultas. Si lo usan adolescentes, debe mediar una persona adulta responsable que seleccione contenidos.
 
 ---
 

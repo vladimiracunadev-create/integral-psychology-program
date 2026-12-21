@@ -19,11 +19,15 @@
 
 Copyright © 2026 Vladimir Acuña.
 
-El contenido pedagógico (textos, casos, rutas y figuras) se publica bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
+| Qué | Licencia |
+|---|---|
+| Textos, casos, rutas, datos de `data/` y figuras | [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es) |
+| Código de `scripts/` | [MIT](LICENSE) |
+| Obras citadas | Pertenecen a sus titulares; aquí solo se referencian |
 
-El código de `scripts/` se publica bajo [MIT](LICENSE).
+## Atribución sugerida
 
-Las obras citadas pertenecen a sus titulares. Aquí solo se referencian.
+«Integral Psychology Program, de Vladimir Acuña, CC BY-NC-SA 4.0», con enlace al repositorio e indicando si hubo cambios.
 
 ---
 

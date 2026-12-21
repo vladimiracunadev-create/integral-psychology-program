@@ -19,13 +19,24 @@
 
 ## Estados posibles
 
-| Estado | Significado |
+| Estado | Significado | Clases hoy |
+|---|---|---|
+| Planificada | Solo título y alcance | — |
+| Guía desarrollada | Contenido específico, caso, práctica y evaluación | **Las 1.200** |
+| Fuentes verificadas | Cada afirmación central cotejada con el texto de su fuente | Ninguna |
+| Revisión experta | Leída por un especialista del área | Ninguna |
+| Completa | Cumple los 30 puntos de la [plantilla](../clases/PLANTILLA_CLASE.md) | Ninguna |
+
+## Referencia comprobada no es clase verificada
+
+Las fuentes se registran por parte y cada una tiene su propia marca:
+
+| Marca | Significado |
 |---|---|
-| Planificada | Solo título y alcance |
-| **Guía desarrollada** | Contenido específico, caso, práctica y evaluación. **Estado actual de las 1.200** |
-| Fuentes verificadas | Cada afirmación central cotejada con su fuente |
-| Revisión experta | Leída por un especialista del área |
-| Completa | Cumple los 30 puntos de la [plantilla](../clases/PLANTILLA_CLASE.md) |
+| ✅ Referencia comprobada | La obra existe y autor, año y título coinciden con un registro consultado (DOI o URL anotados) |
+| ⏳ Por verificar | Sin comprobar. No se cita como respaldo |
+
+La marca es de la referencia, no de la clase. Una clase cuyas fuentes llevan ✅ sigue en estado **Guía desarrollada** hasta que cada afirmación central se coteje con el texto de la fuente. Las partes 26–33 tienen comprobadas sus referencias; el alcance de la revisión del texto está en el [informe](../fuentes/VERIFICACION_E_F.md).
 
 ## Criterios de calidad
 
@@ -34,6 +45,16 @@
 - Hay al menos un límite o evidencia contraria.
 - El ejercicio produce algo que otra persona puede revisar.
 - La solución explica el porqué, no solo la respuesta.
+- El caso se declara ficticio y trata a la persona con respeto.
+- No hay métodos de daño, dosis, ítems protegidos ni técnicas de coerción.
+
+## Para pasar de estado
+
+| Paso | Requisito |
+|---|---|
+| A fuentes verificadas | Lista de afirmaciones centrales, cada una con fuente leída y ubicación |
+| A revisión experta | Nombre, área y fecha de quien revisa, con su permiso |
+| A completa | Los 30 puntos, incluidos estudio clásico e investigación contemporánea |
 
 ---
 

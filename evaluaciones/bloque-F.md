@@ -22,7 +22,7 @@ Se evalúa transferencia y razonamiento, no solo memoria. Para aprobar se requie
 
 | Momento | Actividad |
 |---|---|
-| Diagnóstica | ¿Qué comparte según Frank toda curación psicológica? |
+| Diagnóstica | ¿Qué comparten las psicoterapias según Frank? |
 | Formativa | Autoevaluaciones de las clases 0561–0580 |
 | Aplicada | [Evaluación aplicada: un proceso estancado](../curriculum/partes/29-intervencion-i/0579.md) |
 | Integradora | [Síntesis: el terapeuta como aprendiz permanente](../curriculum/partes/29-intervencion-i/0580.md) |

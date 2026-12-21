@@ -29,7 +29,13 @@ Usa *Security → Report a vulnerability* en GitHub. No abras un issue público 
 
 ## Alcance
 
-Es un repositorio de contenido estático: no opera servicios ni recoge datos.
+Es un repositorio de contenido estático: no opera servicios ni recoge datos. Los scripts solo leen y escriben dentro del repositorio.
+
+## Versiones atendidas
+
+Solo la rama `main` más reciente. No hay plazos de respuesta garantizados.
+
+Para riesgos de salud o crisis, ver [seguridad y límites](docs/SEGURIDAD_Y_LIMITES.md).
 
 ---
 

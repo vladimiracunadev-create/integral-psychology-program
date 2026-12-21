@@ -114,16 +114,16 @@ Aplicar análisis funcional y registro a un hábito cotidiano sin relevancia cl�
 | **Experimento conductual** | Actividad planificada para poner a prueba una predicción o creencia. | Comprobar en la realidad lo que se teme. |
 | **Activación conductual** | Incremento programado de actividades que acercan a reforzadores y reducen la evitación. | Volver a hacer cosas importantes paso a paso. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| Beck, A. T.; Rush, A. J.; Shaw, B. F.; Emery, G. | 1979 | *Cognitive Therapy of Depression* | manual |
-| Ellis, A. | 1962 | *Reason and Emotion in Psychotherapy* | primaria |
-| Wolpe, J. | 1958 | *Psychotherapy by Reciprocal Inhibition* | primaria |
-| Beck, J. S. | 2011 | *Cognitive Behavior Therapy: Basics and Beyond (2.ª edición)* | manual |
-| Jacobson, N. S. y colaboradores | 1996 | *A component analysis of cognitive-behavioral treatment for depression* | primaria |
-| Hofmann, S. G. y colaboradores | 2012 | *The efficacy of cognitive behavioral therapy: A review of meta-analyses* | revisión |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| Beck, A. T.; Rush, A. J.; Shaw, B. F.; Emery, G. | 1979 | *Cognitive Therapy of Depression* | manual | ✅ [enlace](https://openlibrary.org/works/OL2903419W) |
+| Ellis, A. | 1962 | *Reason and Emotion in Psychotherapy* | primaria | ✅ [enlace](https://openlibrary.org/works/OL73275W) |
+| Wolpe, J. | 1958 | *Psychotherapy by Reciprocal Inhibition* | primaria | ✅ [enlace](https://wellcomecollection.org/works/t5k4pe9v) |
+| Beck, J. S. | 2011 | *Cognitive Behavior Therapy: Basics and Beyond (2.ª edición)* | manual | ✅ [enlace](https://openlibrary.org/works/OL16298045W) |
+| Jacobson, N. S. y colaboradores | 1996 | *A component analysis of cognitive-behavioral treatment for depression* | primaria | ✅ [DOI 10.1037/0022-006x.64.2.295](https://doi.org/10.1037/0022-006x.64.2.295) |
+| Hofmann, S. G. y colaboradores | 2012 | *The efficacy of cognitive behavioral therapy: A review of meta-analyses* | revisión | ✅ [DOI 10.1007/s10608-012-9476-1](https://doi.org/10.1007/s10608-012-9476-1) |
 
 [← Parte 29](../29-intervencion-i/README.md) · [📘 Bloque F](../../bloques/F.md) · [📋 Índice](../../INDEX.md) · [Parte 31 →](../31-intervencion-iii/README.md)
 

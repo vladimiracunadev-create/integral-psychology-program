@@ -17,9 +17,16 @@
 
 ![Soporte](assets/docs/soporte.svg)
 
-- **Dudas sobre el programa:** [preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md).
-- **Errores de contenido o enlaces:** abre un issue con la clase y la frase.
-- **Ayuda psicológica:** este proyecto no la ofrece. Ver [seguridad y límites](docs/SEGURIDAD_Y_LIMITES.md).
+| Necesidad | Dónde |
+|---|---|
+| Dudas sobre el programa | [Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md) |
+| Problemas al construir | [Instalación](INSTALL.md) |
+| Errores de contenido o enlaces | Issue con el número de clase y la frase |
+| Proponer una ampliación | Issue explicando el vacío y sus fuentes |
+| Datos personales o vulnerabilidades | [Seguridad del repositorio](SECURITY.md) |
+| Ayuda psicológica | Este proyecto no la ofrece: [seguridad y límites](docs/SEGURIDAD_Y_LIMITES.md) |
+
+Es un proyecto mantenido por una persona; no hay plazos de respuesta comprometidos.
 
 ---
 

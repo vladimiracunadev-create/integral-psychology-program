@@ -114,16 +114,16 @@ Traducir un relato clínico inventado a procesos observables de flexibilidad y d
 | **Validación** | Comunicación de que la experiencia o conducta de la persona es comprensible en su contexto, sin aprobar lo disfuncional. | Hacer saber que lo que siente tiene sentido. |
 | **Análisis en cadena** | Reconstrucción secuencial de vulnerabilidades, desencadenante, eslabones y consecuencias de una conducta problema. | Revisar paso a paso cómo se llegó a algo para ver dónde intervenir. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| Hayes, S. C., Strosahl, K. D. y Wilson, K. G. | 1999 | *Acceptance and Commitment Therapy: An Experiential Approach to Behavior Change* | manual |
-| Linehan, M. M. | 1993 | *Cognitive-Behavioral Treatment of Borderline Personality Disorder* | manual |
-| Segal, Z. V., Williams, J. M. G. y Teasdale, J. D. | 2002 | *Mindfulness-Based Cognitive Therapy for Depression* | manual |
-| Kabat-Zinn, J. | 1990 | *Full Catastrophe Living* | manual |
-| Kuyken, W. y colaboradores | 2016 | *Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis* | metaanálisis |
-| Van Dam, N. T. y colaboradores | 2018 | *Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation* | revisión |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| Hayes, S. C., Strosahl, K. D. y Wilson, K. G. | 1999 | *Acceptance and Commitment Therapy: An Experiential Approach to Behavior Change* | manual | ✅ [enlace](https://contextualscience.org/publications/hayes_strosahl_wilson_1999) |
+| Linehan, M. M. | 1993 | *Cognitive-Behavioral Treatment of Borderline Personality Disorder* | manual | ✅ [enlace](https://openlibrary.org/works/OL3919115W) |
+| Segal, Z. V., Williams, J. M. G. y Teasdale, J. D. | 2002 | *Mindfulness-Based Cognitive Therapy for Depression* | manual | ✅ [enlace](https://openlibrary.org/works/OL18592263W) |
+| Kabat-Zinn, J. | 1990 | *Full Catastrophe Living* | manual | ✅ [enlace](https://openlibrary.org/works/OL3930535W) |
+| Kuyken, W. y colaboradores | 2016 | *Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis* | metaanálisis | ✅ [DOI 10.1001/jamapsychiatry.2016.0076](https://doi.org/10.1001/jamapsychiatry.2016.0076) |
+| Van Dam, N. T. y colaboradores | 2018 | *Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation* | revisión | ✅ [DOI 10.1177/1745691617709589](https://doi.org/10.1177/1745691617709589) |
 
 [← Parte 30](../30-intervencion-ii/README.md) · [📘 Bloque F](../../bloques/F.md) · [📋 Índice](../../INDEX.md) · [Parte 32 →](../32-intervencion-iv/README.md)
 

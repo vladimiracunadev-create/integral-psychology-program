@@ -113,16 +113,16 @@ Practicar encuadre, escucha y acuerdo de objetivos en un juego de roles con un p
 | **Práctica deliberada** | Ejercicio estructurado de habilidades concretas con metas y retroalimentación. | Entrenar a propósito lo que cuesta. |
 | **Alta o cierre** | Finalización planificada con revisión de logros, mantenimiento y vías de retorno. | Terminar preparando lo que viene. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| Bordin, E. S. | 1979 | *The generalizability of the psychoanalytic concept of the working alliance* | primaria |
-| Rogers, C. R. | 1957 | *The necessary and sufficient conditions of therapeutic personality change* | primaria |
-| APA Presidential Task Force on Evidence-Based Practice | 2006 | *Evidence-based practice in psychology* | guía |
-| Wampold, B. E.; Imel, Z. E. | 2015 | *The Great Psychotherapy Debate (2.ª edición)* | revisión |
-| Smith, M. L.; Glass, G. V. | 1977 | *Meta-analysis of psychotherapy outcome studies* | metaanálisis |
-| Jacobson, N. S.; Truax, P. | 1991 | *Clinical significance: A statistical approach to defining meaningful change in psychotherapy research* | primaria |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| Bordin, E. S. | 1979 | *The generalizability of the psychoanalytic concept of the working alliance* | primaria | ✅ [DOI 10.1037/h0085885](https://doi.org/10.1037/h0085885) |
+| Rogers, C. R. | 1957 | *The necessary and sufficient conditions of therapeutic personality change* | primaria | ✅ [DOI 10.1037/h0045357](https://doi.org/10.1037/h0045357) |
+| APA Presidential Task Force on Evidence-Based Practice | 2006 | *Evidence-based practice in psychology* | guía | ✅ [DOI 10.1037/0003-066X.61.4.271](https://doi.org/10.1037/0003-066X.61.4.271) |
+| Wampold, B. E.; Imel, Z. E. | 2015 | *The Great Psychotherapy Debate (2.ª edición)* | revisión | ✅ [DOI 10.4324/9780203582015](https://doi.org/10.4324/9780203582015) |
+| Smith, M. L.; Glass, G. V. | 1977 | *Meta-analysis of psychotherapy outcome studies* | metaanálisis | ✅ [DOI 10.1037/0003-066X.32.9.752](https://doi.org/10.1037/0003-066X.32.9.752) |
+| Jacobson, N. S.; Truax, P. | 1991 | *Clinical significance: A statistical approach to defining meaningful change in psychotherapy research* | primaria | ✅ [DOI 10.1037/0022-006X.59.1.12](https://doi.org/10.1037/0022-006X.59.1.12) |
 
 [← Parte 28](../28-psicopatologia-v/README.md) · [📘 Bloque F](../../bloques/F.md) · [📋 Índice](../../INDEX.md) · [Parte 30 →](../30-intervencion-ii/README.md)
 

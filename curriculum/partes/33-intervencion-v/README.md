@@ -114,16 +114,16 @@ Representar relaciones y patrones de interacción y diseñar una intervención b
 | **Disputa de roles** | Área interpersonal definida por expectativas no recíprocas entre la persona y alguien significativo. | Conflicto porque cada uno espera cosas distintas. |
 | **Atención escalonada** | Organización que ofrece primero la intervención menos intensiva adecuada y la aumenta según la respuesta. | Empezar con lo suficiente y subir si hace falta. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| Watzlawick, P., Beavin, J. H. y Jackson, D. D. | 1967 | *Pragmatics of Human Communication* | primaria |
-| Minuchin, S. | 1974 | *Families and Family Therapy* | manual |
-| Klerman, G. L., Weissman, M. M., Rounsaville, B. J. y Chevron, E. S. | 1984 | *Interpersonal Psychotherapy of Depression* | manual |
-| Miller, W. R. y Rollnick, S. | 2013 | *Motivational Interviewing* | manual |
-| Cuijpers, P. y colaboradores | 2011 | *Interpersonal Psychotherapy for Depression: A Meta-analysis* | metaanálisis |
-| White, M. y Epston, D. | 1990 | *Narrative Means to Therapeutic Ends* | primaria |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| Watzlawick, P., Beavin, J. H. y Jackson, D. D. | 1967 | *Pragmatics of Human Communication* | primaria | ✅ [enlace](https://search.worldcat.org/oclc/881386568) |
+| Minuchin, S. | 1974 | *Families and Family Therapy* | manual | ✅ [DOI 10.4159/9780674041127](https://doi.org/10.4159/9780674041127) |
+| Klerman, G. L., Weissman, M. M., Rounsaville, B. J. y Chevron, E. S. | 1984 | *Interpersonal Psychotherapy of Depression* | manual | ✅ [enlace](https://www.hachettebookgroup.com/titles/gerald-klerman/interpersonal-psychotherapy-of-depression/9780465033966/) |
+| Miller, W. R. y Rollnick, S. | 2013 | *Motivational Interviewing* | manual | ✅ [enlace](https://www.routledge.com/Motivational-Interviewing-Third-Edition-Helping-People-Change/Miller-Rollnick/p/book/9781609182274) |
+| Cuijpers, P. y colaboradores | 2011 | *Interpersonal Psychotherapy for Depression: A Meta-analysis* | metaanálisis | ✅ [DOI 10.1176/appi.ajp.2010.10101411](https://doi.org/10.1176/appi.ajp.2010.10101411) |
+| White, M. y Epston, D. | 1990 | *Narrative Means to Therapeutic Ends* | primaria | ✅ [enlace](https://search.worldcat.org/oclc/20828023) |
 
 [← Parte 32](../32-intervencion-iv/README.md) · [📘 Bloque F](../../bloques/F.md) · [📋 Índice](../../INDEX.md) · [Parte 34 →](../34-psicologia-educacional/README.md)
 

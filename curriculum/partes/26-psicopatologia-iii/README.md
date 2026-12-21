@@ -113,16 +113,16 @@ Practicar el análisis de un miedo cotidiano ficticio y diseñar una prueba segu
 | **Desrealización** | Experiencia de irrealidad o distancia respecto del entorno con juicio de realidad conservado. | Ver el mundo como si fuera un sueño, sabiendo que no lo es. |
 | **Resiliencia** | Trayectoria de funcionamiento relativamente estable o de recuperación tras la adversidad. | Seguir adelante o reponerse después de algo difícil. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| American Psychiatric Association | 2022 | *Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision (DSM-5-TR)* | manual |
-| Barlow, D. H. | 2002 | *Anxiety and Its Disorders: The Nature and Treatment of Anxiety and Panic (2.ª edición)* | manual |
-| Clark, D. M. | 1986 | *A cognitive approach to panic* | primaria |
-| Ehlers, A.; Clark, D. M. | 2000 | *A cognitive model of posttraumatic stress disorder* | primaria |
-| Salkovskis, P. M. | 1985 | *Obsessional-compulsive problems: A cognitive-behavioural analysis* | primaria |
-| Craske, M. G. y colaboradores | 2014 | *Maximizing exposure therapy: An inhibitory learning approach* | revisión |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| American Psychiatric Association | 2022 | *Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision (DSM-5-TR)* | manual | ✅ [DOI 10.1176/appi.books.9780890425787](https://doi.org/10.1176/appi.books.9780890425787) |
+| Barlow, D. H. | 2002 | *Anxiety and Its Disorders: The Nature and Treatment of Anxiety and Panic (2.ª edición)* | manual | ✅ [enlace](https://www.guilford.com/books/Anxiety-and-Its-Disorders/David-Barlow/9781593850289) |
+| Clark, D. M. | 1986 | *A cognitive approach to panic* | primaria | ✅ [DOI 10.1016/0005-7967(86)90011-2](https://doi.org/10.1016/0005-7967%2886%2990011-2) |
+| Ehlers, A.; Clark, D. M. | 2000 | *A cognitive model of posttraumatic stress disorder* | primaria | ✅ [DOI 10.1016/s0005-7967(99)00123-0](https://doi.org/10.1016/s0005-7967%2899%2900123-0) |
+| Salkovskis, P. M. | 1985 | *Obsessional-compulsive problems: A cognitive-behavioural analysis* | primaria | ✅ [DOI 10.1016/0005-7967(85)90105-6](https://doi.org/10.1016/0005-7967%2885%2990105-6) |
+| Craske, M. G. y colaboradores | 2014 | *Maximizing exposure therapy: An inhibitory learning approach* | revisión | ✅ [DOI 10.1016/j.brat.2014.04.006](https://doi.org/10.1016/j.brat.2014.04.006) |
 
 [← Parte 25](../25-psicopatologia-ii/README.md) · [📘 Bloque E](../../bloques/E.md) · [📋 Índice](../../INDEX.md) · [Parte 27 →](../27-psicopatologia-iv/README.md)
 

@@ -113,16 +113,16 @@ Entrenar el diagnóstico diferencial transparente con un caso ficticio de cambio
 | **Tasa base** | Frecuencia de una condición en la población de referencia antes de la evaluación. | Qué tan común es algo antes de mirar el caso. |
 | **Simulación** | Producción deliberada o exageración de síntomas por incentivos externos. | Fingir para obtener algo. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| American Psychiatric Association | 2022 | *Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision (DSM-5-TR)* | manual |
-| Organización Mundial de la Salud | 2019 | *Clasificación Internacional de Enfermedades, undécima revisión (CIE-11)* | manual |
-| Linehan, M. M. | 1993 | *Cognitive-Behavioral Treatment of Borderline Personality Disorder* | manual |
-| Folstein, M. F.; Folstein, S. E.; McHugh, P. R. | 1975 | *Mini-mental state: A practical method for grading the cognitive state of patients for the clinician* | primaria |
-| Kitwood, T. | 1997 | *Dementia Reconsidered: The Person Comes First* | manual |
-| Meehl, P. E. | 1954 | *Clinical versus Statistical Prediction* | primaria |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| American Psychiatric Association | 2022 | *Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision (DSM-5-TR)* | manual | ✅ [DOI 10.1176/appi.books.9780890425787](https://doi.org/10.1176/appi.books.9780890425787) |
+| Organización Mundial de la Salud | 2019 | *Clasificación Internacional de Enfermedades, undécima revisión (CIE-11)* | manual | ✅ [enlace](https://www.who.int/publications/m/item/eleventh-revision-of-the-international-classification-of-diseases-adoption-wha72) |
+| Linehan, M. M. | 1993 | *Cognitive-Behavioral Treatment of Borderline Personality Disorder* | manual | ✅ [enlace](https://www.guilford.com/books/Cognitive-Behavioral-Treatment-of-Borderline-Personality-Disorder/Marsha-Linehan/9780898621839) |
+| Folstein, M. F.; Folstein, S. E.; McHugh, P. R. | 1975 | *Mini-mental state: A practical method for grading the cognitive state of patients for the clinician* | primaria | ✅ [DOI 10.1016/0022-3956(75)90026-6](https://doi.org/10.1016/0022-3956%2875%2990026-6) |
+| Kitwood, T. | 1997 | *Dementia Reconsidered: The Person Comes First* | manual | ✅ [enlace](https://openlibrary.org/works/OL3356985W) |
+| Meehl, P. E. | 1954 | *Clinical versus Statistical Prediction* | primaria | ✅ [DOI 10.1037/11281-000](https://doi.org/10.1037/11281-000) |
 
 [← Parte 27](../27-psicopatologia-iv/README.md) · [📘 Bloque E](../../bloques/E.md) · [📋 Índice](../../INDEX.md) · [Parte 29 →](../29-intervencion-i/README.md)
 

@@ -17,26 +17,50 @@
 
 ![Guía del formador](../assets/docs/formador.svg)
 
-## Cómo usar una clase en 90 minutos
+## Antes de usar el material
+
+El contenido fue redactado con asistencia de IA y no tiene revisión experta. **Coteja las afirmaciones que vayas a enseñar** con la fuente original; empieza por el [estado del contenido](ESTADO.md).
+
+## Una clase en 90 minutos
 
 | Minutos | Actividad | Material |
 |---:|---|---|
 | 10 | Pregunta abierta y respuestas iniciales | Pregunta central |
-| 20 | Explicación y mapa conceptual | Desarrollo y SVG |
+| 20 | Explicación y mapa conceptual | Desarrollo y figura |
 | 25 | Caso en grupos | Caso desarrollado |
 | 20 | Debate: a favor y límites | Tabla de evidencia |
 | 15 | Cierre escrito individual | Autoevaluación |
 
+## Planificar un semestre
+
+| Semanas | Contenido sugerido |
+|---|---|
+| 1 | Seguridad, acuerdos de curso y diagnóstico inicial |
+| 2–13 | Entre 12 y 24 clases seleccionadas de una ruta |
+| 14 | Laboratorio de una parte |
+| 15–16 | Proyecto final de la ruta y devolución |
+
 ## Cuidados al facilitar
 
-- Temas como trauma, suicidio, violencia o sexualidad pueden afectar a alguien presente: anuncia el contenido y permite salir.
-- No pidas a nadie contar experiencias personales como requisito.
+- Trauma, suicidio, violencia o sexualidad pueden afectar a alguien presente: anuncia el contenido y permite salir.
+- No pidas experiencias personales como requisito.
 - No uses el grupo para aplicar tests a sus integrantes.
-- Ten a mano los [recursos de ayuda](SEGURIDAD_Y_LIMITES.md).
+- Ten a mano los [recursos de ayuda](SEGURIDAD_Y_LIMITES.md) y saber a quién derivar en tu institución.
 
 ## Evaluar
 
-Usa la rúbrica de cada clase y el [sistema de evaluaciones](../evaluaciones/README.md). Premia reconocer incertidumbre.
+| Criterio | Peso | Logrado cuando… |
+|---|---:|---|
+| Comprensión | 25% | define sin copiar |
+| Uso de evidencia | 25% | separa respaldo de debate |
+| Aplicación | 30% | entrega el producto pedido |
+| Límites y ética | 20% | indica qué no puede concluirse |
+
+Aprobación sugerida: 70/100 y ningún error crítico de seguridad, ética o fuentes. Ver [evaluaciones](../evaluaciones/README.md).
+
+## Reutilización
+
+Puedes adaptar el material sin fines comerciales, con atribución y la misma [licencia](../LICENSE-CONTENT.md).
 
 ---
 

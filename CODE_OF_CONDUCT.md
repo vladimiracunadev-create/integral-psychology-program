@@ -17,10 +17,12 @@
 
 ![Código de conducta](assets/docs/conducta.svg)
 
+Aplica a issues, pull requests y cualquier espacio del proyecto.
+
 ## Esperado
 
 - Trato respetuoso, sin descalificar por identidad, salud mental o experiencia.
-- Discutir ideas con evidencia.
+- Discutir ideas con evidencia y admitir errores.
 - Cuidado al hablar de temas sensibles.
 
 ## No permitido
@@ -28,10 +30,15 @@
 - Acoso, discriminación o exposición de datos personales.
 - Diagnosticar a otra persona, en serio o como insulto.
 - Promover pseudoterapias o prácticas coercitivas.
+- Presentar fuentes inventadas.
 
 ## Cómo reportar
 
-Contacta al mantenedor por el perfil de GitHub. Los reportes se tratan con reserva.
+Contacta al mantenedor por su perfil de GitHub. Los reportes se tratan con reserva.
+
+## Qué puede pasar
+
+El mantenedor puede editar o eliminar contribuciones, advertir o bloquear a quien incumpla.
 
 ---
 

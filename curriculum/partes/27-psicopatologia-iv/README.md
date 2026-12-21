@@ -113,16 +113,16 @@ Practicar la lectura de registros de sueño y consumo inventados para plantear h
 | **Reducción de daños** | Estrategias que disminuyen consecuencias adversas sin exigir abstinencia como condición previa. | Cuidar la salud aunque la persona siga consumiendo. |
 | **Entrevista motivacional** | Estilo colaborativo de conversación orientado a fortalecer la motivación propia para el cambio. | Conversar para que la persona encuentre sus razones. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| American Psychiatric Association | 2022 | *Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision (DSM-5-TR)* | manual |
-| Fairburn, C. G. | 2008 | *Cognitive Behavior Therapy and Eating Disorders* | manual |
-| Spielman, A. J.; Caruso, L. S.; Glovinsky, P. B. | 1987 | *A behavioral perspective on insomnia treatment* | primaria |
-| Miller, W. R.; Rollnick, S. | 2013 | *Motivational Interviewing: Helping People Change (3.ª edición)* | manual |
-| Volkow, N. D.; Koob, G. F.; McLellan, A. T. | 2016 | *Neurobiologic advances from the brain disease model of addiction* | revisión |
-| Keys, A. y colaboradores | 1950 | *The Biology of Human Starvation* | primaria |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| American Psychiatric Association | 2022 | *Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision (DSM-5-TR)* | manual | ✅ [DOI 10.1176/appi.books.9780890425787](https://doi.org/10.1176/appi.books.9780890425787) |
+| Fairburn, C. G. | 2008 | *Cognitive Behavior Therapy and Eating Disorders* | manual | ✅ [enlace](https://www.guilford.com/books/Cognitive-Behavior-Therapy-and-Eating-Disorders/Christopher-Fairburn/9781593857097) |
+| Spielman, A. J.; Caruso, L. S.; Glovinsky, P. B. | 1987 | *A behavioral perspective on insomnia treatment* | primaria | ✅ [DOI 10.1016/s0193-953x(18)30532-x](https://doi.org/10.1016/s0193-953x%2818%2930532-x) |
+| Miller, W. R.; Rollnick, S. | 2013 | *Motivational Interviewing: Helping People Change (3.ª edición)* | manual | ✅ [enlace](https://www.routledge.com/Motivational-Interviewing-Third-Edition-Helping-People-Change/Miller-Rollnick/p/book/9781609182274) |
+| Volkow, N. D.; Koob, G. F.; McLellan, A. T. | 2016 | *Neurobiologic advances from the brain disease model of addiction* | revisión | ✅ [DOI 10.1056/nejmra1511480](https://doi.org/10.1056/nejmra1511480) |
+| Keys, A. y colaboradores | 1950 | *The Biology of Human Starvation* | primaria | ✅ [DOI 10.5749/j.ctv9b2tqv](https://doi.org/10.5749/j.ctv9b2tqv) |
 
 [← Parte 26](../26-psicopatologia-iii/README.md) · [📘 Bloque E](../../bloques/E.md) · [📋 Índice](../../INDEX.md) · [Parte 28 →](../28-psicopatologia-v/README.md)
 

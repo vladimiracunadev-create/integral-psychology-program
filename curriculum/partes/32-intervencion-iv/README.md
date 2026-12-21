@@ -114,16 +114,16 @@ Formular un episodio inventado desde las perspectivas psicodinámica, humanista 
 | **Darse cuenta** | En Gestalt, conciencia inmediata de la experiencia y del contacto con el entorno. | Notar lo que está pasando aquí y ahora. |
 | **Angustia existencial** | Malestar ligado a las condiciones de la existencia, como finitud, libertad o falta de sentido dado. | Inquietud que surge al enfrentar preguntas grandes de la vida. |
 
-## 🏛️ Fuentes de partida (por verificar)
+## 🏛️ Fuentes de partida
 
-| Autor | Año | Obra | Tipo |
-|---|---:|---|---|
-| Freud, S. | 1900 | *La interpretación de los sueños* | primaria |
-| Rogers, C. R. | 1957 | *The Necessary and Sufficient Conditions of Therapeutic Personality Change* | primaria |
-| Yalom, I. D. | 1980 | *Existential Psychotherapy* | manual |
-| Shedler, J. | 2010 | *The Efficacy of Psychodynamic Psychotherapy* | revisión |
-| Norcross, J. C. y Lambert, M. J. (eds.) | 2019 | *Psychotherapy Relationships That Work* | revisión |
-| Greenberg, L. S., Rice, L. N. y Elliott, R. | 1993 | *Facilitating Emotional Change* | manual |
+| Autor | Año | Obra | Tipo | Referencia |
+|---|---:|---|---|---|
+| Freud, S. | 1900 | *La interpretación de los sueños* | primaria | ✅ [enlace](https://www.loc.gov/item/77450592/) |
+| Rogers, C. R. | 1957 | *The Necessary and Sufficient Conditions of Therapeutic Personality Change* | primaria | ✅ [DOI 10.1037/h0045357](https://doi.org/10.1037/h0045357) |
+| Yalom, I. D. | 1980 | *Existential Psychotherapy* | manual | ✅ [enlace](https://www.hachettebookgroup.com/titles/irvin-d-yalom/existential-psychotherapy/9780465021475/) |
+| Shedler, J. | 2010 | *The Efficacy of Psychodynamic Psychotherapy* | revisión | ✅ [DOI 10.1037/a0018378](https://doi.org/10.1037/a0018378) |
+| Norcross, J. C. y Lambert, M. J. (eds.) | 2019 | *Psychotherapy Relationships That Work* | revisión | ✅ [DOI 10.1093/med-psych/9780190843953.001.0001](https://doi.org/10.1093/med-psych/9780190843953.001.0001) |
+| Greenberg, L. S., Rice, L. N. y Elliott, R. | 1993 | *Facilitating Emotional Change* | manual | ✅ [enlace](https://guilford.com/books/Facilitating-Emotional-Change/Greenberg-Rice-Elliott/9781572302013) |
 
 [← Parte 31](../31-intervencion-iii/README.md) · [📘 Bloque F](../../bloques/F.md) · [📋 Índice](../../INDEX.md) · [Parte 33 →](../33-intervencion-v/README.md)
 

@@ -26,6 +26,7 @@
 | Consentimiento | No se aplican pruebas ni experimentos sin él |
 | Confidencialidad | No se usan datos identificables de personas reales |
 | Respeto a la diversidad | Se evita patologizar diferencias culturales, de género u orientación |
+| Justicia | Se señala en quién se estudió algo y a quién no representa |
 | Honestidad | Se declara lo que no se sabe |
 
 ## Prohibido
@@ -34,6 +35,15 @@
 - Usar técnicas de persuasión o influencia contra los intereses de alguien.
 - Reproducir ítems de instrumentos protegidos.
 - Presentar un caso real identificable como ejemplo.
+- Describir métodos de autolesión o suicidio, o dosis de fármacos.
+
+## En los ejercicios y laboratorios
+
+Usa datos inventados, públicos o simulados. Si quieres recoger datos de personas reales, necesitas revisión de un comité de ética, consentimiento informado y resguardo de datos; el programa no sustituye ninguno.
+
+## Uso de inteligencia artificial
+
+El contenido se produjo con asistencia de IA y así se declara. Una IA no es fuente y puede inventar citas. No subas información de personas reales a herramientas de IA para resolver ejercicios.
 
 ## Para ejercer
 

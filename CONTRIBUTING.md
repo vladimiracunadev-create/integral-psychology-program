@@ -19,16 +19,17 @@
 
 ## Qué se necesita más
 
-1. Verificar referencias (edición, DOI).
-2. Revisión especializada por área.
-3. Estudios clásicos e investigación contemporánea con cita.
-4. Ejemplos con contexto latinoamericano.
+1. Comprobar referencias de las partes 01–25 y 34–60.
+2. Cotejar afirmaciones de las clases con el texto de sus fuentes.
+3. Revisión especializada por área.
+4. Estudios clásicos e investigación contemporánea con cita.
+5. Ejemplos con contexto latinoamericano.
 
 ## Flujo
 
 1. Abre un issue describiendo el cambio.
-2. Edita `data/partes/NN.json` (no el Markdown generado).
-3. Ejecuta:
+2. Edita `data/partes/NN.json` o un documento a mano (no el Markdown generado; ver [arquitectura](docs/ARQUITECTURA.md)).
+3. Construye y valida:
 
 ```bash
 python3 scripts/construir.py
@@ -40,9 +41,24 @@ python3 scripts/validar.py
 
 4. Envía un pull request con la fuente que respalda el cambio.
 
+## Cómo marcar una fuente comprobada
+
+```json
+{"autor": "…", "anio": 1990, "titulo": "…", "tipo": "primaria",
+ "verificada": "AAAA-MM-DD", "doi": "10.…", "url": "https://…"}
+```
+
+Pon `doi` o `url` solo si los consultaste tú y coinciden con la obra. Ver la [política de fuentes](fuentes/POLITICA_DE_FUENTES.md).
+
+## Estilo
+
+Español neutro, frases claras, sin cifras sin respaldo y con casos declarados como ficticios.
+
 ## No se aceptan
 
-Referencias sin verificar presentadas como verificadas, casos reales identificables, ítems de tests protegidos ni contenido que facilite daño.
+Referencias sin comprobar presentadas como verificadas, casos reales identificables, ítems de tests protegidos ni contenido que facilite daño.
+
+Al participar aceptas el [código de conducta](CODE_OF_CONDUCT.md) y publicas tu aporte bajo las [licencias](LICENSE-CONTENT.md) del proyecto.
 
 ---
 
