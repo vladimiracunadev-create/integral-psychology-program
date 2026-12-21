@@ -106,10 +106,10 @@ def generar(bs, pagina):
                f"![Glosarios](../assets/docs/glosario.svg)\n\n[📚 Todos los glosarios](README.md) · [📖 Diccionario](diccionario.md)\n\n{indice}\n\n"
                + "\n".join(f"- **{e['termino']}:** {punto(e['definicion'])} · *Módulo* {enlaces(e['modulos'], ruta)}" for e in items)
                + f"\n\n{indice}")
-    paginas.append(("diccionario.md", "📖", "Diccionario del curso", "Quien busca cualquier concepto de cualquier módulo",
-                    "Todos los conceptos de todas las clases y módulos, por letra", len(dic)))
+    paginas.append(("diccionario.md", "📖", "Diccionario del curso", "Quien busca un concepto de cualquier módulo",
+                    "Conceptos de las clases redactadas y términos de cada módulo, por letra", len(dic)))
     pagina("glosario/diccionario.md", "📖 Diccionario del curso",
-           f"![Glosarios](../assets/docs/glosario.svg)\n\n[📚 Todos los glosarios](README.md)\n\nTodos los conceptos del programa: los del glosario de cada módulo y los cuatro de cada clase redactada. Cuando varias clases definen un mismo concepto se muestra una definición y todos sus módulos.\n\n{AVISO}\n## Elige una letra\n\n"
+           f"![Glosarios](../assets/docs/glosario.svg)\n\n[📚 Todos los glosarios](README.md)\n\nReúne los términos del glosario de cada módulo y los cuatro conceptos de cada clase redactada. Las clases por redactar todavía no aportan conceptos. Cuando varias clases definen un mismo concepto se muestra una definición y todos sus módulos.\n\n{AVISO}\n## Elige una letra\n\n"
            + tabla(["Letra", "Conceptos"], [[f"[{l}]({nombre_letra(l)})", c.num(len(letras[l]))] for l in sorted(letras)]))
 
     def alta(archivo, icono, titulo, para, que, n, intro, cuerpo):
@@ -118,7 +118,7 @@ def generar(bs, pagina):
         pagina(ruta, f"{icono} {titulo}",
                f"![Glosarios](../assets/docs/glosario.svg)\n\n[📚 Todos los glosarios](README.md)\n\n{intro}\n\n{AVISO}\n<a id=\"indice\"></a>\n\n{cuerpo}")
 
-    alta("sencillo.md", "📘", "Glosario sencillo", "Quien empieza o viene de otra área", "Cada concepto en lenguaje cotidiano", len(gen),
+    alta("sencillo.md", "📘", "Glosario sencillo", "Quien empieza o viene de otra área", "Los términos de cada módulo en lenguaje cotidiano", len(gen),
          "Definiciones cortas y sin tecnicismos. Cada término enlaza al módulo donde se estudia.",
          por_letras(gen, lambda e: e["termino"], lambda g: "\n".join(
              f"- **{e['termino']}:** {punto(e['simple'])} · *Módulo* {enlaces(e['modulos'], 'glosario/sencillo.md')}" for e in g)))

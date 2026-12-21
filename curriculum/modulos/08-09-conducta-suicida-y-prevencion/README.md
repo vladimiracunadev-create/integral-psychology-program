@@ -44,7 +44,20 @@ Modelos, factores, preguntar con seguridad, plan de seguridad, posvención, medi
 - 08.09.14 · Evaluación aplicada: Conducta suicida y prevención — *por redactar*
 - 08.09.15 · Integración: Conducta suicida y prevención — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **conducta suicida** | Espectro que incluye ideación, planificación e intento | Actos relacionados con quitarse la vida |
+| **factor de riesgo** | Condición asociada a mayor riesgo, sin permitir predecir casos | Algo que aumenta la probabilidad |
+| **señal de advertencia** | Cambio reciente en lo que se dice o hace que requiere actuar | Indicio de peligro cercano |
+| **plan de seguridad** | Intervención breve que ordena señales, apoyos, contactos y protección del entorno | Pasos acordados para una crisis |
+| **restricción de acceso** | Medida de salud pública con respaldo preventivo | Dificultar el acceso a medios letales |
+| **posvención** | Acciones dirigidas a quienes resultan afectados | Apoyo tras un suicidio |
+| **efecto Papageno** | Asociación de relatos de afrontamiento en medios con menor riesgo | Contar salidas puede proteger |
+| **efecto Werther** | Aumento de conductas suicidas asociado a ciertas coberturas mediáticas | La difusión irresponsable puede dañar |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 8.8](../08-08-trastornos-mentales-graves-y-recuperacion/README.md) · [📘 Bloque 8](../../bloques/08-psicopatologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 9.1 →](../09-01-proceso-psicoterapeutico/README.md)
 

@@ -46,7 +46,20 @@ Entrevistas, grupos focales, etnografía, análisis temático, teoría fundament
 - 02.05.16 · Evaluación aplicada: Investigación cualitativa — *por redactar*
 - 02.05.17 · Integración: Investigación cualitativa — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **muestreo intencionado** | Selección de casos por su relevancia para la pregunta | Elegir a quienes pueden aportar más |
+| **grupo focal** | Técnica que produce datos a partir de la interacción entre participantes | Conversación guiada en grupo |
+| **etnografía** | Estudio prolongado de prácticas y significados en su entorno | Observar y participar para entender un contexto |
+| **análisis temático** | Método para construir patrones de significado a partir de los datos | Identificar temas en lo dicho |
+| **teoría fundamentada** | Estrategia de codificación y comparación constante que genera categorías | Construir teoría desde los datos |
+| **codificación cualitativa** | Asignación de códigos a segmentos para organizar e interpretar | Poner etiquetas a fragmentos |
+| **reflexividad** | Examen explícito de la posición y decisiones del investigador | Revisar cómo influye quien investiga |
+| **triangulación** | Contraste de fuentes, métodos o analistas | Mirar lo mismo desde varios ángulos |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 2.4](../02-04-analisis-de-datos-con-r-y-python/README.md) · [📘 Bloque 2](../../bloques/02-metodo-datos-y-comunicacion-cientifica.md) · [📋 Índice](../../INDEX.md) · [Módulo 2.6 →](../02-06-metodos-avanzados-y-causalidad/README.md)
 

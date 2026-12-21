@@ -43,7 +43,20 @@ Bases cerebrales de percepción, atención, memoria, lenguaje, control, emoción
 - 03.03.13 · Evaluación aplicada: Neurociencia cognitiva y afectiva — *por redactar*
 - 03.03.14 · Integración: Neurociencia cognitiva y afectiva — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **localización funcional** | Asignación de funciones a regiones, hoy entendida como redes distribuidas | Qué partes participan en cada función |
+| **red cerebral** | Conjunto de áreas con conectividad estructural o funcional | Regiones que trabajan juntas |
+| **inferencia inversa** | Razonamiento débil que infiere un proceso a partir de la activación | Deducir lo que alguien piensa por una zona activa |
+| **disociación doble** | Patrón que sugiere separación entre dos funciones | Dos lesiones con efectos opuestos |
+| **biomarcador** | Indicador objetivo de un proceso normal, patológico o de respuesta | Señal biológica que se puede medir |
+| **cerebro social** | Redes asociadas a percepción social, mentalización y empatía | Zonas implicadas en entender a otros |
+| **control cognitivo** | Procesos que sostienen metas y regulan respuestas | Dirigir la conducta según metas |
+| **neuromito** | Afirmación errónea presentada con apariencia neurocientífica | Creencia falsa sobre el cerebro |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 3.2](../03-02-genetica-neuroimagen-sueno-y-conciencia/README.md) · [📘 Bloque 3](../../bloques/03-bases-biologicas-y-neurociencia.md) · [📋 Índice](../../INDEX.md) · [Módulo 3.4 →](../03-04-psicologia-evolucionista-y-comparada/README.md)
 

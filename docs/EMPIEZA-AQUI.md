@@ -40,11 +40,11 @@
 | Nivel | Qué es |
 |---|---|
 | Bloque | Un área de la psicología |
-| Módulo | Un tema dentro del área, con sus clases; si está redactado, con laboratorio, caso y glosario |
+| Módulo | Un tema dentro del área, con sus clases y su glosario; si está redactado, también con laboratorio y caso |
 | Clase | Una pregunta central |
 | Ruta | Selección de módulos según un interés |
 
-Además hay vistas transversales: [glosario](../glosario/README.md), [casos](../casos/README.md), [laboratorios](../laboratorios/README.md), [evaluaciones](../evaluaciones/README.md) y [bibliografía](../fuentes/BIBLIOGRAFIA.md).
+Además hay vistas transversales: [glosarios](../glosario/README.md), [casos](../casos/README.md), [laboratorios](../laboratorios/README.md), [evaluaciones](../evaluaciones/README.md) y [bibliografía](../fuentes/BIBLIOGRAFIA.md).
 
 ## Ritmo de estudio
 

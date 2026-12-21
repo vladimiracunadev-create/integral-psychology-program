@@ -40,7 +40,20 @@ Lo que aportan sociología y antropología: estructura social, instituciones, so
 - 01.06.10 · Evaluación aplicada: Bases socioculturales de la psicología — *por redactar*
 - 01.06.11 · Integración: Bases socioculturales de la psicología — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **estructura social** | Patrones relativamente estables de relaciones, recursos y roles | Las posiciones y reglas que organizan una sociedad |
+| **agencia** | Posibilidad de las personas de actuar con intención dentro de condiciones dadas | Capacidad de actuar y decidir |
+| **institución** | Conjunto de normas y prácticas duraderas que regulan un ámbito social | Forma establecida de hacer las cosas |
+| **clase social** | Categoría que agrupa posiciones desiguales en lo económico, cultural y simbólico | Posición según recursos y trabajo |
+| **etnicidad** | Identificación basada en origen, lengua o prácticas culturales reconocidas | Pertenecer a un pueblo con historia compartida |
+| **etnocentrismo** | Tendencia a tomar el grupo propio como criterio de lo normal o correcto | Juzgar a otros con la propia cultura como medida |
+| **trabajo de campo** | Método antropológico de estancia prolongada y observación participante | Investigar conviviendo donde ocurren las cosas |
+| **individualización** | Proceso moderno que desplaza responsabilidades desde estructuras colectivas al individuo | Cada quien debe armar su propia biografía |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 1.5](../01-05-psicologia-en-america-latina-y-chile/README.md) · [📘 Bloque 1](../../bloques/01-fundamentos-historia-y-epistemologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 2.1 →](../02-01-lectura-y-escritura-cientifica/README.md)
 

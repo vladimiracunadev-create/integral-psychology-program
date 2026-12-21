@@ -42,7 +42,20 @@ Teorías, cambios puberales, autonomía, escuela, vida digital, riesgo y protecc
 - 05.04.12 · Evaluación aplicada: Psicología de la adolescencia — *por redactar*
 - 05.04.13 · Integración: Psicología de la adolescencia — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **pubertad** | Proceso biológico de maduración reproductiva y crecimiento | Cambios que llevan a la madurez sexual |
+| **desfase puberal** | Diferencia en el momento de la pubertad con efectos psicosociales | Madurar antes o después que los pares |
+| **identidad** | Sentido relativamente coherente de sí mismo construido en relaciones y contextos | Respuesta a quién soy |
+| **influencia de pares** | Cambios de conducta por normas, modelado y selección entre iguales | El efecto de los amigos |
+| **conducta de riesgo** | Comportamiento con probabilidad de consecuencias adversas para la salud o el desarrollo | Actos que pueden dañar |
+| **factor protector** | Condición que disminuye la probabilidad de un resultado adverso | Lo que reduce el riesgo |
+| **participación cívica** | Actividades dirigidas a influir en la comunidad y la vida pública | Implicarse en lo común |
+| **ciudadanía digital** | Participación informada y segura en entornos digitales | Usar la red con derechos y responsabilidad |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 5.3](../05-03-apego-y-relaciones/README.md) · [📘 Bloque 5](../../bloques/05-desarrollo-y-ciclo-vital.md) · [📋 Índice](../../INDEX.md) · [Módulo 5.5 →](../05-05-desarrollo-de-la-adolescencia-a-la-vejez/README.md)
 

@@ -246,7 +246,10 @@ def modulo(m, todos):
                    f"| Término | Definición técnica | En palabras simples |\n|---|---|---|\n{glos}\n\n"
                    f"## 🏛️ Fuentes de partida{'' if marcar else ' (por verificar)'}\n\n{tabla}\n")
     else:
-        cuerpo += "\n> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.\n"
+        propios = [x for x in glosarios.leer_modulos() if x[1] == m["nombre"]]
+        cuerpo += ("\n## 📚 Glosario del módulo\n\n" + glosarios.tabla(["Término", "Definición técnica", "En palabras simples"],
+                   [[f"**{t}**", tecnica, simple] for t, _, simple, tecnica in propios])
+                   + "\n\n> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.\n")
     pagina(ruta, f"Módulo {m['code']} · {m['nombre']}", cuerpo + f"\n{nav}\n")
 
 

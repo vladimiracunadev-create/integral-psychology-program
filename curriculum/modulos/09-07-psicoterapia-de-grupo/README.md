@@ -46,7 +46,20 @@ Factores terapéuticos, selección, etapas, tipos de grupo, coterapia, riesgos.
 - 09.07.16 · Evaluación aplicada: Psicoterapia de grupo — *por redactar*
 - 09.07.17 · Integración: Psicoterapia de grupo — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **factor terapéutico** | Proceso como universalidad, esperanza o aprendizaje interpersonal | Lo que ayuda dentro de un grupo |
+| **universalidad** | Factor terapéutico de reconocer experiencias compartidas | Saber que no se es el único |
+| **encuadre** | Acuerdos de horario, confidencialidad, roles y participación | Las reglas del espacio |
+| **etapas del grupo** | Modelos de formación, conflicto, cohesión, trabajo y cierre | Fases que suele recorrer |
+| **coterapia** | Conducción compartida de un grupo terapéutico | Dos personas conducen |
+| **grupo psicoeducativo** | Intervención estructurada de información y habilidades | Grupo para aprender sobre un problema |
+| **grupo de apoyo mutuo** | Grupo conducido por pares, sin ser psicoterapia | Personas que se ayudan entre sí |
+| **chivo expiatorio** | Fenómeno de atribución desplazada que requiere intervención | Cargar en una persona el malestar del grupo |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 9.6](../09-06-terapias-familiares-de-pareja-y-breves/README.md) · [📘 Bloque 9](../../bloques/09-intervencion-y-psicoterapias.md) · [📋 Índice](../../INDEX.md) · [Módulo 9.8 →](../09-08-psicoterapia-con-ninas-ninos-y-adolescentes/README.md)
 

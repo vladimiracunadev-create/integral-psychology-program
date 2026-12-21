@@ -46,7 +46,20 @@ Ansiedad, depresión, conducta, trauma, alimentación y consumo en niñez y adol
 - 08.03.16 · Evaluación aplicada: Psicopatología infantil y adolescente — *por redactar*
 - 08.03.17 · Integración: Psicopatología infantil y adolescente — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **problema internalizante** | Dimensión de ansiedad, depresión y retraimiento | Malestar hacia dentro |
+| **problema externalizante** | Dimensión de oposición, agresión e impulsividad | Malestar que se expresa en conducta |
+| **señal de alerta del desarrollo** | Pérdida o retraso marcado de habilidades esperadas | Indicio de que conviene evaluar |
+| **conducta oposicionista** | Patrón de enfado, desafío y afán de revancha que deteriora | Desafiar y discutir de forma persistente |
+| **trauma del desarrollo** | Concepto para efectos de traumas crónicos en la niñez, no es categoría oficial en el DSM | Daño por adversidad temprana y repetida |
+| **enuresis** | Emisión repetida de orina a una edad en que hay control | Mojarse cuando ya se esperaba control |
+| **desregulación emocional** | Respuestas emocionales desproporcionadas y de difícil recuperación | Dificultad para manejar emociones intensas |
+| **continuidad heterotípica** | Persistencia de una vulnerabilidad con manifestaciones distintas | El problema cambia de forma con la edad |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 8.2](../08-02-neurodesarrollo-psicosis-y-animo/README.md) · [📘 Bloque 8](../../bloques/08-psicopatologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 8.4 →](../08-04-ansiedad-obsesiones-y-trauma/README.md)
 

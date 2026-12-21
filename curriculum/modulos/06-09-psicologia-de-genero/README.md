@@ -41,7 +41,20 @@ Sexo y género, socialización, sexismo, masculinidades, violencia, interseccion
 - 06.09.11 · Evaluación aplicada: Psicología de género — *por redactar*
 - 06.09.12 · Integración: Psicología de género — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **género** | Dimensión social de normas, roles e identidades | Lo que cada sociedad asocia a ser hombre, mujer u otra identidad |
+| **rol de género** | Expectativas sociales sobre actividades y rasgos | Conducta esperada según el género |
+| **estereotipo de género** | Creencia simplificada que atribuye características por género | Idea generalizada sobre un género |
+| **identidad de género** | Vivencia interna que puede coincidir o no con el sexo asignado al nacer | Cómo se vive el propio género |
+| **sexismo ambivalente** | Teoría que distingue sexismo hostil y benevolente | Hostilidad y también trato paternalista |
+| **masculinidades** | Configuraciones de prácticas e identidades masculinas | Formas diversas de ser hombre |
+| **brecha de cuidados** | Diferencia en el tiempo dedicado al trabajo no remunerado | Desigual reparto del cuidado |
+| **violencia de género** | Daño ejercido contra personas por razón de su género | Violencia basada en desigualdades de género |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 6.8](../06-08-psicologia-de-la-familia/README.md) · [📘 Bloque 6](../../bloques/06-personalidad-relaciones-y-psicologia-social.md) · [📋 Índice](../../INDEX.md) · [Módulo 6.10 →](../06-10-sexualidad-y-relaciones/README.md)
 

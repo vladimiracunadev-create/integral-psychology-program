@@ -42,7 +42,20 @@ Teorías del delito, trayectorias, violencia, delitos sexuales, cibercrimen, pre
 - 13.03.12 · Evaluación aplicada: Psicología criminológica — *por redactar*
 - 13.03.13 · Integración: Psicología criminológica — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **criminología** | Disciplina sobre causas, control y prevención del delito | Estudio del delito |
+| **trayectoria delictiva** | Patrón de inicio, persistencia y desistimiento | Historia de la conducta delictiva |
+| **desistimiento** | Proceso de abandono sostenido de la conducta delictiva | Dejar de delinquir |
+| **reincidencia** | Nuevo delito tras una intervención o sanción | Volver a delinquir |
+| **victimización** | Experiencia de daño, que puede repetirse | Sufrir un delito |
+| **revictimización** | Daño secundario por instituciones o procedimientos | Volver a dañar a la víctima en la atención |
+| **prevención situacional** | Medidas que aumentan esfuerzo y riesgo de delinquir | Dificultar la oportunidad |
+| **justicia restaurativa** | Proceso voluntario entre afectados para abordar consecuencias | Reparar el daño con diálogo |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 13.2](../13-02-peritaje-forense/README.md) · [📘 Bloque 13](../../bloques/13-juridica-forense-y-criminologica.md) · [📋 Índice](../../INDEX.md) · [Módulo 13.4 →](../13-04-proteccion-de-la-ninez-y-justicia/README.md)
 

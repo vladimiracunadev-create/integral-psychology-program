@@ -42,7 +42,20 @@ Intereses, valores, autoeficacia, decisión de carrera, transición al trabajo.
 - 11.04.12 · Evaluación aplicada: Orientación vocacional y de carrera — *por redactar*
 - 11.04.13 · Integración: Orientación vocacional y de carrera — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **orientación vocacional** | Proceso de exploración de sí mismo y de opciones | Ayudar a elegir camino |
+| **desarrollo de carrera** | Construcción continua de roles de estudio y trabajo | Trayectoria a lo largo de la vida |
+| **intereses vocacionales** | Preferencias relativamente estables por actividades | Lo que atrae hacer |
+| **modelo RIASEC** | Tipología de Holland: realista, investigador, artístico, social, emprendedor y convencional | Seis tipos de intereses |
+| **autoeficacia vocacional** | Creencia en la propia capacidad para tareas de carrera | Confianza para decidir y avanzar |
+| **indecisión vocacional** | Dificultad normativa o persistente para decidir | No saber qué elegir |
+| **información ocupacional** | Información sobre tareas, requisitos y condiciones | Datos sobre trabajos |
+| **adaptabilidad de carrera** | Preparación, control, curiosidad y confianza ante transiciones | Recursos para afrontar cambios |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 11.3](../11-03-psicologia-de-la-educacion-superior/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 11.5 →](../11-05-ensenanza-y-divulgacion-de-la-psicologia/README.md)
 

@@ -40,7 +40,20 @@ Desarrollo, evaluación escolar y socioemocional, juego, familia, informes.
 - 07.05.10 · Evaluación aplicada: Evaluación infantojuvenil — *por redactar*
 - 07.05.11 · Integración: Evaluación infantojuvenil — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **hito del desarrollo** | Conducta de referencia con un rango amplio de variación normal | Logro esperable en una edad |
+| **escala de desarrollo** | Prueba normada de áreas como motricidad, lenguaje y socialización | Instrumento para ver avances en la niñez |
+| **acuerdo entre informantes** | Concordancia entre niño, familia y escuela, habitualmente moderada | Cuánto coinciden quienes reportan |
+| **observación de juego** | Observación estructurada o libre de conducta e interacción | Mirar cómo juega |
+| **evaluación dinámica** | Evaluación que mide el cambio tras mediación | Ver cuánto se aprende con ayuda |
+| **evaluación socioemocional** | Valoración de regulación, conducta e interacción social | Explorar emociones y relaciones |
+| **informe para la familia** | Comunicación escrita con fortalezas, necesidades y recomendaciones | Explicar resultados en palabras claras |
+| **rastreo del desarrollo** | Cribado que indica la necesidad de evaluación más completa | Revisión breve para detectar alertas |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 7.4](../07-04-pruebas-psicologicas/README.md) · [📘 Bloque 7](../../bloques/07-medicion-y-evaluacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 7.6 →](../07-06-psicodiagnostico-y-formulacion/README.md)
 

@@ -46,7 +46,20 @@ Modelos, evaluación, alcohol, tabaco y otras sustancias, conductuales, tratamie
 - 08.06.16 · Evaluación aplicada: Adicciones — *por redactar*
 - 08.06.17 · Integración: Adicciones — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **trastorno por consumo de sustancias** | Patrón problemático con pérdida de control, deterioro y riesgo | Consumo que se descontrola y daña |
+| **adicción conductual** | Patrón persistente como el juego con apuestas, con deterioro | Descontrol con una actividad |
+| **comorbilidad** | Coexistencia de trastornos en una misma persona | Dos problemas a la vez |
+| **intoxicación** | Alteración reversible por consumo reciente | Efectos agudos de una sustancia |
+| **recaída en el consumo** | Retorno al consumo problemático, esperable en procesos crónicos | Volver al patrón anterior |
+| **entrevista motivacional** | Estilo colaborativo que evoca las razones propias para cambiar | Conversar para fortalecer el cambio |
+| **niveles de atención** | Escalonamiento desde intervención breve hasta tratamiento residencial | Intensidad de ayuda según la necesidad |
+| **estigma del consumo** | Etiquetas y discriminación que dificultan pedir ayuda | Rechazo hacia quien consume |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 8.5](../08-05-alimentacion-sueno-y-consumo/README.md) · [📘 Bloque 8](../../bloques/08-psicopatologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 8.7 →](../08-07-personalidad-y-trastornos-neurocognitivos/README.md)
 

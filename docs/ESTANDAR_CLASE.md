@@ -21,7 +21,7 @@
 
 | Estado | Significado | Clases hoy |
 |---|---|---|
-| Planificada | Solo título y alcance | Los módulos 📝 y algunas clases añadidas |
+| Planificada | Solo título y alcance | Los módulos en preparación y algunas clases añadidas |
 | Guía desarrollada | Contenido específico, caso, práctica y evaluación | El resto |
 | Fuentes verificadas | Cada afirmación central cotejada con el texto de su fuente | Ninguna |
 | Revisión experta | Leída por un especialista del área | Ninguna |

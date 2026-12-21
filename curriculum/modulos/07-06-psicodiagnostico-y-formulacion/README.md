@@ -42,7 +42,20 @@ Proceso diagnóstico, integración de datos, formulación desde distintos enfoqu
 - 07.06.12 · Evaluación aplicada: Psicodiagnóstico y formulación — *por redactar*
 - 07.06.13 · Integración: Psicodiagnóstico y formulación — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **psicodiagnóstico** | Evaluación integrada que responde preguntas clínicas con varias fuentes | Proceso para entender un caso |
+| **hipótesis diagnóstica** | Conjetura que guía qué evaluar y puede descartarse | Explicación por comprobar |
+| **diagnóstico diferencial** | Comparación sistemática de condiciones que comparten manifestaciones | Distinguir entre explicaciones parecidas |
+| **factores predisponentes** | Condiciones previas que aumentan la probabilidad del problema | Lo que hacía más vulnerable |
+| **factores precipitantes** | Acontecimientos cercanos al inicio | Lo que lo desencadenó |
+| **factores mantenedores** | Procesos que perpetúan el problema y suelen ser blanco de intervención | Lo que lo sostiene |
+| **formulación compartida** | Formulación elaborada y revisada colaborativamente | Construir la explicación con la persona |
+| **devolución** | Entrevista en que se explican hallazgos, límites y pasos siguientes | Comunicar los resultados |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 7.5](../07-05-evaluacion-infantojuvenil/README.md) · [📘 Bloque 7](../../bloques/07-medicion-y-evaluacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 8.1 →](../08-01-conceptos-de-psicopatologia/README.md)
 

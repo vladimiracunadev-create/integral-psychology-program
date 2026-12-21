@@ -42,7 +42,20 @@ Rol en el hospital, procedimientos, cardiovascular, diabetes, trasplante, cuidad
 - 10.02.12 · Evaluación aplicada: Psicología hospitalaria e interconsulta — *por redactar*
 - 10.02.13 · Integración: Psicología hospitalaria e interconsulta — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **psicología de enlace** | Colaboración continua con equipos de salud | Trabajar integrada en un servicio médico |
+| **preparación para procedimientos** | Información y estrategias para reducir malestar | Explicar y entrenar antes de una intervención |
+| **representación de la enfermedad** | Creencias sobre causa, duración, consecuencias y control | Cómo se entiende lo que se tiene |
+| **autocuidado en enfermedad crónica** | Conductas de seguimiento, monitoreo y decisión del paciente | Manejar la enfermedad día a día |
+| **malestar asociado a la diabetes** | Respuesta emocional específica a las exigencias de la condición | Agobio por manejarla |
+| **síndrome post cuidados intensivos** | Alteraciones físicas, cognitivas y psíquicas persistentes | Secuelas tras la UCI |
+| **evaluación pretrasplante** | Evaluación psicosocial de candidatos a trasplante | Valorar apoyos y riesgos antes |
+| **comunicación en equipo** | Intercambio de información pertinente resguardando confidencialidad | Compartir lo necesario para cuidar |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 10.1](../10-01-psicologia-de-la-salud/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.3 →](../10-03-psicologia-pediatrica/README.md)
 

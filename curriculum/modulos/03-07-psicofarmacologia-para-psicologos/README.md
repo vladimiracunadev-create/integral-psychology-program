@@ -46,7 +46,20 @@ Receptores, antidepresivos, ansiolíticos, antipsicóticos, TDAH, adherencia, tr
 - 03.07.16 · Evaluación aplicada: Psicofarmacología para psicólogos — *por redactar*
 - 03.07.17 · Integración: Psicofarmacología para psicólogos — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **psicofármaco** | Sustancia usada para modificar síntomas psíquicos mediante acción en el sistema nervioso | Medicamento que actúa sobre la mente |
+| **farmacodinámica** | Estudio de los mecanismos y efectos en receptores y sistemas | Lo que el fármaco hace en el cuerpo |
+| **neurotransmisor** | Sustancia liberada en la sinapsis que actúa sobre receptores | Mensajero entre neuronas |
+| **antidepresivo** | Grupo de fármacos que modulan sobre todo sistemas monoaminérgicos | Medicamento usado en depresión y ansiedad |
+| **antipsicótico** | Fármacos que actúan principalmente sobre receptores dopaminérgicos | Medicamento usado en psicosis |
+| **ansiolítico** | Fármaco sedante; las benzodiacepinas conllevan riesgo de dependencia | Medicamento para la ansiedad aguda |
+| **efecto adverso** | Respuesta nociva asociada al uso de un medicamento, que debe informarse a quien prescribe | Efecto no deseado |
+| **conflicto de interés** | Situación en que un beneficio secundario puede afectar una decisión profesional | Interés que puede sesgar el juicio |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 3.6](../03-06-sueno-ritmos-y-conciencia/README.md) · [📘 Bloque 3](../../bloques/03-bases-biologicas-y-neurociencia.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.1 →](../04-01-sensacion-y-percepcion/README.md)
 

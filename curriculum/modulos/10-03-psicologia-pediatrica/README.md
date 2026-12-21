@@ -42,7 +42,20 @@ Salud y enfermedad en la niñez, procedimientos, dolor, adherencia, familia, hos
 - 10.03.12 · Evaluación aplicada: Psicología pediátrica — *por redactar*
 - 10.03.13 · Integración: Psicología pediátrica — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **psicología pediátrica** | Campo que estudia e interviene en niñez, enfermedad y familia | Psicología de la salud infantil |
+| **comprensión infantil de la enfermedad** | Ideas que cambian con la edad y la experiencia | Cómo entiende un niño lo que le pasa |
+| **dolor pediátrico** | Experiencia evaluada con instrumentos según edad y con manejo multimodal | Dolor en niños |
+| **distracción terapéutica** | Estrategia para reducir malestar durante procedimientos | Desviar la atención del dolor o miedo |
+| **adherencia familiar** | Cumplimiento compartido entre niño y cuidadores | La familia sigue el tratamiento |
+| **hospitalización infantil** | Experiencia que requiere juego, escuela y presencia de cuidadores | Estar internado siendo niño |
+| **aula hospitalaria** | Servicio educativo para estudiantes hospitalizados | Escuela dentro del hospital |
+| **transición a la atención adulta** | Proceso planificado de traspaso de cuidados | Pasar a servicios de adultos |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 10.2](../10-02-psicologia-hospitalaria-e-interconsulta/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.4 →](../10-04-psicooncologia-y-cuidados-paliativos/README.md)
 

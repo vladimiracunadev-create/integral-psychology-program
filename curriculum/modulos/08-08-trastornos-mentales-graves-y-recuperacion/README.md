@@ -44,7 +44,20 @@ Enfermedad mental grave, rehabilitación psicosocial, apoyos en la comunidad, de
 - 08.08.14 · Evaluación aplicada: Trastornos mentales graves y recuperación — *por redactar*
 - 08.08.15 · Integración: Trastornos mentales graves y recuperación — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **trastorno mental grave** | Definido por diagnóstico, duración y discapacidad asociada | Condición persistente con gran impacto |
+| **rehabilitación psicosocial** | Intervenciones para recuperar roles y habilidades | Apoyar la vida en la comunidad |
+| **empleo con apoyo** | Modelo de colocación rápida en empleo competitivo con seguimiento | Conseguir trabajo real y recibir apoyo en él |
+| **tratamiento asertivo comunitario** | Atención intensiva, multidisciplinaria y en la comunidad | Equipo que va donde está la persona |
+| **remediación cognitiva** | Intervención que busca mejorar cognición y transferirla a la vida diaria | Entrenar atención, memoria y planificación |
+| **apoyo entre pares** | Apoyo estructurado prestado por personas con experiencia propia | Ayuda de quien vivió algo similar |
+| **coerción** | Medidas involuntarias, sujetas a garantías legales y de derechos | Imponer atención contra la voluntad |
+| **continuidad de cuidados** | Coordinación sostenida entre dispositivos y en el tiempo | No perder a la persona entre servicios |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 8.7](../08-07-personalidad-y-trastornos-neurocognitivos/README.md) · [📘 Bloque 8](../../bloques/08-psicopatologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 8.9 →](../08-09-conducta-suicida-y-prevencion/README.md)
 

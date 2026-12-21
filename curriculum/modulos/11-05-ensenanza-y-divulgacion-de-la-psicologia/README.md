@@ -40,7 +40,20 @@ Enseñar psicología, diseñar cursos, evaluar aprendizajes y comunicar al públ
 - 11.05.10 · Evaluación aplicada: Enseñanza y divulgación de la psicología — *por redactar*
 - 11.05.11 · Integración: Enseñanza y divulgación de la psicología — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **resultado de aprendizaje** | Enunciado observable de logro al terminar | Lo que se espera que se sepa hacer |
+| **alineamiento constructivo** | Principio de diseño curricular coherente | Que objetivos, actividades y evaluación coincidan |
+| **concepción errónea** | Creencia previa incompatible con la evidencia | Idea equivocada arraigada |
+| **aprendizaje activo** | Métodos que exigen procesar y aplicar | Aprender haciendo y pensando |
+| **evaluación formativa** | Retroalimentación durante el aprendizaje | Evaluar para mejorar |
+| **divulgación científica** | Comunicación accesible que conserva la incertidumbre | Explicar ciencia al público |
+| **mito psicológico** | Afirmación extendida sin respaldo o contradicha | Creencia popular falsa |
+| **alfabetización científica** | Capacidad de evaluar evidencia y fuentes | Entender cómo se sabe algo |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 11.4](../11-04-orientacion-vocacional-y-de-carrera/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 12.1 →](../12-01-seleccion-y-desempeno/README.md)
 

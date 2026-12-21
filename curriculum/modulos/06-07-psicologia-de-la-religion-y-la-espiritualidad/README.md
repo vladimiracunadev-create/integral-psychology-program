@@ -40,7 +40,20 @@ Creencias, rituales, afrontamiento, experiencias extraordinarias, salud.
 - 06.07.10 · Evaluación aplicada: Psicología de la religión y la espiritualidad — *por redactar*
 - 06.07.11 · Integración: Psicología de la religión y la espiritualidad — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **religiosidad** | Creencias y prácticas ligadas a una comunidad o institución | Vivir una tradición religiosa |
+| **espiritualidad** | Experiencia de conexión y significado, dentro o fuera de una religión | Búsqueda de sentido o trascendencia |
+| **ritual** | Secuencia pautada de acciones con valor simbólico | Acto repetido con significado |
+| **conversión** | Transformación de la identidad religiosa o de sentido | Cambio profundo de creencias |
+| **experiencia extraordinaria** | Episodio anómalo o trascendente, que por sí solo no indica trastorno | Vivencia fuera de lo común |
+| **lucha religiosa** | Tensión con Dios, con la comunidad o consigo mismo en torno a la fe | Conflicto con las propias creencias |
+| **competencia cultural religiosa** | Capacidad de integrar la dimensión religiosa sin imponer ni descartar | Atender respetando creencias |
+| **laicidad** | Principio de neutralidad pública que protege la libertad de creencia | Separar religión y Estado |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 6.6](../06-06-psicologia-politica-y-de-la-paz/README.md) · [📘 Bloque 6](../../bloques/06-personalidad-relaciones-y-psicologia-social.md) · [📋 Índice](../../INDEX.md) · [Módulo 6.8 →](../06-08-psicologia-de-la-familia/README.md)
 

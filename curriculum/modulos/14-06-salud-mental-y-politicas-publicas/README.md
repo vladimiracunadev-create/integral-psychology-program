@@ -41,7 +41,20 @@ Modelos de atención, red chilena, derechos de usuarios, cobertura, promoción.
 - 14.06.11 · Evaluación aplicada: Salud mental y políticas públicas — *por redactar*
 - 14.06.12 · Integración: Salud mental y políticas públicas — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **política pública** | Conjunto de decisiones, recursos e instrumentos | Lo que el Estado decide hacer ante un problema |
+| **red de salud mental** | Dispositivos por niveles de complejidad en un territorio | Servicios coordinados |
+| **brecha de tratamiento** | Diferencia entre prevalencia y atención efectiva | Quienes necesitan y no reciben ayuda |
+| **determinantes sociales de la salud** | Circunstancias sociales y económicas que distribuyen riesgos | Condiciones de vida que influyen en la salud |
+| **promoción de la salud** | Acciones que aumentan el control sobre la salud | Fortalecer el bienestar |
+| **prevención** | Intervenciones universales, selectivas o indicadas | Evitar o reducir problemas |
+| **tamizaje poblacional** | Cribado que solo se justifica si hay respuesta disponible | Revisar a muchos para detectar |
+| **participación de usuarios** | Intervención de usuarios en diseño y evaluación | Que opinen quienes usan los servicios |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 14.5](../14-05-intervencion-y-facilitacion-de-grupos/README.md) · [📘 Bloque 14](../../bloques/14-comunidad-crisis-cultura-y-sociedad.md) · [📋 Índice](../../INDEX.md) · [Módulo 14.7 →](../14-07-crisis-y-emergencias/README.md)
 

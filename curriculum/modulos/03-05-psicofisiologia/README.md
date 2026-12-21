@@ -43,7 +43,20 @@ Actividad electrodérmica, ritmo cardíaco, músculos, ojos y pupila, hormonas, 
 - 03.05.13 · Evaluación aplicada: Psicofisiología — *por redactar*
 - 03.05.14 · Integración: Psicofisiología — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **frecuencia cardíaca** | Número de ciclos cardíacos por unidad de tiempo | Latidos por minuto |
+| **variabilidad de la frecuencia cardíaca** | Fluctuación de intervalos asociada a regulación autonómica | Cambios en el intervalo entre latidos |
+| **sistema nervioso autónomo** | División que controla vísceras mediante ramas simpática y parasimpática | Regula funciones sin voluntad |
+| **electromiografía** | Registro de potenciales eléctricos musculares | Medir la actividad de los músculos |
+| **pupilometría** | Registro de cambios pupilares ligados a luz, esfuerzo y activación | Medir el tamaño de la pupila |
+| **cortisol** | Glucocorticoide con ritmo diario usado como indicador endocrino | Hormona relacionada con el estrés |
+| **artefacto** | Variación del registro ajena al fenómeno medido | Ruido que se confunde con señal |
+| **biorretroalimentación** | Entrenamiento basado en información en tiempo real de una función fisiológica | Ver las propias señales para regularlas |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 3.4](../03-04-psicologia-evolucionista-y-comparada/README.md) · [📘 Bloque 3](../../bloques/03-bases-biologicas-y-neurociencia.md) · [📋 Índice](../../INDEX.md) · [Módulo 3.6 →](../03-06-sueno-ritmos-y-conciencia/README.md)
 

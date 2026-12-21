@@ -1,8 +1,8 @@
-<!-- doc: Verificación de los bloques E y F -->
+<!-- doc: Verificación de referencias de psicopatología e intervención -->
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Verificación de los bloques E y F
+# Verificación de referencias de psicopatología e intervención
 
 **Integral Psychology Program · 17 bloques · 116 módulos · 2.104 clases**
 
@@ -43,7 +43,7 @@ Comprobación hecha el 2026-12-21 con búsqueda web, Crossref y páginas de edit
 ## Anexo · Módulo 8.4 Ansiedad, obsesiones y trauma
 
 
-validar_datos.py 26 26: OK. Niveles de confirmación: "resumen/búsqueda" = resultado de búsqueda o resumen (fuentes a menudo secundarias), no texto completo; "Crossref" = solo existencia y datos bibliográficos.
+Niveles de confirmación: "resumen/búsqueda" = resultado de búsqueda o resumen (fuentes a menudo secundarias), no texto completo; "Crossref" = solo existencia y datos bibliográficos.
 El cupo de búsquedas web de la sesión (compartido) se agotó al final; después solo se usó Crossref.
 
 ### Fuentes (6 de 6 confirmadas)

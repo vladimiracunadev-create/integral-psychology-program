@@ -43,7 +43,20 @@ Habla, léxico, oraciones, discurso, lectura, segundas lenguas, señas, lenguaje
 - 04.07.13 · Evaluación aplicada: Psicolingüística — *por redactar*
 - 04.07.14 · Integración: Psicolingüística — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **fonema** | Unidad mínima contrastiva del sistema fonológico | Sonido que distingue palabras |
+| **léxico mental** | Conocimiento almacenado sobre palabras, sus formas y significados | El diccionario que se tiene en la cabeza |
+| **priming léxico** | Cambio en la rapidez de reconocimiento por una presentación previa relacionada | Una palabra facilita otra |
+| **análisis sintáctico** | Proceso de asignar relaciones gramaticales durante la comprensión | Armar la estructura de una frase |
+| **inferencia en la comprensión** | Información derivada para dar coherencia al discurso | Completar lo que el texto no dice |
+| **pragmática** | Estudio del uso del lenguaje y de los significados implícitos | Entender lo que se quiere decir en contexto |
+| **bilingüismo** | Capacidad de usar varias lenguas con distintos grados de dominio | Usar dos o más lenguas |
+| **lengua de señas** | Sistema lingüístico natural visogestual con gramática propia | Lengua completa que se ve y se hace con el cuerpo |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 4.6](../04-06-cognicion-y-lenguaje/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.8 →](../04-08-juicio-y-toma-de-decisiones/README.md)
 

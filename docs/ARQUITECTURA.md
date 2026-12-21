@@ -17,12 +17,13 @@
 
 ![Arquitectura](../assets/docs/arquitectura.svg)
 
-El programa se define en `data/programa.txt`, las clases redactadas viven en `data/partes/` y todo lo demás se genera. Sin dependencias externas: basta Python 3.
+El programa se define en `data/programa.txt`, las clases redactadas viven en `data/partes/`, los glosarios complementarios en `data/glosario/` y todo lo demás se genera. Sin dependencias externas: basta Python 3.
 
 ```mermaid
 flowchart LR
     P[data/programa.txt] --> C
     D[data/partes/NN.json] --> V1[validar_datos.py]
+    G[data/glosario] --> C
     V1 --> C[construir.py]
     C --> M[curriculum, glosario, casos, labs, evaluaciones, rutas]
     C --> S[assets/*.svg]
@@ -37,6 +38,7 @@ flowchart LR
 |---|---|---|
 | `data/programa.txt` | Bloques, módulos, orden y títulos por redactar | No |
 | `data/partes/` | Clases redactadas, un archivo por módulo | No |
+| `data/glosario/` | Glosarios temáticos y términos de los módulos en preparación | No |
 | `scripts/` | Construcción y validación | No |
 | `curriculum/` | Índice, bloques, módulos, clases y manifiesto CSV | Sí |
 | `glosario/`, `casos/`, `laboratorios/`, `evaluaciones/`, `rutas/` | Vistas derivadas | Sí |
@@ -53,6 +55,7 @@ flowchart LR
 |---|---|
 | `comun.py` | Nombre, versión, lectura del programa y los datos, utilidades |
 | `construir.py` | Genera páginas y figuras; pone cabecera y pie a los documentos marcados |
+| `glosarios.py` | Arma el diccionario y los glosarios, y comprueba su cobertura |
 | `figuras.py` | Dibuja los SVG |
 | `docs_figuras.py` | Define el diagrama de cada documento |
 | `rutas_def.py` | Define las 16 rutas |

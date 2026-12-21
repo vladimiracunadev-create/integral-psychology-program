@@ -44,7 +44,20 @@ Buscar, leer y criticar artículos, gestores, informe, normas de citación, auto
 - 02.01.14 · Evaluación aplicada: Lectura y escritura científica — *por redactar*
 - 02.01.15 · Integración: Lectura y escritura científica — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **base de datos bibliográfica** | Repertorio indexado de publicaciones con campos y filtros de búsqueda | Buscador especializado de estudios |
+| **operador booleano** | Y, O y NO usados para combinar o excluir términos | Palabras que afinan una búsqueda |
+| **gestor de referencias** | Software que almacena registros y genera citas en un formato dado | Programa que ordena las fuentes |
+| **resumen del artículo** | Síntesis de objetivo, método, resultados y conclusión | La versión breve del estudio |
+| **revista depredadora** | Publicación que simula control editorial para obtener pagos de autores | Publica cobrando sin revisar en serio |
+| **plagio** | Apropiación de ideas o textos sin atribución | Presentar como propio lo ajeno |
+| **autoría** | Reconocimiento de una contribución sustantiva con responsabilidad por el contenido | Quién responde por el trabajo |
+| **acceso abierto** | Disponibilidad pública de publicaciones con permisos de reutilización | Leer sin pagar |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 1.6](../01-06-bases-socioculturales-de-la-psicologia/README.md) · [📘 Bloque 2](../../bloques/02-metodo-datos-y-comunicacion-cientifica.md) · [📋 Índice](../../INDEX.md) · [Módulo 2.2 →](../02-02-metodo-cientifico/README.md)
 

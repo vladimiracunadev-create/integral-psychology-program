@@ -42,7 +42,20 @@ Ayuda ante transiciones y problemas vitales, fortalezas, consejería breve, dive
 - 09.02.12 · Evaluación aplicada: Consejería y acompañamiento psicológico — *por redactar*
 - 09.02.13 · Integración: Consejería y acompañamiento psicológico — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **consejería** | Relación de ayuda centrada en problemas vitales, recursos y desarrollo | Acompañar decisiones y dificultades |
+| **relación de ayuda** | Relación con rol, objetivos y límites definidos | Vínculo para apoyar a alguien |
+| **reflejo empático** | Intervención que expresa la emoción y el significado captados | Devolver lo que se entendió |
+| **pregunta abierta** | Formulación que no se responde solo con sí o no | Pregunta que invita a contar |
+| **enfoque de fortalezas** | Orientación que identifica y moviliza recursos | Partir de lo que la persona puede |
+| **transición vital** | Proceso que modifica roles, rutinas e identidad | Cambio importante en la vida |
+| **derivación** | Traspaso informado a otro profesional o servicio | Enviar a quien puede ayudar mejor |
+| **límite profesional** | Frontera que protege a la persona y define la competencia | Hasta dónde llega el rol |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 9.1](../09-01-proceso-psicoterapeutico/README.md) · [📘 Bloque 9](../../bloques/09-intervencion-y-psicoterapias.md) · [📋 Índice](../../INDEX.md) · [Módulo 9.3 →](../09-03-terapias-psicodinamicas-y-humanistas/README.md)
 

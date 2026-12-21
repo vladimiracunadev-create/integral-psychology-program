@@ -29,7 +29,7 @@
 ## Flujo
 
 1. Abre un issue describiendo el cambio.
-2. Edita `data/partes/NN.json` o un documento a mano (no el Markdown generado; ver [arquitectura](docs/ARQUITECTURA.md)).
+2. Edita `data/partes/NN.json` (clases), `data/glosario/` (glosarios) o un documento a mano (no el Markdown generado; ver [arquitectura](docs/ARQUITECTURA.md)).
 3. Construye y valida:
 
 ```bash

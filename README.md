@@ -269,7 +269,7 @@ No hay que hacer todas las clases. Cada [ruta](rutas/README.md) reúne los módu
 2. **Intenta la pregunta central antes de leer**, aunque tu respuesta sea mala.
 3. **Lee la obra citada** antes de usarla como respaldo.
 4. **Haz el laboratorio y la evaluación** de cada módulo.
-5. **Repasa** el glosario a los 7 y 30 días y revisa pronto la ética (módulo 17.1).
+5. **Repasa** el glosario del módulo a los 7 y 30 días y revisa pronto la ética (módulo 17.1).
 
 | Si eres… | Te sirve para… | Empieza por |
 |---|---|---|

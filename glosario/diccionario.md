@@ -18,7 +18,7 @@
 
 [📚 Todos los glosarios](README.md)
 
-Todos los conceptos del programa: los del glosario de cada módulo y los cuatro de cada clase redactada. Cuando varias clases definen un mismo concepto se muestra una definición y todos sus módulos.
+Reúne los términos del glosario de cada módulo y los cuatro conceptos de cada clase redactada. Las clases por redactar todavía no aportan conceptos. Cuando varias clases definen un mismo concepto se muestra una definición y todos sus módulos.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura y aún no las ha revisado una persona experta del área. Para citar, acude a la obra o al manual original.
 

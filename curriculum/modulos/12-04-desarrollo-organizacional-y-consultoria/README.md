@@ -40,7 +40,20 @@ Diagnóstico, clima, diseño de intervenciones, facilitación, coaching, ética.
 - 12.04.10 · Evaluación aplicada: Desarrollo organizacional y consultoría — *por redactar*
 - 12.04.11 · Integración: Desarrollo organizacional y consultoría — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **consultoría** | Servicio con contrato, diagnóstico, intervención y evaluación | Ayuda externa a una organización |
+| **cliente organizacional** | Distinción entre contratante, participantes y beneficiarios | Quien encarga y quienes se ven afectados |
+| **diagnóstico organizacional** | Evaluación sistemática de procesos, estructura y clima | Entender qué pasa en la organización |
+| **clima organizacional** | Percepciones compartidas sobre prácticas y ambiente | Cómo se percibe trabajar ahí |
+| **gestión del cambio** | Planificación de comunicación, participación y apoyos | Acompañar transformaciones |
+| **coaching** | Proceso de desarrollo, distinto de la psicoterapia | Acompañamiento orientado a metas |
+| **facilitación** | Conducción del proceso sin decidir el contenido | Ayudar a un equipo a trabajar |
+| **confidencialidad de encuestas** | Resguardo que impide identificar respuestas individuales | Proteger quién respondió qué |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 12.3](../12-03-salud-ocupacional-y-ergonomia/README.md) · [📘 Bloque 12](../../bloques/12-trabajo-y-organizaciones.md) · [📋 Índice](../../INDEX.md) · [Módulo 12.5 →](../12-05-psicologia-militar-policial-y-de-seguridad/README.md)
 

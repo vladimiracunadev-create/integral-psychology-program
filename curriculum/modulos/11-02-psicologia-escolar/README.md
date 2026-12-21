@@ -42,7 +42,20 @@ El trabajo del psicólogo en la escuela: evaluación, apoyos, convivencia, riesg
 - 11.02.12 · Evaluación aplicada: Psicología escolar — *por redactar*
 - 11.02.13 · Integración: Psicología escolar — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **necesidad educativa especial** | Necesidad de recursos adicionales, transitoria o permanente | Requerir apoyos para aprender |
+| **apoyos por niveles** | Sistema escalonado de prevención e intervención | Más ayuda a quien más la necesita |
+| **plan de apoyo individual** | Documento con objetivos, apoyos, responsables y revisión | Acuerdo de ayudas para un estudiante |
+| **educación inclusiva** | Enfoque que elimina barreras a la presencia, participación y aprendizaje | Una escuela para todos |
+| **convivencia escolar** | Construcción colectiva de relaciones, normas y gestión de conflictos | Cómo se relacionan en la escuela |
+| **acoso escolar** | Agresión intencional, reiterada y con desequilibrio de poder | Maltrato repetido entre pares |
+| **vulneración de derechos** | Situación que obliga a activar protocolos y denuncias según la ley | Cuando se dañan los derechos de un niño |
+| **contención en crisis escolar** | Respuesta organizada de primer apoyo y derivación | Apoyar a la comunidad tras un hecho grave |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 11.1](../11-01-psicologia-educacional/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 11.3 →](../11-03-psicologia-de-la-educacion-superior/README.md)
 

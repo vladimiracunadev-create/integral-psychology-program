@@ -39,7 +39,20 @@ Pueblos originarios en Chile, concepciones de salud, trauma colectivo, consulta,
 - 14.02.09 · Evaluación aplicada: Pueblos indígenas e interculturalidad en salud — *por redactar*
 - 14.02.10 · Integración: Pueblos indígenas e interculturalidad en salud — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **pueblos originarios** | Colectivos con identidad, territorio y cultura propios y derechos reconocidos | Pueblos anteriores al Estado |
+| **interculturalidad** | Diálogo en condiciones que reconocen asimetrías | Relación respetuosa entre culturas |
+| **medicina indígena** | Sistemas de atención con agentes y concepciones de cada pueblo | Saberes y prácticas propios de salud |
+| **machi** | Agente de salud tradicional del pueblo mapuche | Autoridad espiritual y de sanación mapuche |
+| **küme mongen** | Concepción de equilibrio entre personas, comunidad y entorno | Buen vivir mapuche |
+| **trauma histórico** | Efectos acumulados de violencia y despojo sobre generaciones | Daño colectivo transmitido |
+| **consulta indígena** | Obligación derivada del Convenio 169 de la OIT | Consultar antes de decidir lo que les afecta |
+| **soberanía de los datos** | Derecho colectivo sobre recolección y uso de datos | El pueblo decide sobre su información |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 14.1](../14-01-cultura-e-interculturalidad/README.md) · [📘 Bloque 14](../../bloques/14-comunidad-crisis-cultura-y-sociedad.md) · [📋 Índice](../../INDEX.md) · [Módulo 14.3 →](../14-03-problemas-sociales/README.md)
 

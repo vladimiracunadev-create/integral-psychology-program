@@ -45,7 +45,20 @@ Asentimiento, juego, familia, terapia cognitivo-conductual infantil, escuela, pr
 - 09.08.15 · Evaluación aplicada: Psicoterapia con niñas, niños y adolescentes — *por redactar*
 - 09.08.16 · Integración: Psicoterapia con niñas, niños y adolescentes — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **alianza con la familia** | Acuerdo sobre objetivos y tareas con quienes cuidan | Trabajar en equipo con los cuidadores |
+| **terapia de juego** | Intervención que emplea el juego como medio de expresión y cambio | Usar el juego para ayudar |
+| **entrenamiento parental** | Programa conductual para mejorar la interacción y reducir problemas | Enseñar estrategias a los padres |
+| **exposición gradual** | Técnica de confrontación planificada y colaborativa | Acercarse paso a paso a lo temido |
+| **activación conductual** | Intervención que aumenta el contacto con reforzadores | Retomar actividades que dan sentido |
+| **deber de protección** | Obligación de resguardar al niño aun limitando la confidencialidad | Actuar ante un riesgo grave |
+| **consentimiento informado** | Autorización libre y revocable basada en información comprensible | Aceptar sabiendo qué implica |
+| **terapia centrada en el trauma infantil** | Intervención cognitivo-conductual estructurada con participación de cuidadores | Tratar el trauma con la familia |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 9.7](../09-07-psicoterapia-de-grupo/README.md) · [📘 Bloque 9](../../bloques/09-intervencion-y-psicoterapias.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.1 →](../10-01-psicologia-de-la-salud/README.md)
 

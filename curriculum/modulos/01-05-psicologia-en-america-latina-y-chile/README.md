@@ -40,7 +40,20 @@ Orígenes en la región y en Chile, universidades, dictaduras, psicología de la
 - 01.05.10 · Evaluación aplicada: Psicología en América Latina y Chile — *por redactar*
 - 01.05.11 · Integración: Psicología en América Latina y Chile — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **institucionalización de la psicología** | Establecimiento de la disciplina en universidades, servicios y organizaciones | Crear carreras, centros y asociaciones |
+| **psicología comunitaria latinoamericana** | Corriente orientada a participación, fortalecimiento y transformación social | Trabajar con las comunidades y no solo sobre ellas |
+| **concientización** | Proceso, tomado de Freire, de reflexión y acción sobre las condiciones que oprimen | Entender críticamente la propia situación |
+| **opción por las mayorías** | Principio de la psicología de la liberación que orienta temas y prácticas | Poner primero a quienes más sufren la injusticia |
+| **reparación psicosocial** | Acciones para restituir dignidad, vínculos y salud tras violaciones de derechos humanos | Apoyar a víctimas de violencia política |
+| **colegio profesional** | Entidad gremial que promueve estándares y ética según la regulación de cada país | Organización de una profesión |
+| **autorregulación** | Mecanismo de normas éticas y control ejercido por los propios pares | La profesión se pone sus propias reglas |
+| **ciencia periférica** | Posición de desventaja en financiamiento, idioma y visibilidad de la producción científica | Investigar lejos de los centros que dominan |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 1.4](../01-04-historia-de-la-psicologia/README.md) · [📘 Bloque 1](../../bloques/01-fundamentos-historia-y-epistemologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 1.6 →](../01-06-bases-socioculturales-de-la-psicologia/README.md)
 

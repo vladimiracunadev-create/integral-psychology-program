@@ -40,7 +40,20 @@ Sistema de protección, maltrato, acogimiento, adopción, tribunales de familia.
 - 13.04.10 · Evaluación aplicada: Protección de la niñez y justicia — *por redactar*
 - 13.04.11 · Integración: Protección de la niñez y justicia — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **derechos de la niñez** | Conjunto reconocido en la Convención sobre los Derechos del Niño | Derechos propios de niños y niñas |
+| **autonomía progresiva** | Ejercicio de derechos según la evolución de las facultades | Decidir más a medida que se crece |
+| **maltrato infantil** | Violencia física, psicológica, sexual o negligencia | Daño o descuido hacia un niño |
+| **negligencia** | Omisión persistente de cuidados | No cubrir necesidades básicas |
+| **entrevista videograbada** | Procedimiento especializado que busca evitar repeticiones | Registrar el relato una vez |
+| **acogimiento** | Medida temporal de protección | Cuidado por otra familia o residencia |
+| **adopción** | Procedimiento legal que establece vínculo de hijo | Crear una filiación nueva |
+| **trabajo intersectorial** | Articulación entre salud, educación, justicia y protección | Coordinar varias instituciones |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 13.3](../13-03-psicologia-criminologica/README.md) · [📘 Bloque 13](../../bloques/13-juridica-forense-y-criminologica.md) · [📋 Índice](../../INDEX.md) · [Módulo 14.1 →](../14-01-cultura-e-interculturalidad/README.md)
 

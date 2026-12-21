@@ -46,7 +46,20 @@ Ciencia de la conducta, funciones y contingencias, diseños de caso único, cond
 - 04.04.16 · Evaluación aplicada: Análisis de la conducta — *por redactar*
 - 04.04.17 · Integración: Análisis de la conducta — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **contingencia** | Dependencia entre antecedentes, respuesta y eventos que la siguen | Relación entre situación, conducta y consecuencia |
+| **conductismo radical** | Posición de Skinner que trata pensamientos y sensaciones como eventos conductuales | Filosofía que incluye lo privado como conducta |
+| **conducta gobernada por reglas** | Conducta controlada por descripciones verbales de contingencias | Actuar por lo que se nos dice |
+| **conducta verbal** | Análisis de la conducta reforzada por la mediación de otras personas | El lenguaje como conducta |
+| **ley de igualación** | Proporcionalidad entre tasas relativas de respuesta y de reforzamiento | Se reparte la conducta según lo que se obtiene |
+| **análisis funcional experimental** | Manipulación controlada de condiciones para identificar variables que la mantienen | Probar para qué sirve una conducta |
+| **diseño de caso único** | Diseño con medición repetida y control intrasujeto | Estudiar a fondo a una persona en fases |
+| **procedimiento aversivo** | Intervención basada en estímulos aversivos, restringida por razones éticas y de derechos | Usar algo desagradable para cambiar conducta |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 4.3](../04-03-aprendizaje/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.5 →](../04-05-memoria/README.md)
 

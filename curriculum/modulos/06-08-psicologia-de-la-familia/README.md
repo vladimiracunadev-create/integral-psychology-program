@@ -42,7 +42,20 @@ Sistema familiar, diversidad, parentalidad, separación, cuidados, violencia, mi
 - 06.08.12 · Evaluación aplicada: Psicología de la familia — *por redactar*
 - 06.08.13 · Integración: Psicología de la familia — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **ciclo familiar** | Modelo de transiciones y tareas, que no todas las familias recorren igual | Etapas por las que pasa una familia |
+| **estilo parental** | Combinación de calidez, exigencia y control | Forma habitual de criar |
+| **familia ensamblada** | Hogar que integra vínculos de distintas trayectorias | Familia con hijos de uniones anteriores |
+| **límite familiar** | Regla implícita que regula la cercanía entre subsistemas | Quién participa y cómo en cada relación |
+| **violencia intrafamiliar** | Violencia física, psicológica, sexual o económica entre miembros o parejas | Maltrato dentro de la familia |
+| **transmisión intergeneracional** | Continuidad de patrones, recursos o daños, sin ser inevitable | Lo que pasa de una generación a otra |
+| **corresponsabilidad** | Distribución compartida de las tareas y decisiones de cuidado | Repartir los cuidados |
+| **familia transnacional** | Grupo que mantiene vínculos y cuidados a través de fronteras | Familia repartida en varios países |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 6.7](../06-07-psicologia-de-la-religion-y-la-espiritualidad/README.md) · [📘 Bloque 6](../../bloques/06-personalidad-relaciones-y-psicologia-social.md) · [📋 Índice](../../INDEX.md) · [Módulo 6.9 →](../06-09-psicologia-de-genero/README.md)
 

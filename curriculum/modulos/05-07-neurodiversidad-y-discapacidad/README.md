@@ -45,7 +45,20 @@ Modelos de discapacidad, neurodiversidad, apoyos, vida independiente, accesibili
 - 05.07.15 · Evaluación aplicada: Neurodiversidad y discapacidad — *por redactar*
 - 05.07.16 · Integración: Neurodiversidad y discapacidad — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **modelo médico de la discapacidad** | Enfoque centrado en el déficit y su tratamiento | La ve como problema de la persona |
+| **modelo social de la discapacidad** | Enfoque que sitúa la discapacidad en la interacción con barreras sociales | La ve en las barreras del entorno |
+| **accesibilidad universal** | Diseño de entornos, productos y servicios utilizables por el mayor número posible | Que todos puedan usar entornos y servicios |
+| **apoyo para la toma de decisiones** | Mecanismos que respetan la voluntad de la persona en el ejercicio de su capacidad | Ayudar a decidir sin decidir por otro |
+| **vida independiente** | Derecho a elegir dónde y cómo vivir en la comunidad | Decidir sobre la propia vida con apoyos |
+| **comunicación aumentativa y alternativa** | Sistemas y apoyos que complementan o sustituyen el habla | Otras formas de comunicarse |
+| **capacitismo** | Valoración de ciertas capacidades como norma que desvaloriza otras | Discriminar a quienes tienen discapacidad |
+| **investigación participativa** | Diseño donde los afectados intervienen en preguntas, métodos e interpretación | Investigar con las personas y no solo sobre ellas |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 5.6](../05-06-psicogerontologia/README.md) · [📘 Bloque 5](../../bloques/05-desarrollo-y-ciclo-vital.md) · [📋 Índice](../../INDEX.md) · [Módulo 6.1 →](../06-01-teorias-de-la-personalidad/README.md)
 

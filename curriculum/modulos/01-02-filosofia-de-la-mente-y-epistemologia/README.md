@@ -41,7 +41,20 @@ Mente y cuerpo, funcionalismo, conciencia, libre albedrío, explicación y valor
 - 01.02.11 · Evaluación aplicada: Filosofía de la mente y epistemología — *por redactar*
 - 01.02.12 · Integración: Filosofía de la mente y epistemología — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **problema mente-cuerpo** | Cuestión filosófica sobre la relación entre estados mentales y estados físicos | Cómo se relaciona lo que sentimos con el cerebro |
+| **dualismo** | Tesis de que lo mental no se reduce a lo físico, como sustancia o como propiedad | Mente y cuerpo son cosas distintas |
+| **fisicalismo** | Tesis según la cual los estados mentales son o dependen enteramente de estados físicos | Todo lo que existe es físico |
+| **funcionalismo filosófico** | Identificación de los estados mentales por su papel causal entre entradas, otros estados y conducta | Un estado mental se define por lo que hace |
+| **reducción** | Derivación o explicación de teorías o fenómenos de un nivel a partir de otro inferior | Explicar un nivel con otro más básico |
+| **emergencia** | Propiedades de un sistema que dependen de la organización de sus componentes | El conjunto tiene propiedades que las partes no tienen solas |
+| **libre albedrío** | Problema sobre si la acción puede ser libre y responsable en un mundo con causas | La capacidad de elegir |
+| **realismo de constructos** | Posición según la cual los términos teóricos refieren a entidades o procesos existentes | Creer que el concepto nombra algo real |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 1.1](../01-01-fundamentos-de-la-psicologia/README.md) · [📘 Bloque 1](../../bloques/01-fundamentos-historia-y-epistemologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 1.3 →](../01-03-sistemas-teoricos-contemporaneos/README.md)
 

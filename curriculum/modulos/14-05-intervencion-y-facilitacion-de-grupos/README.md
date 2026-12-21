@@ -42,7 +42,20 @@ Grupos formativos y psicosociales: diseño de talleres, facilitación, participa
 - 14.05.12 · Evaluación aplicada: Intervención y facilitación de grupos — *por redactar*
 - 14.05.13 · Integración: Intervención y facilitación de grupos — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **taller** | Dispositivo grupal breve con actividades planificadas | Encuentro para trabajar un objetivo |
+| **detección de necesidades** | Diagnóstico participativo previo al diseño | Averiguar qué hace falta |
+| **técnica participativa** | Procedimiento que produce reflexión desde la experiencia | Actividad que involucra a todos |
+| **rol de facilitación** | Función de encuadrar, activar, contener y sintetizar | Cuidar el proceso del grupo |
+| **resistencia** | Señal que puede expresar desconfianza, temor o desacuerdo legítimo | Reticencia a participar o cambiar |
+| **acuerdo de convivencia** | Normas explícitas de participación y cuidado | Reglas construidas entre todos |
+| **cierre** | Momento de síntesis, evaluación y despedida | Recoger lo trabajado |
+| **evaluación de un taller** | Medición de satisfacción, aprendizaje y aplicación | Ver si sirvió |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 14.4](../14-04-psicologia-comunitaria/README.md) · [📘 Bloque 14](../../bloques/14-comunidad-crisis-cultura-y-sociedad.md) · [📋 Índice](../../INDEX.md) · [Módulo 14.6 →](../14-06-salud-mental-y-politicas-publicas/README.md)
 

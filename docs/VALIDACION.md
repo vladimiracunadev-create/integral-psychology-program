@@ -41,6 +41,7 @@ python3 scripts/validar.py
 | Fuente marcada como verificada con fecha y DOI o URL | `validar_datos.py` |
 | Títulos únicos en todo el programa y cada archivo de clases usado una vez | `validar.py` |
 | Mismas secciones en todas las clases | `validar.py` |
+| Cada módulo con al menos 8 términos de glosario; archivos de `data/glosario/` sin filas incompletas ni repetidas | `validar.py` |
 | Enlaces internos existentes | `validar.py` |
 | SVG válidos con `title` y `desc` | `validar.py` |
 | Ningún Markdown sin diagrama | `validar.py` |

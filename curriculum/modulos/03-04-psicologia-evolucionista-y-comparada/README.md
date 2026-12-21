@@ -45,7 +45,20 @@ Selección natural, etología, cognición y comunicación animal, cooperación, 
 - 03.04.15 · Evaluación aplicada: Psicología evolucionista y comparada — *por redactar*
 - 03.04.16 · Integración: Psicología evolucionista y comparada — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **selección natural** | Reproducción diferencial de variantes heredables | Persisten los rasgos que ayudan a reproducirse |
+| **adaptación** | Característica que se mantiene por su efecto en la aptitud | Rasgo moldeado por la selección |
+| **exaptación** | Característica cooptada para una función distinta de la original | Rasgo que termina sirviendo para otra cosa |
+| **etología** | Disciplina que analiza la conducta con enfoque biológico y comparado | Estudiar la conducta animal en su ambiente |
+| **selección de parentesco** | Selección basada en la aptitud inclusiva | Ayudar a parientes favorece genes compartidos |
+| **selección sexual** | Selección derivada del éxito diferencial en el apareamiento | Rasgos que ayudan a conseguir pareja |
+| **cultura acumulativa** | Transmisión social que permite mejoras progresivas | El conocimiento se suma entre generaciones |
+| **antropomorfismo** | Interpretación que requiere evidencia antes de aceptarse | Atribuir rasgos humanos a otros animales |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 3.3](../03-03-neurociencia-cognitiva-y-afectiva/README.md) · [📘 Bloque 3](../../bloques/03-bases-biologicas-y-neurociencia.md) · [📋 Índice](../../INDEX.md) · [Módulo 3.5 →](../03-05-psicofisiologia/README.md)
 

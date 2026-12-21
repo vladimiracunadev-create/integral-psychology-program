@@ -42,7 +42,20 @@ Decisión de tener hijos, infertilidad, embarazo, parto, pérdidas, posparto y v
 - 05.01.12 · Evaluación aplicada: Psicología perinatal y reproductiva — *por redactar*
 - 05.01.13 · Integración: Psicología perinatal y reproductiva — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **salud reproductiva** | Estado de bienestar y capacidad de decidir sobre la reproducción | Bienestar en todo lo relativo a la reproducción |
+| **reproducción asistida** | Procedimientos que manipulan gametos o embriones | Técnicas médicas para lograr un embarazo |
+| **depresión posparto** | Episodio depresivo en el periodo posterior al parto, distinto de la tristeza transitoria | Depresión tras el nacimiento |
+| **tristeza posparto** | Labilidad emocional leve y autolimitada de los primeros días | Sensibilidad breve tras el parto |
+| **duelo perinatal** | Respuesta a la muerte fetal o neonatal, a menudo poco reconocida | Duelo por una pérdida cercana al nacimiento |
+| **violencia obstétrica** | Trato irrespetuoso o intervenciones sin consentimiento en la atención reproductiva | Maltrato en la atención del parto |
+| **vínculo temprano** | Relación afectiva entre cuidadores y bebé que se construye en el tiempo | Lazo que se forma al comienzo |
+| **método canguro** | Cuidado neonatal con contacto prolongado y apoyo a la alimentación | Contacto piel con piel en prematuros |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 4.11](../04-11-emocion-y-motivacion/README.md) · [📘 Bloque 5](../../bloques/05-desarrollo-y-ciclo-vital.md) · [📋 Índice](../../INDEX.md) · [Módulo 5.2 →](../05-02-desarrollo-infantil/README.md)
 

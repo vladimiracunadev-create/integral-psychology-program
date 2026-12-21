@@ -43,7 +43,20 @@ Ensayos aleatorizados y pragmáticos, control y placebo, intención de tratar, c
 - 02.07.13 · Evaluación aplicada: Intervención y evaluación de programas como investigación — *por redactar*
 - 02.07.14 · Integración: Intervención y evaluación de programas como investigación — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **ensayo por conglomerados** | Diseño que aleatoriza unidades como escuelas o centros | Se asignan grupos enteros |
+| **grupo control** | Condición que permite estimar qué habría ocurrido sin la intervención | Con quién se compara |
+| **placebo** | Condición que iguala expectativas y contacto sin el componente activo | Algo sin el ingrediente que se prueba |
+| **lista de espera** | Control que puede inflar el efecto por expectativas y falta de atención | Comparar con quienes aún no reciben ayuda |
+| **fidelidad** | Grado en que la intervención se entrega según su diseño | Aplicar lo que se había planeado |
+| **evaluación de proceso** | Estudio de alcance, dosis entregada, fidelidad y mecanismos | Ver cómo se implementó |
+| **coste-efectividad** | Razón entre costes incrementales y efectos incrementales | Cuánto cuesta cada resultado logrado |
+| **sostenibilidad** | Capacidad de mantener actividades y beneficios al terminar el apoyo inicial | Que el programa pueda continuar |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 2.6](../02-06-metodos-avanzados-y-causalidad/README.md) · [📘 Bloque 2](../../bloques/02-metodo-datos-y-comunicacion-cientifica.md) · [📋 Índice](../../INDEX.md) · [Módulo 3.1 →](../03-01-neurona-y-sistema-nervioso/README.md)
 

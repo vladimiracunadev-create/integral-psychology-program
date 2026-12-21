@@ -42,7 +42,20 @@ Experiencia estética, percepción de imágenes y música, creación artística,
 - 04.10.12 · Evaluación aplicada: Psicología del arte, la estética y la música — *por redactar*
 - 04.10.13 · Integración: Psicología del arte, la estética y la música — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **estética empírica** | Investigación experimental de las respuestas a obras y formas | Estudiar el gusto con datos |
+| **fluidez de procesamiento** | Facilidad subjetiva de procesar un estímulo que influye en la evaluación | Lo fácil de percibir suele gustar más |
+| **absorción** | Implicación atencional y afectiva intensa con una experiencia | Quedar metido en una obra |
+| **tonalidad** | Sistema de jerarquías de altura que genera expectativas | Organización de los sonidos en torno a uno central |
+| **expectativa musical** | Predicción basada en regularidades aprendidas, fuente de tensión y resolución | Anticipar lo que sonará |
+| **musicoterapia** | Intervención profesional con objetivos y relación terapéutica | Uso terapéutico de la música |
+| **arteterapia** | Intervención que emplea procesos artísticos con fines clínicos | Uso terapéutico de la creación artística |
+| **transferencia de aprendizaje musical** | Generalización de efectos del entrenamiento, con evidencia debatida | Que la música mejore otras habilidades |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 4.9](../04-09-inteligencia-y-creatividad/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.11 →](../04-11-emocion-y-motivacion/README.md)
 

@@ -43,7 +43,20 @@ Antecedentes filosóficos, primeros laboratorios, escuelas europeas, estadounide
 - 01.04.13 · Evaluación aplicada: Historia de la psicología — *por redactar*
 - 01.04.14 · Integración: Historia de la psicología — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **presentismo** | Error historiográfico que interpreta hechos anteriores según criterios actuales | Juzgar el pasado con ideas de hoy |
+| **fuente primaria** | Documento producido por los protagonistas o en el momento estudiado | Testimonio directo de la época |
+| **fuente secundaria** | Análisis elaborado a partir de fuentes primarias u otros estudios | Estudio posterior sobre los hechos |
+| **introspección** | Método de los primeros laboratorios para informar contenidos de conciencia entrenadamente | Mirar la propia experiencia y describirla |
+| **psicotecnia** | Uso temprano de pruebas y técnicas psicológicas en contextos prácticos | Aplicar la psicología a selección y trabajo |
+| **eugenesia** | Movimiento que justificó políticas coercitivas y discriminatorias con argumentos pseudocientíficos | Pretender mejorar a la población por selección humana |
+| **profesionalización** | Proceso de formación, títulos, organizaciones y regulación de una ocupación | Convertirse en una profesión reconocida |
+| **reflexología** | Corriente rusa que buscó una psicología objetiva basada en la fisiología | Estudiar la conducta a partir de reflejos |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 1.3](../01-03-sistemas-teoricos-contemporaneos/README.md) · [📘 Bloque 1](../../bloques/01-fundamentos-historia-y-epistemologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 1.5 →](../01-05-psicologia-en-america-latina-y-chile/README.md)
 

@@ -42,7 +42,20 @@ Relacionarse, observar, entrevistar, comunicar, dar y recibir retroalimentación
 - 17.05.12 · Evaluación aplicada: Habilidades profesionales e interpersonales — *por redactar*
 - 17.05.13 · Integración: Habilidades profesionales e interpersonales — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **escucha reflexiva** | Respuesta que comprueba la comprensión | Escuchar y devolver lo entendido |
+| **observación descriptiva** | Registro de conducta separado de inferencias | Anotar lo visto sin interpretarlo |
+| **asertividad** | Expresión directa de necesidades y límites sin agredir | Decir lo propio con respeto |
+| **retroalimentación** | Comentario específico sobre conductas observables y sus efectos | Información para mejorar |
+| **conversación difícil** | Diálogo preparado sobre desacuerdos o noticias incómodas | Hablar de algo tenso |
+| **trabajo en equipo** | Coordinación con roles, información compartida y confianza | Cooperar hacia una meta |
+| **punto ciego del sesgo** | Tendencia a creerse menos sesgado que los demás | Ver sesgos ajenos y no los propios |
+| **oratoria** | Comunicación oral organizada según audiencia y propósito | Exponer ante un público |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 17.4](../17-04-practica-profesional-y-supervision/README.md) · [📘 Bloque 17](../../bloques/17-profesion-etica-ciencia-critica-e-integracion.md) · [📋 Índice](../../INDEX.md) · [Módulo 17.6 →](../17-06-integracion-experta/README.md)
 

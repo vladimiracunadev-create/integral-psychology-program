@@ -19,6 +19,7 @@
 
 | Datos | Origen | Licencia |
 |---|---|---|
+| `data/glosario/*.txt` | Contenido propio, redactado con asistencia de IA | [CC BY-NC-SA 4.0](LICENSE-CONTENT.md) |
 | `data/partes/*.json` | Contenido propio, redactado con asistencia de IA | [CC BY-NC-SA 4.0](LICENSE-CONTENT.md) |
 | `data/programa.txt`, `curriculum/manifest.csv` | Generado desde los anteriores | [CC BY-NC-SA 4.0](LICENSE-CONTENT.md) |
 | Datos bibliográficos (autor, año, título, DOI) | Hechos sobre obras de terceros | Las obras conservan sus derechos |

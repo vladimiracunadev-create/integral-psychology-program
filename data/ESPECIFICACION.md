@@ -4,6 +4,10 @@
 
 Una línea `## Bloque | descripción` por bloque y una por módulo: `NN | nombre | contenido | clases por redactar` para los módulos redactados y `+ | nombre | contenido | clases por redactar` para los que están en preparación. Los títulos se separan con `;`. El orden de las líneas es el orden de estudio.
 
+## Glosarios (`data/glosario/`)
+
+Archivos de texto con columnas separadas por `|`. `modulos.txt` lleva una línea `@nombre del módulo` y debajo `término | en palabras simples | definición técnica`, para los módulos en preparación. Los demás (`clinico`, `metodo`, `autores`, `siglas`, `bilingue`, `confusiones`) indican sus columnas en la primera línea. Los términos de los módulos redactados y los conceptos de las clases salen de `data/partes/`.
+
 ## Clases redactadas (`data/partes/NN.json`)
 
 Un archivo por módulo redactado. `NN` identifica el archivo. JSON UTF-8 válido, en español neutro.

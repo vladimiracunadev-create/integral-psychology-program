@@ -47,7 +47,20 @@ Proyecto reproducible, importar y limpiar, gráficos, informes, regresión y fac
 - 02.04.17 · Evaluación aplicada: Análisis de datos con R y Python — *por redactar*
 - 02.04.18 · Integración: Análisis de datos con R y Python — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **script** | Programa de texto que ejecuta los pasos de forma repetible | Archivo con las instrucciones del análisis |
+| **paquete** | Unidad distribuible de código que amplía un lenguaje | Conjunto de funciones que se instala |
+| **marco de datos** | Estructura tabular con variables de distintos tipos | Tabla de filas y columnas |
+| **dato perdido** | Ausencia de observación cuyo mecanismo condiciona el análisis | Un valor que falta |
+| **datos ordenados** | Organización tabular que facilita transformar, modelar y graficar | Una fila por caso y una columna por variable |
+| **control de versiones** | Sistema que registra revisiones y permite comparar y recuperar estados | Guardar la historia de los cambios |
+| **semilla aleatoria** | Valor inicial de un generador que hace reproducible una simulación | Número que permite repetir un azar |
+| **seudonimización** | Sustitución de identificadores que aún permite reidentificar con una clave separada | Cambiar nombres por códigos |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 2.3](../02-03-estadistica-psicologica/README.md) · [📘 Bloque 2](../../bloques/02-metodo-datos-y-comunicacion-cientifica.md) · [📋 Índice](../../INDEX.md) · [Módulo 2.5 →](../02-05-investigacion-cualitativa/README.md)
 

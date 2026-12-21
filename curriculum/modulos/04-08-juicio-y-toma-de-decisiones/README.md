@@ -43,7 +43,20 @@ Modelos de decisión, riesgo y ambigüedad, teoría prospectiva, calibración, d
 - 04.08.13 · Evaluación aplicada: Juicio y toma de decisiones — *por redactar*
 - 04.08.14 · Integración: Juicio y toma de decisiones — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **modelo normativo** | Teoría que define la elección coherente según axiomas | Cómo habría que decidir |
+| **modelo descriptivo** | Teoría que explica la conducta de elección observada | Cómo se decide de hecho |
+| **valor esperado** | Suma de resultados ponderados por su probabilidad | Promedio de lo que se ganaría |
+| **aversión a la pérdida** | Asimetría en la valoración de pérdidas y ganancias respecto de un punto de referencia | Perder pesa más que ganar |
+| **calibración** | Correspondencia entre probabilidades asignadas y frecuencias observadas | Que la confianza coincida con los aciertos |
+| **sobreconfianza** | Confianza sistemáticamente superior a la exactitud | Creer saber más de lo que se sabe |
+| **descuento temporal** | Reducción del valor subjetivo de una recompensa con la demora | Valorar menos lo que llega tarde |
+| **ecología racional** | Ajuste entre un heurístico y la estructura del entorno | Una regla simple puede ser buena en su ambiente |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 4.7](../04-07-psicolinguistica/README.md) · [📘 Bloque 4](../../bloques/04-procesos-psicologicos.md) · [📋 Índice](../../INDEX.md) · [Módulo 4.9 →](../04-09-inteligencia-y-creatividad/README.md)
 

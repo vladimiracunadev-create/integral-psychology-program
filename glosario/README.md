@@ -20,8 +20,8 @@ Psicología usa varios lenguajes a la vez: el de sus conceptos, el clínico, el 
 
 | Glosario | Para quién | Qué contiene | Entradas |
 |---|---|---|---:|
-| 📖 [Diccionario del curso](diccionario.md) | Quien busca cualquier concepto de cualquier módulo | Todos los conceptos de todas las clases y módulos, por letra | 4.197 |
-| 📘 [Glosario sencillo](sencillo.md) | Quien empieza o viene de otra área | Cada concepto en lenguaje cotidiano | 946 |
+| 📖 [Diccionario del curso](diccionario.md) | Quien busca un concepto de cualquier módulo | Conceptos de las clases redactadas y términos de cada módulo, por letra | 4.197 |
+| 📘 [Glosario sencillo](sencillo.md) | Quien empieza o viene de otra área | Los términos de cada módulo en lenguaje cotidiano | 946 |
 | 📕 [Glosario técnico](tecnico.md) | Estudiantes avanzados y profesionales | Definición técnica junto a la versión simple | 946 |
 | 🩺 [Vocabulario clínico](clinico.md) | Quien lee informes o estudia psicopatología | Signos, síntomas y con qué no confundirlos | 51 |
 | 📊 [Glosario de estadística y método](metodo.md) | Quien lee artículos científicos | Diseño, medición y estadística | 44 |

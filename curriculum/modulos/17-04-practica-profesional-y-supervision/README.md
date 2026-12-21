@@ -46,7 +46,20 @@ Competencias, supervisión, registro, informes, errores, derivación, autocuidad
 - 17.04.16 · Evaluación aplicada: Práctica profesional y supervisión — *por redactar*
 - 17.04.17 · Integración: Práctica profesional y supervisión — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **competencia profesional** | Integración de conocimientos, habilidades y actitudes aplicada al rol | Saber hacer bien y con criterio |
+| **registro clínico** | Documento confidencial, veraz y protegido por la ley | Lo que se anota de una atención |
+| **informe psicológico** | Comunicación técnica que responde un propósito y declara sus límites | Documento con resultados y conclusiones |
+| **práctica deliberada** | Ejercicio dirigido a debilidades concretas | Entrenar habilidades con retroalimentación |
+| **telepsicología** | Prestación de servicios mediante tecnologías, con resguardos propios | Atender a distancia |
+| **incidente crítico** | Situación significativa usada para aprender y corregir | Hecho que obliga a revisar la práctica |
+| **autocuidado profesional** | Acciones personales y organizacionales contra el desgaste | Cuidarse para poder atender |
+| **honorarios** | Retribución acordada e informada de antemano | Pago por el servicio |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 17.3](../17-03-pseudociencia-y-mitos/README.md) · [📘 Bloque 17](../../bloques/17-profesion-etica-ciencia-critica-e-integracion.md) · [📋 Índice](../../INDEX.md) · [Módulo 17.5 →](../17-05-habilidades-profesionales-e-interpersonales/README.md)
 

@@ -40,7 +40,20 @@ Adaptación, aprendizaje universitario, procrastinación, salud mental, permanen
 - 11.03.10 · Evaluación aplicada: Psicología de la educación superior — *por redactar*
 - 11.03.11 · Integración: Psicología de la educación superior — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **adaptación universitaria** | Proceso académico, social y personal de ingreso | Ajustarse a la vida en la universidad |
+| **procrastinación** | Demora voluntaria de lo previsto pese a anticipar consecuencias negativas | Postergar aunque perjudique |
+| **aprendizaje autorregulado** | Control de metas, estrategias y seguimiento por el estudiante | Planificar y revisar el propio estudio |
+| **abandono universitario** | Interrupción de estudios por causas múltiples | Dejar la carrera |
+| **sentido de pertenencia** | Percepción de aceptación y conexión con la comunidad | Sentirse parte |
+| **síndrome del impostor** | Experiencia de duda persistente pese a logros, no es diagnóstico | Creer que no se merece estar |
+| **ajuste académico** | Adaptación de acceso o evaluación sin alterar lo esencial | Cambio que permite participar y rendir |
+| **tutoría** | Apoyo académico y orientación por un docente o par | Acompañamiento de estudios |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 11.2](../11-02-psicologia-escolar/README.md) · [📘 Bloque 11](../../bloques/11-educacion-y-orientacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 11.4 →](../11-04-orientacion-vocacional-y-de-carrera/README.md)
 

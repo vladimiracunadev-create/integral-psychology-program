@@ -42,7 +42,20 @@ Tradiciones psicodinámica, conductual, cognitiva, humanista, sistémica y const
 - 01.03.12 · Evaluación aplicada: Sistemas teóricos contemporáneos — *por redactar*
 - 01.03.13 · Integración: Sistemas teóricos contemporáneos — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **sistema teórico** | Marco con supuestos, conceptos, métodos y prácticas coherentes entre sí | Conjunto ordenado de ideas para explicar la conducta |
+| **enfoque psicodinámico** | Tradición que explica la experiencia por motivaciones, defensas y relaciones tempranas | Mira conflictos y procesos no conscientes |
+| **enfoque contextual** | Tradición conductual que analiza la función de la conducta en su contexto | La conducta se entiende en su situación |
+| **enfoque cognitivo** | Tradición que explica la conducta por representaciones y procesos mentales | Mira cómo se procesa la información |
+| **enfoque humanista** | Tradición que subraya experiencia subjetiva, agencia y desarrollo personal | Pone en el centro a la persona y su sentido |
+| **enfoque sistémico** | Marco que analiza patrones de interacción en sistemas como la familia | Mira las relaciones y no solo al individuo |
+| **construccionismo social** | Posición que sitúa los significados en las prácticas sociales y el lenguaje | El conocimiento se construye entre personas |
+| **eclecticismo** | Uso combinado de técnicas sin unificar sus supuestos, distinto de la integración teórica | Tomar piezas de varios enfoques |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 1.2](../01-02-filosofia-de-la-mente-y-epistemologia/README.md) · [📘 Bloque 1](../../bloques/01-fundamentos-historia-y-epistemologia.md) · [📋 Índice](../../INDEX.md) · [Módulo 1.4 →](../01-04-historia-de-la-psicologia/README.md)
 

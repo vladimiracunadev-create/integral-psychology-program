@@ -41,7 +41,20 @@ Factores humanos, carga, turnos, riesgos psicosociales, accidentes, retorno labo
 - 12.03.11 · Evaluación aplicada: Salud ocupacional y ergonomía — *por redactar*
 - 12.03.12 · Integración: Salud ocupacional y ergonomía — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **salud ocupacional** | Campo que protege el bienestar de quienes trabajan | Salud en el trabajo |
+| **ergonomía cognitiva** | Diseño que considera percepción, memoria y decisión | Ajustar tareas a la mente |
+| **carga mental** | Relación entre demandas y recursos cognitivos | Esfuerzo que exige una tarea |
+| **fatiga laboral** | Disminución de capacidad por esfuerzo, horario o sueño | Cansancio que afecta el desempeño |
+| **riesgo psicosocial** | Aspectos de organización y relaciones que afectan la salud | Condiciones de trabajo que dañan |
+| **protocolo de vigilancia psicosocial** | Instrumento del Ministerio de Salud para vigilar riesgos psicosociales en el trabajo | Norma chilena para medir riesgos |
+| **cultura justa** | Sistema que distingue error, riesgo y conducta temeraria | Aprender de errores sin buscar culpables |
+| **reintegro laboral** | Retorno planificado con ajustes | Volver tras una licencia |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 12.2](../12-02-liderazgo-clima-y-salud-en-el-trabajo/README.md) · [📘 Bloque 12](../../bloques/12-trabajo-y-organizaciones.md) · [📋 Índice](../../INDEX.md) · [Módulo 12.4 →](../12-04-desarrollo-organizacional-y-consultoria/README.md)
 

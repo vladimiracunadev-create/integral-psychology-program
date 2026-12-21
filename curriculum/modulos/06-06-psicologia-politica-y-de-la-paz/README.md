@@ -45,7 +45,20 @@ Ideología, liderazgo, voto, autoritarismo, protesta, mediación, justicia trans
 - 06.06.15 · Evaluación aplicada: Psicología política y de la paz — *por redactar*
 - 06.06.16 · Integración: Psicología política y de la paz — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **ideología** | Conjunto organizado de creencias y valores políticos | Sistema de ideas sobre cómo debe ser la sociedad |
+| **polarización** | Aumento de la distancia en posturas o del rechazo afectivo entre grupos | Alejamiento entre bandos |
+| **identidad política** | Identificación social con partidos, causas o posiciones | Sentirse parte de un sector |
+| **confianza institucional** | Expectativa de competencia e integridad de organismos públicos | Creer que las instituciones actúan bien |
+| **acción colectiva** | Conducta coordinada en nombre de un grupo para cambiar su situación | Actuar juntos por una causa |
+| **memoria colectiva** | Representaciones compartidas y transmitidas sobre hechos históricos | Lo que un grupo recuerda de su pasado |
+| **mediación** | Proceso voluntario facilitado por una parte neutral | Un tercero ayuda a acordar |
+| **justicia transicional** | Medidas de verdad, justicia, reparación y garantías de no repetición | Responder a graves abusos del pasado |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 6.5](../06-05-conducta-colectiva/README.md) · [📘 Bloque 6](../../bloques/06-personalidad-relaciones-y-psicologia-social.md) · [📋 Índice](../../INDEX.md) · [Módulo 6.7 →](../06-07-psicologia-de-la-religion-y-la-espiritualidad/README.md)
 

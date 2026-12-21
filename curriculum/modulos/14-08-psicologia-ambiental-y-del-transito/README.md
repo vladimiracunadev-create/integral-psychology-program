@@ -44,7 +44,20 @@ Entornos, ruido, conducta proambiental, clima, conducción, seguridad vial.
 - 14.08.14 · Evaluación aplicada: Psicología ambiental y del tránsito — *por redactar*
 - 14.08.15 · Integración: Psicología ambiental y del tránsito — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **psicología ambiental** | Estudio de la relación recíproca entre conducta y ambiente | Personas y sus entornos |
+| **entorno restaurador** | Ambiente que reduce estrés y fatiga atencional | Lugar que ayuda a recuperarse |
+| **hacinamiento** | Experiencia de densidad que excede lo tolerable | Sentir que falta espacio |
+| **apego al lugar** | Lazo afectivo e identitario con un entorno | Vínculo con un sitio |
+| **conducta proambiental** | Comportamiento que reduce impacto o protege | Actos que cuidan el ambiente |
+| **percepción del riesgo** | Juicio subjetivo sobre probabilidad y gravedad | Cuán peligroso se siente algo |
+| **distracción al conducir** | Desvío de recursos visuales, manuales o cognitivos | Atender a otra cosa al manejar |
+| **seguridad vial sistémica** | Enfoque que reparte la responsabilidad en vías, vehículos, normas y usuarios | Diseñar para que los errores no maten |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 14.7](../14-07-crisis-y-emergencias/README.md) · [📘 Bloque 14](../../bloques/14-comunidad-crisis-cultura-y-sociedad.md) · [📋 Índice](../../INDEX.md) · [Módulo 15.1 →](../15-01-consumidor-y-marketing/README.md)
 

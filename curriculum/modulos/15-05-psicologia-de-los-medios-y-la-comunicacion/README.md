@@ -41,7 +41,20 @@ Efectos de los medios, noticias, publicidad social, entretenimiento, representac
 - 15.05.11 · Evaluación aplicada: Psicología de los medios y la comunicación — *por redactar*
 - 15.05.12 · Integración: Psicología de los medios y la comunicación — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **efectos de los medios** | Cambios en cognición, emoción o conducta asociados a la exposición | Cómo influye lo que se consume |
+| **agenda setting** | Influencia en la importancia percibida de los temas | Los medios señalan de qué hablar |
+| **transporte narrativo** | Absorción que puede modificar actitudes | Meterse en una historia |
+| **relación parasocial** | Vínculo unilateral con figuras mediáticas | Sentir cercanía con quien no nos conoce |
+| **desinformación** | Contenido falso creado o compartido para engañar | Información falsa difundida a propósito |
+| **evitación de noticias** | Reducción deliberada de la exposición informativa | Dejar de informarse por malestar |
+| **comunicación de riesgo** | Intercambio que apoya decisiones ante amenazas | Informar peligros con claridad |
+| **confianza en la ciencia** | Disposición basada en competencia, integridad y transparencia percibidas | Creer en sus procesos |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 15.4](../15-04-cibersicologia/README.md) · [📘 Bloque 15](../../bloques/15-economia-consumo-tecnologia-y-diseno.md) · [📋 Índice](../../INDEX.md) · [Módulo 16.1 →](../16-01-personas-e-inteligencia-artificial/README.md)
 

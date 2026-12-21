@@ -44,7 +44,20 @@ Pregunta, revisión, ética, diseño, análisis, informe, defensa.
 - 17.07.14 · Evaluación aplicada: Proyecto integrador final — *por redactar*
 - 17.07.15 · Integración: Proyecto integrador final — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **pregunta de proyecto** | Interrogante delimitada y contestable | Lo que se quiere responder |
+| **revisión de la literatura** | Búsqueda y síntesis crítica de estudios previos | Ver qué se sabe |
+| **plan de ética** | Previsión de riesgos, consentimiento y datos | Cómo se protege a las personas |
+| **comité de ética** | Órgano independiente que evalúa la protección de participantes | Grupo que revisa una investigación |
+| **plan de análisis** | Decisiones analíticas definidas antes de verlos | Cómo se analizarán los datos |
+| **datos simulados** | Datos generados artificialmente y declarados como tales | Datos inventados para practicar |
+| **limitación** | Restricción del diseño o la muestra que acota conclusiones | Lo que el estudio no puede afirmar |
+| **defensa** | Exposición argumentada del proyecto ante evaluadores | Presentar y responder preguntas |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 17.6](../17-06-integracion-experta/README.md) · [📘 Bloque 17](../../bloques/17-profesion-etica-ciencia-critica-e-integracion.md) · [📋 Índice](../../INDEX.md)
 

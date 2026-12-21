@@ -43,7 +43,20 @@ Diagnóstico, malas noticias, malestar, dolor, familias, final de la vida, equip
 - 10.04.13 · Evaluación aplicada: Psicooncología y cuidados paliativos — *por redactar*
 - 10.04.14 · Integración: Psicooncología y cuidados paliativos — *por redactar*
 
-> Módulo **en preparación**: tiene definidos sus títulos; las clases, fuentes, laboratorio y caso están por redactar.
+## 📚 Glosario del módulo
+
+| Término | Definición técnica | En palabras simples |
+|---|---|---|
+| **psicooncología** | Campo que aborda aspectos psicosociales del cáncer | Psicología aplicada al cáncer |
+| **malestar emocional** | Experiencia desagradable multifactorial que conviene cribar | Sufrimiento que interfiere |
+| **comunicación de malas noticias** | Proceso pautado que atiende información, emociones y preferencias | Informar algo grave con cuidado |
+| **cuidados paliativos** | Atención que mejora calidad de vida de pacientes y familias | Aliviar y acompañar en enfermedad grave |
+| **sedación paliativa** | Práctica médica regulada, distinta de la eutanasia | Disminuir la conciencia ante síntomas intratables |
+| **voluntades anticipadas** | Expresión previa de decisiones para cuando no se pueda decidir | Dejar dichas las preferencias |
+| **duelo anticipado** | Reacciones ante una pérdida esperada | Comenzar a despedirse antes |
+| **equipo multidisciplinario** | Grupo que integra medicina, enfermería, psicología y apoyo social | Varias profesiones coordinadas |
+
+> Módulo **en preparación**: tiene definidos sus títulos y su glosario; las clases, fuentes, laboratorio y caso están por redactar.
 
 [← Módulo 10.3](../10-03-psicologia-pediatrica/README.md) · [📘 Bloque 10](../../bloques/10-salud-neuropsicologia-y-rehabilitacion.md) · [📋 Índice](../../INDEX.md) · [Módulo 10.5 →](../10-05-neuropsicologia/README.md)
 
